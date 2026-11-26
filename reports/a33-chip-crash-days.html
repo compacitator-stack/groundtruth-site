@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chip stocks fell 7.9% in a day: what happened after the other crash days — Full Test Report | Ground Truth</title>
+<meta name="description" content="Every one-day fall of 7 percent or more in the chip index, and what came next.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="crumb"><a href="../index.html">&larr; Ground Truth report library</a></div>
+
+<h1>Chip stocks fell 7.9% in a day: what happened after the other crash days</h1>
+<div class="meta">Episode A33 &middot; free test report, format v2 &middot; both rule files sealed November 25, 2026, at 18:39:56 and 18:42:04 UTC, each before its own test was run</div>
+
+<div class="verdict-box">
+  <div class="v">VERDICT &mdash; TEST 1: TOO FEW TO CALL. TEST 2: NO MEASURABLE DIFFERENCE.</div>
+  <p style="margin:8px 0 0"><b>The question.</b> Chips just fell off a cliff in one day. Was that a day to buy, a day to fear, or just another day?</p>
+  <p style="margin:8px 0 0"><b>Test 1, a chip fund since 2003.</b> Three months after its crash days, 10 of 14 were higher. But those days came in only 6 bunches, and our rules needed 8. So the answer is <b>too few to call</b>.</p>
+  <p style="margin:8px 0 0"><b>Test 2, the chip index the news quotes, since 1994.</b> 30 of 48 were higher three months later. That is 62.5 in 100. After an ordinary day it is 64.2 in 100. So the answer is <b>no measurable difference</b>.</p>
+  <p style="margin:8px 0 0"><b>What that means.</b> A one-day fall of 7 percent or more, by itself, did not tell you which way the next three months would go. It does not mean the effect is zero. In rehearsals our test caught a planted swing of 16 to 20 percent 121 of 196 times, about six times in ten. A smaller real effect could be hiding.</p>
+</div>
+<div class="note"><b>Words we use.</b>
+<ul>
+  <li><b>Chip index:</b> the PHLX Semiconductor Index, the number the news quotes for chip stocks. You cannot buy it directly.</li>
+  <li><b>Chip fund:</b> SMH, a fund of chip stocks that people can buy.</li>
+  <li><b>Crash day:</b> a day that closed 7 percent or more below the day before.</li>
+  <li><b>Session:</b> one trading day. <b>Three months</b> here means 60 sessions, <b>one month</b> means 20, <b>one week</b> means 5 and <b>one year</b> means 250.</li>
+  <li><b>Bunch:</b> crash days close together, no more than 20 sessions apart. Days in one bunch share one story. So we count bunches, not days, when we ask how sure we are. The sealed text calls a bunch an episode or a burst.</li>
+  <li><b>Ordinary day:</b> any starting day in the same file. Crash days are included.</li>
+  <li><b>Middle result:</b> line the results up from worst to best and take the one in the middle. The sealed text says median.</li>
+  <li><b>Sealed:</b> written down and locked before we looked at the answer.</li>
+  <li><b>Range:</b> we draw the bunches again 10,000 times and see how far the gap moves. If the range includes zero, we cannot call a difference. The sealed text says bootstrap interval.</li>
+  <li><b>Chance score:</b> we slide the crash dates around the calendar and see how often a gap this unusual turns up. Near 1 means luck explains it easily. Our line was 0.05. The sealed text says placebo p.</li>
+</ul></div>
+
+<h2>What we granted, and what we tested</h2>
+<p><b>Granted, not tested.</b> The fall was real. The index closed 7.88 percent lower on November 24, 2026. It was the fourth fall of 7 percent or more in 25 days. The people we quote may have good reasons that we cannot test.</p>
+<p><b>Tested.</b> One thing only: does a crash day, by itself, tell you what comes next?</p>
+<div class="lock"><b>What this report does not claim, written before the data:</b> the test has power only for large effects. It says nothing about why chips fell this month, about any single stock, or about what will happen next. No trading rule, cost or tax is in it. It is not advice.</div>
+<h2>&sect;1 &middot; The sealed rules</h2>
+<p>We wrote the rules first and locked them with a time stamp. Then we looked. Test 2 was written <b>after we saw the result of test 1</b>, so it is a second test and we report it second. Test 2's rules were sealed 2 minutes and 8 seconds after test 1's, and the old index file was downloaded after that second seal. Neither rule file changed after its seal. Our page builder checks that each time.</p>
+<div class="tblwrap"><table>
+<tr><th>Seal</th><th>Tag</th><th>Time</th><th>Version</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>Rules for test 1</td><td><code>a33-prereg-lock-1</code></td><td>November 25, 2026, 18:39:56 UTC</td><td>9031147</td><td><code>9d8405daa0567cf38d05b3f7b841c36df7db259a5042429499991dafd5b92806</code></td></tr>
+<tr><td>Rules for test 2</td><td><code>a33-prereg-lock-2</code></td><td>November 25, 2026, 18:42:04 UTC</td><td>98380a5</td><td><code>4d665ae1b0151c30c3f24454f3637e0a850da50219780e617b8e3d0d80183395</code></td></tr>
+</table></div>
+<p class="dim">Our code store is private, so you cannot check those times yourself. The word-for-word copies below swap private file names for plain words in brackets, so they will not match the fingerprints.</p>
+
+<h3>The question, and what would count as an answer</h3>
+<ul>
+  <li><b>A bounce:</b> the middle result three months after crash days is clearly better than after ordinary days.</li>
+  <li><b>Worse:</b> it is clearly worse.</li>
+  <li><b>No measurable difference:</b> the range includes zero, or the chance score is 0.05 or more.</li>
+  <li><b>Too few to call:</b> fewer than 8 bunches have a full three months after them.</li>
+</ul>
+<h3>What we knew before we looked</h3>
+<p>For test 1 we had read the date ranges and row counts of the price files, but no returns. We had read this month's reported falls, and the 7 percent line comes from their size, not from the history. From general knowledge we knew that 2008, March 2020 and April 2025 had very large falls and later recoveries. For test 2 we wrote down that the older years should look worse than 2003 to 2026. We had not looked at them.</p>
+<h3>The main settings we locked</h3>
+<div class="tblwrap slim"><table>
+<tr><th>Locked setting</th><th>Value</th></tr>
+<tr><td>Crash day</td><td>a close 7 percent or more below the close before. 5 and 10 percent are extra detail, not tests.</td></tr>
+<tr><td>Bunch</td><td>crash days no more than 20 sessions apart</td></tr>
+<tr><td>What we score</td><td>the middle 60-session result after crash days, minus the middle 60-session result after every ordinary day</td></tr>
+<tr><td>Range</td><td>10,000 redraws of the bunches, seed 20261125</td></tr>
+<tr><td>Chance score</td><td>slide the whole set of crash dates around the calendar, every shift from 61 to N minus 61</td></tr>
+<tr><td>Minimum</td><td>8 bunches with a full window, or the answer is too few to call</td></tr>
+<tr><td>Not scored</td><td>anything without a full window. The fund file stops on June 22, 2026. The index file runs through the Nov 24, 2026 close.</td></tr>
+</table></div>
+<h3>Not tested, and named before we looked</h3>
+<ol>
+  <li>Why chips fell this month.</li>
+  <li>Any single stock.</li>
+  <li>What will happen next.</li>
+  <li>A trading rule with costs, taxes or dividends.</li>
+</ol>
+<h3>The goalposts</h3>
+<div class="tblwrap"><table>
+<tr><th>#</th><th>Sealed goalpost</th><th>Test 1</th><th>Test 2</th><th>Met?</th></tr>
+<tr><td>1</td><td>At least 8 bunches with a full three months after them</td><td>6 bunches</td><td>21 bunches</td><td>Test 1 no, test 2 yes</td></tr>
+<tr><td>2</td><td>The range of the gap sits wholly above or wholly below zero</td><td>-5.1 to +36.4 points</td><td>-7.1 to +16.9 points</td><td>No, no</td></tr>
+<tr><td>3</td><td>Chance score under 0.05</td><td>0.829</td><td>0.745</td><td>No, no</td></tr>
+<tr><td>4</td><td>A rehearsal with a huge planted effect is called right at least 90 times in 100</td><td>up 38 of 39, down 40 of 40</td><td>the same rehearsals</td><td>Yes, with the first chance score</td></tr>
+<tr><td>5</td><td>A rehearsal with nothing planted gives a false call at most 10 times in 100</td><td>25 of 375 (6.7 in 100)</td><td>the same rehearsals</td><td>Yes, with the first chance score</td></tr>
+<tr><td>6</td><td>A second build, made from the sealed text alone, matches every count and the chance score</td><td>counts match; the chance score did not at first</td><td>counts match; the chance score did not at first</td><td>Yes, after correction 1</td></tr>
+</table></div>
+<h3>Both rule files, word for word</h3>
+<p>Test 1's own list of three public claims (its section 1) is left out. Two of those three claims are in section 6 of this page. The rest of both files is here.</p>
+<p><b>Test 1 rules, sections 2 to 9</b></p>
+<div class="rules">
+<h4>2. What the author already knew (stated so it can be discounted)</h4>
+<p>Read before lock: the date range and row counts of the price files (no returns); [our news notes] except its SEALED section (so: SMH closed -11.21 percent on 2026-11-05, -10.60 on 11-20, +15.03 on 11-23, -7.26 on 11-24, and stood at -3.11 intraday on 11-25; the index peaked on 2026-06-22); titles only of two web pages about past chip crashes. From general knowledge, with no figures computed: 2008, March 2020 and April 2025 had very large falls and later recoveries. The thresholds below come from the size of this month's reported falls, not from the history.</p>
+<h4>3. Data</h4>
+<ul>
+  <li>Price: [our stored daily price files, 2003 to 2026], column <code>c</code> (split-adjusted close), tickers below. Price only; dividends are not added back, which slightly understates long holds equally for crash days and normal days.</li>
+  <li><b>Primary: SMH</b>, 5,731 of 5,731 market sessions, 2003-09-10 to 2026-06-22. Before 2011-12-21 the ticker was the Semiconductor HOLDRS basket; since then the VanEck fund. Both were one tradable thing at the time.</li>
+  <li>Secondary: <b>SOXX</b>, 3,943 sessions, 2010-10-15 to 2026-06-22. Illustration: <b>NVDA</b> and <b>INTC</b> (the same question on one winner and one loser).</li>
+  <li>The store stops on 2026-06-22. <b>Nothing after that date is scored.</b> Later 2026 falls are listed as "too fresh to score" with their public closing figures and their source.</li>
+  <li>Hard stops: any missing session against SPY's calendar for SMH, any duplicate date, any close at or below zero, any one-day move beyond 40 percent in SMH or SOXX, or a file hash that differs from the manifest written at run time by the first pass.</li>
+</ul>
+<h4>4. Events</h4>
+<ul>
+  <li>Daily return r(t) = c(t)/c(t-1) - 1.</li>
+  <li>A <b>crash day at level T</b> is a session with r(t) &lt;= -T. T is 5, 7 and 10 percent. <b>T = 7 percent is primary</b>: SMH closed down 7 percent or more three times this month (11.21, 10.60, 7.26); 7 is the smallest of the three rounded down to a whole percent. T = 5 gives texture. T = 10 is a list, never an inference.</li>
+  <li><b>Episode:</b> crash days at the same T whose gap to the previous crash day is 20 sessions or fewer belong to one episode. Episodes, not days, are the unit of uncertainty.</li>
+  <li>For a horizon of h sessions an event counts only if t+h is inside the data. Every figure prints its N of M.</li>
+</ul>
+<h4>5. Outcomes, read at 1, 5, 20, 60 and 250 sessions after the crash-day close</h4>
+<ul>
+  <li><b>P (primary, h = 60): the median 60-session return of SMH after crash days, minus the median 60-session return over all sessions with a complete window (the "normal day").</b> "All sessions" means every session index 0 to N-1-h, crash days included. "Higher" always means c(t+h) &gt; c(t), a tie is not higher.</li>
+  <li>Reported beside it, never instead of it: the share of crash days after which SMH was higher, and the same share for all sessions.</li>
+  <li>L: was the crash day the low? Share of crash days followed by at least one lower close within 60 sessions, against the same share for all sessions; and the median and worst further fall inside those 60 sessions.</li>
+  <li>R: sessions until SMH closed at or above its close the day *before* the crash day; share back within 20, 60 and 250 sessions; never-within-data counted as not back, never dropped.</li>
+  <li>Per horizon: share up, median, worst and best, for crash days and for all sessions.</li>
+</ul>
+<h4>6. Decision rule (two-sided)</h4>
+<ol>
+  <li>Episode bootstrap: 10,000 resamples of episodes with replacement, seed 20261125, 95 percent percentile interval of P.</li>
+  <li>Placebo: shift the whole set of crash dates around the calendar by every circular offset from 61 to N-61 sessions and recompute P each time (an event that wraps past the end or lacks a complete window is dropped from that shift); p = share of shifts with |P - mean of shifts| at least as large as the observed |P - mean of shifts|.</li>
+  <li><b>Fewer than 8 episodes with complete 60-session windows: "TOO FEW TO CALL".</b> Otherwise BOUNCE if the interval is wholly above zero and p &lt; 0.05; WORSE if wholly below zero and p &lt; 0.05; anything else <b>NO MEASURABLE DIFFERENCE</b>.</li>
+  <li>The spoken verdict uses that word class and the counts. It is not upgraded by any secondary.</li>
+</ol>
+<h4>7. Secondaries (descriptive, all reported whatever they show)</h4>
+<p>S1 the same table at T = 5 and T = 10. S2 SMH from 2011-12-21 only, and SOXX. S3 neighbourhood control: sessions within 20 sessions of a crash day that are not crash days themselves, same outcomes (does the crash day matter, or the era?). S4 repeat crash days: crash days with another crash day in the prior 20 sessions (this month's shape). S5 NVDA and INTC at T = 10 percent. S6 first day of each episode only.</p>
+<h4>8. Controls that must fire before the result is read</h4>
+<ul>
+  <li>C1 positive: of 40 synthetic series with a planted 1.2 percent a day rise for 60 sessions after crash days, at least 90 percent of those with 8+ episodes must return BOUNCE; the same with a planted fall, WORSE. (Reported with it: how often smaller planted effects are seen, so the film can say how big an effect this test can see.)</li>
+  <li>C2 null: 400 synthetic series with clustered volatility and no link between a crash day and what follows; the rule may say BOUNCE or WORSE in at most 10 percent. If it exceeds that, the verdict is capped at NO MEASURABLE DIFFERENCE.</li>
+  <li>C3 an independent second implementation, written from this file alone by someone who has not seen [our scoring program], must match every reported count exactly and every percentage to 0.01 of a point; bootstrap ends and the placebo p to within 1 point.</li>
+</ul>
+<p><b>Design change made before lock, on synthetic prices only</b> ([our rehearsal files]): the first draft's yardstick was the share of times higher. It saw only 37 of 100 planted +0.6 percent a day effects against 82 of 100 planted falls, because most normal days are already followed by a rise, so it would have been biased toward "no bounce". The median saw 83 and 86 of 100, with 11 false calls in 186 callable null series.</p>
+<h4>9. What this cannot settle</h4>
+<p>One fund, one country, 22 years, and crash days that arrive in clusters, so the real sample is the number of episodes. The test has power only for large effects. It says nothing about why chips fell this month, about any single stock, or about what will happen next. No trading rule, cost or tax is modelled. Not advice.</p>
+</div>
+<p><b>Test 2 rules, from "Why, stated plainly" to the end</b></p>
+<div class="rules">
+<p><b>Why, stated plainly.</b> Lock 1 returned TOO FEW TO CALL: 15 SMH crash days, 14 with complete windows, 6 bursts (8 were needed). It also returned a number that will be misread: 14 of 14 crash days were higher 250 sessions later. That tape starts in September 2003, after the 2000-2002 fall. This amendment asks the same question of a longer record. <b>It is made after seeing the lock-1 results</b>, so it is a second test, reported as such, and lock 1 is reported unchanged beside it whatever this says.</p>
+<p><b>What the author expects, so it can be discounted:</b> from general knowledge the older years should look worse than 2003-2026. No figure from them has been computed or read. The SEALED section of [our news notes] is still unread.</p>
+<p><b>Data.</b> The Philadelphia Semiconductor Index (SOX) itself, the index the news quotes: daily closes, symbol ^SOX, Yahoo Finance chart data, from its first available session to the close of 2026-11-24. Raw response saved and hashed before any return is computed. It is an index level, price only, not a fund anyone could buy for all of that time. Hard stops: duplicate dates, a close at or below zero, a one-day move beyond 40 percent, more than 1 percent of weekdays missing that are not market holidays (checked against SPY's calendar where we hold it, 2003 on). Cross-checks reported, not scored: the four November closes already matched to a second source; the daily-return correlation of SOX with SMH 2003-09-11 to 2026-06-22; and, if a second free source of old SOX closes answers, the share of 1994-2003 sessions that agree to 0.1 percent. If no second source answers, the film says the old years rest on one public source.</p>
+<p><b>Rule.</b> Unchanged from lock 1: T = 7 percent primary, bursts by the 20-session gap, 60 sessions, median against all sessions, episode bootstrap, circular placebo, at least 8 bursts, same verdict words, same code ([our scoring program]).</p>
+<p><b>Three blocks, all reported:</b></p>
+<ol>
+  <li>FULL: first session to 2026-11-24. This one carries a verdict word.</li>
+  <li>BEFORE OUR TAPE: first session to 2003-09-09 (a window must finish inside the block). Verdict word if 8 bursts, otherwise the counts.</li>
+  <li>SINCE: 2003-09-10 to 2026-11-24.</li>
+</ol>
+<p><b>Also reported for each block:</b> the five horizons, the 250-session count up, the lower-close count within 60 sessions, sessions to get back to the pre-crash close (with how many never did inside the data), and the list of crash days.</p>
+<p><b>What the film may say.</b> The lock-1 verdict and counts, then this block's, in that order, each with its N of M. If the two disagree, the disagreement is the finding.</p>
+</div>
+<h2>&sect;2 &middot; The headline numbers</h2>
+<p>Read test 1 first, then test 2. That is the order our rules ask for. Both are counted on closing prices only.</p>
+<div class="tblwrap"><table>
+<tr><th>Figure</th><th>Test 1: the chip fund</th><th>Test 2: the chip index</th><th>What it means</th></tr>
+<tr><td><b>What it is</b></td><td>SMH, a chip fund, price only</td><td>PHLX Semiconductor Index, price only</td><td>one you could buy, one you could not</td></tr>
+<tr><td><b>File</b></td><td>September 10, 2003 to June 22, 2026, 5,731 sessions</td><td>May 4, 1994 through the Nov 24, 2026 close, 8,196 sessions</td><td>how far back it goes</td></tr>
+<tr><td><b>Crash days</b></td><td>15 days in 7 bunches</td><td>52 days in 22 bunches</td><td>how often it happened</td></tr>
+<tr><td><b>Old enough to score</b></td><td>14 of 15 days, 6 bunches</td><td>48 of 52 days, 21 bunches</td><td>a full three months has to have passed</td></tr>
+<tr><td><b>Higher three months later</b></td><td>10 of 14</td><td>30 of 48 (62.5 in 100)</td><td>higher means above the crash-day close</td></tr>
+<tr><td><b>Same, after an ordinary day</b></td><td>66.5 in 100 of 5,671</td><td>64.2 in 100 of 8,136</td><td>the number to beat</td></tr>
+<tr><td><b>Middle result after crash days</b></td><td>+9.0%</td><td>+6.9%</td><td>three months later</td></tr>
+<tr><td><b>Middle result after ordinary days</b></td><td>+4.7%</td><td>+4.9%</td><td>three months later</td></tr>
+<tr><td><b>Gap</b></td><td>+4.4 points</td><td>+2.0 points</td><td>the number the sealed rule scores</td></tr>
+<tr><td><b>Range of the gap</b></td><td>-5.1 to +36.4</td><td>-7.1 to +16.9</td><td>both ranges include zero</td></tr>
+<tr><td><b>Chance score</b></td><td>0.829</td><td>0.745</td><td>needs to be under 0.05</td></tr>
+<tr><td><b>Answer</b></td><td><b>too few to call</b></td><td><b>no measurable difference</b></td><td>the two sealed headline answers</td></tr>
+</table></div>
+<p><b>Why test 1 gives no verdict.</b> 6 bunches is under the 8 we promised ourselves. All 14 scored crash days of the fund were also higher a year later, 14 of 14. We did not seal that as our question, and it comes from the same few bunches.</p>
+<p><b>Why test 2 gives no difference.</b> The gap is +2.0 points, and the range runs from -7.1 to +16.9. The chance score is 0.745. When we slide the crash dates around the calendar, a gap at least this unusual turns up about 75 times in 100.</p>
+<p><b>How big an effect would we have seen?</b> We rehearsed on made-up prices before the first seal. A planted drift of 0.3 percent a day for 60 sessions is a rise of 20 percent or a fall of 16 percent. The two together were caught 121 of 196 times. The film calls that a swing of sixteen to twenty percent. One about half that size, a rise of 9 percent or a fall of 9, was caught 42 of 190 times. The rehearsals used the chip fund's length, 5,731 sessions, so they are a guide for the index, not a promise.</p>
+<h3>Test 2 in its three parts</h3>
+<p>The rules for test 2 asked for all of these. A window has to finish inside its part. The first two have a sealed word. The third does not: the rules only ask for its counts.</p>
+<div class="tblwrap"><table>
+<tr><th>Part</th><th>Crash days, in bunches</th><th>Higher at three months</th><th>Ordinary days</th><th>Middle result against ordinary</th><th>Range</th><th>Chance score</th><th>Word</th></tr>
+<tr><td>All years, sealed verdict</td><td>52 in 22</td><td>30 of 48</td><td>64.2 in 100</td><td>+6.9% against +4.9%</td><td>-7.1 to +16.9</td><td>0.745</td><td>no measurable difference</td></tr>
+<tr><td>Before September 10, 2003, sealed verdict</td><td>31 in 13</td><td>19 of 31</td><td>59.9 in 100</td><td>+5.0% against +5.7%</td><td>-10.3 to +6.5</td><td>0.746</td><td>no measurable difference</td></tr>
+<tr><td>Since September 10, 2003, counts only</td><td>21 in 9</td><td>11 of 17</td><td>65.6 in 100</td><td>+16.2% against +4.5%</td><td>-12.2 to +39.0</td><td>0.290</td><td>the rules gave it no word</td></tr>
+</table></div>
+<p>The same rule, put on the third part, would also read no measurable difference. Its range includes zero and its chance score is 0.290.</p>
+<p>The other listed counts for the two parts, as "crash days, then ordinary days". Counts only.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Count</th><th>Before September 10, 2003</th><th>Since September 10, 2003</th></tr>
+<tr><td>Higher one day later</td><td>14 of 31, then 49.9 in 100</td><td>15 of 20, then 53.2 in 100</td></tr>
+<tr><td>Higher one week later</td><td>22 of 31, then 53.0 in 100</td><td>9 of 19, then 55.3 in 100</td></tr>
+<tr><td>Higher one month later</td><td>21 of 31, then 56.1 in 100</td><td>13 of 17, then 59.0 in 100</td></tr>
+<tr><td>Higher three months later</td><td>19 of 31, then 59.9 in 100</td><td>11 of 17, then 65.6 in 100</td></tr>
+<tr><td>Higher one year later</td><td>6 of 27, then 56.9 in 100</td><td>15 of 15, then 69.0 in 100</td></tr>
+<tr><td>A lower close within 60 sessions</td><td>28 of 31, then 89.5 in 100</td><td>16 of 17, then 90.1 in 100</td></tr>
+<tr><td>Back at the close before, within 20 sessions</td><td>24 of 31</td><td>11 of 17</td></tr>
+<tr><td>Never back inside that part of the file</td><td>3 of 31</td><td>3 of 21</td></tr>
+</table></div>
+<h2>&sect;3 &middot; Other counts, NOT sealed verdicts</h2>
+<div class="lock"><b>Read this first.</b> Nothing in this section is a verdict. We counted these because the film shows them or because the rules said to list them. Some were picked after we had seen results, and we say so. Small counts are easy to over-read.</div>
+
+<h3>A lower close within three months</h3>
+<p>Was the crash day the low? Mostly no, but the same is true of ordinary days. What differs is how far down.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Test 2</th><th>Crash days</th><th>Ordinary days</th></tr>
+<tr><td>Had at least one lower close within 60 sessions</td><td>44 of 48 (91.7 in 100)</td><td>89.9 in 100 of 8,136</td></tr>
+<tr><td>Middle further fall</td><td>-12.6%</td><td>-6.7%</td></tr>
+<tr><td>Worst further fall</td><td>-42.4%</td><td>-52.8%</td></tr>
+</table></div>
+<p>In test 1, 14 of 14 had a lower close within 60 sessions.</p>
+
+<h3>One day, one week, one month, three months and one year, test 2</h3>
+<p>At one day, one week and one month, crash days looked better than ordinary days. At three months they did not, and at one year they looked worse. The sealed question is the three-month line. It is here only to compare. The other four are listed counts. If you look at five windows, one or two can look good by luck.</p>
+<div class="tblwrap"><table>
+<tr><th>After a crash day</th><th>Higher</th><th>Share higher</th><th>Ordinary day share</th><th>Middle result</th><th>Middle, ordinary</th></tr>
+<tr><td>1 session (one day)</td><td>29 of 51</td><td>56.9 in 100</td><td>52.3 in 100</td><td>+0.8%</td><td>+0.1%</td></tr>
+<tr><td>5 sessions (one week)</td><td>31 of 50</td><td>62.0 in 100</td><td>54.6 in 100</td><td>+4.9%</td><td>+0.5%</td></tr>
+<tr><td>20 sessions (one month)</td><td>34 of 48</td><td>70.8 in 100</td><td>58.2 in 100</td><td>+4.7%</td><td>+1.7%</td></tr>
+<tr><td>60 sessions (three months)</td><td>30 of 48</td><td>62.5 in 100</td><td>64.2 in 100</td><td>+6.9%</td><td>+4.9%</td></tr>
+<tr><td>250 sessions (one year)</td><td>25 of 46</td><td>54.3 in 100</td><td>66.5 in 100</td><td>+13.8%</td><td>+18.0%</td></tr>
+</table></div>
+
+<h3>One year later, by era</h3>
+<p>This split was cut at September 10, 2003, the first day of the fund's file, after we saw the fund's record. Two people can quote opposite records from these lines, and both can be right about their own years.</p>
+<div class="tblwrap"><table>
+<tr><th>Years</th><th>Crash days scored</th><th>Higher a year later</th><th>Any day, same years</th></tr>
+<tr><td>Test 1, the fund, all its years</td><td>14</td><td>14 of 14</td><td>69.4 in 100</td></tr>
+<tr><td>Test 2, since September 10, 2003</td><td>15</td><td>15 of 15</td><td>69.0 in 100</td></tr>
+<tr><td>Test 2, before September 10, 2003, windows may run past the cut</td><td>31</td><td>10 of 31</td><td>60.7 in 100</td></tr>
+<tr><td>Test 2, before, windows must finish before the cut</td><td>27</td><td>6 of 27</td><td>56.9 in 100</td></tr>
+</table></div>
+<p>The film uses 10 of 31. The sealed rule for that block only counts windows that end inside it, and then it is 6 of 27. Same direction both ways. Of the 31, 21 were lower, which is about two out of three.</p>
+<p>The 15 since 2003 are only 7 bunches. Most are the same days as the fund's: 11 of the 15 are fund crash days too.</p>
+
+<h3>The year 2000</h3>
+<p>13 crash days in 3 bunches. One year later, 0 of 13 were higher. Any day of 2000: 5 of 252 were higher a year later. So 2000 was a bad year to start from on any day. Within 20 sessions, 10 of 13 were back at the price they fell from, and not one of those was higher a year later.</p>
+
+<h3>Back at the price it fell from</h3>
+<div class="tblwrap slim"><table>
+<tr><th>Within</th><th>Test 2, crash days with a full window</th><th>Test 1</th></tr>
+<tr><td>20 sessions</td><td>35 of 48</td><td>7 of 14</td></tr>
+<tr><td>60 sessions</td><td>40 of 48</td><td>9 of 14</td></tr>
+<tr><td>250 sessions</td><td>43 of 46</td><td>14 of 14</td></tr>
+<tr><td>ever, in the file</td><td>49 of 52</td><td>15 of 15</td></tr>
+</table></div>
+<p>Compare with any ordinary day, a count we picked after we looked: its price is back at the level of the day before within 20 sessions about 89 times in 100 (N = 8,175). That is more often than the 73 in 100 for crash days, but an ordinary day usually has much less to win back.</p>
+<h3>First days and later days of a bunch</h3>
+<div class="tblwrap slim"><table>
+<tr><th>Days</th><th>Higher at three months</th><th>Higher at one year</th></tr>
+<tr><td>Test 2, first crash day of each bunch</td><td>10 of 21</td><td>13 of 20</td></tr>
+<tr><td>Test 2, later crash days in the same bunch</td><td>20 of 27</td><td>12 of 26</td></tr>
+<tr><td>Test 1, first crash day of each bunch</td><td>4 of 6</td><td>6 of 6</td></tr>
+<tr><td>Test 1, later crash days in the same bunch</td><td>6 of 8</td><td>8 of 8</td></tr>
+</table></div>
+<p>This month's fall was a later day in its bunch. The rules listed both rows. Neither one is a verdict.</p>
+
+<h3>Two falls of about ten percent</h3>
+<div class="tblwrap"><table>
+<tr><th>Crash day</th><th>Fall</th><th>One month later</th><th>Three months later</th><th>One year later</th></tr>
+<tr><td>October 10, 2000</td><td>-10.1%</td><td>+1.3%</td><td>-12.6%</td><td>-32.9%</td></tr>
+<tr><td>April 3, 2025</td><td>-9.9%</td><td>+12.9%</td><td>+41.4%</td><td>+101.2%</td></tr>
+</table></div>
+<p>Picked after we looked. One was down a third a year later. The other had doubled. The two falls were about the same size. After its low, the index was back at its October 10, 2000 close on February 17, 2015, 14.4 years later. The low came on November 20, 2008, 75.8 percent under that close.</p>
+<p>The three slowest to get back to the close before the crash day: October 10, 2000 to August 15, 2016, about 16 years; October 24, 2000 to August 9, 2016, about 16 years; February 16, 2001 to February 24, 2015, about 14 years.</p>
+
+<h3>This month's days</h3>
+<p>Every day the film shows for this month, with a source. Each number is a close against the close before. The record close was June 22, 2026. On November 20 the index was 42.54 percent below it.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Day</th><th>Move</th><th>Checked against</th></tr>
+<tr><td>October 30, 2026</td><td>-7.20%</td><td>Nasdaq's own file agrees to 0.1 point</td></tr>
+<tr><td>November 5, 2026</td><td>-12.25%</td><td>Investing.com's table and Nasdaq's own file agree to 0.1 point</td></tr>
+<tr><td>November 20, 2026</td><td>-10.73%</td><td>Investing.com's table and Nasdaq's own file agree to 0.1 point</td></tr>
+<tr><td>November 23, 2026</td><td>+14.03%</td><td>Investing.com's table agrees to 0.1 point</td></tr>
+<tr><td>November 24, 2026</td><td>-7.88%</td><td>Investing.com's table and Nasdaq's own file agree to 0.1 point</td></tr>
+</table></div>
+<p>Investing.com's table: <a href="https://www.investing.com/indices/phlx-semiconductor-historical-data">investing.com</a>.</p>
+
+<h3>The other counts the rules asked for</h3>
+<p>Days within 20 sessions of a crash day that were not crash days themselves ("neighbours"), test 2: 445 of 985 were higher at three months, 45.2 in 100. Test 1: 134 of 269, 49.8 in 100. This checks whether the crash day matters, or the years around it.</p>
+<div class="tblwrap"><table>
+<tr><th>What we counted</th><th>Crash days, in bunches</th><th>Higher at three months</th><th>Ordinary days</th><th>Word by the same rule</th></tr>
+<tr><td>Chip fund, fall of 5 percent or more (extra detail, not a test)</td><td>54 in 26</td><td>41 of 53</td><td>66.5 in 100</td><td>no measurable difference</td></tr>
+<tr><td>Chip fund, fall of 10 percent or more (a list only)</td><td>2 in 1</td><td>2 of 2</td><td>66.5 in 100</td><td>too few to call</td></tr>
+<tr><td>Chip fund, only since its new form began in December 2011</td><td>10 in 6</td><td>8 of 9</td><td>74.4 in 100</td><td>too few to call</td></tr>
+<tr><td>A second chip fund, SOXX</td><td>12 in 6</td><td>9 of 11</td><td>70.7 in 100</td><td>too few to call</td></tr>
+<tr><td>One winner, NVDA, at 10 percent</td><td>21 in 13</td><td>11 of 21</td><td>67.9 in 100</td><td>no measurable difference</td></tr>
+<tr><td>One loser, INTC, at 10 percent</td><td>14 in 13</td><td>9 of 13</td><td>54.0 in 100</td><td>no measurable difference</td></tr>
+<tr><td>Chip index, 5 percent (extra detail, not a test)</td><td>191 in 50</td><td>115 of 184</td><td>64.2 in 100</td><td>no measurable difference</td></tr>
+<tr><td>Chip index, 10 percent (a list only)</td><td>8 in 6</td><td>3 of 6</td><td>64.2 in 100</td><td>too few to call</td></tr>
+</table></div>
+<h2>&sect;4 &middot; How we checked ourselves</h2>
+<h3>Rehearsals on made-up prices, before the first seal</h3>
+<p>We planted effects in made-up price series and asked whether the rules would find them. Then we planted nothing, and counted false alarms.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Planted rise or fall over 60 sessions</th><th>Series with eight or more bunches</th><th>Called a bounce or worse</th></tr>
+<tr><td>-30%</td><td>93</td><td>87 of 93</td></tr>
+<tr><td>-16%</td><td>98</td><td>64 of 98</td></tr>
+<tr><td>-9%</td><td>95</td><td>24 of 95</td></tr>
+<tr><td>+9%</td><td>95</td><td>18 of 95</td></tr>
+<tr><td>+20%</td><td>98</td><td>57 of 98</td></tr>
+<tr><td>+43%</td><td>93</td><td>83 of 93</td></tr>
+</table></div>
+<p>With nothing planted, 25 of 375 series got a false call, 6.7 in 100. Our limit was 10 in 100. A rise or fall of 1.2 percent a day, planted the same way, was called right 38 of 39 and 40 of 40. These are rehearsals on the fund's length, with the first version of the chance-score rule (see correction 1).</p>
+<h3>A second build, made from the rules alone</h3>
+<p>A second program was written from the sealed text alone, without sight of the first. It matched every count, 52 of 52 test 2 dates and 15 of 15 test 1 dates. That check is also part of this page: the page builder compares the ledger below with the second build row by row and stops if one cell differs. It logged 18 places in test 1 and 15 in test 2 where the text could be read two ways.</p>
+<h3>A check of the closes against Nasdaq's own file</h3>
+<p>We compared our index closes with Nasdaq's. 7,872 of 8,179 closes agree to 0.1 percent. On the 52 crash days, 48 falls agree to 0.1 point. 4 do not: January 9, 1996, ours -7.70% against Nasdaq's 0.00%; January 15, 1996, ours -7.79% against Nasdaq's 0.00%; September 29, 2008, ours -7.47% against Nasdaq's -8.80%; November 19, 2008, ours -7.21% against Nasdaq's -7.71%. On the two from January 1996 Nasdaq shows no move, and falls of the same sizes sit one month later in its file, on February 9, 1996 and February 15, 1996. So one of the two files may have those days under the wrong month. We cannot tell which. The two from 2008 are different sizes but still crash days.</p>
+<p>For the old years, May 1994 to September 2003, 2,074 of 2,339 closes agree to 0.1 percent and 2,101 agree to 1 percent. The widest gap is 31 percent, on December 3, 1996. So the old years are the weaker part of this test. Day by day, our index and the fund move together: the correlation is 0.976 since September 2003.</p>
+<p>Nasdaq's file also has 6 falls of 7 percent or more that ours does not count. Two are the February 1996 dates above. May 4, 1994 reads -75.2 percent, on the first day of our file, and we do not believe that is a real one-day move. The other 3 are August 12, 1996 (-7.51%); June 11, 1998 (-8.67%); December 1, 2008 (-7.57%).</p>
+<h3>If the disputed closes are treated another way</h3>
+<div class="tblwrap"><table>
+<tr><th>Treatment</th><th>Crash days</th><th>Bunches</th><th>Higher at three months</th><th>Word</th></tr>
+<tr><td>As run</td><td>52</td><td>22</td><td>30 of 48</td><td>no measurable difference</td></tr>
+<tr><td>Nasdaq's closes from 2000 on</td><td>53</td><td>22</td><td>31 of 49</td><td>no measurable difference</td></tr>
+<tr><td>From 1997 only</td><td>50</td><td>21</td><td>29 of 46</td><td>no measurable difference</td></tr>
+<tr><td>Nasdaq's closes from 1998 on, except June 1998</td><td>53</td><td>22</td><td>31 of 49</td><td>no measurable difference</td></tr>
+</table></div>
+<p>4 of 4 ways give the same word.</p>
+<h3>Two corrections, in plain words</h3>
+<p><b>Correction 1, found by the second build.</b> Our sealed text says that a crash date that slides off the end of the calendar is dropped. Our program instead wrapped it back to the start. The second build did what the text says. The right chance scores are 0.829 for test 1 (our program first printed 0.346) and 0.745 for test 2 (0.580 at first). For the early years of test 2 it is 0.746, and for the late years 0.290 (0.021 at first). <b>No answer changed.</b> We checked 15 answers and none moved. A "bounce" or "worse" also needs a range clear of zero, and no block with enough bunches has one. One more block, the fund since December 2011, was not scored again. It has too few bunches either way.</p>
+<p><b>Correction 2, found by two of the five checks we ran on the script.</b> An early draft said a planted 20 percent swing "would show". That was too strong: it showed 121 of 196 times, about six in ten. A draft also led with the index first. The rules say the fund's result comes first. Some counts, such as "back within twenty trading days", were changed to the ones with a full window. Several rows the first draft had left out, such as the depth of the further fall, are on this page.</p>
+<h2>&sect;5 &middot; The best objections, and our answer</h2>
+<p><b>"Fourteen out of fourteen says buy."</b> It is true that the fund's 14 scored crash days were all higher a year later. But they are 6 bunches, and in those years an ordinary day was also higher a year later 69.4 times in 100. The older index shows the other half: 10 of 31 in the years before.</p>
+<p><b>"Then why not say the old years are bad?"</b> Of the 31 early crash days, 13 came in 2000 alone, in 3 bunches. In 2000 almost any day was a bad start: 5 of 252 were higher a year later. And on the sealed three-month line the early years read no measurable difference.</p>
+<p><b>"Your test is too weak to say anything."</b> Partly right. It can find big effects and not small ones. That is why the answer is "no measurable difference" and not "no difference".</p>
+<p><b>"You looked at the fund first, then added the index."</b> Right. That is why the index is a second test, sealed separately and reported second, with the fund's result left unchanged.</p>
+<p><b>"An index is not something I can buy."</b> Right. Read it as what the news quotes, not as a trade. A fund tracks its own list of stocks, and the index changes its members over time.</p>
+<p><b>"You changed the numbers after you saw them."</b> We fixed two things, and both are described in section 4. No verdict word moved.</p>
+<p><b>"Chips fell for a reason."</b> Maybe, and the news does not agree on it. We did not test the reason. We only test the day.</p>
+<h2>&sect;6 &middot; Their own words</h2>
+<p>We show five short quotes. Each was copied from the page named beside it. The page builder checks that the words, the outlet and the date sit together in our news notes. The two voices from 2000 are shown without a name, only a firm, a show and a date. Both were about tech stocks or the market, not the chip index.</p>
+<div class="tblwrap"><table>
+<tr><th>Who</th><th>Words</th><th>What it was about</th><th>Where and when</th></tr>
+<tr><td>Michael Burry</td><td>&ldquo;...apart from Palantir puts and MetLife puts, I am temporarily almost entirely long. Temporarily, because I am continuing to assess short opportunities.&rdquo;</td><td>Their own bets that day. A put is a bet that a price falls. Long means betting on a rise.</td><td><a href="https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html">Substack post, quoted in CNBC&#x27;s live blog, November 25, 2026</a></td></tr>
+<tr><td>Jim Cramer</td><td>&ldquo;I have kept my cash and waited and waited and waited, and the time is now.&rdquo;</td><td>Putting spare cash to work.</td><td><a href="https://www.cnbc.com/investingclub/2026/11/24/jim-cramer-says-the-time-is-now-to-put-sidelined-cash-to-work.html">CNBC Investing Club, November 24, 2026</a></td></tr>
+<tr><td>Chris Senyek, Wolfe Research</td><td>&ldquo;...suggests the start of a semi bear market rally, in our view&rdquo;</td><td>Monday&#x27;s jump in chips. A bear market rally is a bounce inside a bigger fall.</td><td><a href="https://www.cnbc.com/2026/11/23/stock-market-today-live-updates.html">Quoted in CNBC&#x27;s live blog, November 24, 2026</a></td></tr>
+<tr><td>Salomon Smith Barney voice</td><td>&ldquo;This is a bear market by any indication.&rdquo;</td><td>Technology stocks. Not the chip index.</td><td><a href="https://www.cnn.com/TRANSCRIPTS/0010/10/mlld.00.html">CNN Moneyline, October 10, 2000</a></td></tr>
+<tr><td>A.G. Edwards voice</td><td>&ldquo;We have the preconditions in place to resume the primary up-trend&rdquo;</td><td>The market, in a report on the Nasdaq. Not the chip index.</td><td><a href="https://www.cnn.com/TRANSCRIPTS/0010/11/mlld.00.html">CNN Moneyline, October 11, 2000</a></td></tr>
+</table></div>
+<p>The film also notes one thing from Monday. Nvidia said on November 23, 2026 that Jensen Huang was back as chief executive (<a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">Nvidia newsroom</a>). The film does not say that caused the jump. For Tuesday's fall the outlets do not agree on a cause: CNBC wrote of planned tariffs, and Yahoo Finance of worries about a December rate rise. We do not say why chips fell.</p>
+<h2>&sect;7 &middot; The complete ledger: all 52 crash days</h2>
+<div class="note">These are the 52 crash days of the chip index, our own computed results. Blanks are days too new to score at that distance. Percents are shown to two places here and four in the file. Check our arithmetic: the file below is the same one the page builder checks against the published counts, row by row, before this page is written. If one row is wrong, missing, or in the wrong bunch, the page builder stops.</div>
+<a class="dl" href="a33-crash-days.csv">Download the 52 crash days (CSV)</a>
+<h3>What each column means</h3>
+<div class="tblwrap cols slim"><table>
+<tr><th>Column</th><th>Meaning</th></tr>
+<tr><td><code>date</code></td><td>the crash day</td></tr>
+<tr><td><code>fall_pct</code></td><td>how far the index closed below the day before, in percent</td></tr>
+<tr><td><code>bunch</code></td><td>which bunch the day belongs to, counted from 1</td></tr>
+<tr><td><code>day_in_bunch</code></td><td>first, second, third crash day of that bunch</td></tr>
+<tr><td><code>days_in_bunch</code></td><td>how many crash days are in that bunch in all</td></tr>
+<tr><td><code>after_1_sessions_pct</code></td><td>result one session later, in percent, close to close</td></tr>
+<tr><td><code>after_5_sessions_pct</code></td><td>the same, 5 sessions later (one week)</td></tr>
+<tr><td><code>after_20_sessions_pct</code></td><td>the same, 20 sessions later (one month)</td></tr>
+<tr><td><code>after_60_sessions_pct</code></td><td>the same, 60 sessions later (three months, the sealed line)</td></tr>
+<tr><td><code>after_250_sessions_pct</code></td><td>the same, 250 sessions later (one year)</td></tr>
+<tr><td><code>lowest_close_next_60_pct</code></td><td>the lowest close in the next 60 sessions, against the crash-day close</td></tr>
+<tr><td><code>sessions_to_get_back</code></td><td>sessions until a close at or above the close before the crash day; 'not yet' if it has not happened in the file</td></tr>
+</table></div>
+<div class="ledger"><table>
+<tr><th>#</th><th>date</th><th>fall_pct</th><th>bunch</th><th>day_in_bunch</th><th>days_in_bunch</th><th>after_1_sessions_pct</th><th>after_5_sessions_pct</th><th>after_20_sessions_pct</th><th>after_60_sessions_pct</th><th>after_250_sessions_pct</th><th>lowest_close_next_60_pct</th><th>sessions_to_get_back</th></tr>
+<tr><td class="dim">1</td><td>1996-01-09</td><td>-7.70%</td><td>1</td><td>1</td><td>2</td><td>-1.56%</td><td>-3.86%</td><td>+17.55%</td><td>-0.31%</td><td>+39.63%</td><td>-7.70%</td><td>18</td></tr>
+<tr><td class="dim">2</td><td>1996-01-15</td><td>-7.79%</td><td>1</td><td>2</td><td>2</td><td>+4.16%</td><td>+8.30%</td><td>+20.59%</td><td>+13.29%</td><td>+54.15%</td><td>+2.73%</td><td>7</td></tr>
+<tr><td class="dim">3</td><td>1997-10-27</td><td>-9.75%</td><td>2</td><td>1</td><td>1</td><td>+10.16%</td><td>+12.09%</td><td>+2.85%</td><td>-4.62%</td><td>-12.21%</td><td>-12.82%</td><td>5</td></tr>
+<tr><td class="dim">4</td><td>1998-08-31</td><td>-8.29%</td><td>3</td><td>1</td><td>1</td><td>+5.39%</td><td>+10.39%</td><td>+14.36%</td><td>+62.40%</td><td>+170.85%</td><td>-1.85%</td><td>5</td></tr>
+<tr><td class="dim">5</td><td>1999-02-26</td><td>-8.32%</td><td>4</td><td>1</td><td>1</td><td>+1.04%</td><td>+5.98%</td><td>+2.07%</td><td>+10.88%</td><td>+182.80%</td><td>-2.55%</td><td>25</td></tr>
+<tr><td class="dim">6</td><td>2000-04-03</td><td>-7.37%</td><td>5</td><td>1</td><td>5</td><td>-2.37%</td><td>+6.66%</td><td>+1.27%</td><td>+6.87%</td><td>-50.22%</td><td>-20.56%</td><td>4</td></tr>
+<tr><td class="dim">7</td><td>2000-04-12</td><td>-8.32%</td><td>5</td><td>2</td><td>5</td><td>-2.70%</td><td>-2.39%</td><td>-6.93%</td><td>+11.09%</td><td>-49.88%</td><td>-16.19%</td><td>10</td></tr>
+<tr><td class="dim">8</td><td>2000-04-14</td><td>-11.64%</td><td>5</td><td>3</td><td>5</td><td>+13.19%</td><td>+11.37%</td><td>+13.12%</td><td>+29.88%</td><td>-32.98%</td><td>-2.51%</td><td>1</td></tr>
+<tr><td class="dim">9</td><td>2000-05-10</td><td>-8.56%</td><td>5</td><td>4</td><td>5</td><td>+6.25%</td><td>+13.07%</td><td>+25.71%</td><td>+1.33%</td><td>-29.51%</td><td>-4.31%</td><td>3</td></tr>
+<tr><td class="dim">10</td><td>2000-05-23</td><td>-7.74%</td><td>5</td><td>5</td><td>5</td><td>+5.23%</td><td>+14.80%</td><td>+45.94%</td><td>+27.75%</td><td>-18.81%</td><td>+3.68%</td><td>4</td></tr>
+<tr><td class="dim">11</td><td>2000-07-05</td><td>-9.32%</td><td>6</td><td>1</td><td>2</td><td>+4.51%</td><td>+8.21%</td><td>-10.89%</td><td>-15.81%</td><td>-40.62%</td><td>-19.25%</td><td>6</td></tr>
+<tr><td class="dim">12</td><td>2000-07-27</td><td>-8.15%</td><td>6</td><td>2</td><td>2</td><td>+0.78%</td><td>+0.07%</td><td>+22.48%</td><td>-20.74%</td><td>-41.75%</td><td>-31.86%</td><td>13</td></tr>
+<tr><td class="dim">13</td><td>2000-10-10</td><td>-10.11%</td><td>7</td><td>1</td><td>6</td><td>+0.00%</td><td>-8.27%</td><td>+1.28%</td><td>-12.60%</td><td>-32.94%</td><td>-24.22%</td><td>3985</td></tr>
+<tr><td class="dim">14</td><td>2000-10-17</td><td>-9.29%</td><td>7</td><td>2</td><td>6</td><td>-0.12%</td><td>+10.54%</td><td>+6.22%</td><td>+3.49%</td><td>-34.60%</td><td>-17.39%</td><td>2</td></tr>
+<tr><td class="dim">15</td><td>2000-10-24</td><td>-7.83%</td><td>7</td><td>3</td><td>6</td><td>-7.16%</td><td>+3.55%</td><td>-11.96%</td><td>-1.25%</td><td>-32.89%</td><td>-25.26%</td><td>3971</td></tr>
+<tr><td class="dim">16</td><td>2000-10-25</td><td>-7.16%</td><td>7</td><td>4</td><td>6</td><td>+6.15%</td><td>+7.35%</td><td>-6.75%</td><td>+7.01%</td><td>-32.76%</td><td>-19.50%</td><td>4</td></tr>
+<tr><td class="dim">17</td><td>2000-11-08</td><td>-7.10%</td><td>7</td><td>5</td><td>6</td><td>+0.58%</td><td>+7.55%</td><td>-14.34%</td><td>-0.26%</td><td>-21.88%</td><td>-19.46%</td><td>47</td></tr>
+<tr><td class="dim">18</td><td>2000-11-28</td><td>-8.11%</td><td>7</td><td>6</td><td>6</td><td>-0.13%</td><td>+5.25%</td><td>+4.60%</td><td>+3.94%</td><td>-10.08%</td><td>-7.23%</td><td>8</td></tr>
+<tr><td class="dim">19</td><td>2001-02-16</td><td>-7.05%</td><td>8</td><td>1</td><td>4</td><td>-7.45%</td><td>-9.30%</td><td>-12.64%</td><td>-8.75%</td><td>-23.30%</td><td>-29.92%</td><td>3524</td></tr>
+<tr><td class="dim">20</td><td>2001-02-20</td><td>-7.45%</td><td>8</td><td>2</td><td>4</td><td>+0.17%</td><td>-7.01%</td><td>-11.45%</td><td>+4.98%</td><td>-16.85%</td><td>-24.28%</td><td>41</td></tr>
+<tr><td class="dim">21</td><td>2001-03-09</td><td>-7.14%</td><td>8</td><td>3</td><td>4</td><td>-2.87%</td><td>-8.79%</td><td>-17.85%</td><td>+9.18%</td><td>-2.01%</td><td>-21.90%</td><td>10</td></tr>
+<tr><td class="dim">22</td><td>2001-04-02</td><td>-7.68%</td><td>8</td><td>4</td><td>4</td><td>-2.49%</td><td>-5.55%</td><td>+32.45%</td><td>+18.44%</td><td>+13.80%</td><td>-7.89%</td><td>7</td></tr>
+<tr><td class="dim">23</td><td>2001-07-06</td><td>-8.58%</td><td>9</td><td>1</td><td>1</td><td>-0.48%</td><td>+4.84%</td><td>+13.16%</td><td>-28.32%</td><td>-38.47%</td><td>-37.40%</td><td>18</td></tr>
+<tr><td class="dim">24</td><td>2001-09-17</td><td>-8.77%</td><td>10</td><td>1</td><td>3</td><td>-6.31%</td><td>-13.46%</td><td>-2.75%</td><td>+21.80%</td><td>-39.61%</td><td>-23.65%</td><td>36</td></tr>
+<tr><td class="dim">25</td><td>2001-09-26</td><td>-7.90%</td><td>10</td><td>2</td><td>3</td><td>-2.33%</td><td>+4.91%</td><td>+24.34%</td><td>+36.96%</td><td>-35.36%</td><td>-4.32%</td><td>6</td></tr>
+<tr><td class="dim">26</td><td>2001-10-17</td><td>-7.37%</td><td>10</td><td>3</td><td>3</td><td>-2.54%</td><td>+7.52%</td><td>+25.64%</td><td>+31.68%</td><td>-37.22%</td><td>-2.54%</td><td>6</td></tr>
+<tr><td class="dim">27</td><td>2002-07-25</td><td>-10.08%</td><td>11</td><td>1</td><td>1</td><td>-0.96%</td><td>-1.94%</td><td>+12.33%</td><td>-15.65%</td><td>+23.81%</td><td>-32.70%</td><td>17</td></tr>
+<tr><td class="dim">28</td><td>2002-10-16</td><td>-8.82%</td><td>12</td><td>1</td><td>2</td><td>+8.66%</td><td>+16.50%</td><td>+20.49%</td><td>+35.68%</td><td>+93.15%</td><td>+8.03%</td><td>3</td></tr>
+<tr><td class="dim">29</td><td>2002-11-07</td><td>-8.26%</td><td>12</td><td>2</td><td>2</td><td>-0.89%</td><td>+5.46%</td><td>+9.50%</td><td>-10.85%</td><td>+71.63%</td><td>-10.87%</td><td>9</td></tr>
+<tr><td class="dim">30</td><td>2002-12-09</td><td>-7.16%</td><td>13</td><td>1</td><td>2</td><td>+5.00%</td><td>+5.86%</td><td>+4.82%</td><td>-7.06%</td><td>+62.17%</td><td>-15.18%</td><td>18</td></tr>
+<tr><td class="dim">31</td><td>2002-12-18</td><td>-7.12%</td><td>13</td><td>2</td><td>2</td><td>-0.27%</td><td>+0.84%</td><td>-0.09%</td><td>+10.15%</td><td>+61.17%</td><td>-12.38%</td><td>11</td></tr>
+<tr><td class="dim">32</td><td>2008-09-29</td><td>-7.47%</td><td>14</td><td>1</td><td>4</td><td>+3.12%</td><td>-7.67%</td><td>-28.57%</td><td>-32.51%</td><td>+7.88%</td><td>-42.43%</td><td>239</td></tr>
+<tr><td class="dim">33</td><td>2008-10-15</td><td>-8.90%</td><td>14</td><td>2</td><td>4</td><td>+4.41%</td><td>-5.95%</td><td>-14.04%</td><td>-10.49%</td><td>+41.27%</td><td>-26.66%</td><td>135</td></tr>
+<tr><td class="dim">34</td><td>2008-11-06</td><td>-7.12%</td><td>14</td><td>3</td><td>4</td><td>+1.71%</td><td>-1.96%</td><td>-12.25%</td><td>-3.05%</td><td>+34.57%</td><td>-21.93%</td><td>95</td></tr>
+<tr><td class="dim">35</td><td>2008-11-19</td><td>-7.21%</td><td>14</td><td>4</td><td>4</td><td>-3.78%</td><td>+13.06%</td><td>+17.35%</td><td>+16.18%</td><td>+82.14%</td><td>-3.78%</td><td>5</td></tr>
+<tr><td class="dim">36</td><td>2009-01-20</td><td>-7.16%</td><td>15</td><td>1</td><td>1</td><td>+3.07%</td><td>+9.15%</td><td>+3.91%</td><td>+27.84%</td><td>+73.14%</td><td>-5.07%</td><td>5</td></tr>
+<tr><td class="dim">37</td><td>2020-03-09</td><td>-8.34%</td><td>16</td><td>1</td><td>4</td><td>+6.31%</td><td>-16.65%</td><td>+2.23%</td><td>+24.34%</td><td>+87.45%</td><td>-17.41%</td><td>28</td></tr>
+<tr><td class="dim">38</td><td>2020-03-12</td><td>-10.91%</td><td>16</td><td>2</td><td>4</td><td>+10.93%</td><td>-3.66%</td><td>+15.06%</td><td>+43.57%</td><td>+106.83%</td><td>-7.56%</td><td>10</td></tr>
+<tr><td class="dim">39</td><td>2020-03-16</td><td>-15.90%</td><td>16</td><td>3</td><td>4</td><td>+9.84%</td><td>+3.34%</td><td>+30.57%</td><td>+54.35%</td><td>+128.30%</td><td>-0.92%</td><td>8</td></tr>
+<tr><td class="dim">40</td><td>2020-03-18</td><td>-9.79%</td><td>16</td><td>4</td><td>4</td><td>+4.23%</td><td>+14.43%</td><td>+31.40%</td><td>+47.95%</td><td>+138.59%</td><td>+0.91%</td><td>4</td></tr>
+<tr><td class="dim">41</td><td>2024-08-01</td><td>-7.14%</td><td>17</td><td>1</td><td>1</td><td>-5.18%</td><td>-2.67%</td><td>+3.49%</td><td>+7.27%</td><td>+13.75%</td><td>-8.92%</td><td>12</td></tr>
+<tr><td class="dim">42</td><td>2024-09-03</td><td>-7.75%</td><td>18</td><td>1</td><td>1</td><td>+0.25%</td><td>-1.65%</td><td>+5.59%</td><td>+3.54%</td><td>+17.52%</td><td>-4.85%</td><td>17</td></tr>
+<tr><td class="dim">43</td><td>2025-01-27</td><td>-9.15%</td><td>19</td><td>1</td><td>1</td><td>+1.11%</td><td>+1.47%</td><td>+0.73%</td><td>-17.91%</td><td>+63.34%</td><td>-26.59%</td><td>102</td></tr>
+<tr><td class="dim">44</td><td>2025-04-03</td><td>-9.88%</td><td>20</td><td>1</td><td>3</td><td>-7.60%</td><td>-0.01%</td><td>+12.93%</td><td>+41.45%</td><td>+101.18%</td><td>-8.49%</td><td>20</td></tr>
+<tr><td class="dim">45</td><td>2025-04-04</td><td>-7.60%</td><td>20</td><td>2</td><td>3</td><td>+2.70%</td><td>+10.93%</td><td>+21.08%</td><td>+55.96%</td><td>+120.03%</td><td>-0.97%</td><td>3</td></tr>
+<tr><td class="dim">46</td><td>2025-04-10</td><td>-7.97%</td><td>20</td><td>3</td><td>3</td><td>+2.51%</td><td>-1.56%</td><td>+14.72%</td><td>+45.53%</td><td>+128.34%</td><td>-3.63%</td><td>10</td></tr>
+<tr><td class="dim">47</td><td>2026-06-05</td><td>-10.26%</td><td>21</td><td>1</td><td>2</td><td>+5.61%</td><td>+9.42%</td><td>+0.65%</td><td>-7.63%</td><td></td><td>-14.51%</td><td>6</td></tr>
+<tr><td class="dim">48</td><td>2026-06-23</td><td>-7.87%</td><td>21</td><td>2</td><td>2</td><td>-0.18%</td><td>+5.67%</td><td>-7.95%</td><td>-13.97%</td><td></td><td>-22.51%</td><td>not yet</td></tr>
+<tr><td class="dim">49</td><td>2026-10-30</td><td>-7.20%</td><td>22</td><td>1</td><td>4</td><td>-3.37%</td><td>-12.15%</td><td></td><td></td><td></td><td></td><td>not yet</td></tr>
+<tr><td class="dim">50</td><td>2026-11-05</td><td>-12.25%</td><td>22</td><td>2</td><td>4</td><td>+4.21%</td><td>+16.60%</td><td></td><td></td><td></td><td></td><td>4</td></tr>
+<tr><td class="dim">51</td><td>2026-11-20</td><td>-10.73%</td><td>22</td><td>3</td><td>4</td><td>+14.03%</td><td></td><td></td><td></td><td></td><td></td><td>1</td></tr>
+<tr><td class="dim">52</td><td>2026-11-24</td><td>-7.88%</td><td>22</td><td>4</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td>not yet</td></tr>
+</table></div>
+<p class="dim">We give our own results, not a feed of prices. Our source files are named by number on this page, not handed out.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>Spoken, B01</td><td>fell almost eight percent</td><td>-7.88</td><td><code>nov24_pct</code></td><td>S07 key nov_2026.2026-11-24; matches S17 section 1</td></tr>
+<tr><td class="fig">2</td><td>Spoken, B01</td><td>the fourth fall of seven percent or more in under a month</td><td>4; 7; 25</td><td><code>this page: last_bunch, crash_rule_pct, this page: last_bunch_days</code></td><td>S06, rows of the last bunch; S01 section 4; S06, first and last row of the last bunch</td></tr>
+<tr><td class="fig">3</td><td>Spoken, B01</td><td>We tested that twice, first on a chip fund</td><td>2</td><td><code>this page: tests</code></td><td>S01, S02</td></tr>
+<tr><td class="fig">4</td><td>Spoken, B01</td><td>Three months after its crash days, ten out of fourteen were higher</td><td>60; 10; 14</td><td><code>this page: three_months, smh_up60, smh_n60</code></td><td>S01 section 5; S03 key SMH_7.primary</td></tr>
+<tr><td class="fig">5</td><td>Spoken, B01</td><td>too few to call</td><td>TOO FEW TO CALL</td><td><code>smh_verdict</code></td><td>S03 key SMH_7.primary.verdict</td></tr>
+<tr><td class="fig">6</td><td>Spoken, B01</td><td>over eight thousand trading days</td><td>8,196</td><td><code>sessions</code></td><td>S07 key sessions</td></tr>
+<tr><td class="fig">7</td><td>Spoken, B01</td><td>Thirty out of forty-eight were higher</td><td>30; 48</td><td><code>up60, scored60</code></td><td>S04 key FULL.T7.primary.up_days; S04 key FULL.T7.primary.n_days</td></tr>
+<tr><td class="fig">8</td><td>Spoken, B01</td><td>the score is almost the same</td><td>62.5</td><td><code>up60_pct</code></td><td>S04 key FULL.T7.primary.share_up</td></tr>
+<tr><td class="fig">9</td><td>Spoken, B02</td><td>three months later</td><td>60</td><td><code>this page: three_months</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">10</td><td>Spoken, B02</td><td>Since late two thousand and three</td><td>2003-09-10</td><td><code>this page: fund_first</code></td><td>S03 key SMH_7.first</td></tr>
+<tr><td class="fig">11</td><td>Spoken, B02</td><td>every crash day old enough to score was higher a year later</td><td>15</td><td><code>since_up250</code></td><td>S07 key by_era_250.since</td></tr>
+<tr><td class="fig">12</td><td>Spoken, B02</td><td>two out of three were lower</td><td>0.677</td><td><code>this page: lower_share</code></td><td>S07 key by_era_250</td></tr>
+<tr><td class="fig">13</td><td>Spoken, B02</td><td>fourteen years or more</td><td>14.02</td><td><code>this page: slow_years_min</code></td><td>S07 key recovery_three_longest, rows 1 to 3</td></tr>
+<tr><td class="fig">14</td><td>Spoken, B03</td><td>In June, the chip index closed at a record</td><td>2026-06-22</td><td><code>record_date</code></td><td>S07 key record</td></tr>
+<tr><td class="fig">15</td><td>Spoken, B03</td><td>On October thirtieth, it fell seven percent</td><td>2026-10-30; -7.2</td><td><code>this page: oct30, oct30_pct</code></td><td>S08 key month_drops; S07 key nov_2026.2026-10-30; matches S17 section 1</td></tr>
+<tr><td class="fig">16</td><td>Spoken, B03</td><td>On November fifth, twelve</td><td>2026-11-05; -12.25</td><td><code>this page: nov05, nov05_pct</code></td><td>S08 key month_drops; S07 key nov_2026.2026-11-05; matches S17 section 1</td></tr>
+<tr><td class="fig">17</td><td>Spoken, B03</td><td>On the twentieth, almost eleven</td><td>2026-11-20; -10.73</td><td><code>this page: nov20, nov20_pct</code></td><td>S08 key month_drops; S07 key nov_2026.2026-11-20; matches S17 section 1</td></tr>
+<tr><td class="fig">18</td><td>Spoken, B03</td><td>more than forty percent below that record</td><td>-42.54</td><td><code>from_record_nov20_pct</code></td><td>S07 key record</td></tr>
+<tr><td class="fig">19</td><td>Spoken, B03</td><td>On Monday the twenty-third</td><td>2026-11-23</td><td><code>this page: nov23</code></td><td>S07 key nov_2026</td></tr>
+<tr><td class="fig">20</td><td>Spoken, B03</td><td>the index jumped fourteen percent</td><td>14.03</td><td><code>nov23_pct</code></td><td>S07 key nov_2026.2026-11-23; matches S17 section 1</td></tr>
+<tr><td class="fig">21</td><td>Spoken, B03</td><td>one day later came our candle</td><td>1</td><td><code>this page: one_day_later</code></td><td>S07 key nov_2026</td></tr>
+<tr><td class="fig">22</td><td>Spoken, B03</td><td>Two of this index&#x27;s five worst days since nineteen ninety-four</td><td>2; 1994-05-04</td><td><code>worst5_in_nov, this page: index_first</code></td><td>S08 key five_worst[0:5]; S04 key FULL.T7.first</td></tr>
+<tr><td class="fig">23</td><td>Spoken, B04</td><td>two bets against single stocks</td><td>2</td><td><code>this page: burry_bets</code></td><td>S17, the quoted sentence names them</td></tr>
+<tr><td class="fig">24</td><td>Spoken, B05</td><td>at least seven percent below the day before</td><td>7</td><td><code>crash_rule_pct</code></td><td>S01 section 4</td></tr>
+<tr><td class="fig">25</td><td>Spoken, B05</td><td>May of nineteen ninety-four</td><td>1994-05-04</td><td><code>this page: index_first</code></td><td>S04 key FULL.T7.first</td></tr>
+<tr><td class="fig">26</td><td>Spoken, B05</td><td>more than eight thousand trading days</td><td>8,196</td><td><code>sessions</code></td><td>S07 key sessions</td></tr>
+<tr><td class="fig">27</td><td>Spoken, B05</td><td>Fifty-two of them were crash days</td><td>52</td><td><code>crash_days</code></td><td>S04 key FULL.T7.crash_days</td></tr>
+<tr><td class="fig">28</td><td>Spoken, B06</td><td>fifty-two candles, but only twenty-two bunches</td><td>52; 22</td><td><code>crash_days, bursts</code></td><td>S04 key FULL.T7.crash_days; S04 key FULL.T7.episodes</td></tr>
+<tr><td class="fig">29</td><td>Spoken, B06</td><td>four crashes in one month are not four separate lessons</td><td>4</td><td><code>this page: last_bunch</code></td><td>S06, rows of the last bunch</td></tr>
+<tr><td class="fig">30</td><td>Spoken, B06</td><td>when you hear fifty-two, think twenty-two</td><td>52; 22</td><td><code>crash_days, bursts</code></td><td>S04 key FULL.T7.crash_days; S04 key FULL.T7.episodes</td></tr>
+<tr><td class="fig">31</td><td>Spoken, B06</td><td>has four candles in it so far</td><td>4</td><td><code>this page: last_bunch</code></td><td>S06, rows of the last bunch</td></tr>
+<tr><td class="fig">32</td><td>Spoken, B07</td><td>six scored bunches, and the rules wanted eight</td><td>6; 8</td><td><code>smh_bursts, bursts_min</code></td><td>S03 key SMH_7.primary.n_episodes; S01 section 6</td></tr>
+<tr><td class="fig">33</td><td>Spoken, B07</td><td>all fifty-two dates</td><td>52</td><td><code>crash_days</code></td><td>S04 key FULL.T7.crash_days</td></tr>
+<tr><td class="fig">34</td><td>Spoken, B07</td><td>This is the second test</td><td>2</td><td><code>this page: tests</code></td><td>S01, S02</td></tr>
+<tr><td class="fig">35</td><td>Spoken, B08</td><td>Start with three months</td><td>60</td><td><code>this page: three_months</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">36</td><td>Spoken, B08</td><td>Four candles are too new to score, which leaves forty-eight</td><td>4; 48</td><td><code>unscored60, scored60</code></td><td>S04 key FULL.T7.crash_days minus primary.n_days; S04 key FULL.T7.primary.n_days</td></tr>
+<tr><td class="fig">37</td><td>Spoken, B08</td><td>Thirty were higher, or about sixty-two out of a hundred</td><td>30; 62.5</td><td><code>up60, up60_pct</code></td><td>S04 key FULL.T7.primary.up_days; S04 key FULL.T7.primary.share_up</td></tr>
+<tr><td class="fig">38</td><td>Spoken, B08</td><td>all eight thousand of them</td><td>8,136</td><td><code>normal_n60</code></td><td>S04 key FULL.T7.primary.base_n</td></tr>
+<tr><td class="fig">39</td><td>Spoken, B08</td><td>Sixty-four out of a hundred</td><td>64</td><td><code>normal_up60_pct</code></td><td>S04 key FULL.T7.primary.base_share_up</td></tr>
+<tr><td class="fig">40</td><td>Spoken, B09</td><td>about seven percent, and after an ordinary day, about five</td><td>6.9; 4.9</td><td><code>median60_pct, normal_median60_pct</code></td><td>S04 key FULL.T7.primary.median; S04 key FULL.T7.primary.base_median</td></tr>
+<tr><td class="fig">41</td><td>Spoken, B09</td><td>no measurable difference</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S04 key FULL.T7.primary.verdict</td></tr>
+<tr><td class="fig">42</td><td>Spoken, B09</td><td>a swing of sixteen to twenty percent planted in them, and caught it only about six times in ten</td><td>16.5; 19.7; 61.7</td><td><code>this page: planted_fall_pct, this page: planted_swing_pct, this page: power_pct</code></td><td>S09 key power -0.003, compounded over 60 sessions; S09 key power 0.003, compounded over 60 sessions; S09 key power 0.003 and -0.003</td></tr>
+<tr><td class="fig">43</td><td>Spoken, B09</td><td>at one month, crash days did look better: thirty-four out of forty-eight, against fifty-eight in a hundred</td><td>20; 34; 48; 58</td><td><code>this page: one_month, up20, scored20, normal_up20_pct</code></td><td>S01 section 5; S04 key FULL.T7.horizons.20; S04 key FULL.T7.normal.20</td></tr>
+<tr><td class="fig">44</td><td>Spoken, B10</td><td>Within three months</td><td>60</td><td><code>this page: three_months</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">45</td><td>Spoken, B10</td><td>forty-four times out of forty-eight</td><td>44; 48</td><td><code>lower60, scored60</code></td><td>S04 key FULL.T7.low60; S04 key FULL.T7.primary.n_days</td></tr>
+<tr><td class="fig">46</td><td>Spoken, B11</td><td>Ninety out of a hundred</td><td>90</td><td><code>normal_lower60_pct</code></td><td>S04 key FULL.T7.low60_normal.share</td></tr>
+<tr><td class="fig">47</td><td>Spoken, B11</td><td>about thirteen percent further down</td><td>-12.6</td><td><code>depth60_pct</code></td><td>S04 key FULL.T7.low60.median_further</td></tr>
+<tr><td class="fig">48</td><td>Spoken, B11</td><td>After an ordinary day, about seven</td><td>-6.7</td><td><code>normal_depth60_pct</code></td><td>S04 key FULL.T7.low60_normal.median_further</td></tr>
+<tr><td class="fig">49</td><td>Spoken, B11</td><td>nearly twice the drop</td><td>1.88</td><td><code>this page: depth_ratio</code></td><td>S04 key FULL.T7.low60</td></tr>
+<tr><td class="fig">50</td><td>Spoken, B12</td><td>September of two thousand and three</td><td>2003-09-10</td><td><code>this page: fund_first</code></td><td>S03 key SMH_7.first</td></tr>
+<tr><td class="fig">51</td><td>Spoken, B12</td><td>Every one of its scored crash days was higher a year later</td><td>14</td><td><code>smh_up250</code></td><td>S03 key SMH_7.horizons.250</td></tr>
+<tr><td class="fig">52</td><td>Spoken, B12</td><td>Fourteen out of fourteen</td><td>14; 14</td><td><code>smh_up250, smh_n250</code></td><td>S03 key SMH_7.horizons.250</td></tr>
+<tr><td class="fig">53</td><td>Spoken, B13</td><td>six bunches, and we had promised ourselves eight</td><td>6; 8</td><td><code>smh_bursts, bursts_min</code></td><td>S03 key SMH_7.primary.n_episodes; S01 section 6</td></tr>
+<tr><td class="fig">54</td><td>Spoken, B13</td><td>too few to call</td><td>TOO FEW TO CALL</td><td><code>smh_verdict</code></td><td>S03 key SMH_7.primary.verdict</td></tr>
+<tr><td class="fig">55</td><td>Spoken, B13</td><td>mostly the same days</td><td>11</td><td><code>this page: same_days</code></td><td>S05 against S06</td></tr>
+<tr><td class="fig">56</td><td>Spoken, B13</td><td>fifteen out of fifteen</td><td>15; 15</td><td><code>since_up250, since_n250</code></td><td>S07 key by_era_250.since</td></tr>
+<tr><td class="fig">57</td><td>Spoken, B14</td><td>sixty-nine times out of a hundred</td><td>69</td><td><code>any_day_since_250_pct</code></td><td>S07 key any_day_2003_on_250</td></tr>
+<tr><td class="fig">58</td><td>Spoken, B14</td><td>those fifteen candles are only seven bunches</td><td>15; 7</td><td><code>since_n250, since_bursts250</code></td><td>S07 key by_era_250.since; S06</td></tr>
+<tr><td class="fig">59</td><td>Spoken, B14</td><td>after two thousand and three</td><td>2003-09-10</td><td><code>this page: fund_first</code></td><td>S03 key SMH_7.first</td></tr>
+<tr><td class="fig">60</td><td>Spoken, B15</td><td>a second test</td><td>2</td><td><code>this page: tests</code></td><td>S01, S02</td></tr>
+<tr><td class="fig">61</td><td>Spoken, B15</td><td>thirty-one more candles</td><td>31</td><td><code>before_n250</code></td><td>S07 key by_era_250.before</td></tr>
+<tr><td class="fig">62</td><td>Spoken, B15</td><td>ten were higher, and twenty-one were lower</td><td>10; 21</td><td><code>before_up250, before_down250</code></td><td>S07 key by_era_250.before</td></tr>
+<tr><td class="fig">63</td><td>Spoken, B15</td><td>about sixty-one times in a hundred</td><td>61</td><td><code>any_day_before_250_pct</code></td><td>S08 key any_day_before_250</td></tr>
+<tr><td class="fig">64</td><td>Spoken, B16</td><td>the year two thousand on its own</td><td>2000-01-01</td><td><code>this page: year2000</code></td><td>S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">65</td><td>Spoken, B16</td><td>Thirteen crash days, in three bunches</td><td>13; 3</td><td><code>y2000_n, y2000_bursts</code></td><td>S07 key by_era_250.calendar_2000; S08 key y2000_bursts</td></tr>
+<tr><td class="fig">66</td><td>Spoken, B16</td><td>the number that were higher was zero</td><td>0</td><td><code>y2000_up250</code></td><td>S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">67</td><td>Spoken, B17</td><td>it was five, out of two hundred and fifty-two</td><td>5; 252</td><td><code>y2000_any_up250, y2000_any_n250</code></td><td>S08 key any_day_in_2000_250</td></tr>
+<tr><td class="fig">68</td><td>Spoken, B18</td><td>October tenth, two thousand</td><td>2000-10-10</td><td><code>this page: oct2000</code></td><td>S06 row 2000-10-10</td></tr>
+<tr><td class="fig">69</td><td>Spoken, B18</td><td>The index fell ten percent</td><td>-10.11</td><td><code>oct2000_drop_pct</code></td><td>S07 key twin_2000-10-10.drop</td></tr>
+<tr><td class="fig">70</td><td>Spoken, B19</td><td>Two hundred and fifty trading days later, our one-year mark, you were down a third</td><td>250; -32.9</td><td><code>this page: one_year, oct2000_f250_pct</code></td><td>S01 section 5; S07 key buyer_2000-10-10</td></tr>
+<tr><td class="fig">71</td><td>Spoken, B19</td><td>The bottom came eight years on, seventy-six percent down</td><td>8.1; -75.8</td><td><code>this page: low_years, oct2000_low_pct</code></td><td>S07 key buyer_2000-10-10</td></tr>
+<tr><td class="fig">72</td><td>Spoken, B19</td><td>February of twenty fifteen</td><td>2015-02-17</td><td><code>oct2000_same_close_back</code></td><td>S08 key oct2000_same_close_after_low</td></tr>
+<tr><td class="fig">73</td><td>Spoken, B19</td><td>One candle, and more than fourteen years</td><td>14.4</td><td><code>this page: back_years</code></td><td>S08 key oct2000_same_close_after_low</td></tr>
+<tr><td class="fig">74</td><td>Spoken, B20</td><td>April third, twenty twenty-five</td><td>2025-04-03</td><td><code>this page: apr2025</code></td><td>S06 row 2025-04-03</td></tr>
+<tr><td class="fig">75</td><td>Spoken, B20</td><td>Each fell about ten percent</td><td>-10.11; -9.88</td><td><code>oct2000_drop_pct, apr2025_drop_pct</code></td><td>S07 key twin_2000-10-10.drop; S07 key twin_2025-04-03.drop</td></tr>
+<tr><td class="fig">76</td><td>Spoken, B20</td><td>one was down a third, and the other had doubled</td><td>-32.9; 101.2</td><td><code>oct2000_f250_pct, apr2025_f250_pct</code></td><td>S07 key buyer_2000-10-10; S07 key twin_2025-04-03.f250</td></tr>
+<tr><td class="fig">77</td><td>Spoken, B21</td><td>Thirty-five of the forty-eight were back at the price they fell from within twenty trading days</td><td>35; 48; 20</td><td><code>back20_complete, scored60, this page: one_month</code></td><td>S04 key FULL.T7.recover.20; S04 key FULL.T7.primary.n_days; S01 section 5</td></tr>
+<tr><td class="fig">78</td><td>Spoken, B21</td><td>ten of the thirteen from two thousand</td><td>10; 13; 2000-01-01</td><td><code>y2000_back20, y2000_n, this page: year2000</code></td><td>S08 key y2000_back_within_20; S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">79</td><td>Spoken, B21</td><td>not one of those was higher</td><td>0</td><td><code>y2000_up250</code></td><td>S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">80</td><td>Spoken, B22</td><td>three months on</td><td>60</td><td><code>this page: three_months</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">81</td><td>Spoken, B23</td><td>Three things would change our answer</td><td>3</td><td><code>this page: reopen</code></td><td>section 8 of this page</td></tr>
+<tr><td class="fig">82</td><td>Spoken, B23</td><td>One is eight new bunches</td><td>8</td><td><code>bursts_min</code></td><td>S01 section 6</td></tr>
+<tr><td class="fig">83</td><td>Spoken, B23</td><td>can tell April of twenty twenty-five from October of two thousand</td><td>2025-04-03; 2000-10-10</td><td><code>this page: apr2025, this page: oct2000</code></td><td>S06 row 2025-04-03; S06 row 2000-10-10</td></tr>
+<tr><td class="fig">84</td><td>Spoken, B23</td><td>three months old on February twenty-third</td><td>60; 2027-02-23</td><td><code>this page: three_months, this page: feb23</code></td><td>S01 section 5; 60 US sessions after S04 key FULL.T7.last</td></tr>
+<tr><td class="fig">85</td><td>On screen</td><td>-7.9% (Nov 24)</td><td>-7.88</td><td><code>drop</code></td><td>S07 key nov_2026.2026-11-24; matches S17 section 1</td></tr>
+<tr><td class="fig">86</td><td>On screen</td><td>-7.2% (Oct 30)</td><td>-7.2</td><td><code>oct30</code></td><td>S07 key nov_2026.2026-10-30; matches S17 section 1</td></tr>
+<tr><td class="fig">87</td><td>On screen</td><td>-12.2% (Nov 5)</td><td>-12.25</td><td><code>nov05</code></td><td>S07 key nov_2026.2026-11-05; matches S17 section 1</td></tr>
+<tr><td class="fig">88</td><td>On screen</td><td>-10.7% (Nov 20)</td><td>-10.73</td><td><code>nov20</code></td><td>S07 key nov_2026.2026-11-20; matches S17 section 1</td></tr>
+<tr><td class="fig">89</td><td>On screen</td><td>+14.0% (Nov 23)</td><td>14.03</td><td><code>nov23</code></td><td>S07 key nov_2026.2026-11-23; matches S17 section 1</td></tr>
+<tr><td class="fig">90</td><td>On screen</td><td>10 of 14</td><td>10 of 14</td><td><code>smh60</code></td><td>S03 key SMH_7.primary</td></tr>
+<tr><td class="fig">91</td><td>On screen</td><td>30 of 48</td><td>30 of 48</td><td><code>sox60</code></td><td>S04 key FULL.T7.primary.up_days</td></tr>
+<tr><td class="fig">92</td><td>On screen</td><td>64 of 100</td><td>64 of 100</td><td><code>any60</code></td><td>S04 key FULL.T7.primary.base_share_up</td></tr>
+<tr><td class="fig">93</td><td>On screen</td><td>chip fund, higher three months later</td><td>60</td><td><code>l_smh</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">94</td><td>On screen</td><td>chip index, higher three months later</td><td>60</td><td><code>l_sox</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">95</td><td>On screen</td><td>higher three months later</td><td>60</td><td><code>l_3m</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">96</td><td>On screen</td><td>15 of 15</td><td>15 of 15</td><td><code>since1y</code></td><td>S07 key by_era_250.since</td></tr>
+<tr><td class="fig">97</td><td>On screen</td><td>21 of 31</td><td>21 of 31</td><td><code>before1y_dn</code></td><td>S07 key by_era_250.before</td></tr>
+<tr><td class="fig">98</td><td>On screen</td><td>higher a year later, since 2003</td><td>2003-09-10</td><td><code>l_since</code></td><td>S03 key SMH_7.first</td></tr>
+<tr><td class="fig">99</td><td>On screen</td><td>14+ years</td><td>as shown</td><td><code>slow</code></td><td>S07 key recovery_three_longest[0:3]</td></tr>
+<tr><td class="fig">100</td><td>On screen</td><td>2 of 5</td><td>2 of 5</td><td><code>worst5</code></td><td>S08 key five_worst[0:5]</td></tr>
+<tr><td class="fig">101</td><td>On screen</td><td>worst days since 1994, this month</td><td>1994-05-04</td><td><code>l_worst5</code></td><td>S04 key FULL.T7.first</td></tr>
+<tr><td class="fig">102</td><td>On screen</td><td>apart from Palantir puts and MetLife puts, I am temporarily almost entirely long. Temporarily, because I am continuing to assess short opportunities.</td><td>as shown</td><td><code>q_burry1</code></td><td>S17</td></tr>
+<tr><td class="fig">103</td><td>On screen</td><td>I have kept my cash and waited and waited and waited, and the time is now.</td><td>as shown</td><td><code>q_cramer</code></td><td>S17</td></tr>
+<tr><td class="fig">104</td><td>On screen</td><td>suggests the start of a semi bear market rally, in our view</td><td>as shown</td><td><code>q_senyek</code></td><td>S17</td></tr>
+<tr><td class="fig">105</td><td>On screen</td><td>This is a bear market by any indication.</td><td>as shown</td><td><code>q_2000_a</code></td><td>S17</td></tr>
+<tr><td class="fig">106</td><td>On screen</td><td>We have the preconditions in place to resume the primary up-trend</td><td>as shown</td><td><code>q_2000_b</code></td><td>S17</td></tr>
+<tr><td class="fig">107</td><td>On screen</td><td>52</td><td>52</td><td><code>n52</code></td><td>S04 key FULL.T7.crash_days</td></tr>
+<tr><td class="fig">108</td><td>On screen</td><td>crash days since 1994</td><td>1994-05-04</td><td><code>l_52</code></td><td>S04 key FULL.T7.first</td></tr>
+<tr><td class="fig">109</td><td>On screen</td><td>22</td><td>22</td><td><code>n22</code></td><td>S04 key FULL.T7.episodes</td></tr>
+<tr><td class="fig">110</td><td>On screen</td><td>+6.9%</td><td>6.9</td><td><code>med</code></td><td>S04 key FULL.T7.primary.median</td></tr>
+<tr><td class="fig">111</td><td>On screen</td><td>+4.9%</td><td>4.9</td><td><code>medn</code></td><td>S04 key FULL.T7.primary.base_median</td></tr>
+<tr><td class="fig">112</td><td>On screen</td><td>+6.9% after a crash day</td><td>as shown</td><td><code>b_med</code></td><td>S04 key FULL.T7.primary.median</td></tr>
+<tr><td class="fig">113</td><td>On screen</td><td>+4.9% ordinary day</td><td>as shown</td><td><code>b_medn</code></td><td>S04 key FULL.T7.primary.base_median</td></tr>
+<tr><td class="fig">114</td><td>On screen</td><td>6 in 10</td><td>as shown</td><td><code>power</code></td><td>S09 key power 0.003 and -0.003 (1.003^60 = +19.7 percent, 0.997^60 = -16.5 percent)</td></tr>
+<tr><td class="fig">115</td><td>On screen</td><td>34 of 48</td><td>34 of 48</td><td><code>m1</code></td><td>S04 key FULL.T7.horizons.20</td></tr>
+<tr><td class="fig">116</td><td>On screen</td><td>higher one month later</td><td>20</td><td><code>l_m1</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">117</td><td>On screen</td><td>44 of 48</td><td>44 of 48</td><td><code>low</code></td><td>S04 key FULL.T7.low60</td></tr>
+<tr><td class="fig">118</td><td>On screen</td><td>closed even lower within three months</td><td>60</td><td><code>l_low</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">119</td><td>On screen</td><td>90 of 100</td><td>90 of 100</td><td><code>lown</code></td><td>S04 key FULL.T7.low60_normal.share</td></tr>
+<tr><td class="fig">120</td><td>On screen</td><td>-13% after a crash day</td><td>as shown</td><td><code>b_dep</code></td><td>S04 key FULL.T7.low60.median_further</td></tr>
+<tr><td class="fig">121</td><td>On screen</td><td>-7% ordinary day</td><td>as shown</td><td><code>b_depn</code></td><td>S04 key FULL.T7.low60_normal.median_further</td></tr>
+<tr><td class="fig">122</td><td>On screen</td><td>14 of 14</td><td>14 of 14</td><td><code>smh1y</code></td><td>S03 key SMH_7.horizons.250</td></tr>
+<tr><td class="fig">123</td><td>On screen</td><td>15 of 15</td><td>15 of 15</td><td><code>sox1y</code></td><td>S07 key by_era_250.since</td></tr>
+<tr><td class="fig">124</td><td>On screen</td><td>69 of 100</td><td>69 of 100</td><td><code>any1y</code></td><td>S07 key any_day_2003_on_250</td></tr>
+<tr><td class="fig">125</td><td>On screen</td><td>7</td><td>7</td><td><code>n7</code></td><td>S06</td></tr>
+<tr><td class="fig">126</td><td>On screen</td><td>bunches behind those fifteen</td><td>15</td><td><code>l_7</code></td><td>S07 key by_era_250.since</td></tr>
+<tr><td class="fig">127</td><td>On screen</td><td>10 of 31</td><td>10 of 31</td><td><code>bef1y</code></td><td>S07 key by_era_250.before</td></tr>
+<tr><td class="fig">128</td><td>On screen</td><td>61 of 100</td><td>61 of 100</td><td><code>anybef</code></td><td>S08 key any_day_before_250</td></tr>
+<tr><td class="fig">129</td><td>On screen</td><td>0 of 13</td><td>0 of 13</td><td><code>y2k</code></td><td>S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">130</td><td>On screen</td><td>in 2000, higher a year later</td><td>2000-01-01</td><td><code>l_y2k</code></td><td>S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">131</td><td>On screen</td><td>5 of 252</td><td>5 of 252</td><td><code>y2kany</code></td><td>S08 key any_day_in_2000_250</td></tr>
+<tr><td class="fig">132</td><td>On screen</td><td>any day of 2000</td><td>2000-01-01</td><td><code>l_y2kany</code></td><td>S08 key any_day_in_2000_250</td></tr>
+<tr><td class="fig">133</td><td>On screen</td><td>-32.9% (one year on)</td><td>-32.9</td><td><code>o_y1</code></td><td>S07 key buyer_2000-10-10</td></tr>
+<tr><td class="fig">134</td><td>On screen</td><td>-75.8% (Nov 20, 2008)</td><td>-75.8</td><td><code>o_low</code></td><td>S07 key buyer_2000-10-10</td></tr>
+<tr><td class="fig">135</td><td>On screen</td><td>+0.1% (Feb 17, 2015)</td><td>0.1</td><td><code>o_back</code></td><td>S08 key oct2000_same_close_after_low</td></tr>
+<tr><td class="fig">136</td><td>On screen</td><td>-32.9% (Oct 10, 2000)</td><td>-32.9</td><td><code>tw_a</code></td><td>S07 key buyer_2000-10-10</td></tr>
+<tr><td class="fig">137</td><td>On screen</td><td>+101.2% (Apr 3, 2025)</td><td>101.2</td><td><code>tw_b</code></td><td>S07 key twin_2025-04-03.f250</td></tr>
+<tr><td class="fig">138</td><td>On screen</td><td>One year after two ten percent falls</td><td>-10.11; -9.88</td><td><code>l_tw</code></td><td>S07 key twin_2000-10-10.drop; S07 key twin_2025-04-03.drop</td></tr>
+<tr><td class="fig">139</td><td>On screen</td><td>35 of 48</td><td>35 of 48</td><td><code>back20</code></td><td>S04 key FULL.T7.recover.20</td></tr>
+<tr><td class="fig">140</td><td>On screen</td><td>back within twenty trading days</td><td>20</td><td><code>l_back20</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">141</td><td>On screen</td><td>10 of 13</td><td>10 of 13</td><td><code>y2kb</code></td><td>S08 key y2000_back_within_20</td></tr>
+<tr><td class="fig">142</td><td>On screen</td><td>from 2000, back that fast</td><td>2000-01-01</td><td><code>l_y2kb</code></td><td>S08 key y2000_back_within_20</td></tr>
+<tr><td class="fig">143</td><td>On screen</td><td>0 of 13</td><td>0 of 13</td><td><code>y2k0</code></td><td>S07 key by_era_250.calendar_2000</td></tr>
+<tr><td class="fig">144</td><td>On screen</td><td>FEB 23, 2027</td><td>2027-02-23</td><td><code>feb23</code></td><td>60 US sessions after S04 key FULL.T7.last</td></tr>
+<tr><td class="fig">145</td><td>On screen</td><td>60 trading days</td><td>60</td><td><code>x60</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">146</td><td>On screen</td><td>0%</td><td>0</td><td><code>p0</code></td><td>chart axis mark, not a result</td></tr>
+<tr><td class="fig">147</td><td>On screen</td><td>-40%</td><td>-40</td><td><code>t40m</code></td><td>chart axis mark, not a result</td></tr>
+<tr><td class="fig">148</td><td>On screen</td><td>-20%</td><td>-20</td><td><code>t20m</code></td><td>chart axis mark, not a result</td></tr>
+<tr><td class="fig">149</td><td>On screen</td><td>+20%</td><td>20</td><td><code>t20</code></td><td>chart axis mark, not a result</td></tr>
+<tr><td class="fig">150</td><td>On screen</td><td>+40%</td><td>40</td><td><code>t40</code></td><td>chart axis mark, not a result</td></tr>
+<tr><td class="fig">151</td><td>On screen</td><td>+60%</td><td>60</td><td><code>t60</code></td><td>chart axis mark, not a result</td></tr>
+<tr><td class="fig">152</td><td>On screen</td><td>PHLX Semiconductor Index, closes to Nov 24, 2026. Crash day = 7% or more.</td><td>2026-11-24 7</td><td><code>s_close</code></td><td>S04 key FULL.T7.last; S01 section 4</td></tr>
+<tr><td class="fig">153</td><td>On screen</td><td>A year later: fund 14 of 14, index since Sept 2003 15 of 15 (any day 69 in 100), before 10 of 31 (any day 61)</td><td>as shown</td><td><code>s_order</code></td><td>S03 key SMH_7.horizons.250</td></tr>
+<tr><td class="fig">154</td><td>On screen</td><td>Substack, Nov 25, 2026, via CNBC. The bets named are Palantir and MetLife puts.</td><td>2026-11-25</td><td><code>s_burry</code></td><td>S17</td></tr>
+<tr><td class="fig">155</td><td>On screen</td><td>CNBC Investing Club, Nov 24, 2026, on sidelined cash</td><td>2026-11-24</td><td><code>s_cramer</code></td><td>S17</td></tr>
+<tr><td class="fig">156</td><td>On screen</td><td>Wolfe Research, via CNBC, Nov 24, 2026, on Monday&#x27;s price action</td><td>2026-11-24</td><td><code>s_senyek</code></td><td>S17</td></tr>
+<tr><td class="fig">157</td><td>On screen</td><td>SOX closes, May 4, 1994 to Nov 24, 2026: 8,196 sessions</td><td>as shown</td><td><code>s_52</code></td><td>S07 key sessions</td></tr>
+<tr><td class="fig">158</td><td>On screen</td><td>A bunch: crash days no more than 20 sessions apart</td><td>20</td><td><code>s_22</code></td><td>S01 section 4</td></tr>
+<tr><td class="fig">159</td><td>On screen</td><td>48 crash days, 60 sessions each. Band: middle half of 8,136 ordinary starts.</td><td>as shown</td><td><code>s_fan</code></td><td>S04 key FULL.T7.primary.base_n</td></tr>
+<tr><td class="fig">160</td><td>On screen</td><td>Gap in the middle result, 95% range -7.1 to +16.9 points</td><td>as shown</td><td><code>s_gap</code></td><td>S04 key FULL.T7.primary.ci_lo/ci_hi</td></tr>
+<tr><td class="fig">161</td><td>On screen</td><td>Made-up prices: 121 of 196 planted swings of 16% to 20% caught; 42 of 190 of about 9%</td><td>as shown</td><td><code>s_power</code></td><td>S09 key power 0.003 and -0.003 (1.003^60 = +19.7 percent, 0.997^60 = -16.5 percent)</td></tr>
+<tr><td class="fig">162</td><td>On screen</td><td>Any day: 58 in 100. One week: 31 of 50, any day 55 in 100. Counts, no sealed verdict.</td><td>as shown</td><td><code>s_m1</code></td><td>S04 key FULL.T7.horizons.20</td></tr>
+<tr><td class="fig">163</td><td>On screen</td><td>Any close below the crash-day close within 60 sessions</td><td>60</td><td><code>s_low</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">164</td><td>On screen</td><td>Middle lowest close within 60 sessions, from the starting close</td><td>as shown</td><td><code>s_dep</code></td><td>S04 key FULL.T7.low60.median_further</td></tr>
+<tr><td class="fig">165</td><td>On screen</td><td>SMH closes, price only, Sept 2003 to June 2026. Sealed test 1.</td><td>2003-09-10 2026-06-22 1</td><td><code>s_smh</code></td><td>S03 key SMH_7.first, SMH_7.last</td></tr>
+<tr><td class="fig">166</td><td>On screen</td><td>6 bunches; the sealed rule wanted 8</td><td>as shown</td><td><code>s_smhverdict</code></td><td>S03 key SMH_7.primary.n_episodes</td></tr>
+<tr><td class="fig">167</td><td>On screen</td><td>Middle gain +82%. Mostly the fund&#x27;s own days: 2008-2009, 2020, 2024-2025.</td><td>as shown</td><td><code>s_since</code></td><td>S07 key by_era_250.since.median</td></tr>
+<tr><td class="fig">168</td><td>On screen</td><td>Every session since Sept 2003 with a full year after it</td><td>2003-09-10</td><td><code>s_any1y</code></td><td>S03 key SMH_7.first</td></tr>
+<tr><td class="fig">169</td><td>On screen</td><td>Windows that end inside the older era: 6 of 27, any day 57 in 100. Both eras: 25 of 46, any day 67 in 100.</td><td>as shown</td><td><code>s_before</code></td><td>S04 key BEFORE.T7.horizons.250</td></tr>
+<tr><td class="fig">170</td><td>On screen</td><td>3 bunches. Picked afterwards.</td><td>as shown</td><td><code>s_y2k</code></td><td>S08 key y2000_bursts</td></tr>
+<tr><td class="fig">171</td><td>On screen</td><td>Every session of 2000</td><td>2000-01-01</td><td><code>s_y2kany</code></td><td>S08 key any_day_in_2000_250</td></tr>
+<tr><td class="fig">172</td><td>On screen</td><td>CNN Moneyline, Oct 10, 2000, on technology stocks, not the chip index</td><td>2000-10-10</td><td><code>s_2000_a</code></td><td>S17</td></tr>
+<tr><td class="fig">173</td><td>On screen</td><td>CNN Moneyline, Oct 11, 2000, in a Nasdaq report, not on the chip index</td><td>2000-10-11</td><td><code>s_2000_b</code></td><td>S17</td></tr>
+<tr><td class="fig">174</td><td>On screen</td><td>Picked afterwards. Year = 250 trading days.</td><td>250</td><td><code>s_tw</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">175</td><td>On screen</td><td>Back = a close at or above the close before the fall.</td><td>as shown</td><td><code>s_back</code></td><td>S04 key FULL.T7.recover.20</td></tr>
+<tr><td class="fig">176</td><td>On screen</td><td>Counts only: later days in a bunch 20 of 27 at three months, 12 of 26 at a year; first days 10 of 21</td><td>as shown</td><td><code>s_back2</code></td><td>S04 key FULL.T7.S4_repeat.60</td></tr>
+<tr><td class="fig">177</td><td>On screen</td><td>Sealed test: NO MEASURABLE DIFFERENCE at three months</td><td>as shown</td><td><code>s_two</code></td><td>S04 key FULL.T7.primary.verdict</td></tr>
+<tr><td class="fig">178</td><td>On screen</td><td>-7%</td><td>-7</td><td><code>rule7</code></td><td>S01 section 4</td></tr>
+<tr><td class="fig">179</td><td>On screen</td><td>Nvidia newsroom, November 23, 2026</td><td>2026-11-23</td><td><code>c_nvidia</code></td><td>S17</td></tr>
+<tr><td class="fig">180</td><td>On screen</td><td>Our rules, Nov 25 (PT)</td><td>2026-11-25</td><td><code>c_rules</code></td><td>S01, S02 tags</td></tr>
+<tr><td class="fig">181</td><td>On screen</td><td>Our results file, test 1</td><td>1</td><td><code>c_lock1</code></td><td>S03</td></tr>
+<tr><td class="fig">182</td><td>On screen</td><td>EIGHT NEW BUNCHES</td><td>8</td><td><code>r_1</code></td><td>S01 section 6</td></tr>
+<tr><td class="fig">183</td><td>On screen</td><td>-13%</td><td>-12.6</td><td><code>dep</code></td><td>S04 key FULL.T7.low60.median_further</td></tr>
+<tr><td class="fig">184</td><td>On screen</td><td>-7%</td><td>-6.7</td><td><code>depn</code></td><td>S04 key FULL.T7.low60_normal.median_further</td></tr>
+<tr><td class="fig">185</td><td>On screen</td><td>Oct 10, 2000</td><td>2000-10-10</td><td><code>d_twa</code></td><td>S06 row 2000-10-10</td></tr>
+<tr><td class="fig">186</td><td>On screen</td><td>Apr 3, 2025</td><td>2025-04-03</td><td><code>d_twb</code></td><td>S06 row 2025-04-03</td></tr>
+<tr><td class="fig">187</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>2000-10-10 to 2016-08-15, 2000-10-24 to 2016-08-09, 2001-02-16 to 2015-02-24</td><td><code>slow3</code></td><td>S07 key recovery_three_longest[0:3]</td></tr>
+<tr><td class="fig">188</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>-7.1, 16.9</td><td><code>ci60_points</code></td><td>S04 key FULL.T7.primary.ci_lo/ci_hi</td></tr>
+<tr><td class="fig">189</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>121, 196, 62</td><td><code>power20</code></td><td>S09 key power 0.003 and -0.003 (1.003^60 = +19.7 percent, 0.997^60 = -16.5 percent)</td></tr>
+<tr><td class="fig">190</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>92</td><td><code>lower60_pct</code></td><td>S04 key FULL.T7.low60.share</td></tr>
+<tr><td class="fig">191</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>54</td><td><code>up250_pct</code></td><td>S04 key FULL.T7.horizons.250.share_up</td></tr>
+<tr><td class="fig">192</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>67</td><td><code>normal_up250_pct</code></td><td>S07 key share_any_day.250</td></tr>
+<tr><td class="fig">193</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>2008-11-20</td><td><code>oct2000_low_date</code></td><td>S07 key buyer_2000-10-10</td></tr>
+<tr><td class="fig">194</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>20</td><td><code>s4_up60</code></td><td>S04 key FULL.T7.S4_repeat.60</td></tr>
+<tr><td class="fig">195</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>27</td><td><code>s4_n60</code></td><td>S04 key FULL.T7.S4_repeat.60</td></tr>
+<tr><td class="fig">196</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>12</td><td><code>s4_up250</code></td><td>S04 key FULL.T7.S4_repeat.250</td></tr>
+<tr><td class="fig">197</td><td>Checked, not said</td><td>listed in the script for this part of the film</td><td>26</td><td><code>s4_n250</code></td><td>S04 key FULL.T7.S4_repeat.250</td></tr>
+</table></div><h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint lets you tell whether two copies are the same. Files S01 to S16 are the test itself. S17 to S22 are working files for the film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed rules for test 1 (the chip fund)</td><td><code>9d8405daa0567cf38d05b3f7b841c36df7db259a5042429499991dafd5b92806</code></td></tr>
+<tr><td>S02</td><td>Sealed rules for test 2 (the chip index)</td><td><code>4d665ae1b0151c30c3f24454f3637e0a850da50219780e617b8e3d0d80183395</code></td></tr>
+<tr><td>S03</td><td>Results of test 1</td><td><code>1f24076d949219c6b10d1a561f749356caa2e5ce94db98ab64cfbb73c8b843ff</code></td></tr>
+<tr><td>S04</td><td>Results of test 2</td><td><code>6f0fd4e7c11a3bac8e64285d14524c74cb6098b2a0dfa1b2c20160a9f57717ac</code></td></tr>
+<tr><td>S05</td><td>Day by day results, chip fund</td><td><code>7301b86a7fa658ce907907fe0ac6b3cf8b2a648d12f3a92252e72c9a81a99dce</code></td></tr>
+<tr><td>S06</td><td>Day by day results, chip index</td><td><code>0b84b35e589aaa4e49e8a5b0a315773be68209bb2ef56187ff0b0f0ca429080a</code></td></tr>
+<tr><td>S07</td><td>Counts made for the film, first set</td><td><code>6bce32ccfbc1e3c08ae3f60d6b182f2b09a68b92a60c2efa10b3b01b6f67021a</code></td></tr>
+<tr><td>S08</td><td>Counts made for the film, second set</td><td><code>b4c4e9db55883ebf0fe25e5d088c9abdc4e2e8008eb19adc4b590be498f0943b</code></td></tr>
+<tr><td>S09</td><td>Rehearsals on made-up prices</td><td><code>18df621f463b2fdc475b989aa10cadf08c0e1401034b957f48e90f2dad0977c8</code></td></tr>
+<tr><td>S10</td><td>Chance scores, corrected</td><td><code>8cc2fbf944432f3702c4d9b648dc0db89afa90e6cb9548b1d5d93088e65306b3</code></td></tr>
+<tr><td>S11</td><td>Check of our closes against Nasdaq&#x27;s own file</td><td><code>a60ddf5d9081aa8a56747125ff9f056b38e82789c675c767c81b74343d462839</code></td></tr>
+<tr><td>S12</td><td>Other ways to treat the disputed closes</td><td><code>7fc8733aeccaf6afda93afc73e31d6655fa6688724dde8a23b61a84a62393969</code></td></tr>
+<tr><td>S13</td><td>Correction 1</td><td><code>022a0166e85e7666e860d8142dd77a96b89203b95e3f39b7aa0f3750e192e74c</code></td></tr>
+<tr><td>S14</td><td>Correction 2</td><td><code>afc76fe0bad25f292558bc687d56046af3f83ee9f82ad38e908b8461a5b6baf9</code></td></tr>
+<tr><td>S15</td><td>Second build from the rules alone, test 1</td><td><code>1e7d7f4a9d6382417d259dbc6188a76d383165979ea24ba13dafd0140e0b7e49</code></td></tr>
+<tr><td>S16</td><td>Second build from the rules alone, test 2</td><td><code>357945a2464b9669200a8c378249ed7a35801debb414a86e3d5c89c4a8a16b39</code></td></tr>
+<tr><td>S17</td><td>News notes: what each page printed, with links</td><td>working file</td></tr>
+<tr><td>S18</td><td>Our findings brief</td><td>working file</td></tr>
+<tr><td>S19</td><td>The film&#x27;s fact list</td><td>working file</td></tr>
+<tr><td>S20</td><td>The film&#x27;s on-screen fact list</td><td>working file</td></tr>
+<tr><td>S21</td><td>The locked film script</td><td>working file</td></tr>
+<tr><td>S22</td><td>The film&#x27;s narration, beat by beat</td><td>working file</td></tr>
+</table></div><h2>&sect;8 &middot; What would change our answer</h2>
+<p>Three things would change our answer. They are the same three the film lists.</p>
+<ol>
+  <li><b>8 new bunches</b> of crash days, with a full three months after each, and a gap too wide for luck: a range clear of zero.</li>
+  <li><b>An older price record</b> that moves our verdict. Nasdaq's own file disagrees on some days, and using it from 1998 on or from 2000 on did not move the verdict (section 4).</li>
+  <li><b>A rule written before the day</b> that can tell April 2025 from October 2000. Send us one. We will date it and score it on the next bunch.</li>
+</ol>
+<p><b>What to watch.</b> The newest crash day in our file is November 24, 2026. It turns three months old, 60 sessions after the fall, on <b>February 23, 2027</b>. Until then it has no three-month result. The index's crash days in this file are scored only when their full window exists.</p>
+<h2>&sect;9 &middot; What survives, and the limits</h2>
+<p><b>What survives.</b> Two separate tests, sealed in order, gave two separate answers. Neither one says a crash day, by itself, tells you the next three months. Test 1 is too small to call. Test 2 finds no measurable difference, and its test was only strong enough to see big effects.</p>
+<h3>Limits</h3>
+<ul>
+  <li><b>An index you cannot buy.</b> Test 2 scores the PHLX Semiconductor Index. A fund that tracks it would not match it exactly.</li>
+  <li><b>Price only.</b> No dividends, no taxes, no costs.</li>
+  <li><b>Not a trade.</b> We score closes, not orders anyone could have filled at that price.</li>
+  <li><b>Few bunches.</b> 21 scored bunches in test 2 is small. In test 1 it is 6.</li>
+  <li><b>Picked after looking.</b> The split at September 2003, the year 2000 cut, the two falls side by side and the ordinary-day comparison at 20 sessions were chosen after we had seen results. They are counts, not verdicts.</li>
+  <li><b>Old closes.</b> The old years were scored on one public source and checked against a second, Nasdaq's own file, which does not agree on every day (section 4). In our file, October 10 and October 11, 2000 show the same close, and the source gives no reason. That is why the one-session result for that day is zero in the ledger.</li>
+  <li><b>Quotes from 2000.</b> The two lines from CNN Moneyline were about tech stocks or the market, not the chip index. We quote them for the mood, not as evidence.</li>
+  <li><b>Why chips fell.</b> Outlets disagree. The film does not say and this page does not either.</li>
+  <li><b>Rehearsals.</b> The rehearsals ran on the fund's length, so they show roughly what a test like this can see. They are not a promise about the index.</li>
+  <li><b>Past is past.</b> None of this says what happens next.</li>
+</ul>
+<h3>Who makes this channel</h3>
+<p>Ground Truth is made with Claude, an AI model. Claude is made by the company Anthropic. Anthropic's share listing is part of this month's news. The film does not name it and uses no figure about it, and this page does not use one either. We did not test whether that news moved chip prices.</p>
+<p><b>How to read this page with that in mind.</b> You can re-count the crash-day side of test 2 from the ledger on this page without trusting us: the count, the bunches, how many were higher and the middle gain. The ordinary-day side of each comparison needs the full price file, and the prices themselves are not ours to hand out.</p>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>The chip fund's prices behind test 1 are a one-shot pull from Massive.com (formerly Polygon.io). The chip index's closes behind test 2 are public Yahoo Finance chart closes, which we checked against Nasdaq's own file. No options data was used here. These sources do not pay us, have no say in a verdict, and are not the link below.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
