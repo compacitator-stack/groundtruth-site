@@ -163,11 +163,11 @@
 <tr><td>December 16, 2015 to December 19, 2018</td><td>2 of 9</td><td>-0.54%</td><td>-0.41%</td></tr>
 <tr><td>March 16, 2022 to July 26, 2023</td><td>6 of 11</td><td>+1.08%</td><td>-1.56%</td></tr>
 </table></div>
-<h3>Hiking into a falling market</h3><p>"Falling" means SPY closed 10 percent or more below its highest close so far (written into the rules before the count).</p><div class="tblwrap slim"><table>
+<h3>Hiking into a falling market</h3><p>"Falling" means SPY closed 10 percent or more below its highest close since September 10, 2003, the first day in our price data (written into the rules before the count). That is not always its all-time record: a close at the top of our data counts as 0 percent below, even if SPY had closed higher before our data starts.</p><div class="tblwrap slim"><table>
 <tr><th>Cell</th><th>Higher after 20 sessions</th><th>Typical</th></tr>
-<tr><td>hikes, SPY 10% or more below its high</td><td>7 of 11</td><td>+1.71%</td></tr>
+<tr><td>hikes, SPY 10% or more below its highest close in our data</td><td>7 of 11</td><td>+1.71%</td></tr>
 <tr><td>hikes, closer to the high</td><td>11 of 26</td><td>-0.21%</td></tr>
-<tr><td>every day 10% or more below its high</td><td>1043 of 1629</td><td>+1.90%</td></tr>
+<tr><td>every day 10% or more below its highest close in our data</td><td>1043 of 1629</td><td>+1.90%</td></tr>
 <tr><td>every day closer to the high</td><td>2718 of 4082</td><td>+1.25%</td></tr>
 </table></div>
 <h3>Hike size</h3><div class="tblwrap slim"><table>
@@ -182,7 +182,7 @@
 <tr><td><code>new_level</code></td><td>the target (or target range) after the hike, in percent</td></tr>
 <tr><td><code>run</code></td><td>which run of hikes: 1 = 2004-2006, 2 = 2015-2018, 3 = 2022-2023</td></tr>
 <tr><td><code>first_of_run</code></td><td>yes for the first hike of a run</td></tr>
-<tr><td><code>falling_at_base</code></td><td>yes if SPY closed 10 percent or more below its highest close so far on the base day</td></tr>
+<tr><td><code>falling_at_base</code></td><td>yes if SPY closed 10 percent or more below its highest close in our data (from September 10, 2003) on the base day</td></tr>
 <tr><td><code>below_high_pct</code></td><td>how far below that high, in percent</td></tr>
 <tr><td><code>after_1_sessions_pct</code></td><td>SPY&#x27;s change from the base close to 1 trading days later, in percent (price only)</td></tr>
 <tr><td><code>after_5_sessions_pct</code></td><td>SPY&#x27;s change from the base close to 5 trading days later, in percent (price only)</td></tr>
@@ -258,7 +258,7 @@
 <tr><td class="fig">24</td><td>Spoken, B10</td><td>Two percent, about seven times in ten</td><td>26 of 40 planted rises and 30 of 40 planted falls caught (2.0% a month)</td><td><code>power2</code></td><td>S04 key power.0.001 / -0.001</td></tr>
 <tr><td class="fig">25</td><td>Spoken, B11</td><td>thirty-four times out of thirty-seven</td><td>34; 37</td><td><code>up250, n250</code></td><td>S02 key table.hikes.250.up; S02 key table.hikes.250.n</td></tr>
 <tr><td class="fig">26</td><td>Spoken, B11</td><td>eighty-two times out of a hundred</td><td>82; 100</td><td><code>ord_up250_pct, this page: hundred</code></td><td>S02 key table.all.250.share_up; a share out of a hundred</td></tr>
-<tr><td class="fig">27</td><td>Spoken, B12</td><td>There are only three</td><td>3</td><td><code>this page: first_n</code></td><td>S02 key first_of_cycle</td></tr>
+<tr><td class="fig">27</td><td>Spoken, B12</td><td>Only three are old enough to score</td><td>3</td><td><code>this page: first_n</code></td><td>S02 key first_of_cycle</td></tr>
 <tr><td class="fig">28</td><td>Spoken, B12</td><td>down about three percent</td><td>-3.4</td><td><code>first1_pct</code></td><td>S02 key first_of_cycle[0].r20 (2004-06-30)</td></tr>
 <tr><td class="fig">29</td><td>Spoken, B12</td><td>down about six</td><td>-6.4</td><td><code>first2_pct</code></td><td>S02 key first_of_cycle[1].r20 (2015-12-16)</td></tr>
 <tr><td class="fig">30</td><td>Spoken, B12</td><td>up almost three</td><td>2.8</td><td><code>first3_pct</code></td><td>S02 key first_of_cycle[2].r20 (2022-03-16)</td></tr>
@@ -274,57 +274,61 @@
 <tr><td class="fig">40</td><td>Spoken, B14</td><td>three stories: three runs</td><td>3</td><td><code>cycles</code></td><td>S02 key primary.n_cycles</td></tr>
 <tr><td class="fig">41</td><td>Spoken, B15</td><td>can&#x27;t tell from zero</td><td>-2.2, 0.3</td><td><code>ci20_pts</code></td><td>S02 key primary.ci_lo/ci_hi</td></tr>
 <tr><td class="fig">42</td><td>Spoken, B15</td><td>a thirty-ninth step</td><td>39</td><td><code>next_step</code></td><td>S02 key primary.n (37 scored hikes) + too_fresh (the September 2026 hike) + the next one</td></tr>
-<tr><td class="fig">43</td><td>On screen</td><td>93%</td><td>93</td><td><code>kal</code></td><td>S12 key Hike 25bps.last_price_dollars (read 2026-11-28T14:06:11Z)</td></tr>
-<tr><td class="fig">44</td><td>On screen</td><td>odds of a quarter-point hike on Dec 9</td><td></td><td><code>l_kal</code></td><td>label</td></tr>
-<tr><td class="fig">45</td><td>On screen</td><td>Kalshi, market &#x27;Hike 25bps&#x27;, last trade, read Nov 28, 2026</td><td></td><td><code>s_kal</code></td><td>S12 key Hike 25bps.last_price_dollars (read 2026-11-28T14:06:11Z)</td></tr>
-<tr><td class="fig">46</td><td>On screen</td><td>18 of 37</td><td>18</td><td><code>up20</code></td><td>S02 key primary.up</td></tr>
-<tr><td class="fig">47</td><td>On screen</td><td>66 of 100</td><td>66</td><td><code>ord20</code></td><td>S02 key primary.base_share_up</td></tr>
-<tr><td class="fig">48</td><td>On screen</td><td>-11%</td><td>-11</td><td><code>sp</code></td><td>S11 key fool_correction (Motley Fool, 2026-11-28)</td></tr>
-<tr><td class="fig">49</td><td>On screen</td><td>S&amp;P 500 on Nov 20: more than this below its high</td><td></td><td><code>l_sp</code></td><td>label</td></tr>
-<tr><td class="fig">50</td><td>On screen</td><td>The Motley Fool, Nov 28, 2026: &#x27;more than 11% below its high&#x27;</td><td></td><td><code>s_sp</code></td><td>S11 key fool_correction (Motley Fool, 2026-11-28)</td></tr>
-<tr><td class="fig">51</td><td>On screen</td><td>SEP 16, 2026: FIRST HIKE SINCE 2023</td><td></td><td><code>sep16</code></td><td>S02 key too_fresh[0].decision</td></tr>
-<tr><td class="fig">52</td><td>On screen</td><td>Federal Reserve: table of rate changes and meeting calendar, read Nov 28, 2026</td><td></td><td><code>s_fed</code></td><td>S02 key too_fresh[0].decision</td></tr>
-<tr><td class="fig">53</td><td>On screen</td><td>If we examine previous hiking cycles, on average the S&amp;P 500 typically declines over the next six-to-eight weeks and then starts a sustained rally.</td><td></td><td><code>q_thackray</code></td><td>S11 key bnn_thackray (verbatim)</td></tr>
-<tr><td class="fig">54</td><td>On screen</td><td>The Motley Fool, Oct 15, 2026</td><td></td><td><code>s_dierking</code></td><td>label</td></tr>
-<tr><td class="fig">55</td><td>On screen</td><td>BNN Bloomberg, Sep 17, 2026</td><td></td><td><code>s_thackray</code></td><td>label</td></tr>
-<tr><td class="fig">56</td><td>On screen</td><td>Cresset Capital, &#x27;Don&#x27;t Fight the Fed&#x27;, Nov 18, 2026</td><td></td><td><code>s_zidle</code></td><td>label</td></tr>
-<tr><td class="fig">57</td><td>On screen</td><td>37</td><td>37</td><td><code>n37</code></td><td>S02 key primary.n</td></tr>
-<tr><td class="fig">58</td><td>On screen</td><td>Fed rate hikes, 2004 to 2023</td><td></td><td><code>l_37</code></td><td>label</td></tr>
-<tr><td class="fig">59</td><td>On screen</td><td>2004 TO 2006: 17 HIKES</td><td></td><td><code>run1</code></td><td>S02 key cycles.1.n</td></tr>
-<tr><td class="fig">60</td><td>On screen</td><td>2015 TO 2018: 9 HIKES</td><td></td><td><code>run2</code></td><td>S02 key cycles.2.n</td></tr>
-<tr><td class="fig">61</td><td>On screen</td><td>2022 TO 2023: 11 HIKES</td><td></td><td><code>run3</code></td><td>S02 key cycles.3.n</td></tr>
-<tr><td class="fig">62</td><td>On screen</td><td>Federal Reserve list of rate changes; SPY daily closes to Jun 22, 2026</td><td></td><td><code>s_runs</code></td><td>S02 key primary.n</td></tr>
-<tr><td class="fig">63</td><td>On screen</td><td>5,711</td><td>5711</td><td><code>nord</code></td><td>S02 key primary.base_n</td></tr>
-<tr><td class="fig">64</td><td>On screen</td><td>END: 20 TRADING DAYS LATER</td><td></td><td><code>rule20b</code></td><td>S01 section 5</td></tr>
-<tr><td class="fig">65</td><td>On screen</td><td>-0.2%</td><td>-0.2</td><td><code>med</code></td><td>S02 key primary.median</td></tr>
-<tr><td class="fig">66</td><td>On screen</td><td>+1.4%</td><td>1.4</td><td><code>medn</code></td><td>S02 key primary.base_median</td></tr>
-<tr><td class="fig">67</td><td>On screen</td><td>-2.2 TO +0.3 POINTS</td><td></td><td><code>ci</code></td><td>S02 key primary.ci_lo/ci_hi</td></tr>
-<tr><td class="fig">68</td><td>On screen</td><td>the likely gap, from 10,000 resamples</td><td></td><td><code>l_ci</code></td><td>label</td></tr>
-<tr><td class="fig">69</td><td>On screen</td><td>77 of 80</td><td>77</td><td><code>pw3</code></td><td>S04 key power.0.0015.hit + power.-0.0015.hit</td></tr>
-<tr><td class="fig">70</td><td>On screen</td><td>planted 3%-a-month effects caught</td><td></td><td><code>l_pw3</code></td><td>label</td></tr>
-<tr><td class="fig">71</td><td>On screen</td><td>56 of 80</td><td>56</td><td><code>pw2</code></td><td>S04 key power.0.001.hit + power.-0.001.hit</td></tr>
-<tr><td class="fig">72</td><td>On screen</td><td>planted 2%-a-month effects caught</td><td></td><td><code>l_pw2</code></td><td>label</td></tr>
-<tr><td class="fig">73</td><td>On screen</td><td>34 of 37</td><td>34</td><td><code>up250</code></td><td>S02 key table.hikes.250.up</td></tr>
-<tr><td class="fig">74</td><td>On screen</td><td>82 of 100</td><td>82</td><td><code>ord250</code></td><td>S02 key table.all.250.share_up</td></tr>
-<tr><td class="fig">75</td><td>On screen</td><td>-3.4%</td><td>-3.4</td><td><code>f1</code></td><td>S02 key first_of_cycle[0].r20 (2004-06-30)</td></tr>
-<tr><td class="fig">76</td><td>On screen</td><td>a month after the first hike of Jun 30, 2004</td><td></td><td><code>l_f1</code></td><td>S02 key first_of_cycle[0].decision</td></tr>
-<tr><td class="fig">77</td><td>On screen</td><td>-6.4%</td><td>-6.4</td><td><code>f2</code></td><td>S02 key first_of_cycle[1].r20 (2015-12-16)</td></tr>
-<tr><td class="fig">78</td><td>On screen</td><td>a month after the first hike of Dec 16, 2015</td><td></td><td><code>l_f2</code></td><td>S02 key first_of_cycle[1].decision</td></tr>
-<tr><td class="fig">79</td><td>On screen</td><td>+2.8%</td><td>2.8</td><td><code>f3</code></td><td>S02 key first_of_cycle[2].r20 (2022-03-16)</td></tr>
-<tr><td class="fig">80</td><td>On screen</td><td>a month after the first hike of Mar 16, 2022</td><td></td><td><code>l_f3</code></td><td>S02 key first_of_cycle[2].decision</td></tr>
-<tr><td class="fig">81</td><td>On screen</td><td>7 of 11</td><td>7</td><td><code>fall</code></td><td>S02 key falling.hikes_falling.up</td></tr>
-<tr><td class="fig">82</td><td>On screen</td><td>64 of 100</td><td>64</td><td><code>fall_ord</code></td><td>S02 key falling.all_falling.up / n</td></tr>
-<tr><td class="fig">83</td><td>On screen</td><td>11 of 26</td><td>11</td><td><code>nf</code></td><td>S02 key falling.hikes_not.up</td></tr>
-<tr><td class="fig">84</td><td>On screen</td><td>67 of 100</td><td>67</td><td><code>nf_ord</code></td><td>S02 key falling.all_not.up / n</td></tr>
-<tr><td class="fig">85</td><td>On screen</td><td>22 YEARS OF PRICES</td><td></td><td><code>lim2</code></td><td>S02 key data.first/last</td></tr>
-<tr><td class="fig">86</td><td>On screen</td><td>3 RUNS OF HIKES</td><td></td><td><code>lim3</code></td><td>S02 key primary.n_cycles</td></tr>
-<tr><td class="fig">87</td><td>Script list, B01</td><td>(listed for this beat)</td><td>2026-09-16</td><td><code>fresh_date</code></td><td>S02 key too_fresh[0].decision</td></tr>
-<tr><td class="fig">88</td><td>Script list, B02</td><td>(listed for this beat)</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S02 key primary.verdict</td></tr>
-<tr><td class="fig">89</td><td>Script list, B03</td><td>(listed for this beat)</td><td>2026-09-16</td><td><code>fresh_date</code></td><td>S02 key too_fresh[0].decision</td></tr>
-<tr><td class="fig">90</td><td>Script list, B04</td><td>(listed for this beat)</td><td>(quote)</td><td><code>q_dierking</code></td><td>S11 key fool_dierking (verbatim)</td></tr>
-<tr><td class="fig">91</td><td>Script list, B04</td><td>(listed for this beat)</td><td>(quote)</td><td><code>q_zidle</code></td><td>S11 key cresset (verbatim)</td></tr>
-<tr><td class="fig">92</td><td>Script list, B09</td><td>(listed for this beat)</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S02 key primary.verdict</td></tr>
-<tr><td class="fig">93</td><td>Script list, B15</td><td>(listed for this beat)</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S02 key primary.verdict</td></tr>
+<tr><td class="fig">43</td><td>Spoken, B01</td><td>For December ninth</td><td>2026-12-09</td><td><code>this page: meeting</code></td><td>S12 (federalreserve.gov, December 2026 events: &#x27;Two-day meeting, December 8 - 9&#x27;); S09 (FOMC calendars: &#x27;December 8-9*&#x27;)</td></tr>
+<tr><td class="fig">44</td><td>Spoken, B03</td><td>Its next decision is on December ninth</td><td>2026-12-09</td><td><code>this page: meeting</code></td><td>S12 (federalreserve.gov, December 2026 events: &#x27;Two-day meeting, December 8 - 9&#x27;); S09 (FOMC calendars: &#x27;December 8-9*&#x27;)</td></tr>
+<tr><td class="fig">45</td><td>Spoken, B14</td><td>what the Fed will do on December ninth</td><td>2026-12-09</td><td><code>this page: meeting</code></td><td>S12 (federalreserve.gov, December 2026 events: &#x27;Two-day meeting, December 8 - 9&#x27;); S09 (FOMC calendars: &#x27;December 8-9*&#x27;)</td></tr>
+<tr><td class="fig">46</td><td>Spoken, B15</td><td>On December ninth, we&#x27;ll know</td><td>2026-12-09</td><td><code>this page: meeting</code></td><td>S12 (federalreserve.gov, December 2026 events: &#x27;Two-day meeting, December 8 - 9&#x27;); S09 (FOMC calendars: &#x27;December 8-9*&#x27;)</td></tr>
+<tr><td class="fig">47</td><td>On screen</td><td>93%</td><td>93</td><td><code>kal</code></td><td>S12 key Hike 25bps.last_price_dollars (read 2026-11-28T14:06:11Z)</td></tr>
+<tr><td class="fig">48</td><td>On screen</td><td>odds of a quarter-point hike on Dec 9</td><td></td><td><code>l_kal</code></td><td>label</td></tr>
+<tr><td class="fig">49</td><td>On screen</td><td>Kalshi, market &#x27;Hike 25bps&#x27;, last trade, read Nov 28, 2026</td><td></td><td><code>s_kal</code></td><td>S12 key Hike 25bps.last_price_dollars (read 2026-11-28T14:06:11Z)</td></tr>
+<tr><td class="fig">50</td><td>On screen</td><td>18 of 37</td><td>18</td><td><code>up20</code></td><td>S02 key primary.up</td></tr>
+<tr><td class="fig">51</td><td>On screen</td><td>66 of 100</td><td>66</td><td><code>ord20</code></td><td>S02 key primary.base_share_up</td></tr>
+<tr><td class="fig">52</td><td>On screen</td><td>-11%</td><td>-11</td><td><code>sp</code></td><td>S11 key fool_correction (Motley Fool, 2026-11-28)</td></tr>
+<tr><td class="fig">53</td><td>On screen</td><td>S&amp;P 500 on Nov 20: more than this below its high</td><td></td><td><code>l_sp</code></td><td>label</td></tr>
+<tr><td class="fig">54</td><td>On screen</td><td>The Motley Fool, Nov 28, 2026: &#x27;more than 11% below its high&#x27;</td><td></td><td><code>s_sp</code></td><td>S11 key fool_correction (Motley Fool, 2026-11-28)</td></tr>
+<tr><td class="fig">55</td><td>On screen</td><td>SEP 16, 2026: FIRST HIKE SINCE 2023</td><td></td><td><code>sep16</code></td><td>S02 key too_fresh[0].decision</td></tr>
+<tr><td class="fig">56</td><td>On screen</td><td>Federal Reserve: table of rate changes and meeting calendar, read Nov 28, 2026</td><td></td><td><code>s_fed</code></td><td>S02 key too_fresh[0].decision</td></tr>
+<tr><td class="fig">57</td><td>On screen</td><td>If we examine previous hiking cycles, on average the S&amp;P 500 typically declines over the next six-to-eight weeks and then starts a sustained rally.</td><td></td><td><code>q_thackray</code></td><td>S11 key bnn_thackray (verbatim)</td></tr>
+<tr><td class="fig">58</td><td>On screen</td><td>The Motley Fool, Oct 15, 2026</td><td></td><td><code>s_dierking</code></td><td>label</td></tr>
+<tr><td class="fig">59</td><td>On screen</td><td>BNN Bloomberg, Sep 17, 2026</td><td></td><td><code>s_thackray</code></td><td>label</td></tr>
+<tr><td class="fig">60</td><td>On screen</td><td>Cresset Capital, &#x27;Don&#x27;t Fight the Fed&#x27;, Nov 18, 2026</td><td></td><td><code>s_zidle</code></td><td>label</td></tr>
+<tr><td class="fig">61</td><td>On screen</td><td>37</td><td>37</td><td><code>n37</code></td><td>S02 key primary.n</td></tr>
+<tr><td class="fig">62</td><td>On screen</td><td>Fed rate hikes, 2004 to 2023</td><td></td><td><code>l_37</code></td><td>label</td></tr>
+<tr><td class="fig">63</td><td>On screen</td><td>2004 TO 2006: 17 HIKES</td><td></td><td><code>run1</code></td><td>S02 key cycles.1.n</td></tr>
+<tr><td class="fig">64</td><td>On screen</td><td>2015 TO 2018: 9 HIKES</td><td></td><td><code>run2</code></td><td>S02 key cycles.2.n</td></tr>
+<tr><td class="fig">65</td><td>On screen</td><td>2022 TO 2023: 11 HIKES</td><td></td><td><code>run3</code></td><td>S02 key cycles.3.n</td></tr>
+<tr><td class="fig">66</td><td>On screen</td><td>Federal Reserve list of rate changes; SPY daily closes to Jun 22, 2026</td><td></td><td><code>s_runs</code></td><td>S02 key primary.n</td></tr>
+<tr><td class="fig">67</td><td>On screen</td><td>5,711</td><td>5711</td><td><code>nord</code></td><td>S02 key primary.base_n</td></tr>
+<tr><td class="fig">68</td><td>On screen</td><td>END: 20 TRADING DAYS LATER</td><td></td><td><code>rule20b</code></td><td>S01 section 5</td></tr>
+<tr><td class="fig">69</td><td>On screen</td><td>-0.2%</td><td>-0.2</td><td><code>med</code></td><td>S02 key primary.median</td></tr>
+<tr><td class="fig">70</td><td>On screen</td><td>+1.4%</td><td>1.4</td><td><code>medn</code></td><td>S02 key primary.base_median</td></tr>
+<tr><td class="fig">71</td><td>On screen</td><td>-2.2 TO +0.3 POINTS</td><td></td><td><code>ci</code></td><td>S02 key primary.ci_lo/ci_hi</td></tr>
+<tr><td class="fig">72</td><td>On screen</td><td>the likely gap, from 10,000 resamples</td><td></td><td><code>l_ci</code></td><td>label</td></tr>
+<tr><td class="fig">73</td><td>On screen</td><td>77 of 80</td><td>77</td><td><code>pw3</code></td><td>S04 key power.0.0015.hit + power.-0.0015.hit</td></tr>
+<tr><td class="fig">74</td><td>On screen</td><td>planted 3%-a-month effects caught</td><td></td><td><code>l_pw3</code></td><td>label</td></tr>
+<tr><td class="fig">75</td><td>On screen</td><td>56 of 80</td><td>56</td><td><code>pw2</code></td><td>S04 key power.0.001.hit + power.-0.001.hit</td></tr>
+<tr><td class="fig">76</td><td>On screen</td><td>planted 2%-a-month effects caught</td><td></td><td><code>l_pw2</code></td><td>label</td></tr>
+<tr><td class="fig">77</td><td>On screen</td><td>34 of 37</td><td>34</td><td><code>up250</code></td><td>S02 key table.hikes.250.up</td></tr>
+<tr><td class="fig">78</td><td>On screen</td><td>82 of 100</td><td>82</td><td><code>ord250</code></td><td>S02 key table.all.250.share_up</td></tr>
+<tr><td class="fig">79</td><td>On screen</td><td>-3.4%</td><td>-3.4</td><td><code>f1</code></td><td>S02 key first_of_cycle[0].r20 (2004-06-30)</td></tr>
+<tr><td class="fig">80</td><td>On screen</td><td>a month after the first hike of Jun 30, 2004</td><td></td><td><code>l_f1</code></td><td>S02 key first_of_cycle[0].decision</td></tr>
+<tr><td class="fig">81</td><td>On screen</td><td>-6.4%</td><td>-6.4</td><td><code>f2</code></td><td>S02 key first_of_cycle[1].r20 (2015-12-16)</td></tr>
+<tr><td class="fig">82</td><td>On screen</td><td>a month after the first hike of Dec 16, 2015</td><td></td><td><code>l_f2</code></td><td>S02 key first_of_cycle[1].decision</td></tr>
+<tr><td class="fig">83</td><td>On screen</td><td>+2.8%</td><td>2.8</td><td><code>f3</code></td><td>S02 key first_of_cycle[2].r20 (2022-03-16)</td></tr>
+<tr><td class="fig">84</td><td>On screen</td><td>a month after the first hike of Mar 16, 2022</td><td></td><td><code>l_f3</code></td><td>S02 key first_of_cycle[2].decision</td></tr>
+<tr><td class="fig">85</td><td>On screen</td><td>7 of 11</td><td>7</td><td><code>fall</code></td><td>S02 key falling.hikes_falling.up</td></tr>
+<tr><td class="fig">86</td><td>On screen</td><td>64 of 100</td><td>64</td><td><code>fall_ord</code></td><td>S02 key falling.all_falling.up / n</td></tr>
+<tr><td class="fig">87</td><td>On screen</td><td>11 of 26</td><td>11</td><td><code>nf</code></td><td>S02 key falling.hikes_not.up</td></tr>
+<tr><td class="fig">88</td><td>On screen</td><td>67 of 100</td><td>67</td><td><code>nf_ord</code></td><td>S02 key falling.all_not.up / n</td></tr>
+<tr><td class="fig">89</td><td>On screen</td><td>22 YEARS OF PRICES</td><td></td><td><code>lim2</code></td><td>S02 key data.first/last</td></tr>
+<tr><td class="fig">90</td><td>On screen</td><td>3 RUNS OF HIKES</td><td></td><td><code>lim3</code></td><td>S02 key primary.n_cycles</td></tr>
+<tr><td class="fig">91</td><td>Script list, B01</td><td>(listed for this beat)</td><td>2026-09-16</td><td><code>fresh_date</code></td><td>S02 key too_fresh[0].decision</td></tr>
+<tr><td class="fig">92</td><td>Script list, B02</td><td>(listed for this beat)</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S02 key primary.verdict</td></tr>
+<tr><td class="fig">93</td><td>Script list, B03</td><td>(listed for this beat)</td><td>2026-09-16</td><td><code>fresh_date</code></td><td>S02 key too_fresh[0].decision</td></tr>
+<tr><td class="fig">94</td><td>Script list, B04</td><td>(listed for this beat)</td><td>(quote)</td><td><code>q_dierking</code></td><td>S11 key fool_dierking (verbatim)</td></tr>
+<tr><td class="fig">95</td><td>Script list, B04</td><td>(listed for this beat)</td><td>(quote)</td><td><code>q_zidle</code></td><td>S11 key cresset (verbatim)</td></tr>
+<tr><td class="fig">96</td><td>Script list, B09</td><td>(listed for this beat)</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S02 key primary.verdict</td></tr>
+<tr><td class="fig">97</td><td>Script list, B15</td><td>(listed for this beat)</td><td>NO MEASURABLE DIFFERENCE</td><td><code>verdict</code></td><td>S02 key primary.verdict</td></tr>
 </table></div><h3>Our source files, by number</h3><p>Each number on this page points at one of these files. A fingerprint lets you tell whether two copies are the same.</p><div class="tblwrap slim"><table>
 <tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
 <tr><td>S01</td><td>The rules of the test, sealed before any result was computed</td><td><code>3a0a4b66b914d008ca03ded446d777b6839a2c0b0d8c915da921b0000fb59c2d</code></td></tr>
@@ -340,8 +344,8 @@
 <tr><td>S11</td><td>Excerpts of the pages quoted, as read on 2026-11-28</td><td><code>8b845c50222e7513cd87ef340bc910f572c5e5981345e7d7f0a28bf7832e563a</code></td></tr>
 <tr><td>S12</td><td>The prediction-market read (Kalshi, 2026-11-28 14:06 UTC)</td><td><code>fdea760dafb1a3d6b6e2ad703844ea4c8999045d4fc5d6408cd4e28ac655c57e</code></td></tr>
 <tr><td>S13</td><td>The film&#x27;s figures, each read from the files above</td><td><code>e340b117fe4e270636e6586884c6390075c85444fd13c6cae7ccbcb3640a9a06</code></td></tr>
-<tr><td>S14</td><td>The film&#x27;s on-screen text</td><td><code>56669b91fc81c8c20a32f9c5ff906757b6888ab7b412544d4b30328e2fdf1e16</code></td></tr>
-<tr><td>S15</td><td>The film&#x27;s narration, beat by beat</td><td><code>672527158cad202a7c438d15b0e249771bc1d4dcbb900894c1851de0da89bea6</code></td></tr>
+<tr><td>S14</td><td>The film&#x27;s on-screen text</td><td><code>5c70a5e8a2e84eed4af1aadf998ba1f63ac4119ef11465d0dc7c480e3e372238</code></td></tr>
+<tr><td>S15</td><td>The film&#x27;s narration, beat by beat</td><td><code>b075495e4fdcacc002cd4d9708370972f47f941a77c02bc8ce5669232748a6ae</code></td></tr>
 </table></div><h2>What would change this answer</h2><ul>
 <li>More hikes. The hike of September 16, 2026, and the 9 December 2026 decision if it is a hike, become scorable 20 trading days after each, once prices after June 22, 2026 are in our store. We will recount them under a short amendment, sealed before the new count, that keeps these rules and adds only the new hikes, and say what changed.</li>
 <li>A longer record. The Federal Reserve's table goes back before 2004; a second, sealed test on an older index could add runs of hikes. It would be a new test, never an edit of this one.</li>
