@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Ross Cameron’s recaps test a watch-or-pass rule? — Full Test Report | Ground Truth</title>
+<meta name="description" content="What independent readers could recover from a sample of Ross Cameron’s public trade recaps.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+
+  td:nth-child(1), td:nth-child(2){white-space:normal} .tblwrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>Can Ross Cameron’s recaps test a watch-or-pass rule?</h1>
+<p>A trade recap is an after-the-fact teaching video. A trader can explain a purchase clearly and still leave open when the decision to watch was made. Our readers found an observable decision to watch or pass before a breakout in <b><span data-measure="decision">0</span> of <span data-measure="packets">341</span> trade excerpts</b>. That leaves the planned test without a starting point.</p>
+<h2>What the comparison needed</h2>
+<p>Imagine a stock approaching a price level. A rule that takes every qualifying break could act as soon as the trigger fires. To compare that rule with a trader who can pass, we would need the eligible alerts and a watch or pass decision recorded before each break. A purchase described later cannot tell us which other stocks the trader considered.</p>
+<p>Ross Cameron’s public channel carries trade recaps. In a <a href="https://www.warriortrading.com/trading-on-the-go-ross-trade-recap/">public recap from Warrior Trading</a>, Cameron walks back through purchases and a stock considered from the sidelines. The teaching format gives a viewer context for the trades discussed. The complete list of opportunities is unknown. <a href="https://www.youtube.com/@DaytradeWarrior">Ross Cameron’s public channel</a>.</p>
+<h2>What each reader saw</h2>
+<p>Two independent AI readers used Codex. Each read the same masked excerpts independently, without the other reader’s labels or the outcomes. Stock identities were removed. The reviewers built <span data-measure="packets">341</span> trade packets from <span data-measure="leads">436</span> candidate records. The <span data-measure="excluded">95</span> exclusions are counted by reason below. An excluded lead can describe a pass, repeat another lead or contain too little evidence to establish the trade.</p>
+<p>Setup labels matched on <span data-measure="setup_agree">328</span> of <span data-measure="packets">341</span> packets when two unclear labels counted as agreement. In <span data-measure="joint_unclear">204</span> of <span data-measure="setup_agree">328</span> agreements, both labels were unclear. The readers named the same setup on <span data-measure="named">124</span> of <span data-measure="packets">341</span>. Chance-corrected agreement, Cohen’s kappa, was <span data-measure="setup_kappa">0.933</span>, above the <span data-measure="kappa_bar">0.7</span> threshold.</p>
+<h2>What counted as the same entry?</h2>
+<p>The readers gave the <b>same entry price in <span data-measure="exact_price">65</span> of <span data-measure="entry">65</span> comparable pairs</b>. They used <b>identical wording in <span data-measure="identical">52</span> of <span data-measure="joint_entries">66</span> jointly supplied entries</b>. The agreement rule first extracted a single stated number or price boundary, including a spelled-out number. It allowed a difference of up to one percent of the mean of the two levels. Every comparable pair matched exactly.</p>
+<p>When a transcription contained more than one number, the rule compared the text in lowercase and dropped a trailing “as stated” annotation. A matching compound counted toward reader agreement and supplied no numeric price. With that rule, <span data-measure="normalized">66</span> of <span data-measure="joint_entries">66</span> jointly supplied entries agreed. The readers established a comparable entry in <span data-measure="entry">65</span> of <span data-measure="packets">341</span> packets and an initial stop price in <span data-measure="stop">4</span> of <span data-measure="packets">341</span>.</p>
+<h2>Why the clock and the missing passes matter</h2>
+<p>Some recaps give an approximate time of purchase. The decision this test needed was earlier: the first observable commitment to watch a particular trigger or to pass before a breakout. The pilot called for <span data-measure="coverage_bar">90</span>% coverage on independently sampled alerts. On a packet sample this large, that translates to <span data-measure="timed_required">307</span> of <span data-measure="packets">341</span>. The observations were <span data-measure="decision">0</span> of <span data-measure="packets">341</span>. Both readers also lacked a playback locator for that decision throughout.</p>
+<p>Only <span data-measure="usable">6</span> of <span data-measure="packets">341</span> packets contained both a named setup and a comparable entry. Local minute history covered <span data-measure="local_minutes">0</span> of <span data-measure="usable">6</span> of those cases. With missing history restored, a chart review could look for touches of the entry level. A level can trade repeatedly. The chart still cannot date a person's decision to watch or pass.</p>
+<p>The packets cover stocks Cameron traded. Most passes remain unknown. Omitting a declined alert changes which opportunities enter any comparison of the trader’s choices. A contemporaneous alert roster with watch and pass decisions, and a separate execution record, could support the test we wanted. Recaps are not trade records.</p>
+<h2>Reader agreement by field</h2>
+<p>Two unknowns count as agreement in the full-sample column. Kappa measures agreement beyond what the readers’ label frequencies would predict by chance. A field that is always unknown has undefined kappa. The entry row uses the number and compound-text rule described above.</p><div class="tblwrap"><table>
+<tr><th>Field</th><th>Reader A supplied</th><th>Reader B supplied</th><th>Agreement including unknown</th><th>Kappa including unknown</th><th>Agreement when both supplied</th><th>Kappa when both supplied</th><th>Usable field</th></tr>
+<tr><td>First observable pre-break watch or pass decision time</td><td>0 of 341</td><td>0 of 341</td><td>341 of 341</td><td>Undefined</td><td>0 of 0</td><td>Undefined</td><td>0 of 341</td></tr>
+<tr><td>Setup</td><td>124 of 341</td><td>137 of 341</td><td>328 of 341</td><td>0.9330</td><td>124 of 124</td><td>1.0000</td><td>124 of 341</td></tr>
+<tr><td>Playback locator for that pre-break decision</td><td>0 of 341</td><td>0 of 341</td><td>341 of 341</td><td>Undefined</td><td>0 of 0</td><td>Undefined</td><td>0 of 341</td></tr>
+<tr><td>Stated entry</td><td>71 of 341</td><td>67 of 341</td><td>335 of 341</td><td>0.9515</td><td>66 of 66</td><td>1.0000</td><td>65 of 341</td></tr>
+<tr><td>Stated stop</td><td>4 of 341</td><td>4 of 341</td><td>341 of 341</td><td>1.0000</td><td>4 of 4</td><td>1.0000</td><td>4 of 341</td></tr>
+</table></div>
+<h2>Aggregate evidence ledger</h2>
+<p><a class="dl" href="a39-ross-recaps.csv">Download the aggregate counts (CSV)</a></p>
+<p>Measure identifies the group, Question explains what was counted, Count gives the matching observations and Total gives the denominator. In the setup breakdown each denominator is the size of that setup group. In the exclusion breakdown each denominator is the number of excluded leads.</p><div class="tblwrap"><table id="ledger"><thead><tr><th>#</th><th>Measure</th><th>Question</th><th>Count</th><th>Total</th></tr></thead><tbody><tr><td class="dim">1</td><td>Evidence</td><td>Readers named the same setup</td><td>124</td><td>341</td></tr>
+<tr><td class="dim">2</td><td>Evidence</td><td>Readers agreed on setup including unclear</td><td>328</td><td>341</td></tr>
+<tr><td class="dim">3</td><td>Evidence</td><td>Both called the setup unclear among agreements</td><td>204</td><td>328</td></tr>
+<tr><td class="dim">4</td><td>Evidence</td><td>Consensus setup remained unclear</td><td>217</td><td>341</td></tr>
+<tr><td class="dim">5</td><td>Evidence</td><td>Packets with a comparable entry price</td><td>65</td><td>341</td></tr>
+<tr><td class="dim">6</td><td>Evidence</td><td>Same entry price on comparable pairs</td><td>65</td><td>65</td></tr>
+<tr><td class="dim">7</td><td>Evidence</td><td>Identical wording on jointly supplied entries</td><td>52</td><td>66</td></tr>
+<tr><td class="dim">8</td><td>Evidence</td><td>Agreement under price and compound-text rules on jointly supplied entries</td><td>66</td><td>66</td></tr>
+<tr><td class="dim">9</td><td>Evidence</td><td>Stated initial stop price</td><td>4</td><td>341</td></tr>
+<tr><td class="dim">10</td><td>Evidence</td><td>Observable pre-break watch or pass decision time</td><td>0</td><td>341</td></tr>
+<tr><td class="dim">11</td><td>Evidence</td><td>Minimum observable pre-break decision times needed in this sample</td><td>307</td><td>341</td></tr>
+<tr><td class="dim">12</td><td>Evidence</td><td>Both a named setup and a comparable entry</td><td>6</td><td>341</td></tr>
+<tr><td class="dim">13</td><td>Evidence</td><td>Cases with local minute history among those with setup and entry</td><td>0</td><td>6</td></tr>
+<tr><td class="dim">14</td><td>Evidence</td><td>Pre-break decision times among those with setup and entry</td><td>0</td><td>6</td></tr>
+<tr><td class="dim">15</td><td>Evidence</td><td>Stated initial stops among those with setup and entry</td><td>0</td><td>6</td></tr>
+<tr><td class="dim">16</td><td>Evidence</td><td>Excluded candidate leads</td><td>95</td><td>436</td></tr>
+<tr><td class="dim">17</td><td>Setup and entry</td><td>A-to-B-to-C-to-D pattern</td><td>0</td><td>3</td></tr>
+<tr><td class="dim">18</td><td>Setup and entry</td><td>Repeated tests of a flat top</td><td>0</td><td>6</td></tr>
+<tr><td class="dim">19</td><td>Setup and entry</td><td>Trading resumes after a halt</td><td>0</td><td>1</td></tr>
+<tr><td class="dim">20</td><td>Setup and entry</td><td>Whole-dollar squeeze near the high of the day</td><td>0</td><td>1</td></tr>
+<tr><td class="dim">21</td><td>Setup and entry</td><td>Brief pullback</td><td>2</td><td>30</td></tr>
+<tr><td class="dim">22</td><td>Setup and entry</td><td>Continuation over multiple days</td><td>0</td><td>3</td></tr>
+<tr><td class="dim">23</td><td>Setup and entry</td><td>Break of another price level</td><td>2</td><td>65</td></tr>
+<tr><td class="dim">24</td><td>Setup and entry</td><td>Unclear setup</td><td>0</td><td>217</td></tr>
+<tr><td class="dim">25</td><td>Setup and entry</td><td>Reclaim or bounce at the volume-weighted average price</td><td>2</td><td>15</td></tr>
+<tr><td class="dim">26</td><td>Excluded leads</td><td>Context only</td><td>10</td><td>95</td></tr>
+<tr><td class="dim">27</td><td>Excluded leads</td><td>Different session</td><td>3</td><td>95</td></tr>
+<tr><td class="dim">28</td><td>Excluded leads</td><td>Entry not bound to a name in speech</td><td>13</td><td>95</td></tr>
+<tr><td class="dim">29</td><td>Excluded leads</td><td>Identity unresolved</td><td>11</td><td>95</td></tr>
+<tr><td class="dim">30</td><td>Excluded leads</td><td>No stated first entry</td><td>12</td><td>95</td></tr>
+<tr><td class="dim">31</td><td>Excluded leads</td><td>Passed</td><td>30</td><td>95</td></tr>
+<tr><td class="dim">32</td><td>Excluded leads</td><td>Repeated upload</td><td>2</td><td>95</td></tr>
+<tr><td class="dim">33</td><td>Excluded leads</td><td>Same session and name already represented</td><td>4</td><td>95</td></tr>
+<tr><td class="dim">34</td><td>Excluded leads</td><td>Unconfirmed legacy lead</td><td>10</td><td>95</td></tr></tbody></table></div>
+<details><summary>Figures in the film</summary><div class="tblwrap"><table>
+<tr><th>Location</th><th>Words or display</th><th>Measure</th><th>Source value</th></tr>
+<tr><td>B03</td><td>four hundred thirty-six</td><td>leads</td><td>436</td></tr>
+<tr><td>B03</td><td>ninety-five</td><td>excluded</td><td>95</td></tr>
+<tr><td>B03</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B03</td><td>two</td><td>readers</td><td>2</td></tr>
+<tr><td>B04</td><td>one hundred twenty-four</td><td>named</td><td>124</td></tr>
+<tr><td>B04</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B04</td><td>three hundred twenty-eight</td><td>setup agree</td><td>328</td></tr>
+<tr><td>B04</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B04</td><td>two hundred four</td><td>joint unclear</td><td>204</td></tr>
+<tr><td>B04</td><td>two hundred seventeen</td><td>unclear</td><td>217</td></tr>
+<tr><td>B05</td><td>sixty-five</td><td>exact price</td><td>65</td></tr>
+<tr><td>B05</td><td>sixty-five</td><td>exact price</td><td>65</td></tr>
+<tr><td>B05</td><td>sixty-five</td><td>exact price</td><td>65</td></tr>
+<tr><td>B05</td><td>fifty-two</td><td>identical</td><td>52</td></tr>
+<tr><td>B05</td><td>sixty-six</td><td>joint entries</td><td>66</td></tr>
+<tr><td>B05</td><td>sixty-five</td><td>entry</td><td>65</td></tr>
+<tr><td>B05</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B05</td><td>four</td><td>stop</td><td>4</td></tr>
+<tr><td>B05</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B07</td><td>ninety</td><td>coverage bar</td><td>90</td></tr>
+<tr><td>B07</td><td>three hundred seven</td><td>timed required</td><td>307</td></tr>
+<tr><td>B07</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B07</td><td>zero</td><td>decision</td><td>0</td></tr>
+<tr><td>B07</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B08</td><td>six</td><td>usable</td><td>6</td></tr>
+<tr><td>B08</td><td>three hundred forty-one</td><td>packets</td><td>341</td></tr>
+<tr><td>B08</td><td>six</td><td>usable</td><td>6</td></tr>
+<tr><td>B08</td><td>zero</td><td>local minutes</td><td>0</td></tr>
+<tr><td>B08</td><td>six</td><td>usable</td><td>6</td></tr>
+<tr><td>On screen</td><td>436 candidates · 95 excluded · 341 trade excerpts</td><td>leads, excluded, packets</td><td>436, 95, 341</td></tr>
+<tr><td>On screen</td><td>Same named setup · 124 of 341</td><td>named, packets</td><td>124, 341</td></tr>
+<tr><td>On screen</td><td>Setup agreement including unclear · 328 of 341</td><td>setup agree, packets</td><td>328, 341</td></tr>
+<tr><td>On screen</td><td>Both unclear · 204 of 328 agreements</td><td>joint unclear, setup agree</td><td>204, 328</td></tr>
+<tr><td>On screen</td><td>Same entry price 65/65 · Identical wording 52/66</td><td>exact price, exact price, identical, joint entries</td><td>65, 65, 52, 66</td></tr>
+<tr><td>On screen</td><td>Stated initial stop · 4 of 341</td><td>stop, packets</td><td>4, 341</td></tr>
+<tr><td>On screen</td><td>Pre-break decision time · 0 of 341 · Required 90%</td><td>decision, packets, coverage bar</td><td>0, 341, 90</td></tr>
+<tr><td>On screen</td><td>Named setup and entry · 6 of 341</td><td>usable, packets</td><td>6, 341</td></tr>
+<tr><td>On screen</td><td>Local minute history · 0 of 6 cases</td><td>local minutes, usable</td><td>0, 6</td></tr>
+</table></div></details>
+<p>Ground Truth has no relationship with Ross Cameron or Warrior Trading.</p>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>The evidence is a set of independently labeled excerpts from public trade recaps. The coverage check inspected local file availability. No market price series enters the analysis.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>

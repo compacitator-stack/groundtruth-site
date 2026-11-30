@@ -1,0 +1,35 @@
+Measure,Question,Count,Total
+Evidence,Readers named the same setup,124,341
+Evidence,Readers agreed on setup including unclear,328,341
+Evidence,Both called the setup unclear among agreements,204,328
+Evidence,Consensus setup remained unclear,217,341
+Evidence,Packets with a comparable entry price,65,341
+Evidence,Same entry price on comparable pairs,65,65
+Evidence,Identical wording on jointly supplied entries,52,66
+Evidence,Agreement under price and compound-text rules on jointly supplied entries,66,66
+Evidence,Stated initial stop price,4,341
+Evidence,Observable pre-break watch or pass decision time,0,341
+Evidence,Minimum observable pre-break decision times needed in this sample,307,341
+Evidence,Both a named setup and a comparable entry,6,341
+Evidence,Cases with local minute history among those with setup and entry,0,6
+Evidence,Pre-break decision times among those with setup and entry,0,6
+Evidence,Stated initial stops among those with setup and entry,0,6
+Evidence,Excluded candidate leads,95,436
+Setup and entry,A-to-B-to-C-to-D pattern,0,3
+Setup and entry,Repeated tests of a flat top,0,6
+Setup and entry,Trading resumes after a halt,0,1
+Setup and entry,Whole-dollar squeeze near the high of the day,0,1
+Setup and entry,Brief pullback,2,30
+Setup and entry,Continuation over multiple days,0,3
+Setup and entry,Break of another price level,2,65
+Setup and entry,Unclear setup,0,217
+Setup and entry,Reclaim or bounce at the volume-weighted average price,2,15
+Excluded leads,Context only,10,95
+Excluded leads,Different session,3,95
+Excluded leads,Entry not bound to a name in speech,13,95
+Excluded leads,Identity unresolved,11,95
+Excluded leads,No stated first entry,12,95
+Excluded leads,Passed,30,95
+Excluded leads,Repeated upload,2,95
+Excluded leads,Same session and name already represented,4,95
+Excluded leads,Unconfirmed legacy lead,10,95
