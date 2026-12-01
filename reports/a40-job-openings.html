@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do rising job openings show up in the next jobs report? — Full Test Report | Ground Truth</title>
+<meta name="description" content="US job openings and the next month's payroll change, every month since 2001.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>Do rising job openings show up in the next jobs report?</h1>
+<p class="meta">US job openings and payroll jobs · January 2001 to September 2026 · read December 1, 2026</p>
+<div class="verdict-box"><p class="v">No clear difference</p>
+<p>In the 163 months when job openings rose, the next month’s payroll change had a median of +162,000 jobs. In the 146 months when openings fell, the median was +127,000. When we slid the openings record against the payroll record 286 times, 30 of the mismatched alignments showed a gap at least as large, so by the rule sealed before counting the gap is not a clear difference.</p></div>
+<h2>What the news said</h2>
+<p>On December 1, 2026 the Bureau of Labor Statistics reported: “The number of job openings was little changed at 7.7 million in October.” The same morning, CNBC’s headline read: “Job openings rose in October to highest level in more than two years.” Both describe the same number. October’s openings, 7,739,000, were 214,000 above September’s, and the last month with more was May 2024 (7,782,000).</p>
+<p>No person’s forecast is tested here. We tested the question the headline invites: when openings rise, is the next jobs report stronger than when they fall?</p>
+<h2>The rules</h2>
+<p>Rules sealed 2026-12-01 at 17:54 UTC, before any count. Each month from January 2001 is one event. Openings rose when the month’s count was above the month before and fell when it was below; unchanged months join neither group. The outcome is the following month’s change in total nonfarm payroll jobs. Both series are used as the Bureau of Labor Statistics publishes them on the read date, after revisions; the newest months are preliminary and are kept as published.</p>
+<p>The comparison is the median outcome after rises minus the median after falls. Rises and falls bunch together, and so do strong and weak hiring months, so the months are not treated as independent draws. Instead the rise-and-fall labels are shifted against the payroll series, circularly, by every offset from 12 months to the series length less 12 months (286 shifts). The share is (1 + shifts with a gap at least as large in size) divided by (1 + shifts). At 0.05 or below the report would name a direction; otherwise it says no clear difference. A group with fewer than 30 months is too few to call. A run without the 2020 pandemic months and a split for changes of 200,000 or more were set in the same rules as checks and description.</p>
+<p>Seal <code>a40-prereg-lock-1</code>, fingerprint <code>4edb0b28720ba0920cc638f022837f1a3744c2d749f6303c84689a372929adb2</code>.</p>
+<h2>The count</h2><div class="tblwrap"><table>
+<tr><th>Group</th><th>Months</th><th>Median next-month payroll change</th><th>Above 150,000</th><th>Above zero</th><th>Mean next-month payroll change</th></tr>
+<tr><td>Openings rose</td><td>163 months</td><td>+162,000</td><td>89 of 163</td><td>136 of 163</td><td>+195,650</td></tr>
+<tr><td>Openings fell</td><td>146 months</td><td>+127,000</td><td>65 of 146</td><td>106 of 146</td><td>-36,308</td></tr>
+<tr><td>Openings unchanged</td><td>0 months</td><td>none</td><td>none</td><td>none</td><td>none</td></tr>
+</table></div>
+<p>Gap between the medians: +35,000 jobs. Shifts with a gap at least as large in size: 30 of 286, a share of 0.108. Verdict: no clear difference.</p>
+<h2>Two checks set before counting</h2>
+<p>Without the 10 months whose payroll outcome falls in March to December 2020. Gap +29,000 jobs, share 0.162 from 276 shifts: no clear difference.</p><div class="tblwrap"><table>
+<tr><th>Group</th><th>Months</th><th>Median next-month payroll change</th><th>Above 148,000</th><th>Above zero</th><th>Mean next-month payroll change</th></tr>
+<tr><td>Openings rose</td><td>157 months</td><td>+156,000</td><td>84 of 157</td><td>131 of 157</td><td>+148,611</td></tr>
+<tr><td>Openings fell</td><td>142 months</td><td>+127,000</td><td>65 of 142</td><td>104 of 142</td><td>+91,570</td></tr>
+<tr><td>Openings unchanged</td><td>0 months</td><td>none</td><td>none</td><td>none</td><td>none</td></tr>
+</table></div>
+<p>Only changes in openings of 200,000 or more either way. Description only; the rules give this split no verdict.</p><div class="tblwrap"><table>
+<tr><th>Group</th><th>Months</th><th>Median next-month payroll change</th><th>Above 150,000</th><th>Above zero</th><th>Mean next-month payroll change</th></tr>
+<tr><td>Openings rose</td><td>70 months</td><td>+198,000</td><td>45 of 70</td><td>62 of 70</td><td>+324,186</td></tr>
+<tr><td>Openings fell</td><td>63 months</td><td>+127,000</td><td>27 of 63</td><td>45 of 63</td><td>-198,413</td></tr>
+</table></div>
+<h2>What this cannot tell you</h2>
+<p>This is an association in revised history, not a forecast. Openings and hiring both move with the wider economy, so the count says what followed, not why. Both series are estimates with sampling error and are revised after first release; Friday’s payroll figure will be a first estimate. No stock, fund or index prices are used.</p>
+<h2>What could change the answer?</h2>
+<p>Each newly published month extends the ledger under the same rules. A test on first-print vintages, the numbers as first released, could give a different answer, because both series are revised after release.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per month. Read across a row to see whether openings rose or fell and what the next month’s payroll change was. Values are in thousands, as the Bureau publishes them.</p>
+<p><a href="a40-job-openings.csv">Download the monthly ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Month</th><th>Openings (thousands)</th><th>Change (thousands)</th><th>Group</th><th>Payroll jobs (thousands)</th><th>Next month payroll jobs (thousands)</th><th>Next month change (thousands)</th></tr><tr><td class="dim">1</td><td>2001-01</td><td>5234</td><td>146</td><td>Rose</td><td>132703</td><td>132788</td><td>85</td></tr>
+<tr><td class="dim">2</td><td>2001-02</td><td>5097</td><td>-137</td><td>Fell</td><td>132788</td><td>132751</td><td>-37</td></tr>
+<tr><td class="dim">3</td><td>2001-03</td><td>4762</td><td>-335</td><td>Fell</td><td>132751</td><td>132458</td><td>-293</td></tr>
+<tr><td class="dim">4</td><td>2001-04</td><td>4615</td><td>-147</td><td>Fell</td><td>132458</td><td>132408</td><td>-50</td></tr>
+<tr><td class="dim">5</td><td>2001-05</td><td>4425</td><td>-190</td><td>Fell</td><td>132408</td><td>132300</td><td>-108</td></tr>
+<tr><td class="dim">6</td><td>2001-06</td><td>4361</td><td>-64</td><td>Fell</td><td>132300</td><td>132172</td><td>-128</td></tr>
+<tr><td class="dim">7</td><td>2001-07</td><td>4447</td><td>86</td><td>Rose</td><td>132172</td><td>132021</td><td>-151</td></tr>
+<tr><td class="dim">8</td><td>2001-08</td><td>4024</td><td>-423</td><td>Fell</td><td>132021</td><td>131763</td><td>-258</td></tr>
+<tr><td class="dim">9</td><td>2001-09</td><td>4071</td><td>47</td><td>Rose</td><td>131763</td><td>131452</td><td>-311</td></tr>
+<tr><td class="dim">10</td><td>2001-10</td><td>3707</td><td>-364</td><td>Fell</td><td>131452</td><td>131144</td><td>-308</td></tr>
+<tr><td class="dim">11</td><td>2001-11</td><td>3775</td><td>68</td><td>Rose</td><td>131144</td><td>130983</td><td>-161</td></tr>
+<tr><td class="dim">12</td><td>2001-12</td><td>3677</td><td>-98</td><td>Fell</td><td>130983</td><td>130859</td><td>-124</td></tr>
+<tr><td class="dim">13</td><td>2002-01</td><td>3699</td><td>22</td><td>Rose</td><td>130859</td><td>130737</td><td>-122</td></tr>
+<tr><td class="dim">14</td><td>2002-02</td><td>3436</td><td>-263</td><td>Fell</td><td>130737</td><td>130722</td><td>-15</td></tr>
+<tr><td class="dim">15</td><td>2002-03</td><td>3612</td><td>176</td><td>Rose</td><td>130722</td><td>130616</td><td>-106</td></tr>
+<tr><td class="dim">16</td><td>2002-04</td><td>3471</td><td>-141</td><td>Fell</td><td>130616</td><td>130632</td><td>16</td></tr>
+<tr><td class="dim">17</td><td>2002-05</td><td>3457</td><td>-14</td><td>Fell</td><td>130632</td><td>130674</td><td>42</td></tr>
+<tr><td class="dim">18</td><td>2002-06</td><td>3412</td><td>-45</td><td>Fell</td><td>130674</td><td>130584</td><td>-90</td></tr>
+<tr><td class="dim">19</td><td>2002-07</td><td>3367</td><td>-45</td><td>Fell</td><td>130584</td><td>130581</td><td>-3</td></tr>
+<tr><td class="dim">20</td><td>2002-08</td><td>3517</td><td>150</td><td>Rose</td><td>130581</td><td>130502</td><td>-79</td></tr>
+<tr><td class="dim">21</td><td>2002-09</td><td>3301</td><td>-216</td><td>Fell</td><td>130502</td><td>130617</td><td>115</td></tr>
+<tr><td class="dim">22</td><td>2002-10</td><td>3479</td><td>178</td><td>Rose</td><td>130617</td><td>130616</td><td>-1</td></tr>
+<tr><td class="dim">23</td><td>2002-11</td><td>3514</td><td>35</td><td>Rose</td><td>130616</td><td>130465</td><td>-151</td></tr>
+<tr><td class="dim">24</td><td>2002-12</td><td>3169</td><td>-345</td><td>Fell</td><td>130465</td><td>130573</td><td>108</td></tr>
+<tr><td class="dim">25</td><td>2003-01</td><td>3441</td><td>272</td><td>Rose</td><td>130573</td><td>130441</td><td>-132</td></tr>
+<tr><td class="dim">26</td><td>2003-02</td><td>3229</td><td>-212</td><td>Fell</td><td>130441</td><td>130235</td><td>-206</td></tr>
+<tr><td class="dim">27</td><td>2003-03</td><td>3099</td><td>-130</td><td>Fell</td><td>130235</td><td>130173</td><td>-62</td></tr>
+<tr><td class="dim">28</td><td>2003-04</td><td>3108</td><td>9</td><td>Rose</td><td>130173</td><td>130197</td><td>24</td></tr>
+<tr><td class="dim">29</td><td>2003-05</td><td>3289</td><td>181</td><td>Rose</td><td>130197</td><td>130186</td><td>-11</td></tr>
+<tr><td class="dim">30</td><td>2003-06</td><td>3390</td><td>101</td><td>Rose</td><td>130186</td><td>130184</td><td>-2</td></tr>
+<tr><td class="dim">31</td><td>2003-07</td><td>2981</td><td>-409</td><td>Fell</td><td>130184</td><td>130153</td><td>-31</td></tr>
+<tr><td class="dim">32</td><td>2003-08</td><td>3190</td><td>209</td><td>Rose</td><td>130153</td><td>130252</td><td>99</td></tr>
+<tr><td class="dim">33</td><td>2003-09</td><td>3091</td><td>-99</td><td>Fell</td><td>130252</td><td>130439</td><td>187</td></tr>
+<tr><td class="dim">34</td><td>2003-10</td><td>3305</td><td>214</td><td>Rose</td><td>130439</td><td>130480</td><td>41</td></tr>
+<tr><td class="dim">35</td><td>2003-11</td><td>3324</td><td>19</td><td>Rose</td><td>130480</td><td>130589</td><td>109</td></tr>
+<tr><td class="dim">36</td><td>2003-12</td><td>3414</td><td>90</td><td>Rose</td><td>130589</td><td>130756</td><td>167</td></tr>
+<tr><td class="dim">37</td><td>2004-01</td><td>3424</td><td>10</td><td>Rose</td><td>130756</td><td>130821</td><td>65</td></tr>
+<tr><td class="dim">38</td><td>2004-02</td><td>3532</td><td>108</td><td>Rose</td><td>130821</td><td>131140</td><td>319</td></tr>
+<tr><td class="dim">39</td><td>2004-03</td><td>3525</td><td>-7</td><td>Fell</td><td>131140</td><td>131412</td><td>272</td></tr>
+<tr><td class="dim">40</td><td>2004-04</td><td>3511</td><td>-14</td><td>Fell</td><td>131412</td><td>131697</td><td>285</td></tr>
+<tr><td class="dim">41</td><td>2004-05</td><td>3710</td><td>199</td><td>Rose</td><td>131697</td><td>131794</td><td>97</td></tr>
+<tr><td class="dim">42</td><td>2004-06</td><td>3337</td><td>-373</td><td>Fell</td><td>131794</td><td>131854</td><td>60</td></tr>
+<tr><td class="dim">43</td><td>2004-07</td><td>3814</td><td>477</td><td>Rose</td><td>131854</td><td>131939</td><td>85</td></tr>
+<tr><td class="dim">44</td><td>2004-08</td><td>3541</td><td>-273</td><td>Fell</td><td>131939</td><td>132089</td><td>150</td></tr>
+<tr><td class="dim">45</td><td>2004-09</td><td>3821</td><td>280</td><td>Rose</td><td>132089</td><td>132429</td><td>340</td></tr>
+<tr><td class="dim">46</td><td>2004-10</td><td>3943</td><td>122</td><td>Rose</td><td>132429</td><td>132503</td><td>74</td></tr>
+<tr><td class="dim">47</td><td>2004-11</td><td>3472</td><td>-471</td><td>Fell</td><td>132503</td><td>132630</td><td>127</td></tr>
+<tr><td class="dim">48</td><td>2004-12</td><td>4074</td><td>602</td><td>Rose</td><td>132630</td><td>132781</td><td>151</td></tr>
+<tr><td class="dim">49</td><td>2005-01</td><td>3804</td><td>-270</td><td>Fell</td><td>132781</td><td>133034</td><td>253</td></tr>
+<tr><td class="dim">50</td><td>2005-02</td><td>3965</td><td>161</td><td>Rose</td><td>133034</td><td>133154</td><td>120</td></tr>
+<tr><td class="dim">51</td><td>2005-03</td><td>4044</td><td>79</td><td>Rose</td><td>133154</td><td>133520</td><td>366</td></tr>
+<tr><td class="dim">52</td><td>2005-04</td><td>4159</td><td>115</td><td>Rose</td><td>133520</td><td>133689</td><td>169</td></tr>
+<tr><td class="dim">53</td><td>2005-05</td><td>3797</td><td>-362</td><td>Fell</td><td>133689</td><td>133948</td><td>259</td></tr>
+<tr><td class="dim">54</td><td>2005-06</td><td>4062</td><td>265</td><td>Rose</td><td>133948</td><td>134300</td><td>352</td></tr>
+<tr><td class="dim">55</td><td>2005-07</td><td>4256</td><td>194</td><td>Rose</td><td>134300</td><td>134502</td><td>202</td></tr>
+<tr><td class="dim">56</td><td>2005-08</td><td>4142</td><td>-114</td><td>Fell</td><td>134502</td><td>134552</td><td>50</td></tr>
+<tr><td class="dim">57</td><td>2005-09</td><td>4352</td><td>210</td><td>Rose</td><td>134552</td><td>134641</td><td>89</td></tr>
+<tr><td class="dim">58</td><td>2005-10</td><td>4184</td><td>-168</td><td>Fell</td><td>134641</td><td>134997</td><td>356</td></tr>
+<tr><td class="dim">59</td><td>2005-11</td><td>4248</td><td>64</td><td>Rose</td><td>134997</td><td>135159</td><td>162</td></tr>
+<tr><td class="dim">60</td><td>2005-12</td><td>4282</td><td>34</td><td>Rose</td><td>135159</td><td>135427</td><td>268</td></tr>
+<tr><td class="dim">61</td><td>2006-01</td><td>4397</td><td>115</td><td>Rose</td><td>135427</td><td>135733</td><td>306</td></tr>
+<tr><td class="dim">62</td><td>2006-02</td><td>4325</td><td>-72</td><td>Fell</td><td>135733</td><td>136038</td><td>305</td></tr>
+<tr><td class="dim">63</td><td>2006-03</td><td>4732</td><td>407</td><td>Rose</td><td>136038</td><td>136210</td><td>172</td></tr>
+<tr><td class="dim">64</td><td>2006-04</td><td>4790</td><td>58</td><td>Rose</td><td>136210</td><td>136249</td><td>39</td></tr>
+<tr><td class="dim">65</td><td>2006-05</td><td>4463</td><td>-327</td><td>Fell</td><td>136249</td><td>136337</td><td>88</td></tr>
+<tr><td class="dim">66</td><td>2006-06</td><td>4614</td><td>151</td><td>Rose</td><td>136337</td><td>136529</td><td>192</td></tr>
+<tr><td class="dim">67</td><td>2006-07</td><td>4394</td><td>-220</td><td>Fell</td><td>136529</td><td>136692</td><td>163</td></tr>
+<tr><td class="dim">68</td><td>2006-08</td><td>4710</td><td>316</td><td>Rose</td><td>136692</td><td>136826</td><td>134</td></tr>
+<tr><td class="dim">69</td><td>2006-09</td><td>4737</td><td>27</td><td>Rose</td><td>136826</td><td>136843</td><td>17</td></tr>
+<tr><td class="dim">70</td><td>2006-10</td><td>4591</td><td>-146</td><td>Fell</td><td>136843</td><td>137060</td><td>217</td></tr>
+<tr><td class="dim">71</td><td>2006-11</td><td>4645</td><td>54</td><td>Rose</td><td>137060</td><td>137249</td><td>189</td></tr>
+<tr><td class="dim">72</td><td>2006-12</td><td>4620</td><td>-25</td><td>Fell</td><td>137249</td><td>137472</td><td>223</td></tr>
+<tr><td class="dim">73</td><td>2007-01</td><td>4763</td><td>143</td><td>Rose</td><td>137472</td><td>137560</td><td>88</td></tr>
+<tr><td class="dim">74</td><td>2007-02</td><td>4699</td><td>-64</td><td>Fell</td><td>137560</td><td>137784</td><td>224</td></tr>
+<tr><td class="dim">75</td><td>2007-03</td><td>4962</td><td>263</td><td>Rose</td><td>137784</td><td>137847</td><td>63</td></tr>
+<tr><td class="dim">76</td><td>2007-04</td><td>4689</td><td>-273</td><td>Fell</td><td>137847</td><td>137992</td><td>145</td></tr>
+<tr><td class="dim">77</td><td>2007-05</td><td>4657</td><td>-32</td><td>Fell</td><td>137992</td><td>138070</td><td>78</td></tr>
+<tr><td class="dim">78</td><td>2007-06</td><td>4859</td><td>202</td><td>Rose</td><td>138070</td><td>138044</td><td>-26</td></tr>
+<tr><td class="dim">79</td><td>2007-07</td><td>4598</td><td>-261</td><td>Fell</td><td>138044</td><td>138013</td><td>-31</td></tr>
+<tr><td class="dim">80</td><td>2007-08</td><td>4546</td><td>-52</td><td>Fell</td><td>138013</td><td>138099</td><td>86</td></tr>
+<tr><td class="dim">81</td><td>2007-09</td><td>4652</td><td>106</td><td>Rose</td><td>138099</td><td>138175</td><td>76</td></tr>
+<tr><td class="dim">82</td><td>2007-10</td><td>4636</td><td>-16</td><td>Fell</td><td>138175</td><td>138290</td><td>115</td></tr>
+<tr><td class="dim">83</td><td>2007-11</td><td>4646</td><td>10</td><td>Rose</td><td>138290</td><td>138395</td><td>105</td></tr>
+<tr><td class="dim">84</td><td>2007-12</td><td>4545</td><td>-101</td><td>Fell</td><td>138395</td><td>138391</td><td>-4</td></tr>
+<tr><td class="dim">85</td><td>2008-01</td><td>4624</td><td>79</td><td>Rose</td><td>138391</td><td>138329</td><td>-62</td></tr>
+<tr><td class="dim">86</td><td>2008-02</td><td>4279</td><td>-345</td><td>Fell</td><td>138329</td><td>138259</td><td>-70</td></tr>
+<tr><td class="dim">87</td><td>2008-03</td><td>4225</td><td>-54</td><td>Fell</td><td>138259</td><td>138040</td><td>-219</td></tr>
+<tr><td class="dim">88</td><td>2008-04</td><td>4035</td><td>-190</td><td>Fell</td><td>138040</td><td>137851</td><td>-189</td></tr>
+<tr><td class="dim">89</td><td>2008-05</td><td>4194</td><td>159</td><td>Rose</td><td>137851</td><td>137700</td><td>-151</td></tr>
+<tr><td class="dim">90</td><td>2008-06</td><td>3830</td><td>-364</td><td>Fell</td><td>137700</td><td>137497</td><td>-203</td></tr>
+<tr><td class="dim">91</td><td>2008-07</td><td>3749</td><td>-81</td><td>Fell</td><td>137497</td><td>137211</td><td>-286</td></tr>
+<tr><td class="dim">92</td><td>2008-08</td><td>3674</td><td>-75</td><td>Fell</td><td>137211</td><td>136760</td><td>-451</td></tr>
+<tr><td class="dim">93</td><td>2008-09</td><td>3222</td><td>-452</td><td>Fell</td><td>136760</td><td>136291</td><td>-469</td></tr>
+<tr><td class="dim">94</td><td>2008-10</td><td>3377</td><td>155</td><td>Rose</td><td>136291</td><td>135541</td><td>-750</td></tr>
+<tr><td class="dim">95</td><td>2008-11</td><td>3231</td><td>-146</td><td>Fell</td><td>135541</td><td>134847</td><td>-694</td></tr>
+<tr><td class="dim">96</td><td>2008-12</td><td>3146</td><td>-85</td><td>Fell</td><td>134847</td><td>134079</td><td>-768</td></tr>
+<tr><td class="dim">97</td><td>2009-01</td><td>2738</td><td>-408</td><td>Fell</td><td>134079</td><td>133318</td><td>-761</td></tr>
+<tr><td class="dim">98</td><td>2009-02</td><td>2864</td><td>126</td><td>Rose</td><td>133318</td><td>132494</td><td>-824</td></tr>
+<tr><td class="dim">99</td><td>2009-03</td><td>2534</td><td>-330</td><td>Fell</td><td>132494</td><td>131822</td><td>-672</td></tr>
+<tr><td class="dim">100</td><td>2009-04</td><td>2295</td><td>-239</td><td>Fell</td><td>131822</td><td>131466</td><td>-356</td></tr>
+<tr><td class="dim">101</td><td>2009-05</td><td>2549</td><td>254</td><td>Rose</td><td>131466</td><td>131008</td><td>-458</td></tr>
+<tr><td class="dim">102</td><td>2009-06</td><td>2503</td><td>-46</td><td>Fell</td><td>131008</td><td>130662</td><td>-346</td></tr>
+<tr><td class="dim">103</td><td>2009-07</td><td>2232</td><td>-271</td><td>Fell</td><td>130662</td><td>130472</td><td>-190</td></tr>
+<tr><td class="dim">104</td><td>2009-08</td><td>2338</td><td>106</td><td>Rose</td><td>130472</td><td>130246</td><td>-226</td></tr>
+<tr><td class="dim">105</td><td>2009-09</td><td>2487</td><td>149</td><td>Rose</td><td>130246</td><td>130061</td><td>-185</td></tr>
+<tr><td class="dim">106</td><td>2009-10</td><td>2406</td><td>-81</td><td>Fell</td><td>130061</td><td>130057</td><td>-4</td></tr>
+<tr><td class="dim">107</td><td>2009-11</td><td>2503</td><td>97</td><td>Rose</td><td>130057</td><td>129808</td><td>-249</td></tr>
+<tr><td class="dim">108</td><td>2009-12</td><td>2568</td><td>65</td><td>Rose</td><td>129808</td><td>129802</td><td>-6</td></tr>
+<tr><td class="dim">109</td><td>2010-01</td><td>2837</td><td>269</td><td>Rose</td><td>129802</td><td>129706</td><td>-96</td></tr>
+<tr><td class="dim">110</td><td>2010-02</td><td>2666</td><td>-171</td><td>Fell</td><td>129706</td><td>129866</td><td>160</td></tr>
+<tr><td class="dim">111</td><td>2010-03</td><td>2679</td><td>13</td><td>Rose</td><td>129866</td><td>130120</td><td>254</td></tr>
+<tr><td class="dim">112</td><td>2010-04</td><td>3153</td><td>474</td><td>Rose</td><td>130120</td><td>130642</td><td>522</td></tr>
+<tr><td class="dim">113</td><td>2010-05</td><td>2988</td><td>-165</td><td>Fell</td><td>130642</td><td>130510</td><td>-132</td></tr>
+<tr><td class="dim">114</td><td>2010-06</td><td>2801</td><td>-187</td><td>Fell</td><td>130510</td><td>130415</td><td>-95</td></tr>
+<tr><td class="dim">115</td><td>2010-07</td><td>3082</td><td>281</td><td>Rose</td><td>130415</td><td>130415</td><td>0</td></tr>
+<tr><td class="dim">116</td><td>2010-08</td><td>2999</td><td>-83</td><td>Fell</td><td>130415</td><td>130341</td><td>-74</td></tr>
+<tr><td class="dim">117</td><td>2010-09</td><td>2918</td><td>-81</td><td>Fell</td><td>130341</td><td>130620</td><td>279</td></tr>
+<tr><td class="dim">118</td><td>2010-10</td><td>3235</td><td>317</td><td>Rose</td><td>130620</td><td>130749</td><td>129</td></tr>
+<tr><td class="dim">119</td><td>2010-11</td><td>3211</td><td>-24</td><td>Fell</td><td>130749</td><td>130830</td><td>81</td></tr>
+<tr><td class="dim">120</td><td>2010-12</td><td>3058</td><td>-153</td><td>Fell</td><td>130830</td><td>130837</td><td>7</td></tr>
+<tr><td class="dim">121</td><td>2011-01</td><td>3104</td><td>46</td><td>Rose</td><td>130837</td><td>131057</td><td>220</td></tr>
+<tr><td class="dim">122</td><td>2011-02</td><td>3226</td><td>122</td><td>Rose</td><td>131057</td><td>131283</td><td>226</td></tr>
+<tr><td class="dim">123</td><td>2011-03</td><td>3261</td><td>35</td><td>Rose</td><td>131283</td><td>131597</td><td>314</td></tr>
+<tr><td class="dim">124</td><td>2011-04</td><td>3259</td><td>-2</td><td>Fell</td><td>131597</td><td>131703</td><td>106</td></tr>
+<tr><td class="dim">125</td><td>2011-05</td><td>3179</td><td>-80</td><td>Fell</td><td>131703</td><td>131931</td><td>228</td></tr>
+<tr><td class="dim">126</td><td>2011-06</td><td>3455</td><td>276</td><td>Rose</td><td>131931</td><td>131992</td><td>61</td></tr>
+<tr><td class="dim">127</td><td>2011-07</td><td>3623</td><td>168</td><td>Rose</td><td>131992</td><td>132125</td><td>133</td></tr>
+<tr><td class="dim">128</td><td>2011-08</td><td>3329</td><td>-294</td><td>Fell</td><td>132125</td><td>132344</td><td>219</td></tr>
+<tr><td class="dim">129</td><td>2011-09</td><td>3774</td><td>445</td><td>Rose</td><td>132344</td><td>132553</td><td>209</td></tr>
+<tr><td class="dim">130</td><td>2011-10</td><td>3619</td><td>-155</td><td>Fell</td><td>132553</td><td>132690</td><td>137</td></tr>
+<tr><td class="dim">131</td><td>2011-11</td><td>3565</td><td>-54</td><td>Fell</td><td>132690</td><td>132888</td><td>198</td></tr>
+<tr><td class="dim">132</td><td>2011-12</td><td>3768</td><td>203</td><td>Rose</td><td>132888</td><td>133246</td><td>358</td></tr>
+<tr><td class="dim">133</td><td>2012-01</td><td>3909</td><td>141</td><td>Rose</td><td>133246</td><td>133509</td><td>263</td></tr>
+<tr><td class="dim">134</td><td>2012-02</td><td>3616</td><td>-293</td><td>Fell</td><td>133509</td><td>133748</td><td>239</td></tr>
+<tr><td class="dim">135</td><td>2012-03</td><td>3979</td><td>363</td><td>Rose</td><td>133748</td><td>133825</td><td>77</td></tr>
+<tr><td class="dim">136</td><td>2012-04</td><td>3793</td><td>-186</td><td>Fell</td><td>133825</td><td>133932</td><td>107</td></tr>
+<tr><td class="dim">137</td><td>2012-05</td><td>3835</td><td>42</td><td>Rose</td><td>133932</td><td>134013</td><td>81</td></tr>
+<tr><td class="dim">138</td><td>2012-06</td><td>3911</td><td>76</td><td>Rose</td><td>134013</td><td>134157</td><td>144</td></tr>
+<tr><td class="dim">139</td><td>2012-07</td><td>3735</td><td>-176</td><td>Fell</td><td>134157</td><td>134339</td><td>182</td></tr>
+<tr><td class="dim">140</td><td>2012-08</td><td>3809</td><td>74</td><td>Rose</td><td>134339</td><td>134517</td><td>178</td></tr>
+<tr><td class="dim">141</td><td>2012-09</td><td>3882</td><td>73</td><td>Rose</td><td>134517</td><td>134669</td><td>152</td></tr>
+<tr><td class="dim">142</td><td>2012-10</td><td>3775</td><td>-107</td><td>Fell</td><td>134669</td><td>134825</td><td>156</td></tr>
+<tr><td class="dim">143</td><td>2012-11</td><td>3878</td><td>103</td><td>Rose</td><td>134825</td><td>135074</td><td>249</td></tr>
+<tr><td class="dim">144</td><td>2012-12</td><td>3970</td><td>92</td><td>Rose</td><td>135074</td><td>135257</td><td>183</td></tr>
+<tr><td class="dim">145</td><td>2013-01</td><td>3923</td><td>-47</td><td>Fell</td><td>135257</td><td>135546</td><td>289</td></tr>
+<tr><td class="dim">146</td><td>2013-02</td><td>4004</td><td>81</td><td>Rose</td><td>135546</td><td>135689</td><td>143</td></tr>
+<tr><td class="dim">147</td><td>2013-03</td><td>4076</td><td>72</td><td>Rose</td><td>135689</td><td>135873</td><td>184</td></tr>
+<tr><td class="dim">148</td><td>2013-04</td><td>3988</td><td>-88</td><td>Fell</td><td>135873</td><td>136096</td><td>223</td></tr>
+<tr><td class="dim">149</td><td>2013-05</td><td>4145</td><td>157</td><td>Rose</td><td>136096</td><td>136279</td><td>183</td></tr>
+<tr><td class="dim">150</td><td>2013-06</td><td>4150</td><td>5</td><td>Rose</td><td>136279</td><td>136391</td><td>112</td></tr>
+<tr><td class="dim">151</td><td>2013-07</td><td>3885</td><td>-265</td><td>Fell</td><td>136391</td><td>136646</td><td>255</td></tr>
+<tr><td class="dim">152</td><td>2013-08</td><td>4085</td><td>200</td><td>Rose</td><td>136646</td><td>136821</td><td>175</td></tr>
+<tr><td class="dim">153</td><td>2013-09</td><td>4128</td><td>43</td><td>Rose</td><td>136821</td><td>137041</td><td>220</td></tr>
+<tr><td class="dim">154</td><td>2013-10</td><td>4222</td><td>94</td><td>Rose</td><td>137041</td><td>137317</td><td>276</td></tr>
+<tr><td class="dim">155</td><td>2013-11</td><td>4119</td><td>-103</td><td>Fell</td><td>137317</td><td>137372</td><td>55</td></tr>
+<tr><td class="dim">156</td><td>2013-12</td><td>4121</td><td>2</td><td>Rose</td><td>137372</td><td>137561</td><td>189</td></tr>
+<tr><td class="dim">157</td><td>2014-01</td><td>4127</td><td>6</td><td>Rose</td><td>137561</td><td>137712</td><td>151</td></tr>
+<tr><td class="dim">158</td><td>2014-02</td><td>4373</td><td>246</td><td>Rose</td><td>137712</td><td>137985</td><td>273</td></tr>
+<tr><td class="dim">159</td><td>2014-03</td><td>4388</td><td>15</td><td>Rose</td><td>137985</td><td>138298</td><td>313</td></tr>
+<tr><td class="dim">160</td><td>2014-04</td><td>4566</td><td>178</td><td>Rose</td><td>138298</td><td>138513</td><td>215</td></tr>
+<tr><td class="dim">161</td><td>2014-05</td><td>4747</td><td>181</td><td>Rose</td><td>138513</td><td>138849</td><td>336</td></tr>
+<tr><td class="dim">162</td><td>2014-06</td><td>4982</td><td>235</td><td>Rose</td><td>138849</td><td>139072</td><td>223</td></tr>
+<tr><td class="dim">163</td><td>2014-07</td><td>4846</td><td>-136</td><td>Fell</td><td>139072</td><td>139269</td><td>197</td></tr>
+<tr><td class="dim">164</td><td>2014-08</td><td>5349</td><td>503</td><td>Rose</td><td>139269</td><td>139563</td><td>294</td></tr>
+<tr><td class="dim">165</td><td>2014-09</td><td>4914</td><td>-435</td><td>Fell</td><td>139563</td><td>139798</td><td>235</td></tr>
+<tr><td class="dim">166</td><td>2014-10</td><td>5012</td><td>98</td><td>Rose</td><td>139798</td><td>140089</td><td>291</td></tr>
+<tr><td class="dim">167</td><td>2014-11</td><td>4843</td><td>-169</td><td>Fell</td><td>140089</td><td>140364</td><td>275</td></tr>
+<tr><td class="dim">168</td><td>2014-12</td><td>5130</td><td>287</td><td>Rose</td><td>140364</td><td>140568</td><td>204</td></tr>
+<tr><td class="dim">169</td><td>2015-01</td><td>5344</td><td>214</td><td>Rose</td><td>140568</td><td>140827</td><td>259</td></tr>
+<tr><td class="dim">170</td><td>2015-02</td><td>5466</td><td>122</td><td>Rose</td><td>140827</td><td>140923</td><td>96</td></tr>
+<tr><td class="dim">171</td><td>2015-03</td><td>5210</td><td>-256</td><td>Fell</td><td>140923</td><td>141196</td><td>273</td></tr>
+<tr><td class="dim">172</td><td>2015-04</td><td>5598</td><td>388</td><td>Rose</td><td>141196</td><td>141538</td><td>342</td></tr>
+<tr><td class="dim">173</td><td>2015-05</td><td>5563</td><td>-35</td><td>Fell</td><td>141538</td><td>141709</td><td>171</td></tr>
+<tr><td class="dim">174</td><td>2015-06</td><td>5248</td><td>-315</td><td>Fell</td><td>141709</td><td>141991</td><td>282</td></tr>
+<tr><td class="dim">175</td><td>2015-07</td><td>6056</td><td>808</td><td>Rose</td><td>141991</td><td>142125</td><td>134</td></tr>
+<tr><td class="dim">176</td><td>2015-08</td><td>5467</td><td>-589</td><td>Fell</td><td>142125</td><td>142275</td><td>150</td></tr>
+<tr><td class="dim">177</td><td>2015-09</td><td>5488</td><td>21</td><td>Rose</td><td>142275</td><td>142579</td><td>304</td></tr>
+<tr><td class="dim">178</td><td>2015-10</td><td>5773</td><td>285</td><td>Rose</td><td>142579</td><td>142808</td><td>229</td></tr>
+<tr><td class="dim">179</td><td>2015-11</td><td>5708</td><td>-65</td><td>Fell</td><td>142808</td><td>143077</td><td>269</td></tr>
+<tr><td class="dim">180</td><td>2015-12</td><td>5845</td><td>137</td><td>Rose</td><td>143077</td><td>143210</td><td>133</td></tr>
+<tr><td class="dim">181</td><td>2016-01</td><td>6012</td><td>167</td><td>Rose</td><td>143210</td><td>143406</td><td>196</td></tr>
+<tr><td class="dim">182</td><td>2016-02</td><td>5770</td><td>-242</td><td>Fell</td><td>143406</td><td>143662</td><td>256</td></tr>
+<tr><td class="dim">183</td><td>2016-03</td><td>6129</td><td>359</td><td>Rose</td><td>143662</td><td>143854</td><td>192</td></tr>
+<tr><td class="dim">184</td><td>2016-04</td><td>5803</td><td>-326</td><td>Fell</td><td>143854</td><td>143900</td><td>46</td></tr>
+<tr><td class="dim">185</td><td>2016-05</td><td>5777</td><td>-26</td><td>Fell</td><td>143900</td><td>144147</td><td>247</td></tr>
+<tr><td class="dim">186</td><td>2016-06</td><td>5742</td><td>-35</td><td>Fell</td><td>144147</td><td>144520</td><td>373</td></tr>
+<tr><td class="dim">187</td><td>2016-07</td><td>5962</td><td>220</td><td>Rose</td><td>144520</td><td>144661</td><td>141</td></tr>
+<tr><td class="dim">188</td><td>2016-08</td><td>5677</td><td>-285</td><td>Fell</td><td>144661</td><td>144967</td><td>306</td></tr>
+<tr><td class="dim">189</td><td>2016-09</td><td>5868</td><td>191</td><td>Rose</td><td>144967</td><td>145065</td><td>98</td></tr>
+<tr><td class="dim">190</td><td>2016-10</td><td>5591</td><td>-277</td><td>Fell</td><td>145065</td><td>145183</td><td>118</td></tr>
+<tr><td class="dim">191</td><td>2016-11</td><td>5971</td><td>380</td><td>Rose</td><td>145183</td><td>145408</td><td>225</td></tr>
+<tr><td class="dim">192</td><td>2016-12</td><td>5964</td><td>-7</td><td>Fell</td><td>145408</td><td>145628</td><td>220</td></tr>
+<tr><td class="dim">193</td><td>2017-01</td><td>5617</td><td>-347</td><td>Fell</td><td>145628</td><td>145846</td><td>218</td></tr>
+<tr><td class="dim">194</td><td>2017-02</td><td>5923</td><td>306</td><td>Rose</td><td>145846</td><td>145970</td><td>124</td></tr>
+<tr><td class="dim">195</td><td>2017-03</td><td>5811</td><td>-112</td><td>Fell</td><td>145970</td><td>146175</td><td>205</td></tr>
+<tr><td class="dim">196</td><td>2017-04</td><td>6091</td><td>280</td><td>Rose</td><td>146175</td><td>146380</td><td>205</td></tr>
+<tr><td class="dim">197</td><td>2017-05</td><td>5826</td><td>-265</td><td>Fell</td><td>146380</td><td>146583</td><td>203</td></tr>
+<tr><td class="dim">198</td><td>2017-06</td><td>6305</td><td>479</td><td>Rose</td><td>146583</td><td>146772</td><td>189</td></tr>
+<tr><td class="dim">199</td><td>2017-07</td><td>6238</td><td>-67</td><td>Fell</td><td>146772</td><td>146919</td><td>147</td></tr>
+<tr><td class="dim">200</td><td>2017-08</td><td>6276</td><td>38</td><td>Rose</td><td>146919</td><td>147008</td><td>89</td></tr>
+<tr><td class="dim">201</td><td>2017-09</td><td>6320</td><td>44</td><td>Rose</td><td>147008</td><td>147149</td><td>141</td></tr>
+<tr><td class="dim">202</td><td>2017-10</td><td>6408</td><td>88</td><td>Rose</td><td>147149</td><td>147372</td><td>223</td></tr>
+<tr><td class="dim">203</td><td>2017-11</td><td>6271</td><td>-137</td><td>Fell</td><td>147372</td><td>147523</td><td>151</td></tr>
+<tr><td class="dim">204</td><td>2017-12</td><td>6336</td><td>65</td><td>Rose</td><td>147523</td><td>147660</td><td>137</td></tr>
+<tr><td class="dim">205</td><td>2018-01</td><td>6621</td><td>285</td><td>Rose</td><td>147660</td><td>148054</td><td>394</td></tr>
+<tr><td class="dim">206</td><td>2018-02</td><td>6552</td><td>-69</td><td>Fell</td><td>148054</td><td>148280</td><td>226</td></tr>
+<tr><td class="dim">207</td><td>2018-03</td><td>6818</td><td>266</td><td>Rose</td><td>148280</td><td>148420</td><td>140</td></tr>
+<tr><td class="dim">208</td><td>2018-04</td><td>6877</td><td>59</td><td>Rose</td><td>148420</td><td>148742</td><td>322</td></tr>
+<tr><td class="dim">209</td><td>2018-05</td><td>7016</td><td>139</td><td>Rose</td><td>148742</td><td>148960</td><td>218</td></tr>
+<tr><td class="dim">210</td><td>2018-06</td><td>7230</td><td>214</td><td>Rose</td><td>148960</td><td>149020</td><td>60</td></tr>
+<tr><td class="dim">211</td><td>2018-07</td><td>7190</td><td>-40</td><td>Fell</td><td>149020</td><td>149277</td><td>257</td></tr>
+<tr><td class="dim">212</td><td>2018-08</td><td>7208</td><td>18</td><td>Rose</td><td>149277</td><td>149358</td><td>81</td></tr>
+<tr><td class="dim">213</td><td>2018-09</td><td>7411</td><td>203</td><td>Rose</td><td>149358</td><td>149527</td><td>169</td></tr>
+<tr><td class="dim">214</td><td>2018-10</td><td>7304</td><td>-107</td><td>Fell</td><td>149527</td><td>149617</td><td>90</td></tr>
+<tr><td class="dim">215</td><td>2018-11</td><td>7594</td><td>290</td><td>Rose</td><td>149617</td><td>149809</td><td>192</td></tr>
+<tr><td class="dim">216</td><td>2018-12</td><td>7489</td><td>-105</td><td>Fell</td><td>149809</td><td>150060</td><td>251</td></tr>
+<tr><td class="dim">217</td><td>2019-01</td><td>7502</td><td>13</td><td>Rose</td><td>150060</td><td>150067</td><td>7</td></tr>
+<tr><td class="dim">218</td><td>2019-02</td><td>7066</td><td>-436</td><td>Fell</td><td>150067</td><td>150295</td><td>228</td></tr>
+<tr><td class="dim">219</td><td>2019-03</td><td>7317</td><td>251</td><td>Rose</td><td>150295</td><td>150591</td><td>296</td></tr>
+<tr><td class="dim">220</td><td>2019-04</td><td>7272</td><td>-45</td><td>Fell</td><td>150591</td><td>150618</td><td>27</td></tr>
+<tr><td class="dim">221</td><td>2019-05</td><td>7275</td><td>3</td><td>Rose</td><td>150618</td><td>150838</td><td>220</td></tr>
+<tr><td class="dim">222</td><td>2019-06</td><td>7194</td><td>-81</td><td>Fell</td><td>150838</td><td>150937</td><td>99</td></tr>
+<tr><td class="dim">223</td><td>2019-07</td><td>7042</td><td>-152</td><td>Fell</td><td>150937</td><td>151169</td><td>232</td></tr>
+<tr><td class="dim">224</td><td>2019-08</td><td>7178</td><td>136</td><td>Rose</td><td>151169</td><td>151365</td><td>196</td></tr>
+<tr><td class="dim">225</td><td>2019-09</td><td>7124</td><td>-54</td><td>Fell</td><td>151365</td><td>151460</td><td>95</td></tr>
+<tr><td class="dim">226</td><td>2019-10</td><td>7289</td><td>165</td><td>Rose</td><td>151460</td><td>151667</td><td>207</td></tr>
+<tr><td class="dim">227</td><td>2019-11</td><td>6888</td><td>-401</td><td>Fell</td><td>151667</td><td>151794</td><td>127</td></tr>
+<tr><td class="dim">228</td><td>2019-12</td><td>6699</td><td>-189</td><td>Fell</td><td>151794</td><td>152031</td><td>237</td></tr>
+<tr><td class="dim">229</td><td>2020-01</td><td>7124</td><td>425</td><td>Rose</td><td>152031</td><td>152293</td><td>262</td></tr>
+<tr><td class="dim">230</td><td>2020-02</td><td>6966</td><td>-158</td><td>Fell</td><td>152293</td><td>150895</td><td>-1398</td></tr>
+<tr><td class="dim">231</td><td>2020-03</td><td>5894</td><td>-1072</td><td>Fell</td><td>150895</td><td>130426</td><td>-20469</td></tr>
+<tr><td class="dim">232</td><td>2020-04</td><td>4606</td><td>-1288</td><td>Fell</td><td>130426</td><td>133040</td><td>2614</td></tr>
+<tr><td class="dim">233</td><td>2020-05</td><td>5612</td><td>1006</td><td>Rose</td><td>133040</td><td>137671</td><td>4631</td></tr>
+<tr><td class="dim">234</td><td>2020-06</td><td>6129</td><td>517</td><td>Rose</td><td>137671</td><td>139255</td><td>1584</td></tr>
+<tr><td class="dim">235</td><td>2020-07</td><td>6530</td><td>401</td><td>Rose</td><td>139255</td><td>140821</td><td>1566</td></tr>
+<tr><td class="dim">236</td><td>2020-08</td><td>6429</td><td>-101</td><td>Fell</td><td>140821</td><td>141770</td><td>949</td></tr>
+<tr><td class="dim">237</td><td>2020-09</td><td>6511</td><td>82</td><td>Rose</td><td>141770</td><td>142460</td><td>690</td></tr>
+<tr><td class="dim">238</td><td>2020-10</td><td>6798</td><td>287</td><td>Rose</td><td>142460</td><td>142733</td><td>273</td></tr>
+<tr><td class="dim">239</td><td>2020-11</td><td>6820</td><td>22</td><td>Rose</td><td>142733</td><td>142548</td><td>-185</td></tr>
+<tr><td class="dim">240</td><td>2020-12</td><td>6773</td><td>-47</td><td>Fell</td><td>142548</td><td>142863</td><td>315</td></tr>
+<tr><td class="dim">241</td><td>2021-01</td><td>7162</td><td>389</td><td>Rose</td><td>142863</td><td>143380</td><td>517</td></tr>
+<tr><td class="dim">242</td><td>2021-02</td><td>7827</td><td>665</td><td>Rose</td><td>143380</td><td>144232</td><td>852</td></tr>
+<tr><td class="dim">243</td><td>2021-03</td><td>8499</td><td>672</td><td>Rose</td><td>144232</td><td>144587</td><td>355</td></tr>
+<tr><td class="dim">244</td><td>2021-04</td><td>9346</td><td>847</td><td>Rose</td><td>144587</td><td>145065</td><td>478</td></tr>
+<tr><td class="dim">245</td><td>2021-05</td><td>9954</td><td>608</td><td>Rose</td><td>145065</td><td>145820</td><td>755</td></tr>
+<tr><td class="dim">246</td><td>2021-06</td><td>10319</td><td>365</td><td>Rose</td><td>145820</td><td>146762</td><td>942</td></tr>
+<tr><td class="dim">247</td><td>2021-07</td><td>10983</td><td>664</td><td>Rose</td><td>146762</td><td>147314</td><td>552</td></tr>
+<tr><td class="dim">248</td><td>2021-08</td><td>10872</td><td>-111</td><td>Fell</td><td>147314</td><td>147771</td><td>457</td></tr>
+<tr><td class="dim">249</td><td>2021-09</td><td>10834</td><td>-38</td><td>Fell</td><td>147771</td><td>148572</td><td>801</td></tr>
+<tr><td class="dim">250</td><td>2021-10</td><td>11238</td><td>404</td><td>Rose</td><td>148572</td><td>149230</td><td>658</td></tr>
+<tr><td class="dim">251</td><td>2021-11</td><td>11199</td><td>-39</td><td>Fell</td><td>149230</td><td>149816</td><td>586</td></tr>
+<tr><td class="dim">252</td><td>2021-12</td><td>11520</td><td>321</td><td>Rose</td><td>149816</td><td>150006</td><td>190</td></tr>
+<tr><td class="dim">253</td><td>2022-01</td><td>11210</td><td>-310</td><td>Fell</td><td>150006</td><td>150825</td><td>819</td></tr>
+<tr><td class="dim">254</td><td>2022-02</td><td>11698</td><td>488</td><td>Rose</td><td>150825</td><td>151315</td><td>490</td></tr>
+<tr><td class="dim">255</td><td>2022-03</td><td>12301</td><td>603</td><td>Rose</td><td>151315</td><td>151623</td><td>308</td></tr>
+<tr><td class="dim">256</td><td>2022-04</td><td>11861</td><td>-440</td><td>Fell</td><td>151623</td><td>151924</td><td>301</td></tr>
+<tr><td class="dim">257</td><td>2022-05</td><td>11535</td><td>-326</td><td>Fell</td><td>151924</td><td>152358</td><td>434</td></tr>
+<tr><td class="dim">258</td><td>2022-06</td><td>11283</td><td>-252</td><td>Fell</td><td>152358</td><td>153072</td><td>714</td></tr>
+<tr><td class="dim">259</td><td>2022-07</td><td>11576</td><td>293</td><td>Rose</td><td>153072</td><td>153362</td><td>290</td></tr>
+<tr><td class="dim">260</td><td>2022-08</td><td>10092</td><td>-1484</td><td>Fell</td><td>153362</td><td>153582</td><td>220</td></tr>
+<tr><td class="dim">261</td><td>2022-09</td><td>10800</td><td>708</td><td>Rose</td><td>153582</td><td>153939</td><td>357</td></tr>
+<tr><td class="dim">262</td><td>2022-10</td><td>10447</td><td>-353</td><td>Fell</td><td>153939</td><td>154242</td><td>303</td></tr>
+<tr><td class="dim">263</td><td>2022-11</td><td>10632</td><td>185</td><td>Rose</td><td>154242</td><td>154342</td><td>100</td></tr>
+<tr><td class="dim">264</td><td>2022-12</td><td>10902</td><td>270</td><td>Rose</td><td>154342</td><td>154776</td><td>434</td></tr>
+<tr><td class="dim">265</td><td>2023-01</td><td>10318</td><td>-584</td><td>Fell</td><td>154776</td><td>155066</td><td>290</td></tr>
+<tr><td class="dim">266</td><td>2023-02</td><td>9857</td><td>-461</td><td>Fell</td><td>155066</td><td>155134</td><td>68</td></tr>
+<tr><td class="dim">267</td><td>2023-03</td><td>9655</td><td>-202</td><td>Fell</td><td>155134</td><td>155375</td><td>241</td></tr>
+<tr><td class="dim">268</td><td>2023-04</td><td>9966</td><td>311</td><td>Rose</td><td>155375</td><td>155655</td><td>280</td></tr>
+<tr><td class="dim">269</td><td>2023-05</td><td>9368</td><td>-598</td><td>Fell</td><td>155655</td><td>155880</td><td>225</td></tr>
+<tr><td class="dim">270</td><td>2023-06</td><td>9180</td><td>-188</td><td>Fell</td><td>155880</td><td>156043</td><td>163</td></tr>
+<tr><td class="dim">271</td><td>2023-07</td><td>8657</td><td>-523</td><td>Fell</td><td>156043</td><td>156261</td><td>218</td></tr>
+<tr><td class="dim">272</td><td>2023-08</td><td>9254</td><td>597</td><td>Rose</td><td>156261</td><td>156417</td><td>156</td></tr>
+<tr><td class="dim">273</td><td>2023-09</td><td>9259</td><td>5</td><td>Rose</td><td>156417</td><td>156576</td><td>159</td></tr>
+<tr><td class="dim">274</td><td>2023-10</td><td>8580</td><td>-679</td><td>Fell</td><td>156576</td><td>156703</td><td>127</td></tr>
+<tr><td class="dim">275</td><td>2023-11</td><td>8602</td><td>22</td><td>Rose</td><td>156703</td><td>156857</td><td>154</td></tr>
+<tr><td class="dim">276</td><td>2023-12</td><td>8520</td><td>-82</td><td>Fell</td><td>156857</td><td>157032</td><td>175</td></tr>
+<tr><td class="dim">277</td><td>2024-01</td><td>8378</td><td>-142</td><td>Fell</td><td>157032</td><td>157238</td><td>206</td></tr>
+<tr><td class="dim">278</td><td>2024-02</td><td>8440</td><td>62</td><td>Rose</td><td>157238</td><td>157466</td><td>228</td></tr>
+<tr><td class="dim">279</td><td>2024-03</td><td>8206</td><td>-234</td><td>Fell</td><td>157466</td><td>157530</td><td>64</td></tr>
+<tr><td class="dim">280</td><td>2024-04</td><td>7529</td><td>-677</td><td>Fell</td><td>157530</td><td>157608</td><td>78</td></tr>
+<tr><td class="dim">281</td><td>2024-05</td><td>7782</td><td>253</td><td>Rose</td><td>157608</td><td>157695</td><td>87</td></tr>
+<tr><td class="dim">282</td><td>2024-06</td><td>7416</td><td>-366</td><td>Fell</td><td>157695</td><td>157748</td><td>53</td></tr>
+<tr><td class="dim">283</td><td>2024-07</td><td>7426</td><td>10</td><td>Rose</td><td>157748</td><td>157757</td><td>9</td></tr>
+<tr><td class="dim">284</td><td>2024-08</td><td>7520</td><td>94</td><td>Rose</td><td>157757</td><td>157912</td><td>155</td></tr>
+<tr><td class="dim">285</td><td>2024-09</td><td>6943</td><td>-577</td><td>Fell</td><td>157912</td><td>157945</td><td>33</td></tr>
+<tr><td class="dim">286</td><td>2024-10</td><td>7379</td><td>436</td><td>Rose</td><td>157945</td><td>158079</td><td>134</td></tr>
+<tr><td class="dim">287</td><td>2024-11</td><td>7566</td><td>187</td><td>Rose</td><td>158079</td><td>158316</td><td>237</td></tr>
+<tr><td class="dim">288</td><td>2024-12</td><td>7295</td><td>-271</td><td>Fell</td><td>158316</td><td>158268</td><td>-48</td></tr>
+<tr><td class="dim">289</td><td>2025-01</td><td>7431</td><td>136</td><td>Rose</td><td>158268</td><td>158310</td><td>42</td></tr>
+<tr><td class="dim">290</td><td>2025-02</td><td>7242</td><td>-189</td><td>Fell</td><td>158310</td><td>158377</td><td>67</td></tr>
+<tr><td class="dim">291</td><td>2025-03</td><td>6952</td><td>-290</td><td>Fell</td><td>158377</td><td>158485</td><td>108</td></tr>
+<tr><td class="dim">292</td><td>2025-04</td><td>7098</td><td>146</td><td>Rose</td><td>158485</td><td>158498</td><td>13</td></tr>
+<tr><td class="dim">293</td><td>2025-05</td><td>7310</td><td>212</td><td>Rose</td><td>158498</td><td>158478</td><td>-20</td></tr>
+<tr><td class="dim">294</td><td>2025-06</td><td>7204</td><td>-106</td><td>Fell</td><td>158478</td><td>158542</td><td>64</td></tr>
+<tr><td class="dim">295</td><td>2025-07</td><td>7089</td><td>-115</td><td>Fell</td><td>158542</td><td>158472</td><td>-70</td></tr>
+<tr><td class="dim">296</td><td>2025-08</td><td>6919</td><td>-170</td><td>Fell</td><td>158472</td><td>158548</td><td>76</td></tr>
+<tr><td class="dim">297</td><td>2025-09</td><td>7169</td><td>250</td><td>Rose</td><td>158548</td><td>158408</td><td>-140</td></tr>
+<tr><td class="dim">298</td><td>2025-10</td><td>7170</td><td>1</td><td>Rose</td><td>158408</td><td>158449</td><td>41</td></tr>
+<tr><td class="dim">299</td><td>2025-11</td><td>6846</td><td>-324</td><td>Fell</td><td>158449</td><td>158432</td><td>-17</td></tr>
+<tr><td class="dim">300</td><td>2025-12</td><td>6550</td><td>-296</td><td>Fell</td><td>158432</td><td>158592</td><td>160</td></tr>
+<tr><td class="dim">301</td><td>2026-01</td><td>7240</td><td>690</td><td>Rose</td><td>158592</td><td>158436</td><td>-156</td></tr>
+<tr><td class="dim">302</td><td>2026-02</td><td>6922</td><td>-318</td><td>Fell</td><td>158436</td><td>158650</td><td>214</td></tr>
+<tr><td class="dim">303</td><td>2026-03</td><td>6887</td><td>-35</td><td>Fell</td><td>158650</td><td>158798</td><td>148</td></tr>
+<tr><td class="dim">304</td><td>2026-04</td><td>7585</td><td>698</td><td>Rose</td><td>158798</td><td>158861</td><td>63</td></tr>
+<tr><td class="dim">305</td><td>2026-05</td><td>7537</td><td>-48</td><td>Fell</td><td>158861</td><td>158892</td><td>31</td></tr>
+<tr><td class="dim">306</td><td>2026-06</td><td>7182</td><td>-355</td><td>Fell</td><td>158892</td><td>158882</td><td>-10</td></tr>
+<tr><td class="dim">307</td><td>2026-07</td><td>7335</td><td>153</td><td>Rose</td><td>158882</td><td>159068</td><td>186</td></tr>
+<tr><td class="dim">308</td><td>2026-08</td><td>7190</td><td>-145</td><td>Fell</td><td>159068</td><td>159128</td><td>60</td></tr>
+<tr><td class="dim">309</td><td>2026-09</td><td>7525</td><td>335</td><td>Rose</td><td>159128</td><td>159293</td><td>165</td></tr></table></div><div class="tblwrap slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>Row number, oldest month first</td></tr>
+<tr><td>Month</td><td>The month whose job openings are compared with the month before (year-month)</td></tr>
+<tr><td>Openings (thousands)</td><td>Job openings that month, total nonfarm, seasonally adjusted, in thousands</td></tr>
+<tr><td>Change (thousands)</td><td>Openings minus the previous month&#x27;s openings, in thousands</td></tr>
+<tr><td>Group</td><td>Rose if the change is above zero, Fell if below zero, Flat if zero</td></tr>
+<tr><td>Payroll jobs (thousands)</td><td>All employees on nonfarm payrolls that month, seasonally adjusted, in thousands</td></tr>
+<tr><td>Next month payroll jobs (thousands)</td><td>The same count one month later</td></tr>
+<tr><td>Next month change (thousands)</td><td>Next month payroll jobs minus this month&#x27;s: the number the two groups compare</td></tr>
+</table></div>
+<h2>News and the calendar ahead</h2><ul>
+  <li>December 1, 2026 · The October JOLTS release (USDL-26-1744, 10:00 a.m. ET): the number of job openings was little changed at 7.7 million in October; rate 4.6 percent. <a href="https://www.bls.gov/news.release/jolts.nr0.htm">Bureau of Labor Statistics</a></li>
+  <li>December 1, 2026 · CNBC headline (published 10:21 AM EST); key point: openings increased by 214,000 in October to 7.74 million, the highest total since May 2024. <a href="https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html">CNBC</a></li>
+  <li>November 6, 2026 · The October employment report: total nonfarm payroll employment rose by 165,000 and the unemployment rate changed little at 4.1 percent. <a href="https://www.bls.gov/news.release/archives/empsit_11062026.htm">Bureau of Labor Statistics</a></li>
+  <li>November 10, 2026 · The October consumer price index (CPI-U) rose 0.4 percent, seasonally adjusted, after rising 0.6 percent in September. <a href="https://www.bls.gov/news.release/archives/cpi_11102026.htm">Bureau of Labor Statistics</a></li>
+  <li>December 4, 2026 · The Employment Situation for November 2026 is scheduled at 8:30 a.m. (the schedule&#x27;s 08:30 AM; BLS releases state 8:30 a.m. (ET)). <a href="https://www.bls.gov/schedule/news_release/empsit.htm">Bureau of Labor Statistics</a></li>
+  <li>December 9, 2026 · Two-day FOMC meeting December 8-9; the statement is listed for 2:00 p.m. on December 9. <a href="https://www.federalreserve.gov/newsevents/2026-december.htm">Federal Reserve Board</a></li>
+  <li>December 10, 2026 · The consumer price index for November 2026 is scheduled at 8:30 a.m. <a href="https://www.bls.gov/schedule/news_release/cpi.htm">Bureau of Labor Statistics</a></li>
+  <li>January 5, 2027 · Job openings for November 2026 (JOLTS) are scheduled at 10:00 a.m. <a href="https://www.bls.gov/schedule/news_release/jolts.htm">Bureau of Labor Statistics</a></li>
+</ul>
+<p>The November jobs report adds one month to this record. Its first estimate will be revised later.</p>
+<h2>Sources and checks</h2>
+<p>Data: <a href="https://data.bls.gov/timeseries/JTS000000000000000JOL">Job openings, total nonfarm, seasonally adjusted (JTS000000000000000JOL)</a> and <a href="https://data.bls.gov/timeseries/CES0000000001">All employees, total nonfarm, seasonally adjusted (CES0000000001)</a>, U.S. Bureau of Labor Statistics, read through the BLS public data API v1 on December 1, 2026 at 17:56 UTC. BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.</p>
+<p>The Bureau states that what it publishes is in the public domain and asks to be cited as the source (<a href="https://www.bls.gov/opub/copyright-information.htm">BLS copyright information</a>). The October value as read rounds to the release’s 7.7 million, and its change from September equals CNBC’s 214,000; the count stops if either check fails.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>little changed</td><td>little changed</td><td><code>bls_quote</code></td><td>S05 key release.quote</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>Job openings rose in October to highest level in more than two years</td><td>Job openings rose in October to highest level in more than two years</td><td><code>claim_quote</code></td><td>S05 key claim.quote</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>seven point seven million</td><td>7739.0</td><td><code>oct_jol</code></td><td>S02 key october.jol</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>December 1</td><td>2026-12-01</td><td><code>release_date</code></td><td>S05 key release.date</td></tr>
+<tr><td class="fig">5</td><td>B02</td><td>zero point six percent</td><td>0.6</td><td><code>cpi_prev</code></td><td>S05 key cpi.prev</td></tr>
+<tr><td class="fig">6</td><td>B02</td><td>zero point four percent</td><td>0.4</td><td><code>cpi_value</code></td><td>S05 key cpi.value</td></tr>
+<tr><td class="fig">7</td><td>B02</td><td>November 10</td><td>2026-11-10</td><td><code>cpi_date</code></td><td>S05 key cpi.date</td></tr>
+<tr><td class="fig">8</td><td>B02</td><td>four point one percent</td><td>4.1</td><td><code>unemp_value</code></td><td>S05 key jobs.unemp</td></tr>
+<tr><td class="fig">9</td><td>B02</td><td>one hundred sixty-five thousand</td><td>165000</td><td><code>jobs_value</code></td><td>S05 key jobs.value</td></tr>
+<tr><td class="fig">10</td><td>B02</td><td>November 6</td><td>2026-11-06</td><td><code>jobs_date</code></td><td>S05 key jobs.date</td></tr>
+<tr><td class="fig">11</td><td>B03</td><td>little changed</td><td>little changed</td><td><code>bls_quote</code></td><td>S05 key release.quote</td></tr>
+<tr><td class="fig">12</td><td>B03</td><td>May of twenty twenty-four</td><td>2024-05</td><td><code>last_high</code></td><td>S02 key october.last_month_at_or_above</td></tr>
+<tr><td class="fig">13</td><td>B03</td><td>two hundred fourteen thousand</td><td>214.0</td><td><code>oct_d</code></td><td>S02 key october.d</td></tr>
+<tr><td class="fig">14</td><td>B04</td><td>September of twenty twenty-six</td><td>2026-09</td><td><code>last_event</code></td><td>S02 key last_event</td></tr>
+<tr><td class="fig">15</td><td>B04</td><td>January of two thousand one</td><td>2001-01</td><td><code>first_event</code></td><td>S02 key first_event</td></tr>
+<tr><td class="fig">16</td><td>B04</td><td>December of two thousand</td><td>2000-12</td><td><code>jol_start</code></td><td>S02 key jol_span.0</td></tr>
+<tr><td class="fig">17</td><td>B05</td><td>thirty-five thousand</td><td>35.0</td><td><code>d_med</code></td><td>S02 key primary.test.D</td></tr>
+<tr><td class="fig">18</td><td>B05</td><td>one hundred twenty-seven thousand</td><td>127.0</td><td><code>fell_median</code></td><td>S02 key primary.groups.FELL.median</td></tr>
+<tr><td class="fig">19</td><td>B05</td><td>one hundred forty-six</td><td>146</td><td><code>fell_n</code></td><td>S02 key primary.groups.FELL.n</td></tr>
+<tr><td class="fig">20</td><td>B05</td><td>one hundred sixty-two thousand</td><td>162.0</td><td><code>rose_median</code></td><td>S02 key primary.groups.ROSE.median</td></tr>
+<tr><td class="fig">21</td><td>B05</td><td>one hundred sixty-three</td><td>163</td><td><code>rose_n</code></td><td>S02 key primary.groups.ROSE.n</td></tr>
+<tr><td class="fig">22</td><td>B05</td><td>three hundred nine</td><td>309</td><td><code>events</code></td><td>S02 key events</td></tr>
+<tr><td class="fig">23</td><td>B06</td><td>no clear difference</td><td>NO CLEAR DIFFERENCE</td><td><code>verdict</code></td><td>S02 key verdict</td></tr>
+<tr><td class="fig">24</td><td>B06</td><td>thirty</td><td>30</td><td><code>shift_hits</code></td><td>S02 key primary.test.p x (1 + primary.test.shifts) - 1</td></tr>
+<tr><td class="fig">25</td><td>B06</td><td>two hundred eighty-six</td><td>286</td><td><code>shifts</code></td><td>S02 key primary.test.shifts</td></tr>
+<tr><td class="fig">26</td><td>B07</td><td>one hundred forty-six</td><td>146</td><td><code>fell_n</code></td><td>S02 key primary.groups.FELL.n</td></tr>
+<tr><td class="fig">27</td><td>B07</td><td>sixty-five</td><td>65</td><td><code>fell_above</code></td><td>S02 key primary.groups.FELL.above_full_median</td></tr>
+<tr><td class="fig">28</td><td>B07</td><td>one hundred sixty-three</td><td>163</td><td><code>rose_n</code></td><td>S02 key primary.groups.ROSE.n</td></tr>
+<tr><td class="fig">29</td><td>B07</td><td>eighty-nine</td><td>89</td><td><code>rose_above</code></td><td>S02 key primary.groups.ROSE.above_full_median</td></tr>
+<tr><td class="fig">30</td><td>B07</td><td>one hundred fifty thousand</td><td>150.0</td><td><code>full_median</code></td><td>S02 key primary.full_median</td></tr>
+<tr><td class="fig">31</td><td>B08</td><td>twenty twenty</td><td>2020</td><td><code>pandemic_year</code></td><td>S01 key section 7.5</td></tr>
+<tr><td class="fig">32</td><td>B08</td><td>ten</td><td>10</td><td><code>pandemic_dropped</code></td><td>S02 key no_pandemic.dropped</td></tr>
+<tr><td class="fig">33</td><td>B08</td><td>sixty-three</td><td>63</td><td><code>band_fell_n</code></td><td>S02 key band200.groups.FELL.n</td></tr>
+<tr><td class="fig">34</td><td>B08</td><td>one hundred twenty-seven thousand</td><td>127.0</td><td><code>band_fell_median</code></td><td>S02 key band200.groups.FELL.median</td></tr>
+<tr><td class="fig">35</td><td>B08</td><td>one hundred ninety-eight thousand</td><td>198.0</td><td><code>band_rose_median</code></td><td>S02 key band200.groups.ROSE.median</td></tr>
+<tr><td class="fig">36</td><td>B08</td><td>seventy</td><td>70</td><td><code>band_rose_n</code></td><td>S02 key band200.groups.ROSE.n</td></tr>
+<tr><td class="fig">37</td><td>B08</td><td>two hundred thousand</td><td>200</td><td><code>band_size</code></td><td>S01 key section 7.4</td></tr>
+<tr><td class="fig">38</td><td>B10</td><td>January 5</td><td>2027-01-05</td><td><code>jolts_due_date</code></td><td>S05 key jolts_due.date</td></tr>
+<tr><td class="fig">39</td><td>B10</td><td>December 10</td><td>2026-12-10</td><td><code>cpi_due_date</code></td><td>S05 key cpi_due.date</td></tr>
+<tr><td class="fig">40</td><td>B10</td><td>December 9</td><td>2026-12-09</td><td><code>fed_due_date</code></td><td>S05 key fed_due.date</td></tr>
+<tr><td class="fig">41</td><td>B10</td><td>eight thirty a.m.</td><td>08:30 AM</td><td><code>jobs_due_time</code></td><td>S05 key jobs_due.time</td></tr>
+<tr><td class="fig">42</td><td>B10</td><td>December 4</td><td>2026-12-04</td><td><code>jobs_due_date</code></td><td>S05 key jobs_due.date</td></tr>
+<tr><td class="fig">43</td><td>Screen</td><td>Dec 1 · 7.7 million job openings in October</td><td>Dec 1 · 7.7 million job openings in October</td><td><code>release</code></td><td>S05 key release.date / S02 key october.jol</td></tr>
+<tr><td class="fig">44</td><td>Screen</td><td>Nov 6 · 165,000 payroll jobs added in October</td><td>Nov 6 · 165,000 payroll jobs added in October</td><td><code>jobs</code></td><td>S05 key jobs.date / S05 key jobs.value</td></tr>
+<tr><td class="fig">45</td><td>Screen</td><td>Unemployment rate 4.1%</td><td>Unemployment rate 4.1%</td><td><code>unemp</code></td><td>S05 key jobs.unemp</td></tr>
+<tr><td class="fig">46</td><td>Screen</td><td>Nov 10 · Consumer prices +0.4% in October (September +0.6%)</td><td>Nov 10 · Consumer prices +0.4% in October (September +0.6%)</td><td><code>cpi</code></td><td>S05 key cpi.date / S05 key cpi.value / S05 key cpi.prev</td></tr>
+<tr><td class="fig">47</td><td>Screen</td><td>+214,000 openings vs September</td><td>+214,000 openings vs September</td><td><code>oct_d</code></td><td>S02 key october.d</td></tr>
+<tr><td class="fig">48</td><td>Screen</td><td>Last month with more: May 2024</td><td>Last month with more: May 2024</td><td><code>last_high</code></td><td>S02 key october.last_month_at_or_above</td></tr>
+<tr><td class="fig">49</td><td>Screen</td><td>Jan 2001 – Sep 2026 · 309 months</td><td>Jan 2001 – Sep 2026 · 309 months</td><td><code>span</code></td><td>S02 key first_event / S02 key last_event / S02 key events</td></tr>
+<tr><td class="fig">50</td><td>Screen</td><td>+162,000 jobs · 163 months</td><td>+162,000 jobs · 163 months</td><td><code>rose_median</code></td><td>S02 key primary.groups.ROSE.median / S02 key primary.groups.ROSE.n</td></tr>
+<tr><td class="fig">51</td><td>Screen</td><td>+127,000 jobs · 146 months</td><td>+127,000 jobs · 146 months</td><td><code>fell_median</code></td><td>S02 key primary.groups.FELL.median / S02 key primary.groups.FELL.n</td></tr>
+<tr><td class="fig">52</td><td>Screen</td><td>Gap +35,000 jobs</td><td>Gap +35,000 jobs</td><td><code>d_med</code></td><td>S02 key primary.test.D</td></tr>
+<tr><td class="fig">53</td><td>Screen</td><td>30 of 286</td><td>30 of 286</td><td><code>shift_count</code></td><td>S02 key primary.test.p x (1 + primary.test.shifts) - 1 / S02 key primary.test.shifts</td></tr>
+<tr><td class="fig">54</td><td>Screen</td><td>Next month above 150,000</td><td>Next month above 150,000</td><td><code>above_label</code></td><td>S02 key primary.full_median</td></tr>
+<tr><td class="fig">55</td><td>Screen</td><td>89 of 163</td><td>89 of 163</td><td><code>rose_count</code></td><td>S02 key primary.groups.ROSE.above_full_median / S02 key primary.groups.ROSE.n</td></tr>
+<tr><td class="fig">56</td><td>Screen</td><td>65 of 146</td><td>65 of 146</td><td><code>fell_count</code></td><td>S02 key primary.groups.FELL.above_full_median / S02 key primary.groups.FELL.n</td></tr>
+<tr><td class="fig">57</td><td>Screen</td><td>Rises and falls of 200,000 or more</td><td>Rises and falls of 200,000 or more</td><td><code>band_label</code></td><td>S01 key section 7.4</td></tr>
+<tr><td class="fig">58</td><td>Screen</td><td>After rises: +198,000 · 70 months</td><td>After rises: +198,000 · 70 months</td><td><code>band_rose</code></td><td>S02 key band200.groups.ROSE.median / S02 key band200.groups.ROSE.n</td></tr>
+<tr><td class="fig">59</td><td>Screen</td><td>After falls: +127,000 · 63 months</td><td>After falls: +127,000 · 63 months</td><td><code>band_fell</code></td><td>S02 key band200.groups.FELL.median / S02 key band200.groups.FELL.n</td></tr>
+<tr><td class="fig">60</td><td>Screen</td><td>Without 10 pandemic months of 2020: no clear difference</td><td>Without 10 pandemic months of 2020: no clear difference</td><td><code>pandemic</code></td><td>S02 key no_pandemic.dropped / S01 key section 7.5 / S02 key no_pandemic.test.verdict</td></tr>
+<tr><td class="fig">61</td><td>Screen</td><td>Dec 4 · Jobs report · 8:30 a.m. ET</td><td>Dec 4 · Jobs report · 8:30 a.m. ET</td><td><code>jobs_due</code></td><td>S05 key jobs_due.date / S05 key jobs_due.time</td></tr>
+<tr><td class="fig">62</td><td>Screen</td><td>Dec 9 · Fed decision</td><td>Dec 9 · Fed decision</td><td><code>fed_due</code></td><td>S05 key fed_due.date</td></tr>
+<tr><td class="fig">63</td><td>Screen</td><td>Dec 10 · Consumer prices</td><td>Dec 10 · Consumer prices</td><td><code>cpi_due</code></td><td>S05 key cpi_due.date</td></tr>
+<tr><td class="fig">64</td><td>Screen</td><td>Jan 5 · Job openings</td><td>Jan 5 · Job openings</td><td><code>jolts_due</code></td><td>S05 key jolts_due.date</td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · Sealed comparison rules, summarised in this report’s “The rules” section, with the seal’s fingerprint.</li>
+  <li>S02 to S04 · Bureau of Labor Statistics data: <a href="https://data.bls.gov/timeseries/JTS000000000000000JOL">Job openings, total nonfarm, seasonally adjusted (JTS000000000000000JOL)</a> and <a href="https://data.bls.gov/timeseries/CES0000000001">All employees, total nonfarm, seasonally adjusted (CES0000000001)</a>, read through the BLS public data API.</li>
+  <li>S05 and S09 · The December 1 JOLTS release, CNBC’s report, the two earlier BLS releases and the official calendars, linked under “News and the calendar ahead”.</li>
+  <li>S06 to S08 · The film’s own facts, narration and screen wording, each composed from the files above.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Job openings and payroll employment: U.S. Bureau of Labor Statistics, public domain, read through the BLS public data API on December 1, 2026. BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov. This report uses no market prices.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
