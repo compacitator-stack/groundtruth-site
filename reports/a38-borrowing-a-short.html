@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What borrowing does to a short that looked like a winner — Full Test Report | Ground Truth</title>
+<meta name="description" content="What changes when a short seller must find and pay for borrowed shares?">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="crumb"><a href="../index.html">← Ground Truth report library</a></div><h1>What borrowing does to a short that looked like a winner</h1><div class="verdict"><b>Verdict · Unresolved</b><p>Too few opportunity days to settle the mechanical short-sale rule.</p></div>
+<h2>The ticket that never reached the market</h2>
+<p>A rising stock opens sharply higher. A short seller wants to borrow shares, sell them and buy them back after the excitement fades. If the desk has no shares, the price can move exactly as expected and the seller earns nothing.</p>
+<p>In a public interview Lance Breitstein recalled a climb over several days and another jump at the open. Selection and sizing were matters of judgment. Our mechanical screen took every eligible opening gap in a rising, expanding move. Ground Truth has no relationship with Lance Breitstein. This tests a rule for a short seller, with no claim about the trader’s results or present practice.</p>
+<h2>What counted as a trade</h2>
+<p>The screen built a low-price, lower-turnover pool from prior sessions, then required an uptrend, consecutive closes above a price band, expansion and a gap at the open. Entry-day volume was unknown at entry and played no part. Rows needed a valid price basis and five later sessions. Each short used up to $10,000, with costs on entry and cover. Adding these independent positions permits trades to overlap. The sum is a dollar total across opportunities and supplies no portfolio return.</p>
+<p>Both main exits end by the fifth following close. The disaster buy-stop triggers at double the entry opening price, starting in the following session. A gap beyond the stop makes the cover dearer. The trail waits for a close above the previous session’s high and covers at the next open still within the window, otherwise at the last close. A fixed 8% stop and 12% target serve as a reference only.</p>
+<h2>What changed at the lending desk</h2>
+<p>The baseline assumed shares for every setup, a 8% annual borrow fee and 5 basis points per fill. The combined, unmeasured assumptions were a 50% locate probability, 40% annual borrow fee, 25 basis points per fill in total and a 10% halt probability among located shorts. The fill overlay under these unmeasured assumptions increases by 20 basis points per side. The annual fee accrues over calendar days.</p>
+<p>No shares means zero stressed net on that setup. A synthetic halt uses the worse of the ordinary cover and the highest price from entry through the fifth following session, with charges carried through that final session. This convention can pick a high reached before the ordinary cover. It models a penalty and supplies no observation of an actual halt or resumption price.</p>
+<h2>Which assumption moved the result?</h2>
+<p>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. The earlier sample had 2,068 setups in the odd years 2009 through 2025. Each exploratory row changes just the named assumption, using the sealed case-specific draws. The final row uses all the sealed settings. Every amount below is a net total in dollars.</p>
+<div class="tblwrap"><table>
+<tr><th>Scenario in the earlier training sample</th><th>Disaster cover</th><th>Prior-high trail</th><th>Fixed stop and target (reference)</th></tr>
+<tr><td>Baseline</td><td>+$453,142.89</td><td>+$204,555.82</td><td>+$80,450.68</td></tr>
+<tr><td>Missing loans only. Exploratory assumptions, unmeasured.</td><td>+$285,086.94</td><td>+$132,034.97</td><td>+$43,550.00</td></tr>
+<tr><td>Higher annual fee only. Exploratory assumptions, unmeasured.</td><td>+$322,327.90</td><td>+$98,840.64</td><td>+$19,080.83</td></tr>
+<tr><td>Worse fills only. Exploratory assumptions, unmeasured.</td><td>+$372,463.26</td><td>+$122,757.87</td><td>−$1,978.37</td></tr>
+<tr><td>Halt penalty only. Exploratory assumptions, unmeasured.</td><td>+$74,664.81</td><td>−$142,183.88</td><td>−$291,290.53</td></tr>
+<tr><td>All together. Sealed assumptions, unmeasured.</td><td>−$41,832.70</td><td>−$151,924.87</td><td>−$228,680.37</td></tr>
+</table></div>
+<p>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. Under the isolated, unmeasured halt assumption the disaster-cover total fell from its baseline of +$453,142.89 to +$74,664.81. This was the largest decline among the exploratory comparisons. Under the combined, unmeasured assumptions the disaster cover reached −$41,832.70 and the trail −$151,924.87. The isolated changes cannot be added: a loan that never happens incurs neither a fee nor a halt loss. With only halts enabled, every trade can draw that penalty.</p>
+<h2>What happened in the untouched sample?</h2>
+<p>Of 82 opening-gap candidates, 76 could be scored. The rest comprised 3 unverified price bases, 2 missing forward histories and 1 known split. The split ledger had a snapshot cutoff. Matching overlapping opens checks scale but cannot rule out offsetting splits.</p>
+<p>In these fresh sessions the disaster cover totaled −$3,068.16 at baseline, and −$14,057.69 under the combined, unmeasured assumptions. The trail totaled −$5,665.28 at baseline, and −$10,839.81 under those combined, unmeasured assumptions. The small fresh sample stays separate.</p>
+<h2>Why the verdict remains unresolved</h2>
+<p>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. The claim required enough distinct opportunity days, a positive stressed total with and without the best trade, and a lower bound above $10 per eligible setup. The bound resamples blocks of five opportunity days within years. The thresholds came from separate development years before scored pricing.</p>
+<p>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. There were 893 such days against 18,700 required for the disaster cover and 13,387 for the trail. A negative total with insufficient days still leaves the claim unresolved. New untouched sessions would add evidence. Actual lending records would let us measure locate availability, fees and what a forced buyback cost.</p>
+<h2>Public interview, market context and calendar</h2>
+<p>Nasdaq’s releases describe open short positions. They do not give a borrower’s locate, fee or execution. FINRA’s dates are scheduled publication dates. Sources checked December 1, 2026.</p><ul><li>March 6, 2023. Asked about a formative trade, Lance Breitstein described a stock that had climbed for several days and then opened sharply higher. The appearance of a familiar pattern and the decision to size up were part of that particular trade. <a href="https://beyondthetrades.wordpress.com/2023/03/06/the-haven-interview-with-lance-breitstein/">The Haven interview, published by Beyond The Trades</a>.</li><li>November 10, 2026. Nasdaq reported that open short interest on its Global Market had fallen from the prior settlement snapshot. <a href="https://ir.nasdaq.com/node/111316">Nasdaq</a>.</li><li>November 24, 2026. Nasdaq reported that open short interest on its Global Market had risen from the preceding snapshot. <a href="https://www.nasdaq.com/press-release/nasdaq-announces-mid-month-open-short-interest-positions-nasdaq-stocks-settlement-2-2">Nasdaq</a>.</li><li>December 9, 2026. Scheduled publication of the end-of-November short-interest snapshot. <a href="https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest">FINRA</a>.</li><li>December 24, 2026. Scheduled publication of the mid-December short-interest snapshot. <a href="https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest">FINRA</a>.</li></ul><details><summary>Trace the spoken figures and screen captions</summary><div class="tblwrap slim"><table>
+<tr><th>Where</th><th>Meaning or source</th><th>Words</th></tr>
+<tr><td>Spoken passage 2</td><td>Nasdaq</td><td>November tenth</td></tr>
+<tr><td>Spoken passage 2</td><td>Nasdaq</td><td>November twenty-fourth</td></tr>
+<tr><td>Spoken passage 4. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Sealed replay</td><td>two thousand sixty-eight</td></tr>
+<tr><td>Spoken passage 4</td><td>Sealed replay</td><td>ten thousand</td></tr>
+<tr><td>Spoken passage 4</td><td>Sealed replay</td><td>five</td></tr>
+<tr><td>Spoken passage 4. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Sealed replay</td><td>plus four hundred fifty-three thousand dollars</td></tr>
+<tr><td>Spoken passage 5</td><td>Sealed replay</td><td>eight percent</td></tr>
+<tr><td>Spoken passage 5</td><td>Sealed replay</td><td>five</td></tr>
+<tr><td>Spoken passage 5</td><td>Assumed stress input, unmeasured</td><td>fifty percent</td></tr>
+<tr><td>Spoken passage 5</td><td>Assumed stress input, unmeasured</td><td>forty percent</td></tr>
+<tr><td>Spoken passage 5</td><td>Assumed stress input, unmeasured</td><td>twenty-five</td></tr>
+<tr><td>Spoken passage 5</td><td>Assumed stress input, unmeasured</td><td>ten percent</td></tr>
+<tr><td>Spoken passage 6. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Exploratory missing loans assumptions, unmeasured</td><td>plus two hundred eighty-five thousand dollars</td></tr>
+<tr><td>Spoken passage 6. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Exploratory higher fee assumptions, unmeasured</td><td>plus three hundred twenty-two thousand dollars</td></tr>
+<tr><td>Spoken passage 7. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Exploratory worse fills assumptions, unmeasured</td><td>plus three hundred seventy-two thousand dollars</td></tr>
+<tr><td>Spoken passage 7. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Exploratory halt penalty assumptions, unmeasured</td><td>plus seventy-five thousand dollars</td></tr>
+<tr><td>Spoken passage 8. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>combined, disaster cover assumptions, unmeasured</td><td>minus forty-two thousand dollars</td></tr>
+<tr><td>Spoken passage 8. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Sealed replay</td><td>plus two hundred five thousand dollars</td></tr>
+<tr><td>Spoken passage 8. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>combined, prior-high trail assumptions, unmeasured</td><td>minus one hundred fifty-two thousand dollars</td></tr>
+<tr><td>Spoken passage 9</td><td>Sealed replay</td><td>eighty-two</td></tr>
+<tr><td>Spoken passage 9</td><td>Sealed replay</td><td>seventy-six</td></tr>
+<tr><td>Spoken passage 9</td><td>Sealed replay</td><td>minus three thousand dollars</td></tr>
+<tr><td>Spoken passage 9</td><td>combined, fresh disaster cover assumptions, unmeasured</td><td>minus fourteen thousand dollars</td></tr>
+<tr><td>Spoken passage 9</td><td>Sealed replay</td><td>minus six thousand dollars</td></tr>
+<tr><td>Spoken passage 9</td><td>combined, fresh trail assumptions, unmeasured</td><td>minus eleven thousand dollars</td></tr>
+<tr><td>Spoken passage 10. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Sealed replay</td><td>eight hundred ninety-three</td></tr>
+<tr><td>Spoken passage 10. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Sealed replay</td><td>eighteen thousand seven hundred</td></tr>
+<tr><td>Spoken passage 10. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Sealed replay</td><td>thirteen thousand three hundred eighty-seven</td></tr>
+<tr><td>Spoken passage 10</td><td>Sealed replay</td><td>unresolved</td></tr>
+<tr><td>Spoken passage 11</td><td>FINRA</td><td>December ninth</td></tr>
+<tr><td>Spoken passage 11</td><td>FINRA</td><td>December twenty-fourth</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Timed caption</td><td>Disaster cover, baseline +$453,142.89</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. Exploratory.</td><td>Timed caption</td><td>Assuming missing loans, unmeasured: +$285,086.94</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. Exploratory.</td><td>Timed caption</td><td>Assuming higher fees, unmeasured: +$322,327.90</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. Exploratory.</td><td>Timed caption</td><td>Assuming worse fills, unmeasured: +$372,463.26</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. Exploratory.</td><td>Timed caption</td><td>Assuming halt penalty, unmeasured: +$74,664.81</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Timed caption</td><td>Combined unmeasured assumptions, disaster cover: −$41,832.70</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Timed caption</td><td>Combined unmeasured assumptions, trail: −$151,924.87</td></tr>
+<tr><td>Screen. Only untouched sample, refreshed sessions in 2026.</td><td>Timed caption</td><td>Untouched: 76 of 82 scored</td></tr>
+<tr><td>Screen. Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>Timed caption</td><td>893 opportunity days</td></tr>
+</table></div></details><h2>Annual totals by exit</h2><p>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported. The only untouched rows are the fresh sample. Locate counts, halt counts and combined net totals are assumptions, unmeasured. The entry and exit rules were fixed before this scoring run.</p><p><a class="dl" href="a38-borrowing-a-short.csv">Download the annual totals (CSV)</a></p><div class="ledger"><table><tr><th>#</th><th>Sample</th><th>Year</th><th>Exit</th><th>Setups</th><th>Opportunity days</th><th>Baseline net USD</th><th>Stress basis</th><th>Located under assumptions</th><th>Halts under assumptions</th><th>Combined net USD</th></tr>
+<tr><td class="dim">1</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2009</td><td>Disaster cover</td><td>460</td><td>124</td><td>182945.56</td><td>Combined assumptions, unmeasured.</td><td>243</td><td>22</td><td>48749.52</td></tr>
+<tr><td class="dim">2</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2009</td><td>Prior-high trail</td><td>460</td><td>124</td><td>99594.22</td><td>Combined assumptions, unmeasured.</td><td>243</td><td>22</td><td>1064.11</td></tr>
+<tr><td class="dim">3</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2009</td><td>Fixed stop and target (reference)</td><td>460</td><td>124</td><td>93316.51</td><td>Combined assumptions, unmeasured.</td><td>243</td><td>22</td><td>1334.87</td></tr>
+<tr><td class="dim">4</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2011</td><td>Disaster cover</td><td>86</td><td>61</td><td>29388.45</td><td>Combined assumptions, unmeasured.</td><td>32</td><td>0</td><td>16867.57</td></tr>
+<tr><td class="dim">5</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2011</td><td>Prior-high trail</td><td>86</td><td>61</td><td>23930.46</td><td>Combined assumptions, unmeasured.</td><td>32</td><td>0</td><td>12460.65</td></tr>
+<tr><td class="dim">6</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2011</td><td>Fixed stop and target (reference)</td><td>86</td><td>61</td><td>25896.70</td><td>Combined assumptions, unmeasured.</td><td>32</td><td>0</td><td>4567.86</td></tr>
+<tr><td class="dim">7</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2013</td><td>Disaster cover</td><td>118</td><td>85</td><td>12504.59</td><td>Combined assumptions, unmeasured.</td><td>55</td><td>2</td><td>4196.14</td></tr>
+<tr><td class="dim">8</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2013</td><td>Prior-high trail</td><td>118</td><td>85</td><td>3658.86</td><td>Combined assumptions, unmeasured.</td><td>55</td><td>2</td><td>2773.25</td></tr>
+<tr><td class="dim">9</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2013</td><td>Fixed stop and target (reference)</td><td>118</td><td>85</td><td>3493.84</td><td>Combined assumptions, unmeasured.</td><td>55</td><td>2</td><td>-3930.17</td></tr>
+<tr><td class="dim">10</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2015</td><td>Disaster cover</td><td>83</td><td>71</td><td>27307.22</td><td>Combined assumptions, unmeasured.</td><td>38</td><td>2</td><td>-9269.13</td></tr>
+<tr><td class="dim">11</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2015</td><td>Prior-high trail</td><td>83</td><td>71</td><td>21645.01</td><td>Combined assumptions, unmeasured.</td><td>38</td><td>2</td><td>-6404.24</td></tr>
+<tr><td class="dim">12</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2015</td><td>Fixed stop and target (reference)</td><td>83</td><td>71</td><td>15370.53</td><td>Combined assumptions, unmeasured.</td><td>38</td><td>2</td><td>-2604.87</td></tr>
+<tr><td class="dim">13</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2017</td><td>Disaster cover</td><td>101</td><td>74</td><td>44912.14</td><td>Combined assumptions, unmeasured.</td><td>57</td><td>8</td><td>5061.71</td></tr>
+<tr><td class="dim">14</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2017</td><td>Prior-high trail</td><td>101</td><td>74</td><td>25680.80</td><td>Combined assumptions, unmeasured.</td><td>57</td><td>8</td><td>494.87</td></tr>
+<tr><td class="dim">15</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2017</td><td>Fixed stop and target (reference)</td><td>101</td><td>74</td><td>-3986.80</td><td>Combined assumptions, unmeasured.</td><td>57</td><td>8</td><td>-6098.65</td></tr>
+<tr><td class="dim">16</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2019</td><td>Disaster cover</td><td>123</td><td>79</td><td>18123.45</td><td>Combined assumptions, unmeasured.</td><td>61</td><td>5</td><td>2066.26</td></tr>
+<tr><td class="dim">17</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2019</td><td>Prior-high trail</td><td>123</td><td>79</td><td>9365.25</td><td>Combined assumptions, unmeasured.</td><td>61</td><td>5</td><td>-370.41</td></tr>
+<tr><td class="dim">18</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2019</td><td>Fixed stop and target (reference)</td><td>123</td><td>79</td><td>2414.01</td><td>Combined assumptions, unmeasured.</td><td>61</td><td>5</td><td>-1960.18</td></tr>
+<tr><td class="dim">19</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2021</td><td>Disaster cover</td><td>489</td><td>143</td><td>96663.92</td><td>Combined assumptions, unmeasured.</td><td>246</td><td>27</td><td>-25835.97</td></tr>
+<tr><td class="dim">20</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2021</td><td>Prior-high trail</td><td>489</td><td>143</td><td>60713.29</td><td>Combined assumptions, unmeasured.</td><td>246</td><td>27</td><td>-56610.39</td></tr>
+<tr><td class="dim">21</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2021</td><td>Fixed stop and target (reference)</td><td>489</td><td>143</td><td>4807.27</td><td>Combined assumptions, unmeasured.</td><td>246</td><td>27</td><td>-87019.14</td></tr>
+<tr><td class="dim">22</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2023</td><td>Disaster cover</td><td>162</td><td>95</td><td>-13830.62</td><td>Combined assumptions, unmeasured.</td><td>81</td><td>7</td><td>-18163.74</td></tr>
+<tr><td class="dim">23</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2023</td><td>Prior-high trail</td><td>162</td><td>95</td><td>-34180.54</td><td>Combined assumptions, unmeasured.</td><td>81</td><td>7</td><td>-39167.14</td></tr>
+<tr><td class="dim">24</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2023</td><td>Fixed stop and target (reference)</td><td>162</td><td>95</td><td>-28021.58</td><td>Combined assumptions, unmeasured.</td><td>81</td><td>7</td><td>-35836.62</td></tr>
+<tr><td class="dim">25</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2025</td><td>Disaster cover</td><td>446</td><td>161</td><td>55128.17</td><td>Combined assumptions, unmeasured.</td><td>212</td><td>35</td><td>-65505.05</td></tr>
+<tr><td class="dim">26</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2025</td><td>Prior-high trail</td><td>446</td><td>161</td><td>-5851.52</td><td>Combined assumptions, unmeasured.</td><td>212</td><td>35</td><td>-66165.56</td></tr>
+<tr><td class="dim">27</td><td>Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.</td><td>2025</td><td>Fixed stop and target (reference)</td><td>446</td><td>161</td><td>-32839.78</td><td>Combined assumptions, unmeasured.</td><td>212</td><td>35</td><td>-97133.47</td></tr>
+<tr><td class="dim">28</td><td>Only untouched sample, refreshed sessions in 2026.</td><td>2026</td><td>Disaster cover</td><td>76</td><td>39</td><td>-3068.16</td><td>Combined assumptions, unmeasured.</td><td>41</td><td>5</td><td>-14057.69</td></tr>
+<tr><td class="dim">29</td><td>Only untouched sample, refreshed sessions in 2026.</td><td>2026</td><td>Prior-high trail</td><td>76</td><td>39</td><td>-5665.28</td><td>Combined assumptions, unmeasured.</td><td>41</td><td>5</td><td>-10839.81</td></tr>
+<tr><td class="dim">30</td><td>Only untouched sample, refreshed sessions in 2026.</td><td>2026</td><td>Fixed stop and target (reference)</td><td>76</td><td>39</td><td>-27597.07</td><td>Combined assumptions, unmeasured.</td><td>41</td><td>5</td><td>-16817.23</td></tr></table></div><div class="tblwrap slim"><table>
+<tr><th>Column</th><th>How to read it</th></tr>
+<tr><td>Sample</td><td>Which observations could train an earlier rule and which were untouched.</td></tr>
+<tr><td>Year</td><td>Calendar year of the eligible opening gap.</td></tr>
+<tr><td>Exit</td><td>Rule used to buy the shares back.</td></tr>
+<tr><td>Setups</td><td>Eligible entries with full pricing. Every exit uses the same entries.</td></tr>
+<tr><td>Opportunity days</td><td>Distinct sessions containing at least one scored entry.</td></tr>
+<tr><td>Baseline net USD</td><td>Sum of independent short-sale results after baseline costs.</td></tr>
+<tr><td>Stress basis</td><td>Status of the borrowing and execution inputs.</td></tr>
+<tr><td>Located under assumptions</td><td>Assumed number of eligible entries that found shares.</td></tr>
+<tr><td>Halts under assumptions</td><td>Assumed number of located entries assigned a halt.</td></tr>
+<tr><td>Combined net USD</td><td>Net under the combined assumptions, including zero for unavailable shares.</td></tr>
+</table></div><h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Price source: daily prices from Massive, formerly Polygon.io. The tables publish aggregate research results.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>

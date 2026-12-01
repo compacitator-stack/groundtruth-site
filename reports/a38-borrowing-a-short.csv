@@ -1,0 +1,31 @@
+Sample,Year,Exit,Setups,Opportunity days,Baseline net USD,Stress basis,Located under assumptions,Halts under assumptions,Combined net USD
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2009,Disaster cover,460,124,182945.56,"Combined assumptions, unmeasured.",243,22,48749.52
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2009,Prior-high trail,460,124,99594.22,"Combined assumptions, unmeasured.",243,22,1064.11
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2009,Fixed stop and target (reference),460,124,93316.51,"Combined assumptions, unmeasured.",243,22,1334.87
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2011,Disaster cover,86,61,29388.45,"Combined assumptions, unmeasured.",32,0,16867.57
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2011,Prior-high trail,86,61,23930.46,"Combined assumptions, unmeasured.",32,0,12460.65
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2011,Fixed stop and target (reference),86,61,25896.70,"Combined assumptions, unmeasured.",32,0,4567.86
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2013,Disaster cover,118,85,12504.59,"Combined assumptions, unmeasured.",55,2,4196.14
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2013,Prior-high trail,118,85,3658.86,"Combined assumptions, unmeasured.",55,2,2773.25
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2013,Fixed stop and target (reference),118,85,3493.84,"Combined assumptions, unmeasured.",55,2,-3930.17
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2015,Disaster cover,83,71,27307.22,"Combined assumptions, unmeasured.",38,2,-9269.13
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2015,Prior-high trail,83,71,21645.01,"Combined assumptions, unmeasured.",38,2,-6404.24
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2015,Fixed stop and target (reference),83,71,15370.53,"Combined assumptions, unmeasured.",38,2,-2604.87
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2017,Disaster cover,101,74,44912.14,"Combined assumptions, unmeasured.",57,8,5061.71
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2017,Prior-high trail,101,74,25680.80,"Combined assumptions, unmeasured.",57,8,494.87
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2017,Fixed stop and target (reference),101,74,-3986.80,"Combined assumptions, unmeasured.",57,8,-6098.65
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2019,Disaster cover,123,79,18123.45,"Combined assumptions, unmeasured.",61,5,2066.26
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2019,Prior-high trail,123,79,9365.25,"Combined assumptions, unmeasured.",61,5,-370.41
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2019,Fixed stop and target (reference),123,79,2414.01,"Combined assumptions, unmeasured.",61,5,-1960.18
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2021,Disaster cover,489,143,96663.92,"Combined assumptions, unmeasured.",246,27,-25835.97
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2021,Prior-high trail,489,143,60713.29,"Combined assumptions, unmeasured.",246,27,-56610.39
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2021,Fixed stop and target (reference),489,143,4807.27,"Combined assumptions, unmeasured.",246,27,-87019.14
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2023,Disaster cover,162,95,-13830.62,"Combined assumptions, unmeasured.",81,7,-18163.74
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2023,Prior-high trail,162,95,-34180.54,"Combined assumptions, unmeasured.",81,7,-39167.14
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2023,Fixed stop and target (reference),162,95,-28021.58,"Combined assumptions, unmeasured.",81,7,-35836.62
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2025,Disaster cover,446,161,55128.17,"Combined assumptions, unmeasured.",212,35,-65505.05
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2025,Prior-high trail,446,161,-5851.52,"Combined assumptions, unmeasured.",212,35,-66165.56
+"Earlier skip-filter training years. Hold-to-close returns already calculated, never reported.",2025,Fixed stop and target (reference),446,161,-32839.78,"Combined assumptions, unmeasured.",212,35,-97133.47
+"Only untouched sample, refreshed sessions in 2026.",2026,Disaster cover,76,39,-3068.16,"Combined assumptions, unmeasured.",41,5,-14057.69
+"Only untouched sample, refreshed sessions in 2026.",2026,Prior-high trail,76,39,-5665.28,"Combined assumptions, unmeasured.",41,5,-10839.81
+"Only untouched sample, refreshed sessions in 2026.",2026,Fixed stop and target (reference),76,39,-27597.07,"Combined assumptions, unmeasured.",41,5,-16817.23
