@@ -1,33 +1,33 @@
-Row,Hearing date,Company,Ticker,Status,Why,Hearing-day excess move (%),Hearing-day rank (0-100),Window excess move (%),Window rank (0-100),Next-session rank (0-100),Placebo-day rank (0-100),Flagged sessions
-1,2004-11-18,Merck & Co.,MRK,Excluded,special dividend 2003-08-20 (2.74428; >= 5 % of the prior close; > 3x the median),,,,,,,3
-2,2006-09-28,Hewlett-Packard,HPQ,Excluded,1 flagged session(s) not confirmed by dated news (first 2005-05-18),,,,,,,1
-3,2007-09-19,Mattel,MAT,Kept,,+1.12,64.0,-9.34,83.3,6.4,22.4,0
-4,2009-03-18,American International Group,AIG,Excluded,37 flagged session(s) not confirmed by dated news (first 2008-08-07),,,,,,,47
-5,2009-05-13,American International Group,AIG,Excluded,38 flagged session(s) not confirmed by dated news (first 2008-08-07),,,,,,,48
-6,2009-06-11,Bank of America,BAC,Excluded,33 flagged session(s) not confirmed by dated news (first 2008-07-09),,,,,,,43
-7,2010-02-24,Toyota Motor (NYSE ADR),TM,Excluded,8 flagged session(s) not confirmed by dated news (first 2008-10-06),,,,,,,19
-8,2010-04-27,Goldman Sachs,GS,Excluded,10 flagged session(s) not confirmed by dated news (first 2008-11-06),,,,,,,13
-9,2010-05-20,Massey Energy,MEE,Missing,Yahoo has no data,,,,,,,0
-10,2010-06-17,BP (NYSE ADR),BP,Kept,,-0.60,52.0,+21.88,91.7,49.2,61.6,4
-11,2012-06-13,JPMorgan Chase,JPM,Kept,,+2.21,83.2,-1.85,41.7,1.6,70.4,1
-12,2013-05-21,Apple,AAPL,Kept,,-0.88,49.2,-1.56,16.7,57.6,99.2,0
-13,2014-04-01,General Motors,GM,Kept,,-0.90,57.2,+0.38,8.3,74.4,59.2,0
-14,2014-06-18,General Motors,GM,Kept,,-0.90,59.2,+2.48,25.0,4.8,40.8,0
-15,2016-04-27,Valeant Pharmaceuticals (now Bausch Health),BHC,Excluded,6 flagged session(s) not confirmed by dated news (first 2015-10-21),,,,,,,8
-16,2016-09-20,Wells Fargo,WFC,Kept,,+1.19,82.4,-3.59,75.0,99.2,61.6,0
-17,2016-09-21,Mylan,MYL,Missing,Yahoo has no data,,,,,,,0
-18,2017-10-03,Wells Fargo,WFC,Kept,,-0.02,1.2,-0.69,25.0,82.8,9.2,0
-19,2018-04-10,Facebook (now Meta Platforms),META,Kept,,+2.91,96.0,+7.74,91.7,81.2,33.2,0
-20,2018-09-05,Twitter,TWTR,Missing,Yahoo has no data,,,,,,,0
-21,2019-03-12,Wells Fargo,WFC,Kept,,-0.60,50.8,-5.84,91.7,12.8,8.4,1
-22,2019-10-23,Facebook (now Meta Platforms),META,Kept,,+1.80,82.4,+2.47,50.0,2.4,68.8,2
-23,2019-10-29,Boeing,BA,Kept,,+2.39,88.8,+3.46,41.7,62.8,3.6,1
-24,2020-03-10,Wells Fargo,WFC,Excluded,2 flagged session(s) not confirmed by dated news (first 2020-03-12),,,,,,,11
-25,2020-07-29,Amazon.com,AMZN,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),,,,,,,11
-26,2020-07-29,Apple,AAPL,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),,,,,,,11
-27,2020-07-29,Facebook (now Meta Platforms),META,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),,,,,,,11
-28,2020-07-29,Alphabet,GOOGL,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),,,,,,,11
-29,2023-03-09,Norfolk Southern,NSC,Kept,,+0.41,32.4,-8.16,83.3,10.8,31.2,1
-30,2024-05-01,UnitedHealth Group,UNH,Kept,,+0.41,32.4,-4.96,33.3,59.2,30.0,1
-31,2024-06-18,Boeing,BA,Kept,,-2.16,85.2,+2.23,25.0,53.2,87.2,0
-32,2024-09-24,Novo Nordisk (NYSE ADR),NVO,Excluded,Yahoo split 2023-09-20 (2:1),,,,,,,1
+Row,Hearing date,Company,Ticker,Status,Why,Hearing-day excess move (%),Hearing-day rank (0-100),Window excess move (%),Window rank (0-100),Next-session rank (0-100),Placebo-day rank (0-100),Flagged sessions,Sensitivity E
+1,2004-11-18,Merck & Co.,MRK,Excluded,spin-off 2003-08-20 (the company's own filing; Yahoo lists it as a dividend of 2.74428),,,,,,,3,Out: spin-off 2003-08-20 (the company's own filing; Yahoo lists it as a dividend of 2.74428)
+2,2006-09-28,Hewlett-Packard,HPQ,Excluded,1 flagged session(s) not confirmed by dated news (first 2005-05-18),+1.68,78.4,+5.09,83.3,85.2,59.2,1,In
+3,2007-09-19,Mattel,MAT,Kept,,+1.12,64.0,-9.34,83.3,6.4,22.4,0,In
+4,2009-03-18,American International Group,AIG,Excluded,37 flagged session(s) not confirmed by dated news (first 2008-08-07),+41.51,99.2,+14.24,41.7,94.8,99.6,47,In
+5,2009-05-13,American International Group,AIG,Excluded,38 flagged session(s) not confirmed by dated news (first 2008-08-07),-9.08,78.4,-6.30,25.0,87.6,54.4,48,In
+6,2009-06-11,Bank of America,BAC,Excluded,33 flagged session(s) not confirmed by dated news (first 2008-07-09),+7.82,78.4,-1.17,0.0,66.4,58.8,43,Dropped: a dated report (Newser (AP)) gives the 2009-04-20 close as -22.00 % vs Yahoo -24.34 %
+7,2010-02-24,Toyota Motor (NYSE ADR),TM,Excluded,8 flagged session(s) not confirmed by dated news (first 2008-10-06),+2.97,93.2,+4.32,41.7,26.8,39.6,19,In
+8,2010-04-27,Goldman Sachs,GS,Excluded,10 flagged session(s) not confirmed by dated news (first 2008-11-06),+3.03,96.8,+2.15,8.3,82.4,17.6,13,In
+9,2010-05-20,Massey Energy,MEE,Missing,Yahoo has no data,,,,,,,0,
+10,2010-06-17,BP (NYSE ADR),BP,Kept,,-0.60,52.0,+21.88,91.7,49.2,61.6,4,In
+11,2012-06-13,JPMorgan Chase,JPM,Kept,,+2.21,83.2,-1.85,41.7,1.6,70.4,1,In
+12,2013-05-21,Apple,AAPL,Kept,,-0.88,49.2,-1.56,16.7,57.6,99.2,0,In
+13,2014-04-01,General Motors,GM,Kept,,-0.90,57.2,+0.38,8.3,74.4,59.2,0,In
+14,2014-06-18,General Motors,GM,Kept,,-0.90,59.2,+2.48,25.0,4.8,40.8,0,In
+15,2016-04-27,Valeant Pharmaceuticals (now Bausch Health),BHC,Excluded,6 flagged session(s) not confirmed by dated news (first 2015-10-21),-3.82,70.0,-22.30,58.3,50.8,17.2,8,In
+16,2016-09-20,Wells Fargo,WFC,Kept,,+1.19,82.4,-3.59,75.0,99.2,61.6,0,In
+17,2016-09-21,Mylan,MYL,Missing,Yahoo has no data,,,,,,,0,
+18,2017-10-03,Wells Fargo,WFC,Kept,,-0.02,1.2,-0.69,25.0,82.8,9.2,0,In
+19,2018-04-10,Facebook (now Meta Platforms),META,Kept,,+2.91,96.0,+7.74,91.7,81.2,33.2,0,In
+20,2018-09-05,Twitter,TWTR,Missing,Yahoo has no data,,,,,,,0,
+21,2019-03-12,Wells Fargo,WFC,Kept,,-0.60,50.8,-5.84,91.7,12.8,8.4,1,In
+22,2019-10-23,Facebook (now Meta Platforms),META,Kept,,+1.80,82.4,+2.47,50.0,2.4,68.8,2,In
+23,2019-10-29,Boeing,BA,Kept,,+2.39,88.8,+3.46,41.7,62.8,3.6,1,In
+24,2020-03-10,Wells Fargo,WFC,Excluded,2 flagged session(s) not confirmed by dated news (first 2020-03-12),+2.83,97.2,-9.91,83.3,97.6,16.8,11,In
+25,2020-07-29,Amazon.com,AMZN,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),-0.12,10.0,+6.56,75.0,61.6,42.8,11,In
+26,2020-07-29,Apple,AAPL,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),+0.69,48.0,+26.22,100.0,84.8,40.0,11,In
+27,2020-07-29,Facebook (now Meta Platforms),META,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),+0.15,12.4,+23.37,100.0,52.4,99.6,11,In
+28,2020-07-29,Alphabet,GOOGL,Excluded,1 flagged session(s) not confirmed by dated news (first 2020-03-16),+0.09,11.6,+1.01,50.0,84.8,54.4,11,In
+29,2023-03-09,Norfolk Southern,NSC,Kept,,+0.41,32.4,-8.16,83.3,10.8,31.2,1,In
+30,2024-05-01,UnitedHealth Group,UNH,Kept,,+0.41,32.4,-4.96,33.3,59.2,30.0,1,In
+31,2024-06-18,Boeing,BA,Kept,,-2.16,85.2,+2.23,25.0,53.2,87.2,0,In
+32,2024-09-24,Novo Nordisk (NYSE ADR),NVO,Excluded,Yahoo split 2023-09-20 (2:1),,,,,,,1,Out: Yahoo split 2023-09-20 (2:1)
