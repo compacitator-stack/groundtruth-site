@@ -80,7 +80,7 @@
 
 <h2>One price source, and the screen</h2>
 <p>All prices are Yahoo Finance daily closes (<a href="https://finance.yahoo.com/quote/SPY/history">finance.yahoo.com</a>). They were not cross-checked against a second licensed source, because the Financial Times’ terms bar automated use of its price pages, and no other price store was read. In place of a cross-check, a screen sealed before any return was computed flagged every session in each hearing’s price span where the stock moved 15% or more in a day, SPY moved 5% or more, Yahoo’s adjusted-to-raw close ratio changed without a listed dividend or split, volume was zero or missing, or the same close repeated three sessions running. Each flagged session was checked against a dated public news report of that day’s move: within 1 percentage point, kept; otherwise every hearing whose span holds that session is excluded. A split, spin-off or special dividend inside a span also excludes the hearing.</p>
-<p>121 sessions were flagged, 39 were confirmed by a dated news report, and 14 hearings were excluded. 3 more are missing because Yahoo Finance has no prices for them, a survivorship gap: companies later bought or delisted can drop out of a free price source. Before this amendment, the closes of 31 of 32 hearings were seen in a cross-check that was then paused; no return was computed from them.</p>
+<p>125 sessions were flagged (33 SPY days and 92 stock days). The 4 on the hearings already excluded by Yahoo’s own split or special-dividend record were not checked: Merck &amp; Co. (April 15, 2004, April 29, 2004, September 30, 2004); Novo Nordisk (NYSE ADR) (August 8, 2023). Of the 121 checked, 39 were confirmed by a dated news report, and 14 hearings were excluded. 3 more are missing because Yahoo Finance has no prices for them, a survivorship gap: companies later bought or delisted can drop out of a free price source. Before this amendment, the closes of 31 of 32 hearings were seen in a cross-check that was then paused; no return was computed from them.</p>
 <h3>Excluded hearings (14)</h3><ul>
   <li>Row 1 · Merck &amp; Co. (MRK): special dividend 2003-08-20 (2.74428; &gt;= 5 % of the prior close; &gt; 3x the median)</li>
   <li>Row 2 · Hewlett-Packard (HPQ): 1 flagged session(s) not confirmed by dated news (first 2005-05-18)</li>
@@ -120,7 +120,7 @@
 <h2>What this cannot tell you</h2>
 <p>This is a small record from the past. With 15 hearings, the test can miss a modest effect; “no clear difference” is not proof of no effect. The screen excluded most hearings from the 2008 financial crisis and the July 2020 hearing with the chief executives of Amazon, Apple, Facebook and Alphabet: at least one large day in each of their price spans could not be matched to a dated news report within 1 point. On 4 such market days the S&amp;P 500 index move in the news report differed from Yahoo’s SPY move by more than 1 point. The excess move is measured against SPY, not against each company’s industry. Prices come from one source, and 3 names Yahoo does not carry are missing. Nvidia’s own yardstick of ordinary days is not published: in its last 251 sessions the sealed screen’s special-dividend test trips on its dividends of $0.25 on June 4, 2026 and $0.25 on September 10, 2026, which follow dividends of $0.01, so by the rule as written the yardstick stays out.</p>
 <h2>What could change the answer?</h2>
-<p>Thursday’s hearing adds one hearing to this record, ranked by the same rules against Nvidia’s own 250 earlier trading days. A second licensed price source could confirm the flagged sessions that one news search could not, and bring excluded hearings back.</p>
+<p>Thursday’s hearing adds one hearing to this record, the next test. Under the screen as written, the same dividend test that keeps Nvidia’s yardstick out above would keep that hearing out of the count; it would be reported beside the count, not in it. A second licensed price source could confirm the flagged sessions that one news search could not, and bring excluded hearings back.</p>
 
 <h2>The complete ledger</h2>
 <p>One row per counted hearing, kept, excluded or missing. Read across a row for the hearing-day move against SPY and its rank among the stock’s own earlier days.</p>
@@ -172,7 +172,7 @@
 <tr><td>Flagged sessions</td><td>Sessions in the event&#x27;s price span that the sealed screen flagged; for a kept hearing every one was confirmed by a dated news report</td></tr>
 </table></div>
 <h2>Every flagged session and its news check</h2>
-<p>121 sessions, 39 confirmed. A report’s move is the closing move it states for that day (for the market, the S&amp;P 500 index or SPY).</p><div class="ledger"><table><tr><th>Session</th><th>Stock</th><th>Yahoo day move (%)</th><th>Report's day move (%)</th><th>Dated report</th><th>Result</th></tr><tr><td>2005-05-18</td><td>HPQ</td><td>+4.64</td><td>none found</td><td>none found (503 / timeout; snippet intraday only)</td><td>Not confirmed: no dated report of the day&#x27;s move found in one search pass</td></tr>
+<p>121 checked sessions, 39 confirmed. A report’s move is the closing move it states for that day (for the market, the S&amp;P 500 index or SPY).</p><div class="ledger"><table><tr><th>Session</th><th>Stock</th><th>Yahoo day move (%)</th><th>Report's day move (%)</th><th>Dated report</th><th>Result</th></tr><tr><td>2005-05-18</td><td>HPQ</td><td>+4.64</td><td>none found</td><td>none found (503 / timeout; snippet intraday only)</td><td>Not confirmed: no dated report of the day&#x27;s move found in one search pass</td></tr>
 <tr><td>2008-07-09</td><td>BAC</td><td>-6.29</td><td>none found</td><td>none found</td><td>Not confirmed: no dated report of the day&#x27;s move found in one search pass</td></tr>
 <tr><td>2008-07-16</td><td>BAC</td><td>+22.41</td><td>none found</td><td>none found</td><td>Not confirmed: no dated report of the day&#x27;s move found in one search pass</td></tr>
 <tr><td>2008-07-17</td><td>BAC</td><td>+16.89</td><td>none found</td><td>none found</td><td>Not confirmed: no dated report of the day&#x27;s move found in one search pass</td></tr>
@@ -297,7 +297,7 @@
   <li>December 4, 2026 · The Employment Situation for November 2026: Dec. 04, 2026, 08:30 AM. <a href="https://www.bls.gov/schedule/news_release/empsit.htm">Bureau of Labor Statistics</a></li>
   <li>December 9, 2026 · FOMC Meeting, two-day meeting, December 8-9; statement 2:00 p.m. and press conference 2:30 p.m. on December 9. <a href="https://www.federalreserve.gov/newsevents/2026-december.htm">Federal Reserve Board</a></li>
   <li>December 10, 2026 · The consumer price index for November 2026: Dec. 10, 2026, 08:30 AM. <a href="https://www.bls.gov/schedule/news_release/cpi.htm">Bureau of Labor Statistics</a></li>
-  <li>December 10, 2026 · Expected, not scheduled: the committee invited Commerce Secretary Howard Lutnick and Under Secretary Jeffrey Kessler to testify; the hearing was not on the committee’s calendar when read. <a href="https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html">CNBC, December 1, 2026</a></li>
+  <li>December 10, 2026 · Expected, not scheduled: the chairman asked Under Secretary Jeffrey Kessler to testify before the committee that day, after Commerce Secretary Howard Lutnick backed out; the hearing was not on the committee’s calendar when read. <a href="https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html">CNBC, December 1, 2026</a></li>
 </ul>
 <h2>Sources and checks</h2>
 <p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 2, 2026 (<a href="https://finance.yahoo.com/quote/SPY/history">SPY history page</a>; each company’s page is its own history page). One source, not cross-checked against a second licensed source.</p>
@@ -324,7 +324,7 @@
 <tr><td class="fig">16</td><td>B04</td><td>fourteen</td><td>14</td><td><code>excluded</code></td><td>S04 key n_excluded</td></tr>
 <tr><td class="fig">17</td><td>B04</td><td>one</td><td>1</td><td><code>tol_pp</code></td><td>S02 key A2 the check</td></tr>
 <tr><td class="fig">18</td><td>B04</td><td>thirty-nine</td><td>39</td><td><code>confirmed</code></td><td>S07 key confirmed</td></tr>
-<tr><td class="fig">19</td><td>B04</td><td>one hundred twenty-one</td><td>121</td><td><code>flagged</code></td><td>S07 key flagged</td></tr>
+<tr><td class="fig">19</td><td>B04</td><td>one hundred twenty-five</td><td>125</td><td><code>flagged</code></td><td>S06 key events[].flags (SPY days + stock days)</td></tr>
 <tr><td class="fig">20</td><td>B04</td><td>five percent</td><td>5</td><td><code>f2_pct</code></td><td>S02 key A2 F2</td></tr>
 <tr><td class="fig">21</td><td>B04</td><td>fifteen percent</td><td>15</td><td><code>f1_pct</code></td><td>S02 key A2 F1</td></tr>
 <tr><td class="fig">22</td><td>B05</td><td>fifty</td><td>50</td><td><code>null_mid</code></td><td>S01 key section 6</td></tr>
@@ -346,26 +346,25 @@
 <tr><td class="fig">38</td><td>B07</td><td>twelve</td><td>12</td><td><code>baseline_windows</code></td><td>S14 key WIN_M</td></tr>
 <tr><td class="fig">39</td><td>B07</td><td>twenty</td><td>20</td><td><code>window_sessions</code></td><td>S14 key measures (W = close h to close h+20)</td></tr>
 <tr><td class="fig">40</td><td>B08</td><td>one hundred twenty-five</td><td>125</td><td><code>placebo_lag</code></td><td>S01 key section 7 item 6</td></tr>
-<tr><td class="fig">41</td><td>B09</td><td>two hundred fifty</td><td>250</td><td><code>baseline_days</code></td><td>S14 key DAY_M</td></tr>
-<tr><td class="fig">42</td><td>B09</td><td>fifteen</td><td>15</td><td><code>kept</code></td><td>S04 key n_kept</td></tr>
-<tr><td class="fig">43</td><td>B10</td><td>December 10</td><td>2026-12-10</td><td><code>next_date</code></td><td>S09 key next_chapter.date</td></tr>
-<tr><td class="fig">44</td><td>B10</td><td>December 10</td><td>2026-12-10</td><td><code>cpi_due_date</code></td><td>S09 key cpi_due.date</td></tr>
-<tr><td class="fig">45</td><td>B10</td><td>December 9</td><td>2026-12-09</td><td><code>fed_due_date</code></td><td>S09 key fed_due.date</td></tr>
-<tr><td class="fig">46</td><td>B10</td><td>December 4</td><td>2026-12-04</td><td><code>jobs_due_date</code></td><td>S09 key jobs_due.date</td></tr>
-<tr><td class="fig">47</td><td>B10</td><td>ten a.m. Eastern</td><td>10:00 AM</td><td><code>hearing_time</code></td><td>S09 key hearing.time</td></tr>
-<tr><td class="fig">48</td><td>B10</td><td>December 3</td><td>2026-12-03</td><td><code>hearing_date</code></td><td>S09 key hearing.date</td></tr>
-<tr><td class="fig">49</td><td>Screen</td><td>Dec 3 · 10:00 a.m. ET · Senate Banking Committee</td><td>Dec 3 · 10:00 a.m. ET · Senate Banking Committee</td><td><code>hearing</code></td><td>S09 key hearing.date / S09 key hearing.time</td></tr>
-<tr><td class="fig">50</td><td>Screen</td><td>32 hearings · 23 companies · since 2004</td><td>32 hearings · 23 companies · since 2004</td><td><code>counted</code></td><td>S04 key n_counted / S03 key  distinct companies, counted rows / S03 key  first counted row date</td></tr>
-<tr><td class="fig">51</td><td>Screen</td><td>121 sessions flagged · 39 confirmed by dated news</td><td>121 sessions flagged · 39 confirmed by dated news</td><td><code>screen</code></td><td>S07 key flagged / S07 key confirmed</td></tr>
-<tr><td class="fig">52</td><td>Screen</td><td>15 hearings kept · 14 excluded · 3 not in Yahoo&#x27;s data</td><td>15 hearings kept · 14 excluded · 3 not in Yahoo&#x27;s data</td><td><code>kept</code></td><td>S04 key n_kept / S04 key n_excluded / S04 key n_missing</td></tr>
-<tr><td class="fig">53</td><td>Screen</td><td>Hearing day: middle rank 59 · 11 of 15 above 50</td><td>Hearing day: middle rank 59 · 11 of 15 above 50</td><td><code>day_rank</code></td><td>S04 key primary.DAY.median_rank (rounded) / S04 key primary.DAY.above_50 / S04 key n_kept / S01 key section 6</td></tr>
-<tr><td class="fig">54</td><td>Screen</td><td>20 sessions after: middle rank 42 · 6 of 15 above 50</td><td>20 sessions after: middle rank 42 · 6 of 15 above 50</td><td><code>win_rank</code></td><td>S14 key measures (W = close h to close h+20) / S04 key primary.WINDOW.median_rank (rounded) / S04 key primary.WINDOW.above_50 / S04 key n_kept / S01 key section 6</td></tr>
-<tr><td class="fig">55</td><td>Screen</td><td>Hearing day: 7 of 15 fell against SPY</td><td>Hearing day: 7 of 15 fell against SPY</td><td><code>direction</code></td><td>S04 key direction.share_x_h_below_0 / S04 key n_kept</td></tr>
-<tr><td class="fig">56</td><td>Screen</td><td>Same test, 125 sessions earlier: no clear difference from ordinary</td><td>Same test, 125 sessions earlier: no clear difference from ordinary</td><td><code>placebo</code></td><td>S01 key section 7 item 6 / S04 key placebo.DAY.verdict</td></tr>
-<tr><td class="fig">57</td><td>Screen</td><td>Dec 4 · Jobs report · 8:30 a.m. ET</td><td>Dec 4 · Jobs report · 8:30 a.m. ET</td><td><code>jobs_due</code></td><td>S09 key jobs_due.date / S09 key jobs_due.time</td></tr>
-<tr><td class="fig">58</td><td>Screen</td><td>Dec 9 · Fed decision</td><td>Dec 9 · Fed decision</td><td><code>fed_due</code></td><td>S09 key fed_due.date</td></tr>
-<tr><td class="fig">59</td><td>Screen</td><td>Dec 10 · Consumer prices</td><td>Dec 10 · Consumer prices</td><td><code>cpi_due</code></td><td>S09 key cpi_due.date</td></tr>
-<tr><td class="fig">60</td><td>Screen</td><td>Dec 10 · Commerce officials invited (expected)</td><td>Dec 10 · Commerce officials invited (expected)</td><td><code>next_due</code></td><td>S09 key next_chapter.date</td></tr>
+<tr><td class="fig">41</td><td>B09</td><td>fifteen</td><td>15</td><td><code>kept</code></td><td>S04 key n_kept</td></tr>
+<tr><td class="fig">42</td><td>B10</td><td>December 10</td><td>2026-12-10</td><td><code>next_date</code></td><td>S09 key next_chapter.date</td></tr>
+<tr><td class="fig">43</td><td>B10</td><td>December 10</td><td>2026-12-10</td><td><code>cpi_due_date</code></td><td>S09 key cpi_due.date</td></tr>
+<tr><td class="fig">44</td><td>B10</td><td>December 9</td><td>2026-12-09</td><td><code>fed_due_date</code></td><td>S09 key fed_due.date</td></tr>
+<tr><td class="fig">45</td><td>B10</td><td>December 4</td><td>2026-12-04</td><td><code>jobs_due_date</code></td><td>S09 key jobs_due.date</td></tr>
+<tr><td class="fig">46</td><td>B10</td><td>ten a.m. Eastern</td><td>10:00 AM</td><td><code>hearing_time</code></td><td>S09 key hearing.time</td></tr>
+<tr><td class="fig">47</td><td>B10</td><td>December 3</td><td>2026-12-03</td><td><code>hearing_date</code></td><td>S09 key hearing.date</td></tr>
+<tr><td class="fig">48</td><td>Screen</td><td>Dec 3 · 10:00 a.m. ET · Senate Banking Committee</td><td>Dec 3 · 10:00 a.m. ET · Senate Banking Committee</td><td><code>hearing</code></td><td>S09 key hearing.date / S09 key hearing.time</td></tr>
+<tr><td class="fig">49</td><td>Screen</td><td>32 hearings · 23 companies · since 2004</td><td>32 hearings · 23 companies · since 2004</td><td><code>counted</code></td><td>S04 key n_counted / S03 key  distinct companies, counted rows / S03 key  first counted row date</td></tr>
+<tr><td class="fig">50</td><td>Screen</td><td>125 sessions flagged · 39 confirmed by dated news</td><td>125 sessions flagged · 39 confirmed by dated news</td><td><code>screen</code></td><td>S06 key events[].flags (SPY days + stock days) / S07 key confirmed</td></tr>
+<tr><td class="fig">51</td><td>Screen</td><td>15 hearings kept · 14 excluded · 3 not in Yahoo&#x27;s data</td><td>15 hearings kept · 14 excluded · 3 not in Yahoo&#x27;s data</td><td><code>kept</code></td><td>S04 key n_kept / S04 key n_excluded / S04 key n_missing</td></tr>
+<tr><td class="fig">52</td><td>Screen</td><td>Hearing day: middle rank 59 · 11 of 15 above 50</td><td>Hearing day: middle rank 59 · 11 of 15 above 50</td><td><code>day_rank</code></td><td>S04 key primary.DAY.median_rank (rounded) / S04 key primary.DAY.above_50 / S04 key n_kept / S01 key section 6</td></tr>
+<tr><td class="fig">53</td><td>Screen</td><td>20 sessions after: middle rank 42 · 6 of 15 above 50</td><td>20 sessions after: middle rank 42 · 6 of 15 above 50</td><td><code>win_rank</code></td><td>S14 key measures (W = close h to close h+20) / S04 key primary.WINDOW.median_rank (rounded) / S04 key primary.WINDOW.above_50 / S04 key n_kept / S01 key section 6</td></tr>
+<tr><td class="fig">54</td><td>Screen</td><td>Hearing day: 7 of 15 fell against SPY</td><td>Hearing day: 7 of 15 fell against SPY</td><td><code>direction</code></td><td>S04 key direction.share_x_h_below_0 / S04 key n_kept</td></tr>
+<tr><td class="fig">55</td><td>Screen</td><td>Same test, 125 sessions earlier: no clear difference from ordinary</td><td>Same test, 125 sessions earlier: no clear difference from ordinary</td><td><code>placebo</code></td><td>S01 key section 7 item 6 / S04 key placebo.DAY.verdict</td></tr>
+<tr><td class="fig">56</td><td>Screen</td><td>Dec 4 · Jobs report · 8:30 a.m. ET</td><td>Dec 4 · Jobs report · 8:30 a.m. ET</td><td><code>jobs_due</code></td><td>S09 key jobs_due.date / S09 key jobs_due.time</td></tr>
+<tr><td class="fig">57</td><td>Screen</td><td>Dec 9 · Fed decision</td><td>Dec 9 · Fed decision</td><td><code>fed_due</code></td><td>S09 key fed_due.date</td></tr>
+<tr><td class="fig">58</td><td>Screen</td><td>Dec 10 · Consumer prices</td><td>Dec 10 · Consumer prices</td><td><code>cpi_due</code></td><td>S09 key cpi_due.date</td></tr>
+<tr><td class="fig">59</td><td>Screen</td><td>Dec 10 · Kessler asked to testify (expected)</td><td>Dec 10 · Kessler asked to testify (expected)</td><td><code>next_due</code></td><td>S09 key next_chapter.date</td></tr>
 </table></div>
 <h3>Source list</h3><ul>
   <li>S01 to S03 · The sealed rules, the sealed price-source amendment and the sealed hearing list, summarised in “The rules” and “One price source, and the screen”, with each seal’s fingerprint.</li>
