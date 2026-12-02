@@ -1,4 +1,4 @@
-Row,Hearing date,Company,Ticker,Status,Why,Hearing-day excess move (%),Hearing-day rank (0-100),Window excess move (%),Window rank (0-100),Next-session rank (0-100),Placebo-day rank (0-100),Flagged sessions,Sensitivity E
+Row,Hearing date,Company,Ticker,Status,Why,Hearing-day excess move (%),Hearing-day rank (0-100),Window excess move (%),Window rank (0-100),Next-session rank (0-100),Placebo-day rank (0-100),Flagged sessions,Sensitivity E (added after the sealed result; not part of the sealed rules)
 1,2004-11-18,Merck & Co.,MRK,Excluded,spin-off 2003-08-20 (the company's own filing; Yahoo lists it as a dividend of 2.74428),,,,,,,3,Out: spin-off 2003-08-20 (the company's own filing; Yahoo lists it as a dividend of 2.74428)
 2,2006-09-28,Hewlett-Packard,HPQ,Excluded,1 flagged session(s) not confirmed by dated news (first 2005-05-18),+1.68,78.4,+5.09,83.3,85.2,59.2,1,In
 3,2007-09-19,Mattel,MAT,Kept,,+1.12,64.0,-9.34,83.3,6.4,22.4,0,In
