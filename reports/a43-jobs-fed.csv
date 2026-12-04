@@ -209,9 +209,9 @@ Row,Meeting,First day,Decision day,Decision,Next meeting’s decision,Run of hik
 247,December 10-11 Meeting - 2019,2019-12-10,2019-12-11,hold,hold,N,N,2019-11,2019-12-06,266.0,266.0,Both readings agree,266.0,Gain,Counted
 248,January 28-29 Meeting - 2020,2020-01-28,2020-01-29,hold,hold,N,N,2019-12,2020-01-10,145.0,145.0,Both readings agree,145.0,Gain,Counted
 255,April 28-29 Meeting - 2020,2020-04-28,2020-04-29,hold,hold,N,N,2020-03,2020-04-03,-701.0,-701.0,Both readings agree,-701.0,Fell,Counted
-256,June 9-10 Meeting - 2020,2020-06-09,2020-06-10,hold,hold,N,N,2020-05,2020-06-05,2500.0,2509.0,Both agree (the headline is rounded to 0.1 million),2509.0,Gain,Counted
+256,June 9-10 Meeting - 2020,2020-06-09,2020-06-10,hold,hold,N,N,2020-05,2020-06-05,2500.0,2509.0,Disagree: the headline is rounded to 0.1 million; the table value is used,2509.0,Gain,Counted
 257,July 28-29 Meeting - 2020,2020-07-28,2020-07-29,hold,hold,N,N,2020-06,2020-07-02,4800.0,4800.0,Both readings agree,4800.0,Gain,Counted
-259,September 15-16 Meeting - 2020,2020-09-15,2020-09-16,hold,hold,N,N,2020-08,2020-09-04,1400.0,1371.0,Both agree (the headline is rounded to 0.1 million),1371.0,Gain,Counted
+259,September 15-16 Meeting - 2020,2020-09-15,2020-09-16,hold,hold,N,N,2020-08,2020-09-04,1400.0,1371.0,Disagree: the headline is rounded to 0.1 million; the table value is used,1371.0,Gain,Counted
 260,November 4-5 Meeting - 2020,2020-11-04,2020-11-05,hold,hold,N,N,2020-09,2020-10-02,661.0,661.0,Both readings agree,661.0,Gain,Counted
 261,December 15-16 Meeting - 2020,2020-12-15,2020-12-16,hold,hold,N,N,2020-11,2020-12-04,245.0,245.0,Both readings agree,245.0,Gain,Counted
 262,January 26-27 - 2021,2021-01-26,2021-01-27,hold,hold,N,N,2020-12,2021-01-08,-140.0,-140.0,Both readings agree,-140.0,Fell,Counted
