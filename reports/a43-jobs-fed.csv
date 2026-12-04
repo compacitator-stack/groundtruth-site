@@ -10,7 +10,7 @@ Row,Meeting,First day,Decision day,Decision,Next meeting’s decision,Run of hik
 15,January 31-February 1 Meeting - 1995,1995-01-31,1995-02-01,raise,hold,Y,Y,1994-12,1995-01-06,256.0,256.0,Both readings agree,256.0,Gain,Counted
 17,March 28 Meeting - 1995,1995-03-28,1995-03-28,hold,hold,Y,Y,1995-02,1995-03-10,318.0,318.0,Both readings agree,318.0,Gain,Counted
 19,May 23 Meeting - 1995,1995-05-23,1995-05-23,hold,cut,Y,Y,1995-04,1995-05-05,,-9.0,Table only: no number read from the headline sentence,-9.0,Fell,Counted
-20,July 5-6 Meeting - 1995,1995-07-05,1995-07-06,cut,hold,Y,Y,1995-05,1995-06-02,-101.0,-101.0,Both readings agree; read from our hand transcription of the scanned release,-101.0,Fell,Counted
+20,July 5-6 Meeting - 1995,1995-07-05,1995-07-06,cut,hold,Y,Y,1995-05,1995-06-02,,,No value either way: a scanned PDF with no text layer,,,"Excluded: the release yields no value either way: its release (May 1995) is a scanned PDF with no text layer, and the sealed PDF text extractor reads nothing from it"
 21,August 22 Meeting - 1995,1995-08-22,1995-08-22,hold,hold,N,N,1995-07,1995-08-04,,55.0,Table only: no number read from the headline sentence,55.0,Gain,Counted
 22,September 26 Meeting - 1995,1995-09-26,1995-09-26,hold,hold,N,N,1995-08,1995-09-01,249.0,249.0,Both readings agree,249.0,Gain,Counted
 23,November 15 Meeting - 1995,1995-11-15,1995-11-15,hold,cut,N,N,1995-10,1995-11-03,116.0,116.0,Both readings agree,116.0,Gain,Counted
