@@ -1,0 +1,264 @@
+Row,Meeting,First day,Decision day,Decision,Next meeting’s decision,Run of hikes (6 months),Run of hikes (12 months),Jobs report used,Released,Headline reading (thousands),Table reading (thousands),Reading,First print (thousands),Class,Status
+1,February 3-4 Meeting - 1994,1994-02-03,1994-02-04,raise,raise,N,N,,,,,,,,"Excluded: no archived release before the first day (its release, for December 1993, predates BLS's online archive)"
+3,March 22 Meeting - 1994,1994-03-22,1994-03-22,raise,raise,Y,Y,1994-02,1994-03-04,,217.0,Table only: no number read from the headline sentence,217.0,Gain,Counted
+6,May 17 Meeting - 1994,1994-05-17,1994-05-17,raise,hold,Y,Y,1994-04,1994-05-06,267.0,267.0,Both readings agree,267.0,Gain,Counted
+7,July 5-6 Meeting - 1994,1994-07-05,1994-07-06,hold,raise,Y,Y,1994-05,1994-06-03,191.0,191.0,Both readings agree,191.0,Gain,Counted
+9,August 16 Meeting - 1994,1994-08-16,1994-08-16,raise,hold,Y,Y,1994-07,1994-08-05,259.0,259.0,Both readings agree,259.0,Gain,Counted
+10,September 27 Meeting - 1994,1994-09-27,1994-09-27,hold,raise,Y,Y,1994-08,1994-09-02,179.0,179.0,Both readings agree,179.0,Gain,Counted
+11,November 15 Meeting - 1994,1994-11-15,1994-11-15,raise,hold,Y,Y,1994-10,1994-11-04,,194.0,Table only: no number read from the headline sentence,194.0,Gain,Counted
+12,December 20 Meeting - 1994,1994-12-20,1994-12-20,hold,raise,Y,Y,1994-11,1994-12-02,350.0,350.0,Both readings agree,350.0,Gain,Counted
+15,January 31-February 1 Meeting - 1995,1995-01-31,1995-02-01,raise,hold,Y,Y,1994-12,1995-01-06,256.0,256.0,Both readings agree,256.0,Gain,Counted
+17,March 28 Meeting - 1995,1995-03-28,1995-03-28,hold,hold,Y,Y,1995-02,1995-03-10,318.0,318.0,Both readings agree,318.0,Gain,Counted
+19,May 23 Meeting - 1995,1995-05-23,1995-05-23,hold,cut,Y,Y,1995-04,1995-05-05,,-9.0,Table only: no number read from the headline sentence,-9.0,Fell,Counted
+20,July 5-6 Meeting - 1995,1995-07-05,1995-07-06,cut,hold,Y,Y,1995-05,1995-06-02,-101.0,-101.0,Both readings agree; read from our hand transcription of the scanned release,-101.0,Fell,Counted
+21,August 22 Meeting - 1995,1995-08-22,1995-08-22,hold,hold,N,N,1995-07,1995-08-04,,55.0,Table only: no number read from the headline sentence,55.0,Gain,Counted
+22,September 26 Meeting - 1995,1995-09-26,1995-09-26,hold,hold,N,N,1995-08,1995-09-01,249.0,249.0,Both readings agree,249.0,Gain,Counted
+23,November 15 Meeting - 1995,1995-11-15,1995-11-15,hold,cut,N,N,1995-10,1995-11-03,116.0,116.0,Both readings agree,116.0,Gain,Counted
+24,December 19 Meeting - 1995,1995-12-19,1995-12-19,cut,cut,N,N,1995-11,1995-12-08,166.0,166.0,Both readings agree,166.0,Gain,Counted
+25,January 30-31 Meeting - 1996,1996-01-30,1996-01-31,cut,hold,N,N,1995-12,1996-01-19,151.0,151.0,Both readings agree,151.0,Gain,Counted
+26,March 26 Meeting - 1996,1996-03-26,1996-03-26,hold,hold,N,N,1996-02,1996-03-08,705.0,705.0,Both readings agree,705.0,Gain,Counted
+27,May 21 Meeting - 1996,1996-05-21,1996-05-21,hold,hold,N,N,1996-04,1996-05-03,,2.0,Table only: no number read from the headline sentence,2.0,Gain,Counted
+28,July 2-3 Meeting - 1996,1996-07-02,1996-07-03,hold,hold,N,N,1996-05,1996-06-07,348.0,348.0,Both readings agree,348.0,Gain,Counted
+29,August 20 Meeting - 1996,1996-08-20,1996-08-20,hold,hold,N,N,1996-07,1996-08-02,193.0,193.0,Both readings agree,193.0,Gain,Counted
+30,September 24 Meeting - 1996,1996-09-24,1996-09-24,hold,hold,N,N,1996-08,1996-09-06,250.0,250.0,Both readings agree,250.0,Gain,Counted
+31,November 13 Meeting - 1996,1996-11-13,1996-11-13,hold,hold,N,N,1996-10,1996-11-01,,210.0,Table only: no number read from the headline sentence,210.0,Gain,Counted
+32,December 17 Meeting - 1996,1996-12-17,1996-12-17,hold,hold,N,N,1996-11,1996-12-06,118.0,118.0,Both readings agree,118.0,Gain,Counted
+33,February 4-5 Meeting - 1997,1997-02-04,1997-02-05,hold,raise,N,N,1996-12,1997-01-10,262.0,262.0,Both readings agree,262.0,Gain,Counted
+34,March 25 Meeting - 1997,1997-03-25,1997-03-25,raise,hold,N,N,1997-02,1997-03-07,339.0,339.0,Both readings agree,339.0,Gain,Counted
+35,May 20 Meeting - 1997,1997-05-20,1997-05-20,hold,hold,Y,Y,1997-04,1997-05-02,142.0,142.0,Both readings agree,142.0,Gain,Counted
+36,July 1-2 Meeting - 1997,1997-07-01,1997-07-02,hold,hold,Y,Y,1997-05,1997-06-06,138.0,138.0,Both readings agree,138.0,Gain,Counted
+37,August 19 Meeting - 1997,1997-08-19,1997-08-19,hold,hold,Y,Y,1997-07,1997-08-01,316.0,316.0,Both readings agree,316.0,Gain,Counted
+38,September 30 Meeting - 1997,1997-09-30,1997-09-30,hold,hold,N,Y,1997-08,1997-09-05,49.0,49.0,Both readings agree,49.0,Gain,Counted
+39,November 12 Meeting - 1997,1997-11-12,1997-11-12,hold,hold,N,Y,1997-10,1997-11-07,284.0,284.0,Both readings agree,284.0,Gain,Counted
+40,December 16 Meeting - 1997,1997-12-16,1997-12-16,hold,hold,N,Y,1997-11,1997-12-05,404.0,404.0,Both readings agree,404.0,Gain,Counted
+41,February 3-4 Meeting - 1998,1998-02-03,1998-02-04,hold,hold,N,Y,1997-12,1998-01-09,370.0,370.0,Both readings agree,370.0,Gain,Counted
+42,March 31 Meeting - 1998,1998-03-31,1998-03-31,hold,hold,N,N,1998-02,1998-03-06,310.0,310.0,Both readings agree,310.0,Gain,Counted
+43,May 19 Meeting - 1998,1998-05-19,1998-05-19,hold,hold,N,N,1998-04,1998-05-08,262.0,262.0,Both readings agree,262.0,Gain,Counted
+44,June 30-July 1 Meeting - 1998,1998-06-30,1998-07-01,hold,hold,N,N,1998-05,1998-06-05,296.0,296.0,Both readings agree,296.0,Gain,Counted
+45,August 18 Meeting - 1998,1998-08-18,1998-08-18,hold,cut,N,N,1998-07,1998-08-07,66.0,66.0,Both readings agree,66.0,Gain,Counted
+47,September 29 Meeting - 1998,1998-09-29,1998-09-29,cut,cut,N,N,1998-08,1998-09-04,365.0,365.0,Both readings agree,365.0,Gain,Counted
+49,November 17 Meeting - 1998,1998-11-17,1998-11-17,cut,hold,N,N,1998-10,1998-11-05,116.0,116.0,Both readings agree,116.0,Gain,Counted
+50,December 22 Meeting - 1998,1998-12-22,1998-12-22,hold,hold,N,N,1998-11,1998-12-04,267.0,267.0,Both readings agree,267.0,Gain,Counted
+51,February 2-3 Meeting - 1999,1999-02-02,1999-02-03,hold,hold,N,N,1998-12,1999-01-08,378.0,378.0,Both readings agree,378.0,Gain,Counted
+52,March 30 Meeting - 1999,1999-03-30,1999-03-30,hold,hold,N,N,1999-02,1999-03-05,275.0,275.0,Both readings agree,275.0,Gain,Counted
+53,May 18 Meeting - 1999,1999-05-18,1999-05-18,hold,raise,N,N,1999-04,1999-05-07,234.0,234.0,Both readings agree,234.0,Gain,Counted
+54,June 29-30 Meeting - 1999,1999-06-29,1999-06-30,raise,raise,N,N,1999-05,1999-06-04,11.0,11.0,Both readings agree,11.0,Gain,Counted
+55,August 24 Meeting - 1999,1999-08-24,1999-08-24,raise,hold,Y,Y,1999-07,1999-08-06,310.0,310.0,Both readings agree,310.0,Gain,Counted
+56,October 5 Meeting - 1999,1999-10-05,1999-10-05,hold,raise,Y,Y,1999-08,1999-09-03,124.0,124.0,Both readings agree,124.0,Gain,Counted
+57,November 16 Meeting - 1999,1999-11-16,1999-11-16,raise,hold,Y,Y,1999-10,1999-11-05,310.0,310.0,Both readings agree,310.0,Gain,Counted
+58,December 21 Meeting - 1999,1999-12-21,1999-12-21,hold,raise,Y,Y,1999-11,1999-12-03,234.0,234.0,Both readings agree,234.0,Gain,Counted
+59,February 1-2 Meeting - 2000,2000-02-01,2000-02-02,raise,raise,Y,Y,1999-12,2000-01-19,315.0,315.0,Both readings agree,315.0,Gain,Counted
+60,March 21 Meeting - 2000,2000-03-21,2000-03-21,raise,raise,Y,Y,2000-02,2000-03-03,,43.0,Table only: no number read from the headline sentence,43.0,Gain,Counted
+61,May 16 Meeting - 2000,2000-05-16,2000-05-16,raise,hold,Y,Y,2000-04,2000-05-05,340.0,340.0,Both readings agree,340.0,Gain,Counted
+62,June 27-28 Meeting - 2000,2000-06-27,2000-06-28,hold,hold,Y,Y,2000-05,2000-06-02,231.0,231.0,Both readings agree,231.0,Gain,Counted
+63,August 22 Meeting - 2000,2000-08-22,2000-08-22,hold,hold,Y,Y,2000-07,2000-08-04,-108.0,-108.0,Both readings agree,-108.0,Fell,Counted
+64,October 3 Meeting - 2000,2000-10-03,2000-10-03,hold,hold,Y,Y,2000-08,2000-09-01,,-105.0,Table only: no number read from the headline sentence,-105.0,Fell,Counted
+65,November 15 Meeting - 2000,2000-11-15,2000-11-15,hold,hold,Y,Y,2000-10,2000-11-03,,137.0,Table only: no number read from the headline sentence,137.0,Gain,Counted
+66,December 19 Meeting - 2000,2000-12-19,2000-12-19,hold,cut,N,Y,2000-11,2000-12-08,,94.0,Table only: no number read from the headline sentence,94.0,Gain,Counted
+68,January 30-31 Meeting - 2001,2001-01-30,2001-01-31,cut,cut,N,N,2000-12,2001-01-05,105.0,105.0,Both readings agree,105.0,Gain,Counted
+69,March 20 Meeting - 2001,2001-03-20,2001-03-20,cut,cut,N,N,2001-02,2001-03-09,,135.0,Table only: no number read from the headline sentence,135.0,Gain,Counted
+72,May 15 Meeting - 2001,2001-05-15,2001-05-15,cut,cut,N,N,2001-04,2001-05-04,,-223.0,Table only: no number read from the headline sentence,-223.0,Fell,Counted
+73,June 26-27 Meeting - 2001,2001-06-26,2001-06-27,cut,cut,N,N,2001-05,2001-06-01,,-19.0,Table only: no number read from the headline sentence,-19.0,Fell,Counted
+74,August 21 Meeting - 2001,2001-08-21,2001-08-21,cut,cut,N,N,2001-07,2001-08-03,-42.0,-42.0,Both readings agree,-42.0,Fell,Counted
+77,October 2 Meeting - 2001,2001-10-02,2001-10-02,cut,cut,N,N,2001-08,2001-09-07,-113.0,-113.0,Both readings agree,-113.0,Fell,Counted
+78,November 6 Meeting - 2001,2001-11-06,2001-11-06,cut,cut,N,N,2001-10,2001-11-02,-415.0,-415.0,Both readings agree,-415.0,Fell,Counted
+79,December 11 Meeting - 2001,2001-12-11,2001-12-11,cut,hold,N,N,2001-11,2001-12-07,-331.0,-331.0,Both readings agree,-331.0,Fell,Counted
+80,January 29-30 Meeting - 2002,2002-01-29,2002-01-30,hold,hold,N,N,2001-12,2002-01-04,-124.0,-124.0,Both readings agree,-124.0,Fell,Counted
+81,March 19 Meeting - 2002,2002-03-19,2002-03-19,hold,hold,N,N,2002-02,2002-03-08,66.0,66.0,Both readings agree,66.0,Gain,Counted
+82,May 7 Meeting - 2002,2002-05-07,2002-05-07,hold,hold,N,N,2002-04,2002-05-03,43.0,43.0,Both readings agree,43.0,Gain,Counted
+83,June 25-26 Meeting - 2002,2002-06-25,2002-06-26,hold,hold,N,N,2002-05,2002-06-07,,41.0,Table only: no number read from the headline sentence,41.0,Gain,Counted
+84,August 13 Meeting - 2002,2002-08-13,2002-08-13,hold,hold,N,N,2002-07,2002-08-02,,6.0,Table only: no number read from the headline sentence,6.0,Gain,Counted
+85,September 24 Meeting - 2002,2002-09-24,2002-09-24,hold,cut,N,N,2002-08,2002-09-06,,39.0,Table only: no number read from the headline sentence,39.0,Gain,Counted
+86,November 6 Meeting - 2002,2002-11-06,2002-11-06,cut,hold,N,N,2002-10,2002-11-01,,-5.0,Table only: no number read from the headline sentence,-5.0,Fell,Counted
+87,December 10 Meeting - 2002,2002-12-10,2002-12-10,hold,hold,N,N,2002-11,2002-12-06,-40.0,-40.0,Both readings agree,-40.0,Fell,Counted
+88,January 28-29 Meeting - 2003,2003-01-28,2003-01-29,hold,hold,N,N,2002-12,2003-01-10,-101.0,-101.0,Both readings agree,-101.0,Fell,Counted
+89,March 18 Meeting - 2003,2003-03-18,2003-03-18,hold,hold,N,N,2003-02,2003-03-07,-308.0,-308.0,Both readings agree,-308.0,Fell,Counted
+94,May 6 Meeting - 2003,2003-05-06,2003-05-06,hold,cut,N,N,2003-04,2003-05-02,-48.0,-48.0,Both readings agree,-48.0,Fell,Counted
+95,June 24-25 Meeting - 2003,2003-06-24,2003-06-25,cut,hold,N,N,2003-05,2003-06-06,-17.0,-17.0,Both readings agree,-17.0,Fell,Counted
+96,August 12 Meeting - 2003,2003-08-12,2003-08-12,hold,hold,N,N,2003-07,2003-08-01,,-44.0,Table only: no number read from the headline sentence,-44.0,Fell,Counted
+98,September 16 Meeting - 2003,2003-09-16,2003-09-16,hold,hold,N,N,2003-08,2003-09-05,-93.0,-93.0,Both readings agree,-93.0,Fell,Counted
+99,October 28 Meeting - 2003,2003-10-28,2003-10-28,hold,hold,N,N,2003-09,2003-10-03,,57.0,Table only: no number read from the headline sentence,57.0,Gain,Counted
+100,December 9 Meeting - 2003,2003-12-09,2003-12-09,hold,hold,N,N,2003-11,2003-12-05,57.0,57.0,Both readings agree,57.0,Gain,Counted
+101,January 27-28 Meeting - 2004,2004-01-27,2004-01-28,hold,hold,N,N,2003-12,2004-01-09,1.0,1.0,Both readings agree,1.0,Gain,Counted
+102,March 16 Meeting - 2004,2004-03-16,2004-03-16,hold,hold,N,N,2004-02,2004-03-05,,21.0,Table only: no number read from the headline sentence,21.0,Gain,Counted
+103,May 4 Meeting - 2004,2004-05-04,2004-05-04,hold,raise,N,N,2004-03,2004-04-02,308.0,308.0,Both readings agree,308.0,Gain,Counted
+104,June 29-30 Meeting - 2004,2004-06-29,2004-06-30,raise,raise,N,N,2004-05,2004-06-04,248.0,248.0,Both readings agree,248.0,Gain,Counted
+105,August 10 Meeting - 2004,2004-08-10,2004-08-10,raise,raise,Y,Y,2004-07,2004-08-06,,32.0,Table only: no number read from the headline sentence,32.0,Gain,Counted
+106,September 21 Meeting - 2004,2004-09-21,2004-09-21,raise,raise,Y,Y,2004-08,2004-09-03,144.0,144.0,Both readings agree,144.0,Gain,Counted
+107,November 10 Meeting - 2004,2004-11-10,2004-11-10,raise,raise,Y,Y,2004-10,2004-11-05,337.0,337.0,Both readings agree,337.0,Gain,Counted
+108,December 14 Meeting - 2004,2004-12-14,2004-12-14,raise,raise,Y,Y,2004-11,2004-12-03,112.0,112.0,Both readings agree,112.0,Gain,Counted
+109,February 1-2 Meeting - 2005,2005-02-01,2005-02-02,raise,raise,Y,Y,2004-12,2005-01-07,157.0,157.0,Both readings agree,157.0,Gain,Counted
+110,March 22 Meeting - 2005,2005-03-22,2005-03-22,raise,raise,Y,Y,2005-02,2005-03-04,262.0,262.0,Both readings agree,262.0,Gain,Counted
+111,May 3 Meeting - 2005,2005-05-03,2005-05-03,raise,raise,Y,Y,2005-03,2005-04-01,110.0,110.0,Both readings agree,110.0,Gain,Counted
+112,June 29-30 Meeting - 2005,2005-06-29,2005-06-30,raise,raise,Y,Y,2005-05,2005-06-03,,78.0,Table only: no number read from the headline sentence,78.0,Gain,Counted
+113,August 9 Meeting - 2005,2005-08-09,2005-08-09,raise,raise,Y,Y,2005-07,2005-08-05,,207.0,Table only: no number read from the headline sentence,207.0,Gain,Counted
+114,September 20 Meeting - 2005,2005-09-20,2005-09-20,raise,raise,Y,Y,2005-08,2005-09-02,169.0,169.0,Both readings agree,169.0,Gain,Counted
+115,November 1 Meeting - 2005,2005-11-01,2005-11-01,raise,raise,Y,Y,2005-09,2005-10-07,-35.0,-35.0,Both readings agree,-35.0,Fell,Counted
+116,December 13 Meeting - 2005,2005-12-13,2005-12-13,raise,raise,Y,Y,2005-11,2005-12-02,215.0,215.0,Both readings agree,215.0,Gain,Counted
+117,January 31 Meeting - 2006,2006-01-31,2006-01-31,raise,raise,Y,Y,2005-12,2006-01-06,108.0,108.0,Both readings agree,108.0,Gain,Counted
+118,March 27-28 Meeting - 2006,2006-03-27,2006-03-28,raise,raise,Y,Y,2006-02,2006-03-10,243.0,243.0,Both readings agree,243.0,Gain,Counted
+119,May 10 Meeting - 2006,2006-05-10,2006-05-10,raise,raise,Y,Y,2006-04,2006-05-05,138.0,138.0,Both readings agree,138.0,Gain,Counted
+120,June 28-29 Meeting - 2006,2006-06-28,2006-06-29,raise,hold,Y,Y,2006-05,2006-06-02,75.0,75.0,Both readings agree,75.0,Gain,Counted
+121,August 8 Meeting - 2006,2006-08-08,2006-08-08,hold,hold,Y,Y,2006-07,2006-08-04,113.0,113.0,Both readings agree,113.0,Gain,Counted
+122,September 20 Meeting - 2006,2006-09-20,2006-09-20,hold,hold,Y,Y,2006-08,2006-09-01,128.0,128.0,Both readings agree,128.0,Gain,Counted
+123,October 24-25 Meeting - 2006,2006-10-24,2006-10-25,hold,hold,Y,Y,2006-09,2006-10-06,51.0,51.0,Both readings agree,51.0,Gain,Counted
+124,December 12 Meeting - 2006,2006-12-12,2006-12-12,hold,hold,Y,Y,2006-11,2006-12-08,132.0,132.0,Both readings agree,132.0,Gain,Counted
+125,January 30-31 Meeting - 2007,2007-01-30,2007-01-31,hold,hold,N,Y,2006-12,2007-01-05,167.0,167.0,Both readings agree,167.0,Gain,Counted
+126,March 20-21 Meeting - 2007,2007-03-20,2007-03-21,hold,hold,N,Y,2007-02,2007-03-09,97.0,97.0,Both readings agree,97.0,Gain,Counted
+127,May 9 Meeting - 2007,2007-05-09,2007-05-09,hold,hold,N,Y,2007-04,2007-05-04,88.0,88.0,Both readings agree,88.0,Gain,Counted
+128,June 27-28 Meeting - 2007,2007-06-27,2007-06-28,hold,hold,N,Y,2007-05,2007-06-01,157.0,157.0,Both readings agree,157.0,Gain,Counted
+129,August 7 Meeting - 2007,2007-08-07,2007-08-07,hold,cut,N,N,2007-07,2007-08-03,92.0,92.0,Both readings agree,92.0,Gain,Counted
+132,September 18 Meeting - 2007,2007-09-18,2007-09-18,cut,cut,N,N,2007-08,2007-09-07,-4.0,-4.0,Both readings agree,-4.0,Fell,Counted
+133,October 30-31 Meeting - 2007,2007-10-30,2007-10-31,cut,cut,N,N,2007-09,2007-10-05,110.0,110.0,Both readings agree,110.0,Gain,Counted
+135,December 11 Meeting - 2007,2007-12-11,2007-12-11,cut,cut,N,N,2007-11,2007-12-07,94.0,94.0,Both readings agree,94.0,Gain,Counted
+138,January 29-30 Meeting - 2008,2008-01-29,2008-01-30,cut,cut,N,N,2007-12,2008-01-04,18.0,18.0,Both readings agree,18.0,Gain,Counted
+140,March 18 Meeting - 2008,2008-03-18,2008-03-18,cut,cut,N,N,2008-02,2008-03-07,-63.0,-63.0,Both readings agree,-63.0,Fell,Counted
+141,April 29-30 Meeting - 2008,2008-04-29,2008-04-30,cut,hold,N,N,2008-03,2008-04-04,-80.0,-80.0,Both readings agree,-80.0,Fell,Counted
+142,June 24-25 Meeting - 2008,2008-06-24,2008-06-25,hold,hold,N,N,2008-05,2008-06-06,-49.0,-49.0,Both readings agree,-49.0,Fell,Counted
+144,August 5 Meeting - 2008,2008-08-05,2008-08-05,hold,hold,N,N,2008-07,2008-08-01,-51.0,-51.0,Both readings agree,-51.0,Fell,Counted
+145,September 16 Meeting - 2008,2008-09-16,2008-09-16,hold,cut,N,N,2008-08,2008-09-05,-84.0,-84.0,Both readings agree,-84.0,Fell,Counted
+148,October 28-29 Meeting - 2008,2008-10-28,2008-10-29,cut,cut,N,N,2008-09,2008-10-03,-159.0,-159.0,Both readings agree,-159.0,Fell,Counted
+149,December 15-16 Meeting - 2008,2008-12-15,2008-12-16,cut,hold,N,N,2008-11,2008-12-05,-533.0,-533.0,Both readings agree,-533.0,Fell,Counted
+151,January 27-28 Meeting - 2009,2009-01-27,2009-01-28,hold,hold,N,N,2008-12,2009-01-09,-524.0,-524.0,Both readings agree,-524.0,Fell,Counted
+153,March 17-18 Meeting - 2009,2009-03-17,2009-03-18,hold,hold,N,N,2009-02,2009-03-06,-651.0,-651.0,Both readings agree,-651.0,Fell,Counted
+154,April 28-29 Meeting - 2009,2009-04-28,2009-04-29,hold,hold,N,N,2009-03,2009-04-03,-663.0,-663.0,Both readings agree,-663.0,Fell,Counted
+156,June 23-24 Meeting - 2009,2009-06-23,2009-06-24,hold,hold,N,N,2009-05,2009-06-05,-345.0,-345.0,Both readings agree,-345.0,Fell,Counted
+157,August 11-12 Meeting - 2009,2009-08-11,2009-08-12,hold,hold,N,N,2009-07,2009-08-07,-247.0,-247.0,Both readings agree,-247.0,Fell,Counted
+158,September 22-23 Meeting - 2009,2009-09-22,2009-09-23,hold,hold,N,N,2009-08,2009-09-04,-216.0,-216.0,Both readings agree,-216.0,Fell,Counted
+159,November 3-4 Meeting - 2009,2009-11-03,2009-11-04,hold,hold,N,N,2009-09,2009-10-02,-263.0,-263.0,Both readings agree,-263.0,Fell,Counted
+160,December 15-16 Meeting - 2009,2009-12-15,2009-12-16,hold,hold,N,N,2009-11,2009-12-04,-11.0,-11.0,Both readings agree,-11.0,Fell,Counted
+161,January 26-27 Meeting - 2010,2010-01-26,2010-01-27,hold,hold,N,N,2009-12,2010-01-08,-85.0,-85.0,Both readings agree,-85.0,Fell,Counted
+162,March 16 Meeting - 2010,2010-03-16,2010-03-16,hold,hold,N,N,2010-02,2010-03-05,-36.0,-36.0,Both readings agree,-36.0,Fell,Counted
+163,April 27-28 Meeting - 2010,2010-04-27,2010-04-28,hold,hold,N,N,2010-03,2010-04-02,162.0,162.0,Both readings agree,162.0,Gain,Counted
+165,June 22-23 Meeting - 2010,2010-06-22,2010-06-23,hold,hold,N,N,2010-05,2010-06-04,431.0,431.0,Both readings agree,431.0,Gain,Counted
+166,August 10 Meeting - 2010,2010-08-10,2010-08-10,hold,hold,N,N,2010-07,2010-08-06,-131.0,-131.0,Both readings agree,-131.0,Fell,Counted
+167,September 21 Meeting - 2010,2010-09-21,2010-09-21,hold,hold,N,N,2010-08,2010-09-03,-54.0,-54.0,Both readings agree,-54.0,Fell,Counted
+169,November 2-3 Meeting - 2010,2010-11-02,2010-11-03,hold,hold,N,N,2010-09,2010-10-08,-95.0,-95.0,Both readings agree,-95.0,Fell,Counted
+170,December 14 Meeting - 2010,2010-12-14,2010-12-14,hold,hold,N,N,2010-11,2010-12-03,39.0,39.0,Both readings agree,39.0,Gain,Counted
+171,January 25-26 Meeting - 2011,2011-01-25,2011-01-26,hold,hold,N,N,2010-12,2011-01-07,103.0,103.0,Both readings agree,103.0,Gain,Counted
+172,March 15 Meeting - 2011,2011-03-15,2011-03-15,hold,hold,N,N,2011-02,2011-03-04,192.0,192.0,Both readings agree,192.0,Gain,Counted
+173,April 26-27 Meeting - 2011,2011-04-26,2011-04-27,hold,hold,N,N,2011-03,2011-04-01,216.0,216.0,Both readings agree,216.0,Gain,Counted
+174,June 21-22 Meeting - 2011,2011-06-21,2011-06-22,hold,hold,N,N,2011-05,2011-06-03,54.0,54.0,Both readings agree,54.0,Gain,Counted
+176,August 9 Meeting - 2011,2011-08-09,2011-08-09,hold,hold,N,N,2011-07,2011-08-05,117.0,117.0,Both readings agree,117.0,Gain,Counted
+177,September 20-21 Meeting - 2011,2011-09-20,2011-09-21,hold,hold,N,N,2011-08,2011-09-02,0.0,0.0,Both readings agree,0.0,Zero,Counted
+178,November 1-2 Meeting - 2011,2011-11-01,2011-11-02,hold,hold,N,N,2011-09,2011-10-07,103.0,103.0,Both readings agree,103.0,Gain,Counted
+180,December 13 Meeting - 2011,2011-12-13,2011-12-13,hold,hold,N,N,2011-11,2011-12-02,120.0,120.0,Both readings agree,120.0,Gain,Counted
+181,January 24-25 Meeting - 2012,2012-01-24,2012-01-25,hold,hold,N,N,2011-12,2012-01-06,200.0,200.0,Both readings agree,200.0,Gain,Counted
+182,March 13 Meeting - 2012,2012-03-13,2012-03-13,hold,hold,N,N,2012-02,2012-03-09,227.0,227.0,Both readings agree,227.0,Gain,Counted
+183,April 24-25 Meeting - 2012,2012-04-24,2012-04-25,hold,hold,N,N,2012-03,2012-04-06,120.0,120.0,Both readings agree,120.0,Gain,Counted
+184,June 19-20 Meeting - 2012,2012-06-19,2012-06-20,hold,hold,N,N,2012-05,2012-06-01,69.0,69.0,Both readings agree,69.0,Gain,Counted
+185,July 31-August 1 Meeting - 2012,2012-07-31,2012-08-01,hold,hold,N,N,2012-06,2012-07-06,80.0,80.0,Both readings agree,80.0,Gain,Counted
+186,September 12-13 Meeting - 2012,2012-09-12,2012-09-13,hold,hold,N,N,2012-08,2012-09-07,96.0,96.0,Both readings agree,96.0,Gain,Counted
+187,October 23-24 Meeting - 2012,2012-10-23,2012-10-24,hold,hold,N,N,2012-09,2012-10-05,114.0,114.0,Both readings agree,114.0,Gain,Counted
+188,December 11-12 Meeting - 2012,2012-12-11,2012-12-12,hold,hold,N,N,2012-11,2012-12-07,146.0,146.0,Both readings agree,146.0,Gain,Counted
+189,January 29-30 Meeting - 2013,2013-01-29,2013-01-30,hold,hold,N,N,2012-12,2013-01-04,155.0,155.0,Both readings agree,155.0,Gain,Counted
+190,March 19-20 Meeting - 2013,2013-03-19,2013-03-20,hold,hold,N,N,2013-02,2013-03-08,236.0,236.0,Both readings agree,236.0,Gain,Counted
+191,April/May 30-1 Meeting - 2013,2013-04-30,2013-05-01,hold,hold,N,N,2013-03,2013-04-05,88.0,88.0,Both readings agree,88.0,Gain,Counted
+192,June 18-19 Meeting - 2013,2013-06-18,2013-06-19,hold,hold,N,N,2013-05,2013-06-07,175.0,175.0,Both readings agree,175.0,Gain,Counted
+193,July 30-31 Meeting - 2013,2013-07-30,2013-07-31,hold,hold,N,N,2013-06,2013-07-05,195.0,195.0,Both readings agree,195.0,Gain,Counted
+194,September 17-18 Meeting - 2013,2013-09-17,2013-09-18,hold,hold,N,N,2013-08,2013-09-06,169.0,169.0,Both readings agree,169.0,Gain,Counted
+196,October 29-30 Meeting - 2013,2013-10-29,2013-10-30,hold,hold,N,N,2013-09,2013-10-22,148.0,148.0,Both readings agree,148.0,Gain,Counted
+197,December 17-18 Meeting - 2013,2013-12-17,2013-12-18,hold,hold,N,N,2013-11,2013-12-06,203.0,203.0,Both readings agree,203.0,Gain,Counted
+198,January 28-29 Meeting - 2014,2014-01-28,2014-01-29,hold,hold,N,N,2013-12,2014-01-10,74.0,74.0,Both readings agree,74.0,Gain,Counted
+200,March 18-19 Meeting - 2014,2014-03-18,2014-03-19,hold,hold,N,N,2014-02,2014-03-07,175.0,175.0,Both readings agree,175.0,Gain,Counted
+201,April 29-30 Meeting - 2014,2014-04-29,2014-04-30,hold,hold,N,N,2014-03,2014-04-04,192.0,192.0,Both readings agree,192.0,Gain,Counted
+202,June 17-18 Meeting - 2014,2014-06-17,2014-06-18,hold,hold,N,N,2014-05,2014-06-06,217.0,217.0,Both readings agree,217.0,Gain,Counted
+203,July 29-30 Meeting - 2014,2014-07-29,2014-07-30,hold,hold,N,N,2014-06,2014-07-03,288.0,288.0,Both readings agree,288.0,Gain,Counted
+204,September 16-17 Meeting - 2014,2014-09-16,2014-09-17,hold,hold,N,N,2014-08,2014-09-05,142.0,142.0,Both readings agree,142.0,Gain,Counted
+205,October 28-29 Meeting - 2014,2014-10-28,2014-10-29,hold,hold,N,N,2014-09,2014-10-03,248.0,248.0,Both readings agree,248.0,Gain,Counted
+206,December 16-17 Meeting - 2014,2014-12-16,2014-12-17,hold,hold,N,N,2014-11,2014-12-05,321.0,321.0,Both readings agree,321.0,Gain,Counted
+207,January 27-28 Meeting - 2015,2015-01-27,2015-01-28,hold,hold,N,N,2014-12,2015-01-09,252.0,252.0,Both readings agree,252.0,Gain,Counted
+208,March 17-18 Meeting - 2015,2015-03-17,2015-03-18,hold,hold,N,N,2015-02,2015-03-06,295.0,295.0,Both readings agree,295.0,Gain,Counted
+209,April 28-29 Meeting - 2015,2015-04-28,2015-04-29,hold,hold,N,N,2015-03,2015-04-03,126.0,126.0,Both readings agree,126.0,Gain,Counted
+210,June 16-17 Meeting - 2015,2015-06-16,2015-06-17,hold,hold,N,N,2015-05,2015-06-05,280.0,280.0,Both readings agree,280.0,Gain,Counted
+211,July 28-29 Meeting - 2015,2015-07-28,2015-07-29,hold,hold,N,N,2015-06,2015-07-02,223.0,223.0,Both readings agree,223.0,Gain,Counted
+212,September 16-17 Meeting - 2015,2015-09-16,2015-09-17,hold,hold,N,N,2015-08,2015-09-04,173.0,173.0,Both readings agree,173.0,Gain,Counted
+213,October 27-28 Meeting - 2015,2015-10-27,2015-10-28,hold,raise,N,N,2015-09,2015-10-02,142.0,142.0,Both readings agree,142.0,Gain,Counted
+214,December 15-16 Meeting - 2015,2015-12-15,2015-12-16,raise,hold,N,N,2015-11,2015-12-04,211.0,211.0,Both readings agree,211.0,Gain,Counted
+215,January 26-27 Meeting - 2016,2016-01-26,2016-01-27,hold,hold,Y,Y,2015-12,2016-01-08,292.0,292.0,Both readings agree,292.0,Gain,Counted
+216,March 15-16 Meeting - 2016,2016-03-15,2016-03-16,hold,hold,Y,Y,2016-02,2016-03-04,242.0,242.0,Both readings agree,242.0,Gain,Counted
+217,April 26-27 Meeting - 2016,2016-04-26,2016-04-27,hold,hold,Y,Y,2016-03,2016-04-01,215.0,215.0,Both readings agree,215.0,Gain,Counted
+218,June 14-15 Meeting - 2016,2016-06-14,2016-06-15,hold,hold,Y,Y,2016-05,2016-06-03,38.0,38.0,Both readings agree,38.0,Gain,Counted
+219,July 26-27 Meeting - 2016,2016-07-26,2016-07-27,hold,hold,N,Y,2016-06,2016-07-08,287.0,287.0,Both readings agree,287.0,Gain,Counted
+220,September 20-21 Meeting - 2016,2016-09-20,2016-09-21,hold,hold,N,Y,2016-08,2016-09-02,151.0,151.0,Both readings agree,151.0,Gain,Counted
+221,November 1-2 Meeting - 2016,2016-11-01,2016-11-02,hold,raise,N,Y,2016-09,2016-10-07,156.0,156.0,Both readings agree,156.0,Gain,Counted
+222,December 13-14 Meeting - 2016,2016-12-13,2016-12-14,raise,hold,N,Y,2016-11,2016-12-02,178.0,178.0,Both readings agree,178.0,Gain,Counted
+223,Jan/Feb 31-1 Meeting - 2017,2017-01-31,2017-02-01,hold,raise,Y,Y,2016-12,2017-01-06,156.0,156.0,Both readings agree,156.0,Gain,Counted
+224,March 14-15 Meeting - 2017,2017-03-14,2017-03-15,raise,hold,Y,Y,2017-02,2017-03-10,235.0,235.0,Both readings agree,235.0,Gain,Counted
+225,May 2-3 Meeting - 2017,2017-05-02,2017-05-03,hold,raise,Y,Y,2017-03,2017-04-07,98.0,98.0,Both readings agree,98.0,Gain,Counted
+226,June 13-14 Meeting - 2017,2017-06-13,2017-06-14,raise,hold,Y,Y,2017-05,2017-06-02,138.0,138.0,Both readings agree,138.0,Gain,Counted
+227,July 25-26 Meeting - 2017,2017-07-25,2017-07-26,hold,hold,Y,Y,2017-06,2017-07-07,222.0,222.0,Both readings agree,222.0,Gain,Counted
+228,September 19-20 Meeting - 2017,2017-09-19,2017-09-20,hold,hold,Y,Y,2017-08,2017-09-01,156.0,156.0,Both readings agree,156.0,Gain,Counted
+229,Oct/Nov 31-1 Meeting - 2017,2017-10-31,2017-11-01,hold,raise,Y,Y,2017-09,2017-10-06,-33.0,-33.0,Both readings agree,-33.0,Fell,Counted
+230,December 12-13 Meeting - 2017,2017-12-12,2017-12-13,raise,hold,Y,Y,2017-11,2017-12-08,228.0,228.0,Both readings agree,228.0,Gain,Counted
+231,January 30-31 Meeting - 2018,2018-01-30,2018-01-31,hold,raise,Y,Y,2017-12,2018-01-05,148.0,148.0,Both readings agree,148.0,Gain,Counted
+232,March 20-21 Meeting - 2018,2018-03-20,2018-03-21,raise,hold,Y,Y,2018-02,2018-03-09,313.0,313.0,Both readings agree,313.0,Gain,Counted
+233,May 1-2 Meeting - 2018,2018-05-01,2018-05-02,hold,raise,Y,Y,2018-03,2018-04-06,103.0,103.0,Both readings agree,103.0,Gain,Counted
+234,June 12-13 Meeting - 2018,2018-06-12,2018-06-13,raise,hold,Y,Y,2018-05,2018-06-01,223.0,223.0,Both readings agree,223.0,Gain,Counted
+235,Jul/Aug 31-1 Meeting - 2018,2018-07-31,2018-08-01,hold,raise,Y,Y,2018-06,2018-07-06,213.0,213.0,Both readings agree,213.0,Gain,Counted
+236,September 25-26 Meeting - 2018,2018-09-25,2018-09-26,raise,hold,Y,Y,2018-08,2018-09-07,201.0,201.0,Both readings agree,201.0,Gain,Counted
+237,November 7-8 Meeting - 2018,2018-11-07,2018-11-08,hold,raise,Y,Y,2018-10,2018-11-02,250.0,250.0,Both readings agree,250.0,Gain,Counted
+238,December 18-19 Meeting - 2018,2018-12-18,2018-12-19,raise,hold,Y,Y,2018-11,2018-12-07,155.0,155.0,Both readings agree,155.0,Gain,Counted
+239,January 29-30 Meeting - 2019,2019-01-29,2019-01-30,hold,hold,Y,Y,2018-12,2019-01-04,312.0,312.0,Both readings agree,312.0,Gain,Counted
+240,March 19-20 Meeting - 2019,2019-03-19,2019-03-20,hold,hold,Y,Y,2019-02,2019-03-08,20.0,20.0,Both readings agree,20.0,Gain,Counted
+241,April/May 30-1 Meeting - 2019,2019-04-30,2019-05-01,hold,hold,Y,Y,2019-03,2019-04-05,196.0,196.0,Both readings agree,196.0,Gain,Counted
+242,June 18-19 Meeting - 2019,2019-06-18,2019-06-19,hold,cut,Y,Y,2019-05,2019-06-07,75.0,75.0,Both readings agree,75.0,Gain,Counted
+243,July 30-31 Meeting - 2019,2019-07-30,2019-07-31,cut,cut,N,Y,2019-06,2019-07-05,224.0,224.0,Both readings agree,224.0,Gain,Counted
+244,September 17-18 Meeting - 2019,2019-09-17,2019-09-18,cut,cut,N,N,2019-08,2019-09-06,130.0,130.0,Both readings agree,130.0,Gain,Counted
+246,October 29-30 Meeting - 2019,2019-10-29,2019-10-30,cut,hold,N,N,2019-09,2019-10-04,136.0,136.0,Both readings agree,136.0,Gain,Counted
+247,December 10-11 Meeting - 2019,2019-12-10,2019-12-11,hold,hold,N,N,2019-11,2019-12-06,266.0,266.0,Both readings agree,266.0,Gain,Counted
+248,January 28-29 Meeting - 2020,2020-01-28,2020-01-29,hold,hold,N,N,2019-12,2020-01-10,145.0,145.0,Both readings agree,145.0,Gain,Counted
+255,April 28-29 Meeting - 2020,2020-04-28,2020-04-29,hold,hold,N,N,2020-03,2020-04-03,-701.0,-701.0,Both readings agree,-701.0,Fell,Counted
+256,June 9-10 Meeting - 2020,2020-06-09,2020-06-10,hold,hold,N,N,2020-05,2020-06-05,2500.0,2509.0,Both agree (the headline is rounded to 0.1 million),2509.0,Gain,Counted
+257,July 28-29 Meeting - 2020,2020-07-28,2020-07-29,hold,hold,N,N,2020-06,2020-07-02,4800.0,4800.0,Both readings agree,4800.0,Gain,Counted
+259,September 15-16 Meeting - 2020,2020-09-15,2020-09-16,hold,hold,N,N,2020-08,2020-09-04,1400.0,1371.0,Both agree (the headline is rounded to 0.1 million),1371.0,Gain,Counted
+260,November 4-5 Meeting - 2020,2020-11-04,2020-11-05,hold,hold,N,N,2020-09,2020-10-02,661.0,661.0,Both readings agree,661.0,Gain,Counted
+261,December 15-16 Meeting - 2020,2020-12-15,2020-12-16,hold,hold,N,N,2020-11,2020-12-04,245.0,245.0,Both readings agree,245.0,Gain,Counted
+262,January 26-27 - 2021,2021-01-26,2021-01-27,hold,hold,N,N,2020-12,2021-01-08,-140.0,-140.0,Both readings agree,-140.0,Fell,Counted
+263,March 16-17* - 2021,2021-03-16,2021-03-17,hold,hold,N,N,2021-02,2021-03-05,379.0,379.0,Both readings agree,379.0,Gain,Counted
+264,April 27-28 - 2021,2021-04-27,2021-04-28,hold,hold,N,N,2021-03,2021-04-02,916.0,916.0,Both readings agree,916.0,Gain,Counted
+265,June 15-16* - 2021,2021-06-15,2021-06-16,hold,hold,N,N,2021-05,2021-06-04,559.0,559.0,Both readings agree,559.0,Gain,Counted
+266,July 27-28 - 2021,2021-07-27,2021-07-28,hold,hold,N,N,2021-06,2021-07-02,850.0,850.0,Both readings agree,850.0,Gain,Counted
+267,September 21-22* - 2021,2021-09-21,2021-09-22,hold,hold,N,N,2021-08,2021-09-03,235.0,235.0,Both readings agree,235.0,Gain,Counted
+268,November 2-3 - 2021,2021-11-02,2021-11-03,hold,hold,N,N,2021-09,2021-10-08,194.0,194.0,Both readings agree,194.0,Gain,Counted
+269,December 14-15* - 2021,2021-12-14,2021-12-15,hold,hold,N,N,2021-11,2021-12-03,210.0,210.0,Both readings agree,210.0,Gain,Counted
+270,January 25-26 - 2022,2022-01-25,2022-01-26,hold,raise,N,N,2021-12,2022-01-07,199.0,199.0,Both readings agree,199.0,Gain,Counted
+271,March 15-16* - 2022,2022-03-15,2022-03-16,raise,raise,N,N,2022-02,2022-03-04,678.0,678.0,Both readings agree,678.0,Gain,Counted
+272,May 3-4 - 2022,2022-05-03,2022-05-04,raise,raise,Y,Y,2022-03,2022-04-01,431.0,431.0,Both readings agree,431.0,Gain,Counted
+273,June 14-15* - 2022,2022-06-14,2022-06-15,raise,raise,Y,Y,2022-05,2022-06-03,390.0,390.0,Both readings agree,390.0,Gain,Counted
+274,July 26-27 - 2022,2022-07-26,2022-07-27,raise,raise,Y,Y,2022-06,2022-07-08,372.0,372.0,Both readings agree,372.0,Gain,Counted
+275,September 20-21* - 2022,2022-09-20,2022-09-21,raise,raise,Y,Y,2022-08,2022-09-02,315.0,315.0,Both readings agree,315.0,Gain,Counted
+276,November 1-2 - 2022,2022-11-01,2022-11-02,raise,raise,Y,Y,2022-09,2022-10-07,263.0,263.0,Both readings agree,263.0,Gain,Counted
+277,December 13-14* - 2022,2022-12-13,2022-12-14,raise,raise,Y,Y,2022-11,2022-12-02,263.0,263.0,Both readings agree,263.0,Gain,Counted
+278,Jan/Feb 31-1 - 2023,2023-01-31,2023-02-01,raise,raise,Y,Y,2022-12,2023-01-06,223.0,223.0,Both readings agree,223.0,Gain,Counted
+279,March 21-22* - 2023,2023-03-21,2023-03-22,raise,raise,Y,Y,2023-02,2023-03-10,311.0,311.0,Both readings agree,311.0,Gain,Counted
+280,May 2-3 - 2023,2023-05-02,2023-05-03,raise,hold,Y,Y,2023-03,2023-04-07,236.0,236.0,Both readings agree,236.0,Gain,Counted
+281,June 13-14* - 2023,2023-06-13,2023-06-14,hold,raise,Y,Y,2023-05,2023-06-02,339.0,339.0,Both readings agree,339.0,Gain,Counted
+282,July 25-26 - 2023,2023-07-25,2023-07-26,raise,hold,Y,Y,2023-06,2023-07-07,209.0,209.0,Both readings agree,209.0,Gain,Counted
+283,September 19-20* - 2023,2023-09-19,2023-09-20,hold,hold,Y,Y,2023-08,2023-09-01,187.0,187.0,Both readings agree,187.0,Gain,Counted
+284,Oct/Nov 31-1 - 2023,2023-10-31,2023-11-01,hold,hold,Y,Y,2023-09,2023-10-06,336.0,336.0,Both readings agree,336.0,Gain,Counted
+285,December 12-13* - 2023,2023-12-12,2023-12-13,hold,hold,Y,Y,2023-11,2023-12-08,199.0,199.0,Both readings agree,199.0,Gain,Counted
+286,January 30-31 - 2024,2024-01-30,2024-01-31,hold,hold,N,Y,2023-12,2024-01-05,216.0,216.0,Both readings agree,216.0,Gain,Counted
+287,March 19-20* - 2024,2024-03-19,2024-03-20,hold,hold,N,Y,2024-02,2024-03-08,275.0,275.0,Both readings agree,275.0,Gain,Counted
+288,Apr/May 30-1 - 2024,2024-04-30,2024-05-01,hold,hold,N,Y,2024-03,2024-04-05,303.0,303.0,Both readings agree,303.0,Gain,Counted
+289,June 11-12* - 2024,2024-06-11,2024-06-12,hold,hold,N,Y,2024-05,2024-06-07,272.0,272.0,Both readings agree,272.0,Gain,Counted
+290,July 30-31 - 2024,2024-07-30,2024-07-31,hold,cut,N,N,2024-06,2024-07-05,206.0,206.0,Both readings agree,206.0,Gain,Counted
+291,September 17-18* - 2024,2024-09-17,2024-09-18,cut,cut,N,N,2024-08,2024-09-06,142.0,142.0,Both readings agree,142.0,Gain,Counted
+292,November 6-7 - 2024,2024-11-06,2024-11-07,cut,cut,N,N,2024-10,2024-11-01,12.0,12.0,Both readings agree,12.0,Gain,Counted
+293,December 17-18* - 2024,2024-12-17,2024-12-18,cut,hold,N,N,2024-11,2024-12-06,227.0,227.0,Both readings agree,227.0,Gain,Counted
+294,January 28-29 - 2025,2025-01-28,2025-01-29,hold,hold,N,N,2024-12,2025-01-10,256.0,256.0,Both readings agree,256.0,Gain,Counted
+295,March 18-19* - 2025,2025-03-18,2025-03-19,hold,hold,N,N,2025-02,2025-03-07,151.0,151.0,Both readings agree,151.0,Gain,Counted
+296,May 6-7 - 2025,2025-05-06,2025-05-07,hold,hold,N,N,2025-04,2025-05-02,177.0,177.0,Both readings agree,177.0,Gain,Counted
+297,June 17-18* - 2025,2025-06-17,2025-06-18,hold,hold,N,N,2025-05,2025-06-06,139.0,139.0,Both readings agree,139.0,Gain,Counted
+298,July 29-30 - 2025,2025-07-29,2025-07-30,hold,cut,N,N,2025-06,2025-07-03,147.0,147.0,Both readings agree,147.0,Gain,Counted
+300,September 16-17* - 2025,2025-09-16,2025-09-17,cut,cut,N,N,2025-08,2025-09-05,,22.0,Table only: no number read from the headline sentence,22.0,Gain,Counted
+301,October 28-29 - 2025,2025-10-28,2025-10-29,cut,cut,N,N,2025-08,2025-09-05,,22.0,Table only: no number read from the headline sentence,22.0,Gain,Counted
+302,December 9-10* - 2025,2025-12-09,2025-12-10,cut,hold,N,N,2025-09,2025-11-20,119.0,119.0,Both readings agree,119.0,Gain,Counted
+303,January 27-28 - 2026,2026-01-27,2026-01-28,hold,hold,N,N,2025-12,2026-01-09,50.0,50.0,Both readings agree,50.0,Gain,Counted
+304,March 17-18* - 2026,2026-03-17,2026-03-18,hold,hold,N,N,2026-02,2026-03-06,-92.0,-92.0,Both readings agree,-92.0,Fell,Counted
+305,April 28-29 - 2026,2026-04-28,2026-04-29,hold,hold,N,N,2026-03,2026-04-03,178.0,178.0,Both readings agree,178.0,Gain,Counted
+306,June 16-17* - 2026,2026-06-16,2026-06-17,hold,hold,N,N,2026-05,2026-06-05,172.0,172.0,Both readings agree,172.0,Gain,Counted
+307,July 28-29 - 2026,2026-07-28,2026-07-29,hold,raise,N,N,2026-06,2026-07-02,57.0,57.0,Both readings agree,57.0,Gain,Counted
+308,September 15-16* - 2026,2026-09-15,2026-09-16,raise,hold,N,N,2026-08,2026-09-04,162.0,162.0,Both readings agree,162.0,Gain,Counted
+309,October 27-28 - 2026,2026-10-27,2026-10-28,hold,pending (the NEXT row),Y,Y,2026-09,2026-10-02,29.0,29.0,Both readings agree,29.0,Gain,Counted
+310,December 8-9* - 2026,2026-12-08,2026-12-09,pending,,Y,Y,2026-11,2026-12-04,-6.0,-6.0,Both readings agree,-6.0,Fell,"Next case, not counted"
