@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After a late-filing notice, does waiting for the report pay? — Full Test Report | Ground Truth</title>
+<meta name="description" content="After a late-filing notice, did waiting for the quarterly report beat buying the next day? 236 big-company late filings since 2011, and 53,976 notices in the SEC’s own record.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>After a late-filing notice, does waiting for the report pay?</h1>
+<p class="meta">Every late-filing notice for a quarterly report in the SEC’s filing index since 2004 · big companies’ prices from Yahoo Finance, read December 5, 2026</p>
+<div class="verdict-box"><p class="v">Not reliable: waiting looked ahead, and so did ordinary stretches</p>
+<p>In these 236 late filings, waiting for the report more often ended ahead of buying the day after the notice, against SPY: 136 of 236. But the sealed placebo, the same comparison on the same stocks 120 sessions earlier, with no notice from the same company in the window, came out the same way (104 of 177), so by the sealed rules this price result is reported as NOT RELIABLE: the late filing cannot take credit for the tilt. When the report came within 5 days of the notice, as Nvidia says it intends, buying early was ahead in 31 of 77: no clear difference. 27 more were ties, the report coming so fast that both entered at the same close.</p>
+<p>What the filing record shows with no price at all: of 529 late-filing notices from big companies (a public float of $700 million or more), the report came within 30 days in 357 and not within a year in 22. Across all 53,976 notices with a full year to watch, it came within 5 days in 17,983 and not within a year in 13,491.</p></div>
+<h2>What the news said</h2>
+<p>On December 4, 2026, in The Motley Fool, carried on Yahoo Finance under the headline “Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here&#x27;s What Investors Should Do”, Jonathan Ponciano wrote: “So the smart move is to let the filing come to you. Wait for the full quarterly report before buying more, and read its risk factors and controls section closely.” (<a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-just-admitted-financial-controls-222416843.html">Jonathan Ponciano, The Motley Fool, on Yahoo Finance, December 4, 2026</a>). The writer’s stated reason, in the paragraph before: “The real risk is what comes next: whether the quarterly report adds new disclosures, whether the Taiwan review turns up export violations and possible penalties, and whether the investigation reaches further into management.” The same paragraph also suggests trimming an oversized holding: “If Nvidia is already a large part of your portfolio, this is a reasonable moment to potentially trim it back to a size you&#x27;d be comfortable holding through a few more months of headlines.” That line is context only; it is never tested here.</p>
+<p>Nvidia’s notice to the SEC, Form 12b-25, filed December 4, 2026 and accepted at 4:45 p.m. ET, after the market close: “NVIDIA will need additional time to complete the preparation of its Form 10-Q for the fiscal quarter ended October 25, 2026 and intends to file its Form 10-Q within the extension period.” It reports that “NVIDIA identified material weaknesses in its internal control over financial reporting”; that “These material weaknesses did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements.”; that on November 8, 2026, “the Board of Directors of NVIDIA, or the Board, commenced an independent investigation”; and that on December 3, 2026 it determined that management’s earlier conclusion on those controls “should no longer be relied upon” (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Form 12b-25, SEC EDGAR, December 4, 2026</a>). CNBC reported the same day: “Nvidia indicated the quarterly filing should be submitted by Wednesday.” (<a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html">CNBC, December 4, 2026</a>).</p>
+<p>Not a repeat of our hearings film: that film measured stocks after chief executives testified to Congress. This one measures late quarterly filings, from the SEC’s own filing record, and tests the rule to wait for the report before buying. It tests only the wait-for-the-report part of the writer's advice; it does not test reading the risk factors, the trim, or spreading the bet across other chip stocks, and it is not a forecast for Nvidia.</p>
+
+<h2>The rules</h2>
+<p>The notice list and these rules were sealed 2026-12-05 at 22:17 UTC, before any price was read for this test (seal <code>a44-prereg-lock-1</code>, fingerprint <code>f55cf4ecde97c59afb9269b045526bedcc252b1496ea6c9d8e532d354446a805</code>). Nvidia’s own notice of December 4, 2026 is in the list as the next case and never enters a count.</p>
+<p><b>Notices.</b> Every late-filing notice for a quarterly report (form NT 10-Q) in the SEC’s quarterly form indexes, 2004 to December 4, 2026: 55,272 rows, 54,907 counted. Left out, each marked in the sealed list: 109 repeat notices (a second notice from the same company within 60 days, with no report between them, is the same late report); 255 notices whose year of watching runs into the SEC’s index hole (its index files for 2012 Q2, Q3 and Q4 carry no rows, so a report filed then cannot be seen); and Nvidia’s notice, the next case.</p>
+<p><b>The report.</b> For each notice, the same company’s next quarterly report (form 10-Q, not an amendment) dated on or after the notice, if one came within 365 days. The index carries no period, so in rare cases this may be a later quarter’s report.</p>
+<p><b>Big companies.</b> A notice is in the big-company class when the latest public float the company reported to the SEC in machine-readable form, dated 182 to 548 days before the notice, was $700,000,000 or more: the size test for a large accelerated filer, Nvidia’s class. Only the float test is used, not the status’s other conditions. Machine-readable floats begin with the 2009 to 2011 phase-in, so the class, and the prices, start then.</p>
+<p><b>Buying early and waiting.</b> On SPY’s trading calendar: buying early enters at the close of the first session after the notice date; waiting enters at the close of the first session after the report date; both hold to the close of the 60th session after the notice date, the early entry being the 1st. If the report has not come by then, waiting never buys and its result is 0. Each is measured against SPY over the same closes: the stock’s price change minus SPY’s. The difference is buying early minus waiting, in percentage points. Prices are closes as Yahoo Finance reports them, adjusted for splits, with dividends not added, for the stock and for SPY; a late filing is priced only if its stock has a Yahoo close on every session of its window.</p>
+<p><b>The verdict rule.</b> Ties (the same entry close) are reported and left out of n. With n under 20 the record is TOO THIN to judge. Otherwise an exact two-sided sign test on the late filings where buying early ended ahead, out of n: p under 0.05 with more early wins is BUY-NOW AHEAD, with more waiting wins WAIT AHEAD; otherwise NO CLEAR DIFFERENCE. The median difference goes beside the count; the mean is reported once, never as the headline.</p>
+<p><b>The placebo check.</b> Every kept late filing moved back 120 sessions, same gaps, dropped if the moved window lacks a close or holds a notice from the same company, read by the same test. It must come out NO CLEAR DIFFERENCE. If it does not, every price verdict is reported as NOT RELIABLE.</p>
+<p><b>The worst case for buying early.</b> Big-company late filings that cannot be priced and whose report had not come by the end close: buying early held them and waiting never bought. Counted as wins for waiting, they test whether a buy-early verdict would stand. They lean toward waiting, except a company bought out at a premium inside the window.</p>
+<p><b>The one sealed sensitivity.</b> Only the late filings whose report came 0 to 5 days after the notice, the case Nvidia describes; the same test, reported beside the headline, never in its place.</p>
+<p><b>The count that needs no price.</b> For every counted notice with a full year to watch (notices to November 24, 2025), the days to the report, in five bins: 0 to 5 days (inside the extension: a quarterly report gets 5 calendar days past its due date, and the notice is due the next business day, so this bin can be generous by a day or a weekend), 6 to 30, 31 to 90, 91 to 365, and not within 365 days.</p>
+
+<h2>The screen and the news checks</h2>
+<p>A sealed screen read every session in every priced window: 1,239 flags on 944 sessions. F1, the stock moved 15% or more in a day: 321; F2, SPY moved 5% or more in a day: 29; F3, Yahoo&#x27;s adjusted-to-raw close ratio changed with no listed dividend or split: 0; F4, volume zero or missing: 553; F5, the same close three sessions running: 336. A split, or a special dividend, inside a window excludes that late filing: 2 were excluded, Sintx Technologies, Inc. (row 43992, split 2019-07-29); MESA AIR GROUP INC (row 54105, split 2025-11-25).</p>
+<p>Of the flagged sessions inside the stretch only the early buyer holds, the 12 with the largest stock moves were searched in dated public news. Only a report of the same stock contradicting Yahoo’s day move by more than 1 percentage point would exclude a late filing; none did. 2 were confirmed; for the rest no report gave the closing move, and they stay in the count. The other flagged sessions were not checked, a limit.</p>
+<div class="tblwrap"><table>
+<tr><th>Session</th><th>Company</th><th>Ticker</th><th>Flag</th><th>Yahoo day move</th><th>Result</th><th>What the news said</th><th>Link</th></tr>
+<tr><td>2025-05-15</td><td>New Fortress Energy Inc.</td><td>NFE</td><td>F1</td><td>-62.98%</td><td>CONFIRMED</td><td>Bloomberg Law: shares &#x27;plunged 63%&#x27; Thursday (closing move); Yahoo -62.98 %, within 1 point</td><td><a href="https://news.bloomberglaw.com/bankruptcy-law/new-fortress-energy-sinks-most-on-record-as-debt-woes-drag-on">source</a></td></tr>
+<tr><td>2025-11-20</td><td>PACS Group, Inc.</td><td>PACS</td><td>F1</td><td>+55.32%</td><td>CONFIRMED</td><td>Nasdaq biggest movers Nov 20: PACS +56%; Yahoo +55.32 %, within 1 point (Barron&#x27;s &#x27;up 54%&#x27; intraday)</td><td><a href="https://www.nasdaq.com/articles/biggest-stock-movers-today-nov-20-pacs-bbwi-more">source</a></td></tr>
+<tr><td>2023-08-16</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>F1</td><td>+50.38%</td><td>NO REPORT FOUND</td><td>OTC name: searches for the company and month found filings and undated quote pages only, no report of the day&#x27;s move -&gt; kept</td><td><a href="https://www.otcmarkets.com/stock/COSG/news/Cosmos-Group-Holdings-COSG-Year-in-Review?id=385018">source</a></td></tr>
+<tr><td>2023-03-13</td><td>Dr. Foods, Inc.</td><td>JFTH</td><td>F1</td><td>-45.77%</td><td>NO REPORT FOUND</td><td>OTC name: searches for the company and month found filings and undated quote pages only, no report of the day&#x27;s move -&gt; kept</td><td><a href="https://finance.yahoo.com/quote/JFTH/">source</a></td></tr>
+<tr><td>2024-08-21</td><td>B. Riley Financial, Inc.</td><td>RILY</td><td>F1</td><td>+45.54%</td><td>NO CLOSING REPORT</td><td>intraday only: MarketWatch &#x27;rallied 33%&#x27; at $7.26 &#x27;if it holds to close&#x27; (prior close $5.47 vs Yahoo 5.49); Reuters up about 12% midday; ThinkAdvisor &#x27;as much as 65%&#x27;; Yahoo close 7.99 (+45.54 %): no closing report contradicts it -&gt; kept</td><td><a href="https://thinkadvisor.com/2024/08/21/oaktree-is-near-deal-to-buy-majority-stake-in-2-b-riley-units">source</a></td></tr>
+<tr><td>2023-11-21</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>F1</td><td>+45.45%</td><td>NO REPORT FOUND</td><td>OTC name: searches for the company and month found filings and undated quote pages only, no report of the day&#x27;s move -&gt; kept</td><td><a href="https://www.otcmarkets.com/stock/COSG/news/Cosmos-Group-Holdings-COSG-Year-in-Review?id=385018">source</a></td></tr>
+<tr><td>2025-09-08</td><td>New Fortress Energy Inc.</td><td>NFE</td><td>F1</td><td>-42.86%</td><td>NO CLOSING REPORT</td><td>Bloomberg Law: &#x27;sank more than 37%&#x27; (consistent with Yahoo -42.86 %; not a closing figure) -&gt; kept</td><td><a href="https://news.bloomberglaw.com/esg/new-fortress-energy-sinks-to-record-low-as-troubles-mount">source</a></td></tr>
+<tr><td>2023-11-15</td><td>Beauty Health Co</td><td>SKIN</td><td>F1</td><td>+36.69%</td><td>NO REPORT FOUND</td><td>no report of the 15 Nov move found; the 14 Nov close in a dated release ($1.39) equals Yahoo&#x27;s 1.39 -&gt; kept</td><td><a href="https://www.businesswire.com/news/home/20231117800364/en">source</a></td></tr>
+<tr><td>2023-08-18</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>F1</td><td>+35.59%</td><td>NO REPORT FOUND</td><td>OTC name: searches for the company and month found filings and undated quote pages only, no report of the day&#x27;s move -&gt; kept</td><td><a href="https://www.otcmarkets.com/stock/COSG/news/Cosmos-Group-Holdings-COSG-Year-in-Review?id=385018">source</a></td></tr>
+<tr><td>2025-06-30</td><td>New Fortress Energy Inc.</td><td>NFE</td><td>F1</td><td>+32.80%</td><td>NO CLOSING REPORT</td><td>intraday only: Bloomberg &#x27;up as much as 36.4%&#x27;; Motley Fool 24.4 % at 1 p.m.; Yahoo 2.50 -&gt; 3.32 (+32.80 %) -&gt; kept</td><td><a href="https://news.bloombergtax.com/bankruptcy-law/new-fortress-energy-discloses-liquidity-plan-in-delayed-filing">source</a></td></tr>
+<tr><td>2023-11-17</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>F1</td><td>-32.69%</td><td>NO REPORT FOUND</td><td>OTC name: searches for the company and month found filings and undated quote pages only, no report of the day&#x27;s move -&gt; kept</td><td><a href="https://www.otcmarkets.com/stock/COSG/news/Cosmos-Group-Holdings-COSG-Year-in-Review?id=385018">source</a></td></tr>
+<tr><td>2020-05-18</td><td>Oasis Petroleum Inc.</td><td>CHRD</td><td>F1</td><td>+31.82%</td><td>NO REPORT FOUND</td><td>Oasis Petroleum reported Q1 2020 results that day; no report of the day&#x27;s move found -&gt; kept</td><td><a href="https://ir.chordenergy.com/2020-05-18-Oasis-Petroleum-Inc-Announces-First-Quarter-2020-Results-and-Updates-2020-Outlook">source</a></td></tr>
+</table></div>
+
+<h2>The count</h2>
+<h3>Does the report come? (no prices)</h3>
+<p>Days from the notice to the same company’s next quarterly report, for every counted notice with a full year to watch, and for the big companies among them.</p>
+<div class="tblwrap"><table>
+<tr><th>Days to the report</th><th>All notices</th><th>Share</th><th>Big companies</th><th>Share</th></tr>
+<tr><td>0 to 5 days</td><td>17,983</td><td>33.3%</td><td>202</td><td>38.2%</td></tr>
+<tr><td>6 to 30 days</td><td>15,504</td><td>28.7%</td><td>155</td><td>29.3%</td></tr>
+<tr><td>31 to 90 days</td><td>3,055</td><td>5.7%</td><td>76</td><td>14.4%</td></tr>
+<tr><td>91 to 365 days</td><td>3,943</td><td>7.3%</td><td>74</td><td>14.0%</td></tr>
+<tr><td>not within 365 days</td><td>13,491</td><td>25.0%</td><td>22</td><td>4.2%</td></tr>
+<tr><td>All</td><td>53,976</td><td>100%</td><td>529</td><td>100%</td></tr>
+</table></div>
+<p>Nvidia’s own earlier notice, of September 11, 2006, was followed by its report on November 29, 2006, 79 days later (the 31 to 90 bin). It is counted above among all notices but is outside the big-company class, since no machine-readable float existed then, so it is not priced.</p>
+<h3>Buying early against waiting (prices, big companies)</h3>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 5, 2026; one source, not cross-checked against a second source. 265 big-company late filings were priced; 263 were kept after the screen; 27 were ties. Waiting bought a median of 4 sessions after the early buyer, and never bought inside the window in 52.</p>
+<div class="tblwrap"><table>
+<tr><th>Count</th><th>n</th><th>Buying early ahead</th><th>Waiting ahead</th><th>Ties</th><th>p (two-sided)</th><th>Reading</th></tr>
+<tr><td>Headline: every kept late filing</td><td>236</td><td>100</td><td>136</td><td>27</td><td>0.0225</td><td>WAIT AHEAD (reported as NOT RELIABLE)</td></tr>
+<tr><td>Placebo: the same stocks, 120 sessions earlier</td><td>177</td><td>73</td><td>104</td><td>23</td><td>0.0239</td><td>WAIT AHEAD (it had to be NO CLEAR DIFFERENCE)</td></tr>
+<tr><td>Sensitivity: report within 5 days</td><td>77</td><td>31</td><td>46</td><td>27</td><td>0.1100</td><td>NO CLEAR DIFFERENCE</td></tr>
+</table></div>
+<p>In these 236 late filings, waiting for the report more often ended ahead of buying the day after the notice, against SPY: 136 of 236. The median difference was -0.98 percentage points (below 0: waiting ahead); the mean, reported once, was +1.75 points, the other way, pulled by a few large moves. The placebo leaned the same way as the headline, so by the sealed rules this price result is reported as NOT RELIABLE. What it says about the writer’s rule: with the placebo leaning the same way, this price record doesn’t show that waiting for the report paid, or that it cost.</p>
+<p>The worst case: 50 big-company late filings cannot be priced and had no report by the end close. Counted as wins for waiting, the reading stays WAIT AHEAD; the rule that a buy-early verdict must survive them was not needed. They lean toward waiting, except a buyout at a premium.</p>
+
+<h2>Method controls</h2>
+<p>Before the result was read, the method had to pass these checks; all 6 of 6 passed. One fault was found and fixed in the code, never the rule: the first run of the random-walk check passed without testing anything, because a number overflowed in the test arithmetic; after the fix it ran as sealed.</p>
+<ul>
+  <li>C1: a 3% jump planted inside the early buyer&#x27;s lead is called BUY-NOW AHEAD. Passed.</li>
+  <li>C1: a 3% drop planted there is called WAIT AHEAD. Passed.</li>
+  <li>C2: random-walk prices with no edge are called something other than NO CLEAR DIFFERENCE in at most 10% of 200 draws. Passed (8 of 200).</li>
+  <li>C3: Nvidia&#x27;s own notice enters no count, arm, bound or control. Passed.</li>
+  <li>C4: the notice list rebuilds from its committed inputs to the same fingerprint. Passed.</li>
+  <li>C5: the worst-case rule turns a planted buy-early verdict into NOT SETTLED. Passed.</li>
+</ul>
+<h2>What it does and doesn’t say</h2><ul>
+  <li>Prices: one source, not cross-checked against a second source.</li>
+  <li>Survivorship: Yahoo Finance carries no delisted tickers and the SEC’s ticker list is current-only, so the prices see only companies that still trade under a ticker the SEC lists today. Which way it leans: a company that never filed its late report is more likely to be gone and more likely to have fallen, so leaving such companies out flatters buying early; a company bought out at a premium inside the window leans the other way. The late filings left out are listed below.</li>
+  <li>Prices only: no dividends, fees, taxes or what cash earns while waiting.</li>
+  <li>Dates, not times: entries are the closes of the first sessions after the notice and report dates, so a report filed before the close counts a day late.</li>
+  <li>The float test stands in for the full large-filer status, and it starts in 2009 to 2011; some over-the-counter companies pass it.</li>
+  <li>A company’s ticker today can carry an earlier company’s prices (for example, a merged or renamed company).</li>
+  <li>The SEC’s index hole: no notice or report dated April to December 2012 can be seen.</li>
+  <li>The next quarterly report found may, rarely, be a later quarter’s.</li>
+  <li>Whether waiting is wise, or what reading a filing is worth: the test measures what followed, in prices.</li>
+  <li>Nvidia’s own report and its stock: the next case, outside this count, and not a forecast.</li>
+</ul><p>A second price source could confirm the 263 priced late filings; Yahoo Finance is the one source cited.</p>
+<h2>The complete ledger</h2>
+<p>One row per priced big-company late filing, kept or excluded. Read across a row for the notice, the report, the two entries and the end close, then each result against SPY and the difference.</p>
+<p><a href="a44-nvda-late-filing.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Company</th><th>Ticker today</th><th>Notice date</th><th>Report date</th><th>Days</th><th>Buy-now entry</th><th>Wait entry</th><th>End close</th><th>Buy-now vs SPY (points)</th><th>Wait vs SPY (points)</th><th>Difference (points)</th><th>How waiting went</th><th>Status</th></tr><tr><td class="dim">27311</td><td>REGENCY CENTERS CORP</td><td>REG</td><td>2011-05-11</td><td>2011-05-12</td><td>1</td><td>2011-05-12</td><td>2011-05-13</td><td>2011-08-05</td><td>-6.156</td><td>-6.443</td><td>0.288</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">28062</td><td>Quanex Building Products CORP</td><td>NX</td><td>2011-06-09</td><td>2011-06-14</td><td>5</td><td>2011-06-10</td><td>2011-06-15</td><td>2011-09-02</td><td>-27.884</td><td>-20.341</td><td>-7.543</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">28222</td><td>PARK NATIONAL CORP /OH/</td><td>PRK</td><td>2011-08-10</td><td>2011-08-15</td><td>5</td><td>2011-08-11</td><td>2011-08-16</td><td>2011-11-03</td><td>0.238</td><td>4.936</td><td>-4.698</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">28223</td><td>AMERICAN SUPERCONDUCTOR CORP /DE/</td><td>AMSC</td><td>2011-08-10</td><td>2011-09-23</td><td>44</td><td>2011-08-11</td><td>2011-09-26</td><td>2011-11-03</td><td>-40.882</td><td>-19.556</td><td>-21.327</td><td>bought 31 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">28909</td><td>KOHLS Corp</td><td>KSS</td><td>2011-09-08</td><td>2011-09-13</td><td>5</td><td>2011-09-09</td><td>2011-09-14</td><td>2011-12-02</td><td>10.856</td><td>7.595</td><td>3.260</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">29100</td><td>ASSURED GUARANTY LTD</td><td>AGO</td><td>2011-11-10</td><td>2011-11-14</td><td>4</td><td>2011-11-11</td><td>2011-11-15</td><td>2012-02-08</td><td>42.084</td><td>54.466</td><td>-12.382</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">29109</td><td>CHIMERA INVESTMENT CORP</td><td>CIM</td><td>2011-11-10</td><td>2011-11-18</td><td>8</td><td>2011-11-11</td><td>2011-11-21</td><td>2012-02-08</td><td>9.357</td><td>2.231</td><td>7.127</td><td>bought 6 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">29982</td><td>WORTHINGTON INDUSTRIES INC</td><td>WOR</td><td>2012-01-10</td><td>2012-01-17</td><td>7</td><td>2012-01-11</td><td>2012-01-18</td><td>2012-04-05</td><td>-7.606</td><td>-8.472</td><td>0.866</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">30729</td><td>Digital Brand Media &amp; Marketing Group, Inc.</td><td>DBMM</td><td>2013-04-16</td><td>2013-04-22</td><td>6</td><td>2013-04-17</td><td>2013-04-23</td><td>2013-07-11</td><td>-54.186</td><td>-43.622</td><td>-10.563</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">30749</td><td>HERBALIFE LTD.</td><td>HLF</td><td>2013-04-29</td><td>2013-04-29</td><td>0</td><td>2013-04-30</td><td>2013-04-30</td><td>2013-07-24</td><td>40.674</td><td>40.674</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">30758</td><td>UGI CORP /PA/</td><td>UGI</td><td>2013-05-10</td><td>2013-05-15</td><td>5</td><td>2013-05-13</td><td>2013-05-16</td><td>2013-08-06</td><td>1.266</td><td>1.029</td><td>0.237</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">30801</td><td>CHIMERA INVESTMENT CORP</td><td>CIM</td><td>2013-05-13</td><td>2013-06-25</td><td>43</td><td>2013-05-14</td><td>2013-06-26</td><td>2013-08-07</td><td>-11.900</td><td>-6.652</td><td>-5.248</td><td>bought 30 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">31553</td><td>HERBALIFE LTD.</td><td>HLF</td><td>2013-07-29</td><td>2013-07-29</td><td>0</td><td>2013-07-30</td><td>2013-07-30</td><td>2013-10-22</td><td>4.815</td><td>4.815</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">31562</td><td>ORTHOFIX INTERNATIONAL N V</td><td>OFIX</td><td>2013-08-09</td><td>2014-03-24</td><td>227</td><td>2013-08-12</td><td></td><td>2013-11-04</td><td>-15.354</td><td>0.000</td><td>-15.354</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">31589</td><td>CHIMERA INVESTMENT CORP</td><td>CIM</td><td>2013-08-12</td><td>2013-10-31</td><td>80</td><td>2013-08-13</td><td>2013-11-01</td><td>2013-11-05</td><td>-4.256</td><td>-0.363</td><td>-3.893</td><td>bought 57 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">32300</td><td>HERBALIFE LTD.</td><td>HLF</td><td>2013-10-28</td><td>2013-10-28</td><td>0</td><td>2013-10-29</td><td>2013-10-29</td><td>2014-01-24</td><td>-12.556</td><td>-12.556</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">32324</td><td>CHIMERA INVESTMENT CORP</td><td>CIM</td><td>2013-11-12</td><td>2013-11-27</td><td>15</td><td>2013-11-13</td><td>2013-11-29</td><td>2014-02-10</td><td>3.800</td><td>5.971</td><td>-2.171</td><td>bought 11 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">33441</td><td>CHIMERA INVESTMENT CORP</td><td>CIM</td><td>2014-05-12</td><td>2014-07-01</td><td>50</td><td>2014-05-13</td><td>2014-07-02</td><td>2014-08-06</td><td>4.118</td><td>3.557</td><td>0.561</td><td>bought 35 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">33463</td><td>KBR, INC.</td><td>KBR</td><td>2014-05-13</td><td>2014-06-19</td><td>37</td><td>2014-05-14</td><td>2014-06-20</td><td>2014-08-07</td><td>-13.744</td><td>-12.577</td><td>-1.167</td><td>bought 26 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">33464</td><td>HERTZ GLOBAL HOLDINGS INC</td><td>HRI</td><td>2014-05-13</td><td></td><td></td><td>2014-05-14</td><td></td><td>2014-08-07</td><td>-7.342</td><td>0.000</td><td>-7.342</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">34193</td><td>LOGITECH INTERNATIONAL SA</td><td>LOGI</td><td>2014-07-24</td><td>2014-11-14</td><td>113</td><td>2014-07-25</td><td></td><td>2014-10-17</td><td>-15.282</td><td>0.000</td><td>-15.282</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">34217</td><td>OCWEN FINANCIAL CORP</td><td>ONIT</td><td>2014-08-12</td><td>2014-08-18</td><td>6</td><td>2014-08-13</td><td>2014-08-19</td><td>2014-11-05</td><td>-20.041</td><td>-21.239</td><td>1.198</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">34223</td><td>NU SKIN ENTERPRISES INC</td><td>NUS</td><td>2014-08-12</td><td>2014-08-12</td><td>0</td><td>2014-08-13</td><td>2014-08-13</td><td>2014-11-05</td><td>-12.740</td><td>-12.740</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">34232</td><td>HERTZ GLOBAL HOLDINGS INC</td><td>HRI</td><td>2014-08-12</td><td>2015-07-16</td><td>338</td><td>2014-08-13</td><td></td><td>2014-11-05</td><td>-30.946</td><td>0.000</td><td>-30.946</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">34892</td><td>LOGITECH INTERNATIONAL SA</td><td>LOGI</td><td>2014-11-06</td><td>2014-11-14</td><td>8</td><td>2014-11-07</td><td>2014-11-17</td><td>2015-02-04</td><td>5.720</td><td>3.027</td><td>2.693</td><td>bought 6 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">34908</td><td>HERTZ GLOBAL HOLDINGS INC</td><td>HRI</td><td>2014-11-10</td><td>2015-07-16</td><td>248</td><td>2014-11-11</td><td></td><td>2015-02-06</td><td>0.267</td><td>0.000</td><td>0.267</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">35612</td><td>HENRY JACK &amp; ASSOCIATES INC</td><td>JKHY</td><td>2015-02-09</td><td>2015-06-25</td><td>136</td><td>2015-02-10</td><td></td><td>2015-05-06</td><td>3.728</td><td>0.000</td><td>3.728</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">35618</td><td>WASHINGTON FEDERAL INC</td><td>WAFD</td><td>2015-02-10</td><td>2015-02-10</td><td>0</td><td>2015-02-11</td><td>2015-02-11</td><td>2015-05-07</td><td>4.465</td><td>4.465</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">35880</td><td>W. P. Carey Inc.</td><td>WPC</td><td>2015-05-05</td><td>2015-05-18</td><td>13</td><td>2015-05-06</td><td>2015-05-19</td><td>2015-07-30</td><td>-5.171</td><td>-3.328</td><td>-1.843</td><td>bought 9 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">35896</td><td>MASTEC INC</td><td>MTZ</td><td>2015-05-12</td><td>2015-08-07</td><td>87</td><td>2015-05-13</td><td></td><td>2015-08-06</td><td>-2.566</td><td>0.000</td><td>-2.566</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">35903</td><td>HENRY JACK &amp; ASSOCIATES INC</td><td>JKHY</td><td>2015-05-12</td><td>2015-06-25</td><td>44</td><td>2015-05-13</td><td>2015-06-26</td><td>2015-08-06</td><td>8.040</td><td>6.257</td><td>1.783</td><td>bought 31 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">35904</td><td>OCWEN FINANCIAL CORP</td><td>ONIT</td><td>2015-05-12</td><td>2015-05-18</td><td>6</td><td>2015-05-13</td><td>2015-05-19</td><td>2015-08-06</td><td>-19.617</td><td>-16.296</td><td>-3.321</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">35917</td><td>HERTZ GLOBAL HOLDINGS INC</td><td>HRI</td><td>2015-05-12</td><td>2015-07-16</td><td>65</td><td>2015-05-13</td><td>2015-07-17</td><td>2015-08-06</td><td>-15.547</td><td>-12.154</td><td>-3.393</td><td>bought 45 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">36015</td><td>LATTICE SEMICONDUCTOR CORP</td><td>LSCC</td><td>2015-05-15</td><td>2015-05-15</td><td>0</td><td>2015-05-18</td><td>2015-05-18</td><td>2015-08-11</td><td>-30.878</td><td>-30.878</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">36551</td><td>SONOCO PRODUCTS CO</td><td>SON</td><td>2015-08-10</td><td>2015-08-26</td><td>16</td><td>2015-08-11</td><td>2015-08-27</td><td>2015-11-03</td><td>0.756</td><td>1.994</td><td>-1.238</td><td>bought 12 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">36555</td><td>INSULET CORP</td><td>PODD</td><td>2015-08-10</td><td>2015-08-12</td><td>2</td><td>2015-08-11</td><td>2015-08-13</td><td>2015-11-03</td><td>-11.467</td><td>-4.168</td><td>-7.298</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">36560</td><td>Invesco Mortgage Capital Inc.</td><td>IVR</td><td>2015-08-10</td><td>2015-08-17</td><td>7</td><td>2015-08-11</td><td>2015-08-18</td><td>2015-11-03</td><td>-11.977</td><td>-12.055</td><td>0.078</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">36567</td><td>MASTEC INC</td><td>MTZ</td><td>2015-08-11</td><td>2015-08-17</td><td>6</td><td>2015-08-12</td><td>2015-08-18</td><td>2015-11-04</td><td>-0.800</td><td>11.272</td><td>-12.072</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">37185</td><td>HAWAIIAN ELECTRIC INDUSTRIES INC</td><td>HE</td><td>2015-11-09</td><td>2015-11-16</td><td>7</td><td>2015-11-10</td><td>2015-11-17</td><td>2016-02-05</td><td>14.464</td><td>13.109</td><td>1.355</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">37189</td><td>PENN NATIONAL GAMING INC</td><td>PENN</td><td>2015-11-09</td><td>2016-03-08</td><td>120</td><td>2015-11-10</td><td></td><td>2016-02-05</td><td>-13.111</td><td>0.000</td><td>-13.111</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">37205</td><td>TUTOR PERINI Corp</td><td>TPC</td><td>2015-11-10</td><td>2015-11-16</td><td>6</td><td>2015-11-11</td><td>2015-11-17</td><td>2016-02-08</td><td>-18.914</td><td>-18.848</td><td>-0.066</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">37218</td><td>Super Micro Computer, Inc.</td><td>SMCI</td><td>2015-11-10</td><td>2015-11-16</td><td>6</td><td>2015-11-11</td><td>2015-11-17</td><td>2016-02-08</td><td>31.944</td><td>40.120</td><td>-8.176</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38060</td><td>ITRON INC /WA/</td><td>ITRI</td><td>2016-05-04</td><td>2016-08-12</td><td>100</td><td>2016-05-05</td><td></td><td>2016-07-29</td><td>-3.504</td><td>0.000</td><td>-3.504</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">38068</td><td>Valeant Pharmaceuticals International, Inc.</td><td>BHC</td><td>2016-05-10</td><td>2016-06-07</td><td>28</td><td>2016-05-11</td><td>2016-06-08</td><td>2016-08-04</td><td>-20.397</td><td>-8.926</td><td>-11.471</td><td>bought 19 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38074</td><td>Archrock, Inc.</td><td>AROC</td><td>2016-05-10</td><td>2017-02-09</td><td>275</td><td>2016-05-11</td><td></td><td>2016-08-04</td><td>34.024</td><td>0.000</td><td>34.024</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">38076</td><td>LendingClub Corp</td><td>HAPN</td><td>2016-05-10</td><td>2016-05-16</td><td>6</td><td>2016-05-11</td><td>2016-05-17</td><td>2016-08-04</td><td>7.946</td><td>22.135</td><td>-14.189</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38078</td><td>OWENS ILLINOIS INC /DE/</td><td>OI</td><td>2016-05-11</td><td>2016-05-13</td><td>2</td><td>2016-05-12</td><td>2016-05-16</td><td>2016-08-05</td><td>-4.835</td><td>-3.648</td><td>-1.186</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38080</td><td>AMBAC FINANCIAL GROUP INC</td><td>OSG</td><td>2016-05-11</td><td>2016-05-11</td><td>0</td><td>2016-05-12</td><td>2016-05-12</td><td>2016-08-05</td><td>13.778</td><td>13.778</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">38103</td><td>EVERTEC, Inc.</td><td>EVTC</td><td>2016-05-11</td><td>2016-05-26</td><td>15</td><td>2016-05-12</td><td>2016-05-27</td><td>2016-08-05</td><td>24.777</td><td>11.735</td><td>13.042</td><td>bought 11 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38709</td><td>ITRON INC /WA/</td><td>ITRI</td><td>2016-08-04</td><td>2016-08-12</td><td>8</td><td>2016-08-05</td><td>2016-08-15</td><td>2016-10-28</td><td>26.418</td><td>13.694</td><td>12.723</td><td>bought 6 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38710</td><td>Archrock, Inc.</td><td>AROC</td><td>2016-08-04</td><td>2017-02-09</td><td>189</td><td>2016-08-05</td><td></td><td>2016-10-28</td><td>11.364</td><td>0.000</td><td>11.364</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">38715</td><td>BALL CORP</td><td>BALL</td><td>2016-08-09</td><td>2016-08-12</td><td>3</td><td>2016-08-10</td><td>2016-08-15</td><td>2016-11-02</td><td>-0.448</td><td>-0.464</td><td>0.016</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">38738</td><td>PROSPERITY BANCSHARES INC</td><td>PB</td><td>2016-08-10</td><td>2016-08-10</td><td>0</td><td>2016-08-11</td><td>2016-08-11</td><td>2016-11-03</td><td>6.384</td><td>6.384</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">38739</td><td>TASER INTERNATIONAL INC</td><td>AXON</td><td>2016-08-10</td><td>2016-08-10</td><td>0</td><td>2016-08-11</td><td>2016-08-11</td><td>2016-11-03</td><td>-20.005</td><td>-20.005</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">38752</td><td>ADVANCED DRAINAGE SYSTEMS, INC.</td><td>WMS</td><td>2016-08-10</td><td>2017-01-10</td><td>153</td><td>2016-08-11</td><td></td><td>2016-11-03</td><td>-22.382</td><td>0.000</td><td>-22.382</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">39284</td><td>Archrock, Inc.</td><td>AROC</td><td>2016-11-01</td><td>2017-02-09</td><td>100</td><td>2016-11-02</td><td></td><td>2017-01-30</td><td>18.741</td><td>0.000</td><td>18.741</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">39299</td><td>LIGAND PHARMACEUTICALS INC</td><td>LGND</td><td>2016-11-09</td><td>2016-11-14</td><td>5</td><td>2016-11-10</td><td>2016-11-15</td><td>2017-02-07</td><td>-3.420</td><td>-3.320</td><td>-0.100</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">39318</td><td>ZEBRA TECHNOLOGIES CORP</td><td>ZBRA</td><td>2016-11-10</td><td>2016-11-15</td><td>5</td><td>2016-11-11</td><td>2016-11-16</td><td>2017-02-08</td><td>18.972</td><td>9.284</td><td>9.687</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">39320</td><td>HAIN CELESTIAL GROUP INC</td><td>HAIN</td><td>2016-11-10</td><td>2017-06-22</td><td>224</td><td>2016-11-11</td><td></td><td>2017-02-08</td><td>6.089</td><td>0.000</td><td>6.089</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">39351</td><td>ADVANCED DRAINAGE SYSTEMS, INC.</td><td>WMS</td><td>2016-11-10</td><td>2017-01-10</td><td>61</td><td>2016-11-11</td><td>2017-01-11</td><td>2017-02-08</td><td>2.410</td><td>5.239</td><td>-2.829</td><td>bought 40 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">39962</td><td>HAIN CELESTIAL GROUP INC</td><td>HAIN</td><td>2017-02-10</td><td>2017-06-22</td><td>132</td><td>2017-02-13</td><td></td><td>2017-05-09</td><td>-0.301</td><td>0.000</td><td>-0.301</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">39964</td><td>Michael Kors Holdings Ltd</td><td>CPRI</td><td>2017-02-10</td><td>2017-02-14</td><td>4</td><td>2017-02-13</td><td>2017-02-15</td><td>2017-05-09</td><td>-0.073</td><td>-0.347</td><td>0.274</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">40081</td><td>PERRIGO Co plc</td><td>PRGO</td><td>2017-02-27</td><td>2017-05-30</td><td>92</td><td>2017-02-28</td><td></td><td>2017-05-23</td><td>-3.788</td><td>0.000</td><td>-3.788</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">40180</td><td>HOPE BANCORP INC</td><td>HOPE</td><td>2017-05-10</td><td>2017-07-20</td><td>71</td><td>2017-05-11</td><td>2017-07-21</td><td>2017-08-04</td><td>-6.788</td><td>-1.441</td><td>-5.347</td><td>bought 49 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">40192</td><td>ICU MEDICAL INC/DE</td><td>ICUI</td><td>2017-05-11</td><td>2017-05-12</td><td>1</td><td>2017-05-12</td><td>2017-05-15</td><td>2017-08-07</td><td>1.492</td><td>2.772</td><td>-1.280</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">40194</td><td>HAIN CELESTIAL GROUP INC</td><td>HAIN</td><td>2017-05-11</td><td>2017-06-22</td><td>42</td><td>2017-05-12</td><td>2017-06-23</td><td>2017-08-07</td><td>10.495</td><td>35.867</td><td>-25.372</td><td>bought 29 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">40207</td><td>CBOE Holdings, Inc.</td><td>CBOE</td><td>2017-05-11</td><td>2017-05-11</td><td>0</td><td>2017-05-12</td><td>2017-05-12</td><td>2017-08-07</td><td>8.853</td><td>8.853</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">40214</td><td>PERRIGO Co plc</td><td>PRGO</td><td>2017-05-11</td><td>2017-05-30</td><td>19</td><td>2017-05-12</td><td>2017-05-31</td><td>2017-08-07</td><td>-13.671</td><td>-9.993</td><td>-3.677</td><td>bought 12 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">40569</td><td>AMEDICA Corp</td><td>SINT</td><td>2017-05-16</td><td>2017-10-31</td><td>168</td><td>2017-05-17</td><td></td><td>2017-08-10</td><td>-7.245</td><td>0.000</td><td>-7.245</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">40763</td><td>FLOWSERVE CORP</td><td>FLS</td><td>2017-08-09</td><td>2017-08-14</td><td>5</td><td>2017-08-10</td><td>2017-08-15</td><td>2017-11-02</td><td>-4.380</td><td>-5.255</td><td>0.876</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">40772</td><td>ASTRONICS CORP</td><td>ATRO</td><td>2017-08-10</td><td>2017-08-16</td><td>6</td><td>2017-08-11</td><td>2017-08-17</td><td>2017-11-03</td><td>28.075</td><td>27.729</td><td>0.346</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">41178</td><td>AMEDICA Corp</td><td>SINT</td><td>2017-08-16</td><td>2017-10-31</td><td>76</td><td>2017-08-17</td><td>2017-11-01</td><td>2017-11-09</td><td>-16.348</td><td>-12.940</td><td>-3.408</td><td>bought 53 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">41276</td><td>PILGRIMS PRIDE CORP</td><td>PPC</td><td>2017-11-06</td><td>2017-11-08</td><td>2</td><td>2017-11-07</td><td>2017-11-09</td><td>2018-02-02</td><td>-16.434</td><td>-25.827</td><td>9.392</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">41327</td><td>Super Micro Computer, Inc.</td><td>SMCI</td><td>2017-11-13</td><td></td><td></td><td>2017-11-14</td><td></td><td>2018-02-09</td><td>-6.405</td><td>0.000</td><td>-6.405</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">41783</td><td>AZZ INC</td><td>AZZ</td><td>2018-01-09</td><td>2018-05-15</td><td>126</td><td>2018-01-10</td><td></td><td>2018-04-06</td><td>-3.195</td><td>0.000</td><td>-3.195</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">41820</td><td>Michael Kors Holdings Ltd</td><td>CPRI</td><td>2018-02-08</td><td>2018-02-13</td><td>5</td><td>2018-02-09</td><td>2018-02-14</td><td>2018-05-07</td><td>0.854</td><td>-1.897</td><td>2.751</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">41823</td><td>Super Micro Computer, Inc.</td><td>SMCI</td><td>2018-02-09</td><td></td><td></td><td>2018-02-12</td><td></td><td>2018-05-08</td><td>27.064</td><td>0.000</td><td>27.064</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">41988</td><td>KULICKE &amp; SOFFA INDUSTRIES INC</td><td>KLIC</td><td>2018-05-10</td><td>2018-05-31</td><td>21</td><td>2018-05-11</td><td>2018-06-01</td><td>2018-08-06</td><td>17.189</td><td>8.565</td><td>8.624</td><td>bought 14 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">41990</td><td>PPG INDUSTRIES INC</td><td>PPG</td><td>2018-05-10</td><td>2018-06-28</td><td>49</td><td>2018-05-11</td><td>2018-06-29</td><td>2018-08-06</td><td>5.527</td><td>1.428</td><td>4.098</td><td>bought 34 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">41995</td><td>Super Micro Computer, Inc.</td><td>SMCI</td><td>2018-05-10</td><td></td><td></td><td>2018-05-11</td><td></td><td>2018-08-06</td><td>-14.364</td><td>0.000</td><td>-14.364</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">42006</td><td>ITRON INC /WA/</td><td>ITRI</td><td>2018-05-11</td><td>2018-05-15</td><td>4</td><td>2018-05-14</td><td>2018-05-16</td><td>2018-08-07</td><td>-8.562</td><td>3.140</td><td>-11.702</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">42017</td><td>ORMAT TECHNOLOGIES, INC.</td><td>ORA</td><td>2018-05-11</td><td>2018-06-19</td><td>39</td><td>2018-05-14</td><td>2018-06-20</td><td>2018-08-07</td><td>-5.601</td><td>-4.990</td><td>-0.611</td><td>bought 26 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">42125</td><td>NEW PEOPLES BANKSHARES INC</td><td>NWPP</td><td>2018-05-15</td><td>2018-05-21</td><td>6</td><td>2018-05-16</td><td>2018-05-22</td><td>2018-08-09</td><td>-4.713</td><td>-6.071</td><td>1.358</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">42521</td><td>INSIGHT ENTERPRISES INC</td><td>NSIT</td><td>2018-08-09</td><td>2018-08-13</td><td>4</td><td>2018-08-10</td><td>2018-08-14</td><td>2018-11-02</td><td>1.520</td><td>1.261</td><td>0.260</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">42538</td><td>INTREXON CORP</td><td>PGEN</td><td>2018-08-10</td><td>2018-08-13</td><td>3</td><td>2018-08-13</td><td>2018-08-14</td><td>2018-11-05</td><td>-7.125</td><td>-7.080</td><td>-0.045</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">43029</td><td>Customers Bancorp, Inc.</td><td>CUBI</td><td>2018-11-13</td><td>2018-11-13</td><td>0</td><td>2018-11-14</td><td>2018-11-14</td><td>2019-02-12</td><td>4.233</td><td>4.233</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">43060</td><td>MGT CAPITAL INVESTMENTS, INC.</td><td>MGTI</td><td>2018-11-14</td><td>2018-11-19</td><td>5</td><td>2018-11-15</td><td>2018-11-20</td><td>2019-02-13</td><td>-48.568</td><td>-42.880</td><td>-5.689</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">43663</td><td>Kraft Heinz Co</td><td>KHC</td><td>2019-05-10</td><td>2019-08-13</td><td>95</td><td>2019-05-13</td><td></td><td>2019-08-06</td><td>-6.819</td><td>0.000</td><td>-6.819</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">43764</td><td>MGT CAPITAL INVESTMENTS, INC.</td><td>MGTI</td><td>2019-05-15</td><td>2019-05-17</td><td>2</td><td>2019-05-16</td><td>2019-05-20</td><td>2019-08-09</td><td>-38.029</td><td>-37.184</td><td>-0.845</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">43992</td><td>Sintx Technologies, Inc.</td><td>SINT</td><td>2019-05-16</td><td>2019-05-16</td><td>0</td><td>2019-05-17</td><td>2019-05-17</td><td>2019-08-12</td><td>-70.798</td><td>-70.798</td><td>0.000</td><td>same entry (tie)</td><td>Excluded: split 2019-07-29</td></tr>
+<tr><td class="dim">44077</td><td>FUELCELL ENERGY INC</td><td>FCEL</td><td>2019-06-11</td><td>2019-06-17</td><td>6</td><td>2019-06-12</td><td>2019-06-18</td><td>2019-09-05</td><td>-30.721</td><td>17.501</td><td>-48.222</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44147</td><td>Capri Holdings Ltd</td><td>CPRI</td><td>2019-08-08</td><td>2019-08-13</td><td>5</td><td>2019-08-09</td><td>2019-08-14</td><td>2019-11-01</td><td>-0.786</td><td>4.788</td><td>-5.574</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44149</td><td>Kraft Heinz Co</td><td>KHC</td><td>2019-08-08</td><td>2019-08-13</td><td>5</td><td>2019-08-09</td><td>2019-08-14</td><td>2019-11-01</td><td>18.078</td><td>19.948</td><td>-1.871</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44150</td><td>ProPetro Holding Corp.</td><td>PUMP</td><td>2019-08-08</td><td>2020-06-22</td><td>319</td><td>2019-08-09</td><td></td><td>2019-11-01</td><td>-43.410</td><td>0.000</td><td>-43.410</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">44167</td><td>Woodward, Inc.</td><td>WWD</td><td>2019-08-12</td><td>2019-08-12</td><td>0</td><td>2019-08-13</td><td>2019-08-13</td><td>2019-11-05</td><td>-4.276</td><td>-4.276</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">44170</td><td>ADTRAN INC</td><td>ADTN</td><td>2019-08-12</td><td>2019-09-20</td><td>39</td><td>2019-08-13</td><td>2019-09-23</td><td>2019-11-05</td><td>-20.320</td><td>-20.966</td><td>0.646</td><td>bought 28 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44172</td><td>HANMI FINANCIAL CORP</td><td>HAFC</td><td>2019-08-12</td><td>2019-10-04</td><td>53</td><td>2019-08-13</td><td>2019-10-07</td><td>2019-11-05</td><td>1.631</td><td>5.600</td><td>-3.969</td><td>bought 38 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44563</td><td>AZZ INC</td><td>AZZ</td><td>2019-10-11</td><td>2019-12-26</td><td>76</td><td>2019-10-14</td><td>2019-12-27</td><td>2020-01-08</td><td>8.376</td><td>-2.741</td><td>11.117</td><td>bought 52 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44610</td><td>BAXTER INTERNATIONAL INC</td><td>BAX</td><td>2019-11-13</td><td>2020-03-17</td><td>125</td><td>2019-11-14</td><td></td><td>2020-02-11</td><td>5.455</td><td>0.000</td><td>5.455</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">44620</td><td>NEOGENOMICS INC</td><td>NEO</td><td>2019-11-13</td><td>2019-11-13</td><td>0</td><td>2019-11-14</td><td>2019-11-14</td><td>2020-02-11</td><td>34.113</td><td>34.113</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">44624</td><td>Hilltop Holdings Inc.</td><td>HTH</td><td>2019-11-13</td><td>2019-11-18</td><td>5</td><td>2019-11-14</td><td>2019-11-19</td><td>2020-02-11</td><td>-17.663</td><td>-13.983</td><td>-3.680</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44629</td><td>iRhythm Technologies, Inc.</td><td>IRTC</td><td>2019-11-13</td><td>2019-12-23</td><td>40</td><td>2019-11-14</td><td>2019-12-24</td><td>2020-02-11</td><td>26.905</td><td>25.912</td><td>0.993</td><td>bought 27 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">44643</td><td>ProPetro Holding Corp.</td><td>PUMP</td><td>2019-11-13</td><td>2020-06-22</td><td>222</td><td>2019-11-14</td><td></td><td>2020-02-11</td><td>15.338</td><td>0.000</td><td>15.338</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">44720</td><td>RARE ELEMENT RESOURCES LTD</td><td>REEMF</td><td>2019-11-14</td><td>2019-11-18</td><td>4</td><td>2019-11-15</td><td>2019-11-19</td><td>2020-02-12</td><td>54.525</td><td>57.828</td><td>-3.303</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45049</td><td>Varex Imaging Corp</td><td>VREX</td><td>2020-02-12</td><td>2020-02-18</td><td>6</td><td>2020-02-13</td><td>2020-02-19</td><td>2020-05-08</td><td>12.968</td><td>13.489</td><td>-0.521</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45154</td><td>Agentix Corp.</td><td>AGTX</td><td>2020-04-14</td><td>2020-04-27</td><td>13</td><td>2020-04-15</td><td>2020-04-28</td><td>2020-07-09</td><td>5.102</td><td>8.259</td><td>-3.157</td><td>bought 9 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45170</td><td>ProPetro Holding Corp.</td><td>PUMP</td><td>2020-05-11</td><td>2020-06-22</td><td>42</td><td>2020-05-12</td><td>2020-06-23</td><td>2020-08-05</td><td>16.982</td><td>7.358</td><td>9.623</td><td>bought 29 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45171</td><td>HF Foods Group Inc.</td><td>HFFG</td><td>2020-05-11</td><td>2020-05-18</td><td>7</td><td>2020-05-12</td><td>2020-05-19</td><td>2020-08-05</td><td>19.082</td><td>18.605</td><td>0.477</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45175</td><td>GRANITE CONSTRUCTION INC</td><td>GVA</td><td>2020-05-12</td><td>2021-02-25</td><td>289</td><td>2020-05-13</td><td></td><td>2020-08-06</td><td>13.611</td><td>0.000</td><td>13.611</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">45179</td><td>FLUOR CORP</td><td>FLR</td><td>2020-05-12</td><td>2020-10-22</td><td>163</td><td>2020-05-13</td><td></td><td>2020-08-06</td><td>19.775</td><td>0.000</td><td>19.775</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">45187</td><td>Oasis Petroleum Inc.</td><td>CHRD</td><td>2020-05-12</td><td>2020-05-18</td><td>6</td><td>2020-05-13</td><td>2020-05-19</td><td>2020-08-06</td><td>52.007</td><td>17.567</td><td>34.439</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45475</td><td>WESCO INTERNATIONAL INC</td><td>WCC</td><td>2020-07-16</td><td>2020-08-17</td><td>32</td><td>2020-07-17</td><td>2020-08-18</td><td>2020-10-09</td><td>3.896</td><td>0.398</td><td>3.498</td><td>bought 22 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45492</td><td>FIRSTENERGY CORP</td><td>FE</td><td>2020-08-10</td><td>2020-08-17</td><td>7</td><td>2020-08-11</td><td>2020-08-18</td><td>2020-11-03</td><td>-0.235</td><td>5.064</td><td>-5.299</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45506</td><td>GRANITE CONSTRUCTION INC</td><td>GVA</td><td>2020-08-11</td><td>2021-02-25</td><td>198</td><td>2020-08-12</td><td></td><td>2020-11-04</td><td>-5.230</td><td>0.000</td><td>-5.230</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">45513</td><td>FLUOR CORP</td><td>FLR</td><td>2020-08-11</td><td>2020-10-22</td><td>72</td><td>2020-08-12</td><td>2020-10-23</td><td>2020-11-04</td><td>0.933</td><td>2.041</td><td>-1.108</td><td>bought 51 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45544</td><td>Varex Imaging Corp</td><td>VREX</td><td>2020-08-13</td><td>2020-08-14</td><td>1</td><td>2020-08-14</td><td>2020-08-17</td><td>2020-11-06</td><td>0.786</td><td>6.414</td><td>-5.627</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45571</td><td>MGT CAPITAL INVESTMENTS, INC.</td><td>MGTI</td><td>2020-08-14</td><td>2021-01-12</td><td>151</td><td>2020-08-17</td><td></td><td>2020-11-09</td><td>-45.860</td><td>0.000</td><td>-45.860</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">45587</td><td>NEW PEOPLES BANKSHARES INC</td><td>NWPP</td><td>2020-08-14</td><td>2020-08-20</td><td>6</td><td>2020-08-17</td><td>2020-08-21</td><td>2020-11-09</td><td>8.326</td><td>8.811</td><td>-0.485</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45794</td><td>FLOWSERVE CORP</td><td>FLS</td><td>2020-11-06</td><td>2020-11-13</td><td>7</td><td>2020-11-09</td><td>2020-11-16</td><td>2021-02-04</td><td>5.854</td><td>2.367</td><td>3.486</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45801</td><td>FIRSTENERGY CORP</td><td>FE</td><td>2020-11-09</td><td>2020-11-19</td><td>10</td><td>2020-11-10</td><td>2020-11-20</td><td>2021-02-05</td><td>0.623</td><td>6.173</td><td>-5.550</td><td>bought 8 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45811</td><td>GRANITE CONSTRUCTION INC</td><td>GVA</td><td>2020-11-10</td><td>2021-02-25</td><td>107</td><td>2020-11-11</td><td></td><td>2021-02-08</td><td>28.448</td><td>0.000</td><td>28.448</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">45819</td><td>FLUOR CORP</td><td>FLR</td><td>2020-11-10</td><td>2020-11-12</td><td>2</td><td>2020-11-11</td><td>2020-11-13</td><td>2021-02-08</td><td>43.766</td><td>43.974</td><td>-0.208</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">45889</td><td>NEW PEOPLES BANKSHARES INC</td><td>NWPP</td><td>2020-11-16</td><td>2020-11-20</td><td>4</td><td>2020-11-17</td><td>2020-11-23</td><td>2021-02-12</td><td>-15.445</td><td>-16.877</td><td>1.432</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">46226</td><td>VERRA MOBILITY Corp</td><td>VRRM</td><td>2021-05-07</td><td>2021-05-17</td><td>10</td><td>2021-05-10</td><td>2021-05-18</td><td>2021-08-03</td><td>3.006</td><td>-4.703</td><td>7.708</td><td>bought 6 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">46230</td><td>APARTMENT INVESTMENT &amp; MANAGEMENT CO</td><td>AIV</td><td>2021-05-10</td><td>2021-05-17</td><td>7</td><td>2021-05-11</td><td>2021-05-18</td><td>2021-08-04</td><td>-7.311</td><td>-6.714</td><td>-0.598</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">46231</td><td>PLUG POWER INC</td><td>PLUG</td><td>2021-05-10</td><td>2021-06-22</td><td>43</td><td>2021-05-11</td><td>2021-06-23</td><td>2021-08-04</td><td>3.723</td><td>-27.324</td><td>31.047</td><td>bought 30 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">46238</td><td>MESA AIR GROUP INC</td><td>RJET</td><td>2021-05-11</td><td>2021-05-11</td><td>0</td><td>2021-05-12</td><td>2021-05-12</td><td>2021-08-05</td><td>-17.862</td><td>-17.862</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">46242</td><td>Virgin Galactic Holdings, Inc</td><td>SPCE</td><td>2021-05-11</td><td>2021-05-11</td><td>0</td><td>2021-05-12</td><td>2021-05-12</td><td>2021-08-05</td><td>87.116</td><td>87.116</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">46329</td><td>MGT CAPITAL INVESTMENTS, INC.</td><td>MGTI</td><td>2021-05-17</td><td>2021-05-24</td><td>7</td><td>2021-05-18</td><td>2021-05-25</td><td>2021-08-11</td><td>-22.663</td><td>3.650</td><td>-26.313</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">46358</td><td>NanoVibronix, Inc.</td><td>FEED</td><td>2021-05-17</td><td>2021-05-24</td><td>7</td><td>2021-05-18</td><td>2021-05-25</td><td>2021-08-11</td><td>170.249</td><td>179.079</td><td>-8.830</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47067</td><td>APARTMENT INVESTMENT &amp; MANAGEMENT CO</td><td>AIV</td><td>2021-08-09</td><td>2021-08-16</td><td>7</td><td>2021-08-10</td><td>2021-08-17</td><td>2021-11-02</td><td>11.997</td><td>14.468</td><td>-2.471</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47069</td><td>EBAY INC</td><td>EBAY</td><td>2021-08-09</td><td>2021-08-12</td><td>3</td><td>2021-08-10</td><td>2021-08-13</td><td>2021-11-02</td><td>6.934</td><td>-2.395</td><td>9.329</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47072</td><td>COMPASS MINERALS INTERNATIONAL INC</td><td>CMP</td><td>2021-08-09</td><td>2021-08-13</td><td>4</td><td>2021-08-10</td><td>2021-08-16</td><td>2021-11-02</td><td>-1.966</td><td>-0.254</td><td>-1.712</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47079</td><td>Arcturus Therapeutics Holdings Inc.</td><td>ARCT</td><td>2021-08-10</td><td>2021-08-10</td><td>0</td><td>2021-08-11</td><td>2021-08-11</td><td>2021-11-03</td><td>-7.284</td><td>-7.284</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">47122</td><td>GUIDED THERAPEUTICS INC</td><td>GTHP</td><td>2021-08-16</td><td>2021-08-18</td><td>2</td><td>2021-08-17</td><td>2021-08-19</td><td>2021-11-09</td><td>19.744</td><td>-7.923</td><td>27.667</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47302</td><td>MGT CAPITAL INVESTMENTS, INC.</td><td>MGTI</td><td>2021-08-17</td><td>2021-08-17</td><td>0</td><td>2021-08-18</td><td>2021-08-18</td><td>2021-11-10</td><td>-0.708</td><td>-0.708</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">47468</td><td>AXON ENTERPRISE, INC.</td><td>AXON</td><td>2021-11-04</td><td>2021-11-15</td><td>11</td><td>2021-11-05</td><td>2021-11-16</td><td>2022-02-01</td><td>-17.831</td><td>-15.526</td><td>-2.305</td><td>bought 7 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47473</td><td>Cronos Group Inc.</td><td>CRON</td><td>2021-11-09</td><td>2022-02-18</td><td>101</td><td>2021-11-10</td><td></td><td>2022-02-04</td><td>-30.420</td><td>0.000</td><td>-30.420</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">47479</td><td>SeaWorld Entertainment, Inc.</td><td>PRKS</td><td>2021-11-10</td><td>2021-11-15</td><td>5</td><td>2021-11-11</td><td>2021-11-16</td><td>2022-02-07</td><td>-1.439</td><td>2.214</td><td>-3.653</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47755</td><td>PEDEVCO CORP</td><td>PED</td><td>2021-11-16</td><td>2022-05-16</td><td>181</td><td>2021-11-17</td><td></td><td>2022-02-11</td><td>9.087</td><td>0.000</td><td>9.087</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">47988</td><td>SelectQuote, Inc.</td><td>SLQT</td><td>2022-02-09</td><td>2022-02-14</td><td>5</td><td>2022-02-10</td><td>2022-02-15</td><td>2022-05-06</td><td>-12.648</td><td>-2.625</td><td>-10.023</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">47989</td><td>ENANTA PHARMACEUTICALS INC</td><td>ENTA</td><td>2022-02-10</td><td>2022-02-10</td><td>0</td><td>2022-02-11</td><td>2022-02-11</td><td>2022-05-09</td><td>-7.876</td><td>-7.876</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">48145</td><td>DENTSPLY SIRONA Inc.</td><td>XRAY</td><td>2022-05-10</td><td>2022-11-07</td><td>181</td><td>2022-05-11</td><td></td><td>2022-08-05</td><td>-7.505</td><td>0.000</td><td>-7.505</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">48154</td><td>GrowGeneration Corp.</td><td>GRWG</td><td>2022-05-10</td><td>2022-05-16</td><td>6</td><td>2022-05-11</td><td>2022-05-17</td><td>2022-08-05</td><td>21.026</td><td>-17.641</td><td>38.667</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48157</td><td>Azenta, Inc.</td><td>AZTA</td><td>2022-05-11</td><td>2022-05-16</td><td>5</td><td>2022-05-12</td><td>2022-05-17</td><td>2022-08-08</td><td>-8.881</td><td>-10.126</td><td>1.245</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48159</td><td>ENERGY FUELS INC</td><td>UUUU</td><td>2022-05-11</td><td>2022-05-16</td><td>5</td><td>2022-05-12</td><td>2022-05-17</td><td>2022-08-08</td><td>31.569</td><td>8.826</td><td>22.743</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48455</td><td>PRIMEENERGY RESOURCES CORP</td><td>PNRG</td><td>2022-05-17</td><td>2022-05-20</td><td>3</td><td>2022-05-18</td><td>2022-05-23</td><td>2022-08-12</td><td>-5.458</td><td>-8.987</td><td>3.529</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48616</td><td>PHOTRONICS INC</td><td>PLAB</td><td>2022-06-13</td><td>2022-06-15</td><td>2</td><td>2022-06-14</td><td>2022-06-16</td><td>2022-09-08</td><td>-31.065</td><td>-26.993</td><td>-4.073</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48667</td><td>DENTSPLY SIRONA Inc.</td><td>XRAY</td><td>2022-08-09</td><td>2022-11-07</td><td>90</td><td>2022-08-10</td><td></td><td>2022-11-02</td><td>-13.177</td><td>0.000</td><td>-13.177</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">48669</td><td>Freedom Holding Corp.</td><td>FRHC</td><td>2022-08-09</td><td>2022-08-10</td><td>1</td><td>2022-08-10</td><td>2022-08-11</td><td>2022-11-02</td><td>3.603</td><td>3.829</td><td>-0.226</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48671</td><td>Riot Blockchain, Inc.</td><td>RIOT</td><td>2022-08-09</td><td>2022-08-15</td><td>6</td><td>2022-08-10</td><td>2022-08-16</td><td>2022-11-02</td><td>-24.822</td><td>-23.227</td><td>-1.595</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">48678</td><td>CLEANSPARK, INC.</td><td>CLSK</td><td>2022-08-10</td><td>2022-08-10</td><td>0</td><td>2022-08-11</td><td>2022-08-11</td><td>2022-11-03</td><td>-37.636</td><td>-37.636</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">48685</td><td>Latch, Inc.</td><td>LTCH</td><td>2022-08-10</td><td></td><td></td><td>2022-08-11</td><td></td><td>2022-11-03</td><td>-2.738</td><td>0.000</td><td>-2.738</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">48917</td><td>PRIMEENERGY RESOURCES CORP</td><td>PNRG</td><td>2022-08-16</td><td>2022-08-19</td><td>3</td><td>2022-08-17</td><td>2022-08-22</td><td>2022-11-09</td><td>8.357</td><td>3.691</td><td>4.666</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49014</td><td>Evolv Technologies Holdings, Inc.</td><td>EVLV</td><td>2022-08-16</td><td>2022-08-18</td><td>2</td><td>2022-08-17</td><td>2022-08-19</td><td>2022-11-09</td><td>-1.976</td><td>-2.634</td><td>0.658</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49032</td><td>Shoals Technologies Group, Inc.</td><td>SHLS</td><td>2022-08-16</td><td>2022-08-16</td><td>0</td><td>2022-08-17</td><td>2022-08-17</td><td>2022-11-09</td><td>-5.501</td><td>-5.501</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">49054</td><td>Digital World Acquisition Corp.</td><td>DJT</td><td>2022-08-16</td><td>2022-08-23</td><td>7</td><td>2022-08-17</td><td>2022-08-24</td><td>2022-11-09</td><td>-13.744</td><td>-15.649</td><td>1.905</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49131</td><td>UNISYS CORP</td><td>UIS</td><td>2022-11-07</td><td>2022-11-23</td><td>16</td><td>2022-11-08</td><td>2022-11-25</td><td>2023-02-03</td><td>16.245</td><td>32.170</td><td>-15.925</td><td>bought 12 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49137</td><td>DENTSPLY SIRONA Inc.</td><td>XRAY</td><td>2022-11-09</td><td>2022-11-14</td><td>5</td><td>2022-11-10</td><td>2022-11-15</td><td>2023-02-07</td><td>22.415</td><td>19.102</td><td>3.313</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49142</td><td>MARATHON DIGITAL HOLDINGS, INC.</td><td>MARA</td><td>2022-11-09</td><td>2022-11-14</td><td>5</td><td>2022-11-10</td><td>2022-11-15</td><td>2023-02-07</td><td>-34.052</td><td>-29.454</td><td>-4.598</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49147</td><td>Freedom Holding Corp.</td><td>FRHC</td><td>2022-11-10</td><td>2022-11-15</td><td>5</td><td>2022-11-11</td><td>2022-11-16</td><td>2023-02-08</td><td>2.358</td><td>4.956</td><td>-2.598</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49160</td><td>Latch, Inc.</td><td>LTCH</td><td>2022-11-10</td><td></td><td></td><td>2022-11-11</td><td></td><td>2023-02-08</td><td>-16.508</td><td>0.000</td><td>-16.508</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">49364</td><td>Digital World Acquisition Corp.</td><td>DJT</td><td>2022-11-14</td><td>2022-11-21</td><td>7</td><td>2022-11-15</td><td>2022-11-22</td><td>2023-02-10</td><td>-43.232</td><td>-35.999</td><td>-7.233</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49384</td><td>PRIMEENERGY RESOURCES CORP</td><td>PNRG</td><td>2022-11-15</td><td>2022-11-21</td><td>6</td><td>2022-11-16</td><td>2022-11-22</td><td>2023-02-13</td><td>9.679</td><td>8.431</td><td>1.247</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49507</td><td>Bumble Inc.</td><td>BMBL</td><td>2022-11-15</td><td>2022-11-16</td><td>1</td><td>2022-11-16</td><td>2022-11-17</td><td>2023-02-13</td><td>-3.733</td><td>-1.053</td><td>-2.681</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49562</td><td>URANIUM ENERGY CORP</td><td>UEC</td><td>2022-12-12</td><td>2022-12-19</td><td>7</td><td>2022-12-13</td><td>2022-12-20</td><td>2023-03-10</td><td>-1.870</td><td>-8.637</td><td>6.767</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49563</td><td>IDT CORP</td><td>IDT</td><td>2022-12-13</td><td>2022-12-13</td><td>0</td><td>2022-12-14</td><td>2022-12-14</td><td>2023-03-13</td><td>17.617</td><td>17.617</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">49623</td><td>Freedom Holding Corp.</td><td>FRHC</td><td>2023-02-10</td><td>2023-02-14</td><td>4</td><td>2023-02-13</td><td>2023-02-15</td><td>2023-05-09</td><td>25.896</td><td>25.956</td><td>-0.060</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49667</td><td>Dr. Foods, Inc.</td><td>JFTH</td><td>2023-02-14</td><td>2023-03-10</td><td>24</td><td>2023-02-15</td><td>2023-03-13</td><td>2023-05-11</td><td>0.447</td><td>95.213</td><td>-94.766</td><td>bought 17 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49705</td><td>Nutanix, Inc.</td><td>NTNX</td><td>2023-03-06</td><td>2023-05-24</td><td>79</td><td>2023-03-07</td><td>2023-05-25</td><td>2023-05-31</td><td>6.857</td><td>-0.974</td><td>7.831</td><td>bought 56 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49767</td><td>System1, Inc.</td><td>SSTO</td><td>2023-05-10</td><td>2023-07-03</td><td>54</td><td>2023-05-11</td><td>2023-07-05</td><td>2023-08-07</td><td>-22.028</td><td>-38.272</td><td>16.245</td><td>bought 36 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49776</td><td>SANMINA CORP</td><td>SANM</td><td>2023-05-11</td><td>2023-05-22</td><td>11</td><td>2023-05-12</td><td>2023-05-23</td><td>2023-08-08</td><td>-0.355</td><td>-2.689</td><td>2.334</td><td>bought 7 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49781</td><td>Nutex Health, Inc.</td><td>NUTX</td><td>2023-05-11</td><td>2023-05-15</td><td>4</td><td>2023-05-12</td><td>2023-05-16</td><td>2023-08-08</td><td>-43.088</td><td>-44.090</td><td>1.003</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49785</td><td>BILL Holdings, Inc.</td><td>BILL</td><td>2023-05-11</td><td>2023-05-15</td><td>4</td><td>2023-05-12</td><td>2023-05-16</td><td>2023-08-08</td><td>7.535</td><td>6.560</td><td>0.975</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49791</td><td>DELCATH SYSTEMS, INC.</td><td>DCTH</td><td>2023-05-12</td><td>2023-05-22</td><td>10</td><td>2023-05-15</td><td>2023-05-23</td><td>2023-08-09</td><td>-44.066</td><td>-53.595</td><td>9.530</td><td>bought 6 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">49989</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>2023-05-15</td><td>2023-05-22</td><td>7</td><td>2023-05-16</td><td>2023-05-23</td><td>2023-08-10</td><td>47.839</td><td>86.721</td><td>-38.882</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50144</td><td>PRIMEENERGY RESOURCES CORP</td><td>PNRG</td><td>2023-05-16</td><td>2023-05-22</td><td>6</td><td>2023-05-17</td><td>2023-05-23</td><td>2023-08-11</td><td>2.285</td><td>-2.248</td><td>4.533</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50350</td><td>ADVANCE AUTO PARTS INC</td><td>AAP</td><td>2023-06-02</td><td>2023-06-06</td><td>4</td><td>2023-06-05</td><td>2023-06-07</td><td>2023-08-29</td><td>-3.107</td><td>-3.165</td><td>0.058</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50394</td><td>Definitive Healthcare Corp.</td><td>DH</td><td>2023-08-01</td><td>2023-08-14</td><td>13</td><td>2023-08-02</td><td>2023-08-15</td><td>2023-10-25</td><td>-39.003</td><td>-33.568</td><td>-5.436</td><td>bought 9 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50401</td><td>Ultra Clean Holdings, Inc.</td><td>UCTT</td><td>2023-08-09</td><td>2023-08-11</td><td>2</td><td>2023-08-10</td><td>2023-08-14</td><td>2023-11-02</td><td>-24.292</td><td>-22.254</td><td>-2.038</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50403</td><td>DigitalOcean Holdings, Inc.</td><td>DOCN</td><td>2023-08-09</td><td>2023-08-11</td><td>2</td><td>2023-08-10</td><td>2023-08-14</td><td>2023-11-02</td><td>-35.963</td><td>-37.368</td><td>1.406</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50412</td><td>MESA AIR GROUP INC</td><td>RJET</td><td>2023-08-10</td><td>2023-08-14</td><td>4</td><td>2023-08-11</td><td>2023-08-15</td><td>2023-11-03</td><td>-61.586</td><td>-60.722</td><td>-0.864</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50414</td><td>Freedom Holding Corp.</td><td>FRHC</td><td>2023-08-10</td><td>2023-10-10</td><td>61</td><td>2023-08-11</td><td>2023-10-11</td><td>2023-11-03</td><td>14.204</td><td>-0.367</td><td>14.570</td><td>bought 42 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50415</td><td>ADTRAN Holdings, Inc.</td><td>ADTN</td><td>2023-08-10</td><td>2023-08-14</td><td>4</td><td>2023-08-11</td><td>2023-08-15</td><td>2023-11-03</td><td>-6.869</td><td>-8.481</td><td>1.612</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50594</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>2023-08-14</td><td>2023-08-21</td><td>7</td><td>2023-08-15</td><td>2023-08-22</td><td>2023-11-07</td><td>-61.060</td><td>-68.275</td><td>7.215</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50701</td><td>PRIMEENERGY RESOURCES CORP</td><td>PNRG</td><td>2023-08-15</td><td>2023-08-15</td><td>0</td><td>2023-08-16</td><td>2023-08-16</td><td>2023-11-08</td><td>12.585</td><td>12.585</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">50919</td><td>SEMTECH CORP</td><td>SMTC</td><td>2023-09-06</td><td>2023-09-13</td><td>7</td><td>2023-09-07</td><td>2023-09-14</td><td>2023-11-30</td><td>-36.214</td><td>-36.329</td><td>0.116</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50975</td><td>HENRY SCHEIN INC</td><td>HSIC</td><td>2023-11-02</td><td>2023-11-28</td><td>26</td><td>2023-11-03</td><td>2023-11-29</td><td>2024-01-31</td><td>8.850</td><td>6.053</td><td>2.797</td><td>bought 17 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50981</td><td>HAWAIIAN ELECTRIC INDUSTRIES INC</td><td>HE</td><td>2023-11-09</td><td>2023-11-13</td><td>4</td><td>2023-11-10</td><td>2023-11-14</td><td>2024-02-07</td><td>-0.128</td><td>-2.115</td><td>1.987</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50988</td><td>Emergent BioSolutions Inc.</td><td>EBS</td><td>2023-11-09</td><td>2023-12-11</td><td>32</td><td>2023-11-10</td><td>2023-12-12</td><td>2024-02-07</td><td>-38.048</td><td>-35.556</td><td>-2.492</td><td>bought 21 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">50996</td><td>NCR VOYIX Corp</td><td>VYX</td><td>2023-11-13</td><td>2023-11-14</td><td>1</td><td>2023-11-14</td><td>2023-11-15</td><td>2024-02-09</td><td>-16.610</td><td>-14.649</td><td>-1.962</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51019</td><td>Blink Charging Co.</td><td>BLNK</td><td>2023-11-13</td><td>2023-11-13</td><td>0</td><td>2023-11-14</td><td>2023-11-14</td><td>2024-02-09</td><td>-43.143</td><td>-43.143</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">51029</td><td>James River Group Holdings, Ltd.</td><td>JRVR</td><td>2023-11-13</td><td>2023-11-14</td><td>1</td><td>2023-11-14</td><td>2023-11-15</td><td>2024-02-09</td><td>-7.977</td><td>-2.627</td><td>-5.350</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51040</td><td>Beauty Health Co</td><td>SKIN</td><td>2023-11-13</td><td>2023-11-14</td><td>1</td><td>2023-11-14</td><td>2023-11-15</td><td>2024-02-09</td><td>94.062</td><td>39.069</td><td>54.993</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51041</td><td>Cytek Biosciences, Inc.</td><td>CTKB</td><td>2023-11-13</td><td>2023-11-14</td><td>1</td><td>2023-11-14</td><td>2023-11-15</td><td>2024-02-09</td><td>39.678</td><td>33.552</td><td>6.126</td><td>bought 1 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51168</td><td>SeqLL, Inc.</td><td>CIRC</td><td>2023-11-14</td><td>2023-11-20</td><td>6</td><td>2023-11-15</td><td>2023-11-21</td><td>2024-02-12</td><td>-19.186</td><td>-2.500</td><td>-16.686</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51303</td><td>PRIMEENERGY RESOURCES CORP</td><td>PNRG</td><td>2023-11-15</td><td>2023-11-17</td><td>2</td><td>2023-11-16</td><td>2023-11-20</td><td>2024-02-13</td><td>-22.422</td><td>-21.278</td><td>-1.145</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51407</td><td>Cosmos Group Holdings Inc.</td><td>COSG</td><td>2023-11-15</td><td>2023-11-22</td><td>7</td><td>2023-11-16</td><td>2023-11-24</td><td>2024-02-13</td><td>-105.893</td><td>-104.351</td><td>-1.543</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51451</td><td>Carmell Corp</td><td>XAGE</td><td>2023-11-15</td><td>2023-11-15</td><td>0</td><td>2023-11-16</td><td>2023-11-16</td><td>2024-02-13</td><td>39.197</td><td>39.197</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">51501</td><td>ADVANCE AUTO PARTS INC</td><td>AAP</td><td>2023-11-17</td><td>2023-11-21</td><td>4</td><td>2023-11-20</td><td>2023-11-22</td><td>2024-02-15</td><td>11.424</td><td>12.605</td><td>-1.182</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51551</td><td>WESTERN DIGITAL CORP</td><td>WDC</td><td>2024-02-08</td><td>2024-02-12</td><td>4</td><td>2024-02-09</td><td>2024-02-13</td><td>2024-05-06</td><td>24.705</td><td>26.637</td><td>-1.932</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51553</td><td>MESA AIR GROUP INC</td><td>RJET</td><td>2024-02-09</td><td>2024-05-24</td><td>105</td><td>2024-02-12</td><td></td><td>2024-05-07</td><td>-12.699</td><td>0.000</td><td>-12.699</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">51697</td><td>TRIMBLE INC.</td><td>TRMB</td><td>2024-05-08</td><td>2025-01-16</td><td>253</td><td>2024-05-09</td><td></td><td>2024-08-05</td><td>-11.721</td><td>0.000</td><td>-11.721</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">51703</td><td>MESA AIR GROUP INC</td><td>RJET</td><td>2024-05-10</td><td>2024-05-24</td><td>14</td><td>2024-05-13</td><td>2024-05-28</td><td>2024-08-07</td><td>54.876</td><td>25.113</td><td>29.763</td><td>bought 10 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51712</td><td>COMPASS MINERALS INTERNATIONAL INC</td><td>CMP</td><td>2024-05-10</td><td>2024-05-15</td><td>5</td><td>2024-05-13</td><td>2024-05-16</td><td>2024-08-07</td><td>-9.424</td><td>-9.380</td><td>-0.043</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51722</td><td>3D SYSTEMS CORP</td><td>DDD</td><td>2024-05-13</td><td>2024-08-20</td><td>99</td><td>2024-05-14</td><td></td><td>2024-08-08</td><td>-32.970</td><td>0.000</td><td>-32.970</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">51723</td><td>FORWARD AIR CORP</td><td>FWRD</td><td>2024-05-13</td><td>2024-05-15</td><td>2</td><td>2024-05-14</td><td>2024-05-16</td><td>2024-08-08</td><td>82.401</td><td>76.512</td><td>5.889</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51729</td><td>MEDICAL PROPERTIES TRUST INC</td><td>MPT</td><td>2024-05-13</td><td>2024-05-29</td><td>16</td><td>2024-05-14</td><td>2024-05-30</td><td>2024-08-08</td><td>-19.524</td><td>-5.738</td><td>-13.786</td><td>bought 11 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51733</td><td>B. Riley Financial, Inc.</td><td>RILY</td><td>2024-05-13</td><td>2024-05-15</td><td>2</td><td>2024-05-14</td><td>2024-05-16</td><td>2024-08-08</td><td>-50.660</td><td>-39.466</td><td>-11.193</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">51744</td><td>Navitas Semiconductor Corp</td><td>NVTS</td><td>2024-05-13</td><td>2024-05-15</td><td>2</td><td>2024-05-14</td><td>2024-05-16</td><td>2024-08-08</td><td>-23.155</td><td>-20.320</td><td>-2.835</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52053</td><td>Fortrea Holdings Inc.</td><td>FTRE</td><td>2024-05-15</td><td>2024-05-24</td><td>9</td><td>2024-05-16</td><td>2024-05-28</td><td>2024-08-12</td><td>-28.806</td><td>-21.129</td><td>-7.677</td><td>bought 7 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52266</td><td>Jingbo Technology, Inc.</td><td>SVMB</td><td>2024-07-11</td><td>2024-07-22</td><td>11</td><td>2024-07-12</td><td>2024-07-23</td><td>2024-10-04</td><td>-27.320</td><td>-17.753</td><td>-9.567</td><td>bought 7 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52276</td><td>TRIMBLE INC.</td><td>TRMB</td><td>2024-08-07</td><td>2025-01-16</td><td>162</td><td>2024-08-08</td><td></td><td>2024-10-31</td><td>10.225</td><td>0.000</td><td>10.225</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52280</td><td>MESA AIR GROUP INC</td><td>RJET</td><td>2024-08-09</td><td>2024-10-15</td><td>67</td><td>2024-08-12</td><td>2024-10-16</td><td>2024-11-04</td><td>-36.452</td><td>-14.046</td><td>-22.407</td><td>bought 46 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52283</td><td>U S PHYSICAL THERAPY INC /NV</td><td>USPH</td><td>2024-08-09</td><td>2024-08-14</td><td>5</td><td>2024-08-12</td><td>2024-08-15</td><td>2024-11-04</td><td>-12.332</td><td>-3.376</td><td>-8.956</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52284</td><td>3D SYSTEMS CORP</td><td>DDD</td><td>2024-08-09</td><td>2024-08-20</td><td>11</td><td>2024-08-12</td><td>2024-08-21</td><td>2024-11-04</td><td>35.883</td><td>27.318</td><td>8.565</td><td>bought 7 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52286</td><td>COMPASS MINERALS INTERNATIONAL INC</td><td>CMP</td><td>2024-08-09</td><td>2024-10-30</td><td>82</td><td>2024-08-12</td><td>2024-10-31</td><td>2024-11-04</td><td>17.581</td><td>2.394</td><td>15.188</td><td>bought 57 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52306</td><td>B. Riley Financial, Inc.</td><td>RILY</td><td>2024-08-12</td><td>2025-01-14</td><td>155</td><td>2024-08-13</td><td></td><td>2024-11-05</td><td>-33.541</td><td>0.000</td><td>-33.541</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52307</td><td>Empire State Realty Trust, Inc.</td><td>ESRT</td><td>2024-08-12</td><td>2024-10-08</td><td>57</td><td>2024-08-13</td><td>2024-10-09</td><td>2024-11-05</td><td>-1.554</td><td>-2.003</td><td>0.449</td><td>bought 40 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52309</td><td>Rithm Capital Corp.</td><td>RITM</td><td>2024-08-12</td><td>2024-08-12</td><td>0</td><td>2024-08-13</td><td>2024-08-13</td><td>2024-11-05</td><td>-11.875</td><td>-11.875</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">52403</td><td>LION COPPER &amp; GOLD CORP.</td><td>LCU</td><td>2024-08-14</td><td>2024-08-16</td><td>2</td><td>2024-08-15</td><td>2024-08-19</td><td>2024-11-07</td><td>12.308</td><td>13.567</td><td>-1.259</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52499</td><td>Spire Global, Inc.</td><td>SPIR</td><td>2024-08-14</td><td>2025-03-03</td><td>201</td><td>2024-08-15</td><td></td><td>2024-11-07</td><td>47.864</td><td>0.000</td><td>47.864</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52671</td><td>Bellevue Life Sciences Acquisition Corp.</td><td>OSRH</td><td>2024-08-15</td><td>2024-08-19</td><td>4</td><td>2024-08-16</td><td>2024-08-20</td><td>2024-11-08</td><td>-5.696</td><td>-4.801</td><td>-0.895</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52780</td><td>Spire Global, Inc.</td><td>SPIR</td><td>2024-11-05</td><td>2025-03-03</td><td>118</td><td>2024-11-06</td><td></td><td>2025-02-04</td><td>64.382</td><td>0.000</td><td>64.382</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52782</td><td>TRIMBLE INC.</td><td>TRMB</td><td>2024-11-07</td><td>2025-01-16</td><td>70</td><td>2024-11-08</td><td>2025-01-17</td><td>2025-02-06</td><td>2.385</td><td>-0.862</td><td>3.247</td><td>bought 46 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52784</td><td>Archer-Daniels-Midland Co</td><td>ADM</td><td>2024-11-12</td><td>2024-11-18</td><td>6</td><td>2024-11-13</td><td>2024-11-19</td><td>2025-02-11</td><td>-11.828</td><td>-14.904</td><td>3.075</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52785</td><td>UNIVERSAL CORP /VA/</td><td>UVV</td><td>2024-11-12</td><td>2025-04-21</td><td>160</td><td>2024-11-13</td><td></td><td>2025-02-11</td><td>-0.707</td><td>0.000</td><td>-0.707</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52786</td><td>REPLIGEN CORP</td><td>RGEN</td><td>2024-11-12</td><td>2024-11-18</td><td>6</td><td>2024-11-13</td><td>2024-11-19</td><td>2025-02-11</td><td>-2.011</td><td>13.801</td><td>-15.812</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52808</td><td>3D SYSTEMS CORP</td><td>DDD</td><td>2024-11-13</td><td>2024-11-26</td><td>13</td><td>2024-11-14</td><td>2024-11-27</td><td>2025-02-12</td><td>49.017</td><td>44.328</td><td>4.689</td><td>bought 9 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52816</td><td>Super Micro Computer, Inc.</td><td>SMCI</td><td>2024-11-13</td><td>2025-02-25</td><td>104</td><td>2024-11-14</td><td></td><td>2025-02-12</td><td>118.635</td><td>0.000</td><td>118.635</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52819</td><td>B. Riley Financial, Inc.</td><td>RILY</td><td>2024-11-13</td><td>2025-01-14</td><td>62</td><td>2024-11-14</td><td>2025-01-15</td><td>2025-02-12</td><td>-11.687</td><td>-9.870</td><td>-1.817</td><td>bought 40 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52821</td><td>Quanterix Corp</td><td>QTRX</td><td>2024-11-13</td><td>2024-12-26</td><td>43</td><td>2024-11-14</td><td>2024-12-27</td><td>2025-02-12</td><td>-36.167</td><td>-30.789</td><td>-5.378</td><td>bought 29 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">52828</td><td>Evolv Technologies Holdings, Inc.</td><td>EVLV</td><td>2024-11-13</td><td>2025-04-28</td><td>166</td><td>2024-11-14</td><td></td><td>2025-02-12</td><td>54.488</td><td>0.000</td><td>54.488</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">52830</td><td>PureCycle Technologies, Inc.</td><td>PCT</td><td>2024-11-13</td><td>2024-11-15</td><td>2</td><td>2024-11-14</td><td>2024-11-18</td><td>2025-02-12</td><td>-22.603</td><td>-26.638</td><td>4.035</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53204</td><td>NEOGEN CORP</td><td>NEOG</td><td>2025-01-10</td><td>2025-01-15</td><td>5</td><td>2025-01-13</td><td>2025-01-16</td><td>2025-04-08</td><td>-29.699</td><td>-23.226</td><td>-6.473</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53207</td><td>Jingbo Technology, Inc.</td><td>SVMB</td><td>2025-01-13</td><td>2025-01-17</td><td>4</td><td>2025-01-14</td><td>2025-01-21</td><td>2025-04-09</td><td>125.766</td><td>129.026</td><td>-3.260</td><td>bought 4 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53221</td><td>UNIVERSAL CORP /VA/</td><td>UVV</td><td>2025-02-10</td><td>2025-04-21</td><td>70</td><td>2025-02-11</td><td>2025-04-22</td><td>2025-05-07</td><td>16.577</td><td>2.549</td><td>14.028</td><td>bought 48 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53224</td><td>Super Micro Computer, Inc.</td><td>SMCI</td><td>2025-02-11</td><td>2025-02-25</td><td>14</td><td>2025-02-12</td><td>2025-02-26</td><td>2025-05-08</td><td>-12.730</td><td>-32.216</td><td>19.486</td><td>bought 9 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53312</td><td>LANDSTAR SYSTEM INC</td><td>LSTR</td><td>2025-04-25</td><td>2025-05-13</td><td>18</td><td>2025-04-28</td><td>2025-05-14</td><td>2025-07-23</td><td>-12.842</td><td>-10.763</td><td>-2.079</td><td>bought 12 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53322</td><td>PATHWARD FINANCIAL, INC.</td><td>CASH</td><td>2025-05-12</td><td>2025-09-10</td><td>121</td><td>2025-05-13</td><td></td><td>2025-08-07</td><td>-19.543</td><td>0.000</td><td>-19.543</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">53338</td><td>Compass Diversified Holdings</td><td>CODI</td><td>2025-05-13</td><td>2025-12-18</td><td>219</td><td>2025-05-14</td><td></td><td>2025-08-08</td><td>-23.371</td><td>0.000</td><td>-23.371</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">53344</td><td>New Fortress Energy Inc.</td><td>NFE</td><td>2025-05-13</td><td>2025-06-30</td><td>48</td><td>2025-05-14</td><td>2025-07-01</td><td>2025-08-08</td><td>-68.322</td><td>-28.231</td><td>-40.091</td><td>bought 32 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53350</td><td>FTAI Infrastructure Inc.</td><td>FIP</td><td>2025-05-13</td><td>2025-05-16</td><td>3</td><td>2025-05-14</td><td>2025-05-19</td><td>2025-08-08</td><td>-14.121</td><td>-7.715</td><td>-6.406</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53664</td><td>PACS Group, Inc.</td><td>PACS</td><td>2025-05-16</td><td>2025-11-19</td><td>187</td><td>2025-05-19</td><td></td><td>2025-08-13</td><td>-0.619</td><td>0.000</td><td>-0.619</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">53680</td><td>Gitlab Inc.</td><td>GTLB</td><td>2025-06-11</td><td>2025-06-11</td><td>0</td><td>2025-06-12</td><td>2025-06-12</td><td>2025-09-08</td><td>2.096</td><td>2.096</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">53713</td><td>PATHWARD FINANCIAL, INC.</td><td>CASH</td><td>2025-08-11</td><td>2025-09-10</td><td>30</td><td>2025-08-12</td><td>2025-09-11</td><td>2025-11-04</td><td>-16.072</td><td>-15.013</td><td>-1.060</td><td>bought 21 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53717</td><td>Compass Diversified Holdings</td><td>CODI</td><td>2025-08-11</td><td>2025-12-18</td><td>129</td><td>2025-08-12</td><td></td><td>2025-11-04</td><td>-18.359</td><td>0.000</td><td>-18.359</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">53735</td><td>New Fortress Energy Inc.</td><td>NFE</td><td>2025-08-12</td><td>2025-09-05</td><td>24</td><td>2025-08-13</td><td>2025-09-08</td><td>2025-11-05</td><td>-46.292</td><td>1.998</td><td>-48.289</td><td>bought 17 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53739</td><td>FTAI Infrastructure Inc.</td><td>FIP</td><td>2025-08-12</td><td>2025-08-15</td><td>3</td><td>2025-08-13</td><td>2025-08-18</td><td>2025-11-05</td><td>0.464</td><td>8.107</td><td>-7.644</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53751</td><td>Spire Global, Inc.</td><td>SPIR</td><td>2025-08-13</td><td>2025-11-04</td><td>83</td><td>2025-08-14</td><td>2025-11-05</td><td>2025-11-06</td><td>-18.815</td><td>-2.135</td><td>-16.680</td><td>bought 58 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">53993</td><td>PACS Group, Inc.</td><td>PACS</td><td>2025-08-15</td><td>2025-11-19</td><td>96</td><td>2025-08-18</td><td></td><td>2025-11-10</td><td>3.624</td><td>0.000</td><td>3.624</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">54056</td><td>Compass Diversified Holdings</td><td>CODI</td><td>2025-11-10</td><td>2025-12-18</td><td>38</td><td>2025-11-11</td><td>2025-12-19</td><td>2026-02-06</td><td>21.865</td><td>41.533</td><td>-19.668</td><td>bought 27 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54072</td><td>Live Oak Bancshares, Inc.</td><td>LOB</td><td>2025-11-12</td><td>2025-11-17</td><td>5</td><td>2025-11-13</td><td>2025-11-18</td><td>2026-02-10</td><td>28.172</td><td>31.764</td><td>-3.592</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54079</td><td>New Fortress Energy Inc.</td><td>NFE</td><td>2025-11-12</td><td>2025-11-21</td><td>9</td><td>2025-11-13</td><td>2025-11-24</td><td>2026-02-10</td><td>5533.376</td><td>5020.469</td><td>512.906</td><td>bought 7 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54105</td><td>MESA AIR GROUP INC</td><td>RJET</td><td>2025-11-14</td><td>2025-11-21</td><td>7</td><td>2025-11-17</td><td>2025-11-24</td><td>2026-02-12</td><td>-28.252</td><td>-13.494</td><td>-14.757</td><td>bought 5 sessions later</td><td>Excluded: split 2025-11-25</td></tr>
+<tr><td class="dim">54186</td><td>Spire Global, Inc.</td><td>SPIR</td><td>2025-11-14</td><td>2025-12-17</td><td>33</td><td>2025-11-17</td><td>2025-12-18</td><td>2026-02-12</td><td>20.061</td><td>22.030</td><td>-1.969</td><td>bought 22 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54317</td><td>PACS Group, Inc.</td><td>PACS</td><td>2025-11-17</td><td>2025-11-19</td><td>2</td><td>2025-11-18</td><td>2025-11-20</td><td>2026-02-13</td><td>158.741</td><td>40.166</td><td>118.574</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54377</td><td>Kyndryl Holdings, Inc.</td><td>KD</td><td>2026-02-09</td><td>2026-02-17</td><td>8</td><td>2026-02-10</td><td>2026-02-18</td><td>2026-05-06</td><td>11.959</td><td>-6.927</td><td>18.886</td><td>bought 5 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54451</td><td>Driven Brands Holdings Inc.</td><td>DRVN</td><td>2026-05-08</td><td>2026-06-11</td><td>34</td><td>2026-05-11</td><td>2026-06-12</td><td>2026-08-05</td><td>6.140</td><td>5.006</td><td>1.134</td><td>bought 23 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54452</td><td>HASBRO, INC.</td><td>HAS</td><td>2026-05-11</td><td>2026-05-13</td><td>2</td><td>2026-05-12</td><td>2026-05-14</td><td>2026-08-06</td><td>-7.089</td><td>-6.865</td><td>-0.224</td><td>bought 2 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54455</td><td>ANAVEX LIFE SCIENCES CORP.</td><td>AVXL</td><td>2026-05-11</td><td>2026-08-28</td><td>109</td><td>2026-05-12</td><td></td><td>2026-08-06</td><td>3.074</td><td>0.000</td><td>3.074</td><td>never bought in window</td><td>Kept</td></tr>
+<tr><td class="dim">54460</td><td>DANA Inc</td><td>DAN</td><td>2026-05-12</td><td>2026-05-15</td><td>3</td><td>2026-05-13</td><td>2026-05-18</td><td>2026-08-07</td><td>-21.230</td><td>-19.255</td><td>-1.975</td><td>bought 3 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54471</td><td>Rocket Companies, Inc.</td><td>RKT</td><td>2026-05-12</td><td>2026-05-12</td><td>0</td><td>2026-05-13</td><td>2026-05-13</td><td>2026-08-07</td><td>-5.036</td><td>-5.036</td><td>0.000</td><td>same entry (tie)</td><td>Kept</td></tr>
+<tr><td class="dim">54768</td><td>ANAVEX LIFE SCIENCES CORP.</td><td>AVXL</td><td>2026-08-10</td><td>2026-08-28</td><td>18</td><td>2026-08-11</td><td>2026-08-31</td><td>2026-11-03</td><td>-63.708</td><td>-55.487</td><td>-8.221</td><td>bought 14 sessions later</td><td>Kept</td></tr>
+<tr><td class="dim">54775</td><td>HIVE Digital Technologies Ltd.</td><td>HIVE</td><td>2026-08-11</td><td>2026-08-14</td><td>3</td><td>2026-08-12</td><td>2026-08-17</td><td>2026-11-04</td><td>-32.841</td><td>-39.958</td><td>7.117</td><td>bought 3 sessions later</td><td>Kept</td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>Row number in the sealed notice list, oldest notice first</td></tr>
+<tr><td>Company</td><td>The company as the SEC&#x27;s filing index names it on the notice</td></tr>
+<tr><td>Ticker today</td><td>The ticker the SEC&#x27;s current ticker list gives the company; its Yahoo Finance prices were read under that ticker</td></tr>
+<tr><td>Notice date</td><td>The day the late-filing notice for a quarterly report (Form 12b-25) was filed</td></tr>
+<tr><td>Report date</td><td>The day the company&#x27;s next quarterly report was filed, if it came within a year (blank: none within a year)</td></tr>
+<tr><td>Days</td><td>Calendar days from the notice to that report</td></tr>
+<tr><td>Buy-now entry</td><td>The first trading session after the notice date; buying early enters at its close</td></tr>
+<tr><td>Wait entry</td><td>The first trading session after the report date; waiting enters at its close (blank: the report had not come by the end close, so waiting never bought)</td></tr>
+<tr><td>End close</td><td>The 60th trading session after the notice date, the buy-now entry being the 1st; both hold to its close</td></tr>
+<tr><td>Buy-now vs SPY (points)</td><td>The stock&#x27;s price change from the buy-now entry to the end close, minus SPY&#x27;s over the same closes, in percentage points (prices only, no dividends)</td></tr>
+<tr><td>Wait vs SPY (points)</td><td>The same from the wait entry; 0 when waiting never bought</td></tr>
+<tr><td>Difference (points)</td><td>Buy-now minus wait. Above 0: buying early ended ahead. Below 0: waiting ended ahead. 0: the same entry, a tie</td></tr>
+<tr><td>How waiting went</td><td>Whether waiting bought later (and how many sessions later), at the same close (a tie), or never inside the window</td></tr>
+<tr><td>Status</td><td>Kept: in the count. Excluded: dropped by the sealed screen, with the reason. 263 of 265 priced late filings were kept</td></tr>
+</table></div>
+
+<h2>Big-company late filings the prices could not cover (274)</h2>
+<p>262 have no ticker on the SEC’s current list (bought, merged, delisted or gone private since); 12 have a ticker Yahoo Finance could not price on every session of the window. 50 had no report by the end close: the early buyer would have held them and waiting would never have bought.</p>
+<div class="ledger"><table><tr><th>Row</th><th>Company</th><th>Ticker today</th><th>Notice date</th><th>Report date</th><th>End close</th><th>Why not priced</th><th>Report by the end close</th></tr>
+<tr><td>22886</td><td>MCDERMOTT INTERNATIONAL INC</td><td></td><td>2009-11-10</td><td>2009-11-10</td><td>2010-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>22912</td><td>Alpha Natural Resources, Inc.</td><td></td><td>2009-11-10</td><td>2009-11-10</td><td>2010-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>24933</td><td>DELL INC</td><td></td><td>2010-06-10</td><td>2010-06-10</td><td>2010-09-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>25096</td><td>Liberty Acquisition Holdings Corp.</td><td></td><td>2010-08-09</td><td>2010-08-16</td><td>2010-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>25103</td><td>VCA ANTECH INC</td><td></td><td>2010-08-10</td><td>2010-08-10</td><td>2010-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>25964</td><td>GOLD RESOURCE CORP</td><td></td><td>2010-11-10</td><td>2010-11-10</td><td>2011-02-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>27287</td><td>WILMINGTON TRUST CORP</td><td></td><td>2011-05-10</td><td>2011-05-13</td><td>2011-08-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>28059</td><td>COMVERSE TECHNOLOGY INC/NY/</td><td></td><td>2011-05-31</td><td>2011-06-22</td><td>2011-08-24</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>28196</td><td>PUBLIX SUPER MARKETS INC</td><td></td><td>2011-08-04</td><td>2011-11-02</td><td>2011-10-28</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>29058</td><td>PETROHAWK ENERGY CORP</td><td></td><td>2011-11-08</td><td>2011-12-05</td><td>2012-02-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>30759</td><td>AMERIGAS PARTNERS LP</td><td></td><td>2013-05-10</td><td>2013-05-15</td><td>2013-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>30763</td><td>SKECHERS USA INC</td><td></td><td>2013-05-10</td><td>2013-05-15</td><td>2013-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>30785</td><td>SAPIENT CORP</td><td></td><td>2013-05-13</td><td>2013-05-15</td><td>2013-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>30793</td><td>HMS HOLDINGS CORP</td><td></td><td>2013-05-13</td><td>2013-05-13</td><td>2013-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>30809</td><td>Accretive Health, Inc.</td><td></td><td>2013-05-13</td><td></td><td>2013-08-07</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>30918</td><td>BALTIA AIR LINES INC</td><td></td><td>2013-05-15</td><td>2013-05-20</td><td>2013-08-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>31404</td><td>Excel Corp</td><td></td><td>2013-05-16</td><td>2013-05-20</td><td>2013-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>31426</td><td>TECH DATA CORP</td><td></td><td>2013-06-10</td><td>2014-02-25</td><td>2013-09-04</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>31516</td><td>CLOUD SECURITY CORP.</td><td></td><td>2013-07-15</td><td>2013-07-22</td><td>2013-10-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>31555</td><td>GENERAL CABLE CORP /DE/</td><td></td><td>2013-08-07</td><td>2014-01-21</td><td>2013-10-31</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>31556</td><td>Spirit AeroSystems Holdings, Inc.</td><td></td><td>2013-08-07</td><td>2013-08-12</td><td>2013-10-31</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>31557</td><td>DIEBOLD INC</td><td>DBD</td><td>2013-08-09</td><td>2013-08-14</td><td>2013-11-04</td><td>Yahoo has no such symbol</td><td>yes</td></tr>
+<tr><td>31573</td><td>Molycorp, Inc.</td><td></td><td>2013-08-09</td><td>2013-08-14</td><td>2013-11-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>31583</td><td>Tower Group International, Ltd.</td><td></td><td>2013-08-12</td><td>2013-11-26</td><td>2013-11-05</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>31592</td><td>Accretive Health, Inc.</td><td></td><td>2013-08-12</td><td></td><td>2013-11-05</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>31602</td><td>BALTIA AIR LINES INC</td><td></td><td>2013-08-13</td><td>2013-08-21</td><td>2013-11-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>31891</td><td>Excel Corp</td><td></td><td>2013-08-14</td><td>2013-08-19</td><td>2013-11-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32006</td><td>BODISEN BIOTECH, INC</td><td></td><td>2013-08-15</td><td>2013-09-11</td><td>2013-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32167</td><td>PRIME GLOBAL CAPITAL GROUP Inc</td><td></td><td>2013-09-06</td><td>2013-09-16</td><td>2013-12-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32168</td><td>TECH DATA CORP</td><td></td><td>2013-09-09</td><td>2014-02-25</td><td>2013-12-03</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>32301</td><td>URS CORP /NEW/</td><td></td><td>2013-11-06</td><td>2013-11-12</td><td>2014-02-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32302</td><td>PMC SIERRA INC</td><td></td><td>2013-11-07</td><td>2013-11-12</td><td>2014-02-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32303</td><td>GENERAL CABLE CORP /DE/</td><td></td><td>2013-11-07</td><td>2014-01-21</td><td>2014-02-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32309</td><td>COOPER TIRE &amp; RUBBER CO</td><td></td><td>2013-11-12</td><td>2014-02-28</td><td>2014-02-10</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>32313</td><td>SPECTRUM PHARMACEUTICALS INC</td><td></td><td>2013-11-12</td><td>2013-11-18</td><td>2014-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32314</td><td>ION GEOPHYSICAL CORP</td><td></td><td>2013-11-12</td><td>2013-11-15</td><td>2014-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32318</td><td>Rockwood Holdings, Inc.</td><td></td><td>2013-11-12</td><td>2013-11-15</td><td>2014-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32337</td><td>HEALTH MANAGEMENT ASSOCIATES, INC</td><td></td><td>2013-11-13</td><td>2013-11-13</td><td>2014-02-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32360</td><td>Tower Group International, Ltd.</td><td></td><td>2013-11-13</td><td>2013-11-26</td><td>2014-02-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32371</td><td>Accretive Health, Inc.</td><td></td><td>2013-11-13</td><td></td><td>2014-02-11</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>32405</td><td>BALTIA AIR LINES INC</td><td></td><td>2013-11-14</td><td>2013-11-19</td><td>2014-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32504</td><td>Universal Bioenergy, Inc.</td><td></td><td>2013-11-14</td><td>2013-11-19</td><td>2014-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32670</td><td>Excel Corp</td><td></td><td>2013-11-14</td><td>2013-11-19</td><td>2014-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32953</td><td>BOB EVANS FARMS INC</td><td></td><td>2013-12-05</td><td>2013-12-26</td><td>2014-03-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>32955</td><td>TECH DATA CORP</td><td></td><td>2013-12-10</td><td>2014-02-25</td><td>2014-03-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33117</td><td>CUBIC CORP /DE/</td><td></td><td>2014-02-10</td><td>2014-05-12</td><td>2014-05-07</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>33132</td><td>Universal Bioenergy, Inc.</td><td></td><td>2014-02-13</td><td>2014-02-19</td><td>2014-05-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33194</td><td>Silverton Adventures, Inc.</td><td></td><td>2014-02-14</td><td>2014-02-19</td><td>2014-05-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33456</td><td>IXIA</td><td></td><td>2014-05-13</td><td>2014-06-23</td><td>2014-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33460</td><td>Tower Group International, Ltd.</td><td></td><td>2014-05-13</td><td>2014-06-19</td><td>2014-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33636</td><td>ProText Mobility, Inc.</td><td></td><td>2014-05-15</td><td>2014-05-20</td><td>2014-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33672</td><td>SuperDirectories Inc.</td><td></td><td>2014-05-15</td><td>2014-05-20</td><td>2014-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>33720</td><td>Silverton Adventures, Inc.</td><td></td><td>2014-05-15</td><td>2014-05-19</td><td>2014-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34195</td><td>L 3 COMMUNICATIONS HOLDINGS INC</td><td></td><td>2014-08-07</td><td>2014-10-10</td><td>2014-10-31</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34197</td><td>PDL BIOPHARMA, INC.</td><td></td><td>2014-08-08</td><td>2014-08-18</td><td>2014-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34207</td><td>Tower Group International, Ltd.</td><td></td><td>2014-08-11</td><td>2014-08-21</td><td>2014-11-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34224</td><td>IXIA</td><td></td><td>2014-08-12</td><td>2014-09-15</td><td>2014-11-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34237</td><td>HOME LOAN SERVICING SOLUTIONS, LTD.</td><td></td><td>2014-08-12</td><td>2014-08-18</td><td>2014-11-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34613</td><td>ProText Mobility, Inc.</td><td></td><td>2014-08-15</td><td>2014-08-19</td><td>2014-11-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34642</td><td>SuperDirectories Inc.</td><td></td><td>2014-08-15</td><td>2014-08-25</td><td>2014-11-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34853</td><td>Portlogic Systems Inc.</td><td></td><td>2014-10-15</td><td>2014-10-20</td><td>2015-01-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34891</td><td>HANGER, INC.</td><td></td><td>2014-11-06</td><td></td><td>2015-02-04</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>34899</td><td>CH2M HILL COMPANIES LTD</td><td></td><td>2014-11-10</td><td>2014-11-24</td><td>2015-02-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34932</td><td>SANDRIDGE ENERGY INC</td><td>SD</td><td>2014-11-12</td><td>2015-01-08</td><td>2015-02-10</td><td>Yahoo has no such symbol</td><td>yes</td></tr>
+<tr><td>34933</td><td>Mellanox Technologies, Ltd.</td><td></td><td>2014-11-12</td><td>2014-11-12</td><td>2015-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34955</td><td>BALTIA AIR LINES INC</td><td></td><td>2014-11-13</td><td>2014-11-19</td><td>2015-02-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>34976</td><td>METROSPACES, INC.</td><td></td><td>2014-11-13</td><td>2014-11-19</td><td>2015-02-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35057</td><td>Acology Inc.</td><td></td><td>2014-11-14</td><td>2014-11-17</td><td>2015-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35551</td><td>Portlogic Systems Inc.</td><td></td><td>2015-01-14</td><td>2015-01-16</td><td>2015-04-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35610</td><td>CUBIC CORP /DE/</td><td></td><td>2015-02-09</td><td>2015-05-18</td><td>2015-05-06</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>35755</td><td>QUIKSILVER INC</td><td></td><td>2015-03-13</td><td>2015-03-17</td><td>2015-06-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35881</td><td>AKORN INC</td><td></td><td>2015-05-08</td><td></td><td>2015-08-04</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>35897</td><td>CUBIC CORP /DE/</td><td></td><td>2015-05-12</td><td>2015-05-18</td><td>2015-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35910</td><td>Actua Corp</td><td></td><td>2015-05-12</td><td>2015-05-12</td><td>2015-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35913</td><td>ALERE INC.</td><td></td><td>2015-05-12</td><td>2015-05-28</td><td>2015-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>35923</td><td>Bankrate, Inc.</td><td></td><td>2015-05-12</td><td>2015-06-18</td><td>2015-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36057</td><td>Acology Inc.</td><td></td><td>2015-05-15</td><td>2015-05-20</td><td>2015-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36121</td><td>INFRASTRUCTURE DEVELOPMENTS CORP.</td><td></td><td>2015-05-15</td><td>2015-05-20</td><td>2015-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36398</td><td>Global Net Lease, Inc.</td><td>GNL</td><td>2015-05-18</td><td>2015-05-18</td><td>2015-08-12</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>36410</td><td>American Realty Capital Trust V, Inc.</td><td></td><td>2015-05-18</td><td>2015-05-19</td><td>2015-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36548</td><td>AKORN INC</td><td></td><td>2015-08-10</td><td>2016-05-16</td><td>2015-11-03</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>36553</td><td>ICONIX BRAND GROUP, INC.</td><td></td><td>2015-08-10</td><td>2015-08-12</td><td>2015-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36578</td><td>Aegerion Pharmaceuticals, Inc.</td><td></td><td>2015-08-11</td><td>2015-08-17</td><td>2015-11-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36689</td><td>Acology Inc.</td><td></td><td>2015-08-14</td><td>2015-08-19</td><td>2015-11-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>36872</td><td>Content Checked Holdings, Inc.</td><td></td><td>2015-08-14</td><td>2015-08-19</td><td>2015-11-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37057</td><td>QUIKSILVER INC</td><td></td><td>2015-09-09</td><td>2015-09-15</td><td>2015-12-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37063</td><td>MARVELL TECHNOLOGY GROUP LTD</td><td></td><td>2015-09-11</td><td>2016-07-21</td><td>2015-12-07</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>37182</td><td>AKORN INC</td><td></td><td>2015-11-09</td><td>2016-05-16</td><td>2016-02-05</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>37188</td><td>ICONIX BRAND GROUP, INC.</td><td></td><td>2015-11-09</td><td>2015-11-13</td><td>2016-02-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37196</td><td>CIT GROUP INC</td><td></td><td>2015-11-09</td><td>2015-11-13</td><td>2016-02-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37203</td><td>Emerge Energy Services LP</td><td></td><td>2015-11-09</td><td>2015-11-20</td><td>2016-02-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37241</td><td>CROWN MARKETING</td><td></td><td>2015-11-13</td><td>2016-06-20</td><td>2016-02-11</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>37614</td><td>INFRASTRUCTURE DEVELOPMENTS CORP.</td><td></td><td>2015-11-17</td><td>2015-11-23</td><td>2016-02-16</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37676</td><td>Content Checked Holdings, Inc.</td><td></td><td>2015-11-17</td><td>2015-11-17</td><td>2016-02-16</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37702</td><td>MARVELL TECHNOLOGY GROUP LTD</td><td></td><td>2015-12-10</td><td>2016-07-21</td><td>2016-03-09</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>37825</td><td>COMPUTER SCIENCES CORP</td><td></td><td>2016-02-10</td><td>2016-02-16</td><td>2016-05-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37910</td><td>Content Checked Holdings, Inc.</td><td></td><td>2016-02-16</td><td>2016-02-22</td><td>2016-05-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37934</td><td>BLUE SPHERE CORP.</td><td></td><td>2016-02-17</td><td>2016-02-22</td><td>2016-05-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>37994</td><td>MaryJane Group, Inc.</td><td></td><td>2016-03-17</td><td>2016-03-24</td><td>2016-06-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38062</td><td>ADT Corp</td><td></td><td>2016-05-09</td><td>2016-06-14</td><td>2016-08-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38063</td><td>AKORN INC</td><td></td><td>2016-05-10</td><td>2016-05-16</td><td>2016-08-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38083</td><td>ALERE INC.</td><td></td><td>2016-05-11</td><td>2016-08-17</td><td>2016-08-05</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>38093</td><td>Zeltiq Aesthetics Inc</td><td></td><td>2016-05-11</td><td>2016-05-11</td><td>2016-08-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38263</td><td>INFRASTRUCTURE DEVELOPMENTS CORP.</td><td></td><td>2016-05-16</td><td>2016-05-20</td><td>2016-08-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38282</td><td>BLUE SPHERE CORP.</td><td></td><td>2016-05-16</td><td>2016-05-23</td><td>2016-08-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38434</td><td>GUIDED THERAPEUTICS INC</td><td>GTHP</td><td>2016-05-17</td><td>2016-05-19</td><td>2016-08-11</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>38596</td><td>LookSmart Group, Inc.</td><td></td><td>2016-05-17</td><td>2016-05-23</td><td>2016-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38624</td><td>MARVELL TECHNOLOGY GROUP LTD</td><td></td><td>2016-06-10</td><td>2016-07-21</td><td>2016-09-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38713</td><td>FAIRCHILD SEMICONDUCTOR INTERNATIONAL INC</td><td></td><td>2016-08-08</td><td>2016-08-10</td><td>2016-11-01</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38720</td><td>CIT GROUP INC</td><td></td><td>2016-08-09</td><td>2016-08-15</td><td>2016-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38729</td><td>Santander Consumer USA Holdings Inc.</td><td></td><td>2016-08-09</td><td>2016-10-27</td><td>2016-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38733</td><td>ORBITAL ATK, INC.</td><td></td><td>2016-08-10</td><td>2017-04-04</td><td>2016-11-03</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>38735</td><td>FLAMEL TECHNOLOGIES SA</td><td></td><td>2016-08-10</td><td>2016-08-15</td><td>2016-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38741</td><td>ALERE INC.</td><td></td><td>2016-08-10</td><td>2016-08-17</td><td>2016-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38893</td><td>INFRASTRUCTURE DEVELOPMENTS CORP.</td><td></td><td>2016-08-15</td><td>2016-08-29</td><td>2016-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>38897</td><td>Electronic Cigarettes International Group, Ltd.</td><td></td><td>2016-08-15</td><td>2016-09-09</td><td>2016-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39073</td><td>GUIDED THERAPEUTICS INC</td><td>GTHP</td><td>2016-08-16</td><td>2016-08-17</td><td>2016-11-09</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>39201</td><td>LookSmart Group, Inc.</td><td></td><td>2016-08-16</td><td>2016-08-22</td><td>2016-11-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39210</td><td>RAVEN INDUSTRIES INC</td><td></td><td>2016-09-12</td><td>2017-02-08</td><td>2016-12-06</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>39286</td><td>ORBITAL ATK, INC.</td><td></td><td>2016-11-03</td><td>2017-04-04</td><td>2017-02-01</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>39294</td><td>DIEBOLD INC</td><td>DBD</td><td>2016-11-09</td><td>2016-11-14</td><td>2017-02-07</td><td>Yahoo has no such symbol</td><td>yes</td></tr>
+<tr><td>39300</td><td>ALEXION PHARMACEUTICALS INC</td><td></td><td>2016-11-09</td><td>2017-01-04</td><td>2017-02-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39303</td><td>FLAMEL TECHNOLOGIES SA</td><td></td><td>2016-11-09</td><td>2016-11-14</td><td>2017-02-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39311</td><td>PAREXEL INTERNATIONAL CORP</td><td></td><td>2016-11-10</td><td>2016-11-14</td><td>2017-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39339</td><td>Amtrust Financial Services, Inc.</td><td></td><td>2016-11-10</td><td>2016-11-14</td><td>2017-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39342</td><td>Roadrunner Transportation Systems, Inc.</td><td></td><td>2016-11-10</td><td>2016-11-14</td><td>2017-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39512</td><td>Generation NEXT Franchise Brands, Inc.</td><td></td><td>2016-11-14</td><td>2016-11-21</td><td>2017-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39592</td><td>CH2M HILL COMPANIES LTD</td><td></td><td>2016-11-15</td><td>2017-01-20</td><td>2017-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39607</td><td>GUIDED THERAPEUTICS INC</td><td>GTHP</td><td>2016-11-15</td><td>2016-12-05</td><td>2017-02-13</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>39650</td><td>CNL LIFESTYLE PROPERTIES INC</td><td></td><td>2016-11-15</td><td>2016-11-21</td><td>2017-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39684</td><td>INFRASTRUCTURE DEVELOPMENTS CORP.</td><td></td><td>2016-11-15</td><td>2017-03-27</td><td>2017-02-13</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>39689</td><td>Electronic Cigarettes International Group, Ltd.</td><td></td><td>2016-11-15</td><td>2016-11-15</td><td>2017-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39831</td><td>LookSmart Group, Inc.</td><td></td><td>2016-11-15</td><td>2016-11-21</td><td>2017-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39870</td><td>RAVEN INDUSTRIES INC</td><td></td><td>2016-12-12</td><td>2017-02-08</td><td>2017-03-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>39956</td><td>MTS SYSTEMS CORP</td><td></td><td>2017-02-09</td><td>2017-04-10</td><td>2017-05-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40041</td><td>CROWN MARKETING</td><td></td><td>2017-02-15</td><td>2017-02-21</td><td>2017-05-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40060</td><td>Generation NEXT Franchise Brands, Inc.</td><td></td><td>2017-02-15</td><td>2017-02-21</td><td>2017-05-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40191</td><td>ORBITAL ATK, INC.</td><td></td><td>2017-05-11</td><td>2017-05-26</td><td>2017-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40200</td><td>ALERE INC.</td><td></td><td>2017-05-11</td><td>2017-06-14</td><td>2017-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40203</td><td>HMS HOLDINGS CORP</td><td></td><td>2017-05-11</td><td>2017-06-06</td><td>2017-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40205</td><td>STONEMOR PARTNERS LP</td><td></td><td>2017-05-11</td><td>2017-10-27</td><td>2017-08-07</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>40215</td><td>TerraForm Power, Inc.</td><td></td><td>2017-05-11</td><td>2017-08-29</td><td>2017-08-07</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>40225</td><td>SYNCHRONOSS TECHNOLOGIES INC</td><td></td><td>2017-05-12</td><td></td><td>2017-08-08</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>40317</td><td>CNL LIFESTYLE PROPERTIES INC</td><td></td><td>2017-05-15</td><td>2017-05-18</td><td>2017-08-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40406</td><td>Generation NEXT Franchise Brands, Inc.</td><td></td><td>2017-05-15</td><td>2017-05-22</td><td>2017-08-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40554</td><td>CROWN MARKETING</td><td></td><td>2017-05-16</td><td>2017-05-22</td><td>2017-08-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40771</td><td>TerraForm Power, Inc.</td><td></td><td>2017-08-09</td><td>2017-08-29</td><td>2017-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40774</td><td>ELECTRONICS FOR IMAGING INC</td><td></td><td>2017-08-10</td><td>2017-09-11</td><td>2017-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40777</td><td>CARRIZO OIL &amp; GAS INC</td><td></td><td>2017-08-10</td><td>2017-08-10</td><td>2017-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>40782</td><td>STONEMOR PARTNERS LP</td><td></td><td>2017-08-10</td><td>2017-10-27</td><td>2017-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>41302</td><td>ELECTRONICS FOR IMAGING INC</td><td></td><td>2017-11-13</td><td>2017-11-27</td><td>2018-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>41319</td><td>STONEMOR PARTNERS LP</td><td></td><td>2017-11-13</td><td>2017-12-12</td><td>2018-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>41344</td><td>RE/MAX Holdings, Inc.</td><td></td><td>2017-11-13</td><td>2018-03-15</td><td>2018-02-09</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>41450</td><td>BLUE SPHERE CORP.</td><td></td><td>2017-11-14</td><td>2017-11-20</td><td>2018-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>41989</td><td>MEREDITH CORP</td><td></td><td>2018-05-10</td><td>2018-05-15</td><td>2018-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>41994</td><td>WAGEWORKS, INC.</td><td></td><td>2018-05-10</td><td>2019-03-18</td><td>2018-08-06</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>42027</td><td>TerraForm Power, Inc.</td><td></td><td>2018-05-11</td><td>2018-05-21</td><td>2018-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42231</td><td>Image Chain Group Limited, Inc.</td><td></td><td>2018-05-15</td><td>2018-05-30</td><td>2018-08-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42425</td><td>Alta Mesa Resources, Inc. /DE</td><td></td><td>2018-05-16</td><td>2018-05-21</td><td>2018-08-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42523</td><td>WAGEWORKS, INC.</td><td></td><td>2018-08-09</td><td>2019-03-18</td><td>2018-11-02</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>42524</td><td>Yangtze River Port &amp; Logistics Ltd</td><td></td><td>2018-08-09</td><td>2018-08-14</td><td>2018-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42546</td><td>TerraForm Power, Inc.</td><td></td><td>2018-08-10</td><td>2018-08-14</td><td>2018-11-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42865</td><td>Image Chain Group Limited, Inc.</td><td></td><td>2018-08-15</td><td>2018-08-22</td><td>2018-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42895</td><td>Alta Mesa Resources, Inc. /DE</td><td></td><td>2018-08-15</td><td>2018-08-15</td><td>2018-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42908</td><td>FUTURELAND CORP.</td><td></td><td>2018-08-16</td><td>2018-08-20</td><td>2018-11-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>42980</td><td>National American University Holdings, Inc.</td><td></td><td>2018-10-16</td><td>2018-10-16</td><td>2019-01-14</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43005</td><td>Welbilt, Inc.</td><td></td><td>2018-11-09</td><td>2018-11-20</td><td>2019-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43020</td><td>WAGEWORKS, INC.</td><td></td><td>2018-11-13</td><td>2019-03-18</td><td>2019-02-12</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>43140</td><td>FUTURELAND CORP.</td><td></td><td>2018-11-14</td><td>2018-11-19</td><td>2019-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43203</td><td>Image Chain Group Limited, Inc.</td><td></td><td>2018-11-14</td><td>2018-11-26</td><td>2019-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43480</td><td>National American University Holdings, Inc.</td><td></td><td>2019-01-15</td><td>2019-01-22</td><td>2019-04-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43508</td><td>MPHASE TECHNOLOGIES INC</td><td></td><td>2019-02-14</td><td>2019-02-20</td><td>2019-05-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43558</td><td>Avaya Holdings Corp.</td><td></td><td>2019-02-15</td><td>2019-02-15</td><td>2019-05-14</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43596</td><td>Viva Entertainment Group Inc.</td><td></td><td>2019-03-18</td><td>2019-04-29</td><td>2019-06-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43646</td><td>MEREDITH CORP</td><td></td><td>2019-05-10</td><td>2019-05-14</td><td>2019-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43647</td><td>Sorrento Therapeutics, Inc.</td><td></td><td>2019-05-10</td><td>2019-05-15</td><td>2019-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43656</td><td>WAGEWORKS, INC.</td><td></td><td>2019-05-10</td><td>2019-06-27</td><td>2019-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43669</td><td>CIRCOR INTERNATIONAL INC</td><td></td><td>2019-05-13</td><td>2019-05-14</td><td>2019-08-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>43967</td><td>MPHASE TECHNOLOGIES INC</td><td></td><td>2019-05-16</td><td>2019-05-21</td><td>2019-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>44029</td><td>J.E.M. CAPITAL, INC.</td><td></td><td>2019-05-16</td><td>2019-11-14</td><td>2019-08-12</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>44089</td><td>Viva Entertainment Group Inc.</td><td></td><td>2019-06-14</td><td>2019-07-31</td><td>2019-09-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>44401</td><td>GUIDED THERAPEUTICS INC</td><td>GTHP</td><td>2019-08-15</td><td>2020-02-11</td><td>2019-11-08</td><td>Yahoo lacks a close in the window</td><td>no</td></tr>
+<tr><td>44590</td><td>INFINERA Corp</td><td></td><td>2019-11-06</td><td>2019-11-12</td><td>2020-02-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>44600</td><td>CIRCOR INTERNATIONAL INC</td><td></td><td>2019-11-12</td><td>2019-11-13</td><td>2020-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>44791</td><td>Rocky Mountain High Brands, Inc.</td><td></td><td>2019-11-14</td><td>2019-11-19</td><td>2020-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>44842</td><td>CICERO INC</td><td></td><td>2019-11-15</td><td>2019-11-15</td><td>2020-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>44941</td><td>Apergy Corp</td><td></td><td>2019-11-15</td><td>2019-11-19</td><td>2020-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45162</td><td>XT Energy Group, Inc.</td><td></td><td>2020-04-30</td><td>2020-06-01</td><td>2020-07-27</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45183</td><td>SUPERNUS PHARMACEUTICALS, INC.</td><td></td><td>2020-05-12</td><td>2020-05-15</td><td>2020-08-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45346</td><td>XT Energy Group, Inc.</td><td></td><td>2020-06-15</td><td>2020-07-17</td><td>2020-09-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45374</td><td>GUIDED THERAPEUTICS INC</td><td>GTHP</td><td>2020-06-29</td><td>2020-07-07</td><td>2020-09-23</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>45420</td><td>Rocky Mountain High Brands, Inc.</td><td></td><td>2020-06-29</td><td>2020-09-10</td><td>2020-09-23</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45455</td><td>Acreage Holdings, Inc.</td><td></td><td>2020-06-30</td><td>2020-08-14</td><td>2020-09-24</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45481</td><td>Ascena Retail Group, Inc.</td><td></td><td>2020-07-27</td><td>2020-08-07</td><td>2020-10-20</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45493</td><td>GTT Communications, Inc.</td><td></td><td>2020-08-10</td><td></td><td>2020-11-03</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>45514</td><td>SUPERNUS PHARMACEUTICALS, INC.</td><td></td><td>2020-08-11</td><td>2020-08-17</td><td>2020-11-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45802</td><td>GTT Communications, Inc.</td><td></td><td>2020-11-09</td><td></td><td>2021-02-05</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>45814</td><td>ASPEN TECHNOLOGY INC /DE/</td><td></td><td>2020-11-10</td><td>2020-12-22</td><td>2021-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45932</td><td>eWELLNESS HEALTHCARE Corp</td><td></td><td>2020-11-16</td><td>2021-05-10</td><td>2021-02-12</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>45979</td><td>Acreage Holdings, Inc.</td><td></td><td>2020-11-16</td><td>2020-12-18</td><td>2021-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>45990</td><td>MICT, Inc.</td><td></td><td>2020-11-17</td><td>2020-11-18</td><td>2021-02-16</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>46228</td><td>Vivint Smart Home, Inc.</td><td></td><td>2021-05-07</td><td>2021-05-14</td><td>2021-08-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>46234</td><td>Hostess Brands, Inc.</td><td></td><td>2021-05-10</td><td>2021-05-17</td><td>2021-08-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>46757</td><td>Jaws Acquisition Corp.</td><td></td><td>2021-05-18</td><td>2021-05-24</td><td>2021-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>46793</td><td>Cohn Robbins Holdings Corp.</td><td></td><td>2021-05-18</td><td>2021-07-02</td><td>2021-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>47091</td><td>iCoreConnect Inc.</td><td></td><td>2021-08-13</td><td>2021-08-23</td><td>2021-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>47471</td><td>MEREDITH CORP</td><td></td><td>2021-11-09</td><td>2021-11-12</td><td>2022-02-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>47481</td><td>Vivint Smart Home, Inc.</td><td></td><td>2021-11-10</td><td>2021-11-15</td><td>2022-02-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>47508</td><td>CINCINNATI BELL INC</td><td></td><td>2021-11-15</td><td>2022-05-13</td><td>2022-02-10</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>47828</td><td>Social Capital Hedosophia Holdings Corp. VI</td><td></td><td>2021-11-16</td><td>2021-11-19</td><td>2022-02-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48144</td><td>WEBSTER FINANCIAL CORP</td><td></td><td>2022-05-10</td><td>2022-05-13</td><td>2022-08-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48151</td><td>SUPERNUS PHARMACEUTICALS, INC.</td><td></td><td>2022-05-10</td><td>2022-05-12</td><td>2022-08-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48155</td><td>View, Inc.</td><td></td><td>2022-05-10</td><td>2022-06-15</td><td>2022-08-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48163</td><td>VIVIC CORP.</td><td>VIVC</td><td>2022-05-11</td><td>2022-05-23</td><td>2022-08-08</td><td>Yahoo has no such symbol</td><td>yes</td></tr>
+<tr><td>48164</td><td>Eargo, Inc.</td><td></td><td>2022-05-11</td><td>2022-05-13</td><td>2022-08-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48476</td><td>Artemis Therapeutics, Inc.</td><td></td><td>2022-05-17</td><td>2022-05-23</td><td>2022-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48668</td><td>Sorrento Therapeutics, Inc.</td><td></td><td>2022-08-09</td><td>2022-08-15</td><td>2022-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48670</td><td>WORLD WRESTLING ENTERTAINMENTINC</td><td></td><td>2022-08-09</td><td>2022-08-15</td><td>2022-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>48674</td><td>Avaya Holdings Corp.</td><td></td><td>2022-08-09</td><td></td><td>2022-11-02</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>48938</td><td>Artemis Therapeutics, Inc.</td><td></td><td>2022-08-16</td><td>2022-08-22</td><td>2022-11-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49016</td><td>GoHealth, Inc.</td><td></td><td>2022-08-16</td><td>2022-08-16</td><td>2022-11-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49158</td><td>Tattooed Chef, Inc.</td><td></td><td>2022-11-10</td><td>2022-11-17</td><td>2023-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49159</td><td>Cohn Robbins Holdings Corp.</td><td></td><td>2022-11-10</td><td>2022-11-23</td><td>2023-02-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49302</td><td>CapStar Financial Holdings, Inc.</td><td></td><td>2022-11-14</td><td>2022-11-14</td><td>2023-02-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49505</td><td>TuSimple Holdings Inc.</td><td></td><td>2022-11-15</td><td>2023-07-17</td><td>2023-02-13</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>49506</td><td>Compute Health Acquisition Corp.</td><td></td><td>2022-11-15</td><td>2022-11-21</td><td>2023-02-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49570</td><td>WORLDWIDE STRATEGIES INC</td><td></td><td>2022-12-15</td><td>2022-12-20</td><td>2023-03-15</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49589</td><td>BED BATH &amp; BEYOND INC</td><td></td><td>2023-01-05</td><td>2023-01-26</td><td>2023-04-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49620</td><td>Vintage Wine Estates, Inc.</td><td></td><td>2023-02-08</td><td>2023-05-10</td><td>2023-05-05</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>49624</td><td>Avaya Holdings Corp.</td><td></td><td>2023-02-10</td><td>2023-09-08</td><td>2023-05-09</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>49751</td><td>SVB FINANCIAL GROUP</td><td></td><td>2023-05-09</td><td></td><td>2023-08-04</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>49752</td><td>Sorrento Therapeutics, Inc.</td><td></td><td>2023-05-09</td><td>2023-05-15</td><td>2023-08-04</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49777</td><td>LIVEPERSON INC</td><td></td><td>2023-05-11</td><td>2023-05-11</td><td>2023-08-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49783</td><td>Catalent, Inc.</td><td></td><td>2023-05-11</td><td>2023-06-12</td><td>2023-08-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49786</td><td>TuSimple Holdings Inc.</td><td></td><td>2023-05-11</td><td>2023-07-17</td><td>2023-08-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>49821</td><td>Broad Street Realty, Inc.</td><td></td><td>2023-05-15</td><td>2023-06-02</td><td>2023-08-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50037</td><td>Compute Health Acquisition Corp.</td><td></td><td>2023-05-15</td><td>2023-05-22</td><td>2023-08-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50187</td><td>THERAPEUTIC SOLUTIONS INTERNATIONAL, INC.</td><td></td><td>2023-05-16</td><td>2023-05-16</td><td>2023-08-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50396</td><td>Sorrento Therapeutics, Inc.</td><td></td><td>2023-08-07</td><td>2023-08-14</td><td>2023-10-31</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50408</td><td>TuSimple Holdings Inc.</td><td></td><td>2023-08-09</td><td>2023-09-27</td><td>2023-11-02</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50428</td><td>Cano Health, Inc.</td><td></td><td>2023-08-10</td><td>2023-08-10</td><td>2023-11-03</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50622</td><td>Thunder Bridge Capital Partners III Inc.</td><td></td><td>2023-08-14</td><td>2023-08-18</td><td>2023-11-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50751</td><td>THERAPEUTIC SOLUTIONS INTERNATIONAL, INC.</td><td></td><td>2023-08-15</td><td>2023-08-21</td><td>2023-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50883</td><td>Seaport Global Acquisition II Corp.</td><td></td><td>2023-08-15</td><td>2023-08-28</td><td>2023-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>50978</td><td>Infinera Corp</td><td></td><td>2023-11-08</td><td>2024-02-29</td><td>2024-02-06</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>51003</td><td>SUNPOWER CORP</td><td></td><td>2023-11-13</td><td>2023-12-18</td><td>2024-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51005</td><td>DENBURY INC</td><td></td><td>2023-11-13</td><td>2023-11-21</td><td>2024-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51031</td><td>Fisker Inc./DE</td><td></td><td>2023-11-13</td><td>2023-11-22</td><td>2024-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51032</td><td>Ceridian HCM Holding Inc.</td><td></td><td>2023-11-13</td><td>2023-11-13</td><td>2024-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51038</td><td>Cano Health, Inc.</td><td></td><td>2023-11-13</td><td>2023-11-13</td><td>2024-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51049</td><td>R1 RCM Inc. /DE</td><td></td><td>2023-11-13</td><td>2023-12-04</td><td>2024-02-09</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51654</td><td>Avid Bioservices, Inc.</td><td></td><td>2024-03-12</td><td>2024-04-24</td><td>2024-06-06</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51699</td><td>AZEK Co Inc.</td><td></td><td>2024-05-08</td><td>2024-06-14</td><td>2024-08-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>51739</td><td>Fisker Inc./DE</td><td></td><td>2024-05-13</td><td></td><td>2024-08-08</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>52285</td><td>American National Group Inc.</td><td>ANG-PD</td><td>2024-08-09</td><td>2024-08-14</td><td>2024-11-04</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>52456</td><td>Talis Biomedical Corp</td><td></td><td>2024-08-14</td><td>2024-08-19</td><td>2024-11-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>52648</td><td>Fisker Inc./DE</td><td></td><td>2024-08-15</td><td></td><td>2024-11-08</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>52662</td><td>Boxabl Inc.</td><td></td><td>2024-08-15</td><td>2024-08-19</td><td>2024-11-08</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>52781</td><td>Soho House &amp; Co Inc.</td><td></td><td>2024-11-06</td><td>2024-12-20</td><td>2025-02-05</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>52783</td><td>NV5 Global, Inc.</td><td></td><td>2024-11-08</td><td>2024-11-12</td><td>2025-02-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>52789</td><td>American National Group Inc.</td><td>ANG-PD</td><td>2024-11-12</td><td>2024-11-15</td><td>2025-02-11</td><td>Yahoo lacks a close in the window</td><td>yes</td></tr>
+<tr><td>52798</td><td>Luminar Technologies, Inc./DE</td><td></td><td>2024-11-12</td><td>2024-11-18</td><td>2025-02-11</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>52817</td><td>Discover Financial Services</td><td></td><td>2024-11-13</td><td>2024-12-23</td><td>2025-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>52820</td><td>Spirit Airlines, Inc.</td><td></td><td>2024-11-13</td><td>2024-11-25</td><td>2025-02-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>53324</td><td>Veradigm Inc.</td><td></td><td>2025-05-12</td><td></td><td>2025-08-07</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>53493</td><td>BOXABL Inc.</td><td></td><td>2025-05-15</td><td>2025-05-20</td><td>2025-08-12</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>53566</td><td>Broad Street Realty, Inc.</td><td></td><td>2025-05-16</td><td>2025-06-06</td><td>2025-08-13</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>53711</td><td>Veradigm Inc.</td><td></td><td>2025-08-07</td><td></td><td>2025-10-31</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>53840</td><td>BOXABL Inc.</td><td></td><td>2025-08-14</td><td>2025-08-19</td><td>2025-11-07</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>53888</td><td>Broad Street Realty, Inc.</td><td></td><td>2025-08-15</td><td>2025-08-19</td><td>2025-11-10</td><td>no ticker today</td><td>yes</td></tr>
+<tr><td>54068</td><td>Veradigm Inc.</td><td></td><td>2025-11-12</td><td></td><td>2026-02-10</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>54239</td><td>Broad Street Realty, Inc.</td><td></td><td>2025-11-17</td><td></td><td>2026-02-13</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>54615</td><td>CONX Corp.</td><td></td><td>2026-05-15</td><td></td><td>2026-08-12</td><td>no ticker today</td><td>no</td></tr>
+<tr><td>54868</td><td>CONX Corp.</td><td></td><td>2026-08-14</td><td></td><td>2026-11-09</td><td>no ticker today</td><td>no</td></tr>
+</table></div>
+
+<h2>News and the calendar ahead</h2>
+<p>Nvidia’s own report is the next case, outside this count. Its quarter ended October 25, 2026; the report was due 40 days later, on December 4, 2026, and the extension runs 5 calendar days past that, to December 9, 2026 (Rule 12b-25; CNBC: “Nvidia indicated the quarterly filing should be submitted by Wednesday.”). Nothing here forecasts that report or the stock.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Date</th><th>What</th><th>Source</th></tr>
+<tr><td>December 9, 2026</td><td>Nvidia’s extension for its quarterly report ends</td><td><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Form 12b-25, SEC EDGAR</a></td></tr>
+<tr><td>December 9, 2026, 2:00 p.m. Eastern</td><td>Federal Reserve rate decision (meeting December 8 - 9)</td><td><a href="https://www.federalreserve.gov/newsevents/2026-december.htm">federalreserve.gov calendar</a></td></tr>
+</table></div>
+
+<h2>Sources and checks</h2>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 5, 2026 (<a href="https://finance.yahoo.com/quote/SPY/history">SPY history page</a>; each stock at its own history page). One source, not cross-checked against a second source.</p>
+<p>Notices, report dates, public floats, tickers and Nvidia’s notice: the SEC’s EDGAR system, sec.gov. The SEC’s notice: “Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission. Please consider appropriate citation to the SEC as the source.” (<a href="https://www.sec.gov/privacy">sec.gov privacy and dissemination</a>). The Fed calendar: federalreserve.gov. The Board’s notice: “Unless otherwise indicated, information on Board&#x27;s website is in the public domain and may be copied and distributed without permission.” (<a href="https://www.federalreserve.gov/disclaimer.htm">federalreserve.gov disclaimer</a>).</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>two hundred thirty-six</td><td>236</td><td><code>n</code></td><td>S03 key headline.n</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>one hundred thirty-six</td><td>136</td><td><code>j</code></td><td>S03 key headline.j</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>The real risk is what comes next: whether the quarterly report adds new disclosures</td><td>The real risk is what comes next: whether the quarterly report adds new disclosures</td><td><code>claim_reason</code></td><td>S15 key claim.reason</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>Wait for the full quarterly report before buying more</td><td>Wait for the full quarterly report before buying more</td><td><code>claim_quote</code></td><td>S15 key claim.quote_short</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>December fourth</td><td>2026-12-04</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">6</td><td>B02</td><td>December third</td><td>2026-12-03</td><td><code>rely_date</code></td><td>S15 key notice.rely_date</td></tr>
+<tr><td class="fig">7</td><td>B02</td><td>November seventeenth</td><td>2026-11-17</td><td><code>results_date</code></td><td>S15 key notice.results_date</td></tr>
+<tr><td class="fig">8</td><td>B02</td><td>November eighth</td><td>2026-11-08</td><td><code>board_date</code></td><td>S15 key notice.board_date</td></tr>
+<tr><td class="fig">9</td><td>B03</td><td>twenty twelve</td><td>2012</td><td><code>hole_year</code></td><td>S01 key section 3 (index hole)</td></tr>
+<tr><td class="fig">10</td><td>B03</td><td>fifty-three thousand nine hundred seventy-six</td><td>53976</td><td><code>count_n</code></td><td>S03 key count_b_all.n</td></tr>
+<tr><td class="fig">11</td><td>B03</td><td>two thousand four</td><td>2004</td><td><code>first_year</code></td><td>S02 key  earliest IN notice</td></tr>
+<tr><td class="fig">12</td><td>B04</td><td>seventy-nine</td><td>79</td><td><code>nv06_days</code></td><td>S03 key nvidia_2006.days</td></tr>
+<tr><td class="fig">13</td><td>B04</td><td>two thousand six</td><td>2006</td><td><code>nv06_year</code></td><td>S03 key nvidia_2006.notice</td></tr>
+<tr><td class="fig">14</td><td>B04</td><td>twenty-two</td><td>22</td><td><code>large_never</code></td><td>S03 key count_b_large[&#x27;not within 365 days&#x27;]</td></tr>
+<tr><td class="fig">15</td><td>B04</td><td>two in three</td><td>0.675</td><td><code>large_30</code></td><td>S03 key count_b_large (&#x27;0-5&#x27; + &#x27;6-30&#x27;) / n, share, said in threes</td></tr>
+<tr><td class="fig">16</td><td>B04</td><td>five hundred twenty-nine</td><td>529</td><td><code>large_n</code></td><td>S03 key count_b_large.n</td></tr>
+<tr><td class="fig">17</td><td>B04</td><td>seven hundred million dollars</td><td>700000000</td><td><code>big_float</code></td><td>S01 key section 4 (size class)</td></tr>
+<tr><td class="fig">18</td><td>B04</td><td>one in four</td><td>0.25</td><td><code>all_never</code></td><td>S03 key count_b_all[&#x27;not within 365 days&#x27;] / n, share, said in fours</td></tr>
+<tr><td class="fig">19</td><td>B04</td><td>one in three</td><td>0.333</td><td><code>all_5</code></td><td>S03 key count_b_all[&#x27;0-5 days&#x27;] / n, share, said in threes</td></tr>
+<tr><td class="fig">20</td><td>B04</td><td>five</td><td>5</td><td><code>ext_days</code></td><td>S01 key section 5 (b) bin &#x27;0-5 days&#x27;</td></tr>
+<tr><td class="fig">21</td><td>B05</td><td>twenty-seven</td><td>27</td><td><code>ties</code></td><td>S03 key headline.t</td></tr>
+<tr><td class="fig">22</td><td>B05</td><td>twenty eleven</td><td>2011</td><td><code>price_first_year</code></td><td>S04 key  earliest KEPT notice</td></tr>
+<tr><td class="fig">23</td><td>B05</td><td>two hundred sixty-three</td><td>263</td><td><code>kept</code></td><td>S03 key kept</td></tr>
+<tr><td class="fig">24</td><td>B05</td><td>two</td><td>2</td><td><code>excluded</code></td><td>S03 key excluded (count)</td></tr>
+<tr><td class="fig">25</td><td>B05</td><td>two</td><td>2</td><td><code>nc_confirmed</code></td><td>S07 key confirmed</td></tr>
+<tr><td class="fig">26</td><td>B05</td><td>twelve</td><td>12</td><td><code>nc_checked</code></td><td>S07 key checked</td></tr>
+<tr><td class="fig">27</td><td>B05</td><td>nine hundred forty-four</td><td>944</td><td><code>flagged</code></td><td>S06 key flagged_sessions</td></tr>
+<tr><td class="fig">28</td><td>B05</td><td>sixty</td><td>60</td><td><code>end_n</code></td><td>S01 key section 5 (E)</td></tr>
+<tr><td class="fig">29</td><td>B06</td><td>about two</td><td>2</td><td><code>mean_abs</code></td><td>S03 key headline.mean_D_pp (absolute, rounded)</td></tr>
+<tr><td class="fig">30</td><td>B06</td><td>about one</td><td>1</td><td><code>median_abs</code></td><td>S03 key headline.median_D_pp (absolute, rounded)</td></tr>
+<tr><td class="fig">31</td><td>B06</td><td>one hundred</td><td>100</td><td><code>k</code></td><td>S03 key headline.k</td></tr>
+<tr><td class="fig">32</td><td>B06</td><td>one hundred thirty-six</td><td>136</td><td><code>j</code></td><td>S03 key headline.j</td></tr>
+<tr><td class="fig">33</td><td>B06</td><td>two hundred thirty-six</td><td>236</td><td><code>n</code></td><td>S03 key headline.n</td></tr>
+<tr><td class="fig">34</td><td>B07</td><td>seventy-seven</td><td>77</td><td><code>s1_n</code></td><td>S03 key S1_within_5_days.n</td></tr>
+<tr><td class="fig">35</td><td>B07</td><td>thirty-one</td><td>31</td><td><code>s1_k</code></td><td>S03 key S1_within_5_days.k</td></tr>
+<tr><td class="fig">36</td><td>B07</td><td>no clear difference</td><td>NO CLEAR DIFFERENCE</td><td><code>s1_verdict</code></td><td>S03 key S1_within_5_days.verdict</td></tr>
+<tr><td class="fig">37</td><td>B07</td><td>five</td><td>5</td><td><code>ext_days</code></td><td>S01 key section 5 (b) bin &#x27;0-5 days&#x27;</td></tr>
+<tr><td class="fig">38</td><td>B07</td><td>one hundred seventy-seven</td><td>177</td><td><code>p0_n</code></td><td>S03 key placebo_P0.n</td></tr>
+<tr><td class="fig">39</td><td>B07</td><td>one hundred four</td><td>104</td><td><code>p0_j</code></td><td>S03 key placebo_P0.j</td></tr>
+<tr><td class="fig">40</td><td>B07</td><td>a hundred twenty</td><td>120</td><td><code>shift</code></td><td>S01 key section 6 (P0)</td></tr>
+<tr><td class="fig">41</td><td>B08</td><td>fifty</td><td>50</td><td><code>G</code></td><td>S03 key gap.G_not_landed_by_E</td></tr>
+<tr><td class="fig">42</td><td>B08</td><td>two hundred seventy-four</td><td>274</td><td><code>gap_rows</code></td><td>S03 key gap.rows</td></tr>
+<tr><td class="fig">43</td><td>B09</td><td>two</td><td>2:00 p.m.</td><td><code>fomc_time</code></td><td>S15 key fomc.time</td></tr>
+<tr><td class="fig">44</td><td>B09</td><td>Wednesday, December ninth</td><td>2026-12-09</td><td><code>ext_end</code></td><td>S15 key extension_end.date</td></tr>
+<tr><td class="fig">45</td><td>Screen</td><td>Jonathan Ponciano, The Motley Fool, on Yahoo Finance, Dec 4, 2026 · finance.yahoo.com</td><td>Jonathan Ponciano, The Motley Fool, on Yahoo Finance, Dec 4, 2026 · finance.yahoo.com</td><td><code>quote_by</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">46</td><td>Screen</td><td>Waiting ahead in 136 of 236 · the same stocks months earlier leaned the same way · not reliable</td><td>Waiting ahead in 136 of 236 · the same stocks months earlier leaned the same way · not reliable</td><td><code>answer</code></td><td>S03 key headline.j / S03 key headline.n / S03 key placebo_P0.reliable</td></tr>
+<tr><td class="fig">47</td><td>Screen</td><td>Dec 4 · Nvidia files a late-filing notice for its quarterly report · sec.gov</td><td>Dec 4 · Nvidia files a late-filing notice for its quarterly report · sec.gov</td><td><code>notice</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">48</td><td>Screen</td><td>Nov 8 · Board begins an independent investigation · sec.gov</td><td>Nov 8 · Board begins an independent investigation · sec.gov</td><td><code>board</code></td><td>S15 key notice.board_date</td></tr>
+<tr><td class="fig">49</td><td>Screen</td><td>Nov 17 · Quarter results furnished · sec.gov</td><td>Nov 17 · Quarter results furnished · sec.gov</td><td><code>results</code></td><td>S15 key notice.results_date</td></tr>
+<tr><td class="fig">50</td><td>Screen</td><td>Dec 3 · Earlier controls conclusion: “should no longer be relied upon” · sec.gov</td><td>Dec 3 · Earlier controls conclusion: “should no longer be relied upon” · sec.gov</td><td><code>rely</code></td><td>S15 key notice.rely_date</td></tr>
+<tr><td class="fig">51</td><td>Screen</td><td>CNBC, Dec 4: filing “should be submitted by Wednesday” · cnbc.com</td><td>CNBC, Dec 4: filing “should be submitted by Wednesday” · cnbc.com</td><td><code>cnbc</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">52</td><td>Screen</td><td>53,976 late-filing notices since 2004, each with a full year to watch · SEC filing index</td><td>53,976 late-filing notices since 2004, each with a full year to watch · SEC filing index</td><td><code>counted</code></td><td>S03 key count_b_all.n / S02 key  earliest IN notice</td></tr>
+<tr><td class="fig">53</td><td>Screen</td><td>2012: no index rows for three quarters · notices it touches left out</td><td>2012: no index rows for three quarters · notices it touches left out</td><td><code>hole</code></td><td>S01 key section 3 (index hole)</td></tr>
+<tr><td class="fig">54</td><td>Screen</td><td>All filers · report within 5 days: 17,983 of 53,976 · not within a year: 13,491</td><td>All filers · report within 5 days: 17,983 of 53,976 · not within a year: 13,491</td><td><code>all</code></td><td>S01 key section 5 (b) bin &#x27;0-5 days&#x27; / S03 key count_b_all[&#x27;0-5 days&#x27;] / S03 key count_b_all.n / S03 key count_b_all[&#x27;not within 365 days&#x27;]</td></tr>
+<tr><td class="fig">55</td><td>Screen</td><td>Float of $700 million or more: 529 notices</td><td>Float of $700 million or more: 529 notices</td><td><code>big</code></td><td>S01 key section 4 (size class) / S03 key count_b_large.n</td></tr>
+<tr><td class="fig">56</td><td>Screen</td><td>Report within a month: 357 of 529 · not within a year: 22</td><td>Report within a month: 357 of 529 · not within a year: 22</td><td><code>big_b</code></td><td>S03 key count_b_large &#x27;0-5&#x27; + &#x27;6-30&#x27; / S03 key count_b_large.n / S03 key count_b_large[&#x27;not within 365 days&#x27;]</td></tr>
+<tr><td class="fig">57</td><td>Screen</td><td>Nvidia, 2006: report 79 days after the notice</td><td>Nvidia, 2006: report 79 days after the notice</td><td><code>nv06</code></td><td>S03 key nvidia_2006.notice / S03 key nvidia_2006.days</td></tr>
+<tr><td class="fig">58</td><td>Screen</td><td>Buying early: the close after the notice · Waiting: the close after the report · both held to session 60 · vs SPY</td><td>Buying early: the close after the notice · Waiting: the close after the report · both held to session 60 · vs SPY</td><td><code>arms</code></td><td>S01 key section 5 (E)</td></tr>
+<tr><td class="fig">59</td><td>Screen</td><td>944 sessions flagged · 12 checked against dated news: 2 matched, 0 contradicted</td><td>944 sessions flagged · 12 checked against dated news: 2 matched, 0 contradicted</td><td><code>screen</code></td><td>S06 key flagged_sessions / S07 key checked / S07 key confirmed</td></tr>
+<tr><td class="fig">60</td><td>Screen</td><td>263 late filings since 2011 · 2 dropped for splits · 27 same-day ties</td><td>263 late filings since 2011 · 2 dropped for splits · 27 same-day ties</td><td><code>kept</code></td><td>S03 key kept / S04 key  earliest KEPT notice / S03 key excluded (count) / S03 key headline.t</td></tr>
+<tr><td class="fig">61</td><td>Screen</td><td>Waiting ahead: 136 of 236 · buying early ahead: 100</td><td>Waiting ahead: 136 of 236 · buying early ahead: 100</td><td><code>result</code></td><td>S03 key headline.j / S03 key headline.n / S03 key headline.k</td></tr>
+<tr><td class="fig">62</td><td>Screen</td><td>Middle filing: -0.98 points · average: +1.75 points (+ = buying early ahead)</td><td>Middle filing: -0.98 points · average: +1.75 points (+ = buying early ahead)</td><td><code>middle</code></td><td>S03 key headline.median_D_pp (2 dp) / S03 key headline.mean_D_pp (2 dp)</td></tr>
+<tr><td class="fig">63</td><td>Screen</td><td>Same stocks, 120 sessions earlier: waiting ahead 104 of 177</td><td>Same stocks, 120 sessions earlier: waiting ahead 104 of 177</td><td><code>placebo</code></td><td>S01 key section 6 (P0) / S03 key placebo_P0.j / S03 key placebo_P0.n</td></tr>
+<tr><td class="fig">64</td><td>Screen</td><td>Report within 5 days: buying early ahead 31 of 77 · no clear difference</td><td>Report within 5 days: buying early ahead 31 of 77 · no clear difference</td><td><code>s1</code></td><td>S01 key section 5 (b) bin &#x27;0-5 days&#x27; / S03 key S1_within_5_days.k / S03 key S1_within_5_days.n / S03 key S1_within_5_days.verdict</td></tr>
+<tr><td class="fig">65</td><td>Screen</td><td>274 notices Yahoo could not price · 50 never filed inside the window</td><td>274 notices Yahoo could not price · 50 never filed inside the window</td><td><code>gap</code></td><td>S03 key gap.rows / S03 key gap.G_not_landed_by_E</td></tr>
+<tr><td class="fig">66</td><td>Screen</td><td>Dec 9 · Nvidia&#x27;s extension ends · sec.gov</td><td>Dec 9 · Nvidia&#x27;s extension ends · sec.gov</td><td><code>ext_end</code></td><td>S15 key extension_end.date</td></tr>
+<tr><td class="fig">67</td><td>Screen</td><td>Dec 9 · Fed decision · 2:00 p.m. ET · federalreserve.gov</td><td>Dec 9 · Fed decision · 2:00 p.m. ET · federalreserve.gov</td><td><code>fomc</code></td><td>S15 key extension_end.date / S15 key fomc.time</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the exact saved bytes) lets you tell whether two copies are the same. Files S01 to S16 are the test itself; S17 to S19 are working files for the film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>f55cf4ecde97c59afb9269b045526bedcc252b1496ea6c9d8e532d354446a805</code></td></tr>
+<tr><td>S02</td><td>Notice list as sealed (every late-filing notice for a quarterly report since 2004, with its status)</td><td><code>6549b49373876da829ce8bdfa1f717b2c158eeedf29d98e746005baf00e7ef49</code></td></tr>
+<tr><td>S03</td><td>Results</td><td><code>1669830ce276586e3169ed27f22633e28621622b99f6fd9fe7a3accefa0be698</code></td></tr>
+<tr><td>S04</td><td>Ledger as counted (every priced late filing)</td><td><code>9d56e73e8e9b4071492765bfc33d643c6d943d8d6b4d341ed94545a04fd4e075</code></td></tr>
+<tr><td>S05</td><td>Late filings the prices could not cover</td><td><code>ea9bfa4f620fae4d867d4b944dccd622bf1911b4923fe279285de93a4ab23264</code></td></tr>
+<tr><td>S06</td><td>Screen record</td><td><code>9c7d2aa0e38c67ef492fc0a6aa328ae0cf82fd3963eda6042914203ce0b504eb</code></td></tr>
+<tr><td>S07</td><td>News checks of flagged sessions</td><td><code>446ae4c5f80fb3715c06838e8f0f47aac53dac2862276afdb31ccff34d0fb2f7</code></td></tr>
+<tr><td>S08</td><td>Method controls</td><td><code>e4bdcf5c739081ddf557f3a5e00543557d2d14f6b08ad1bd526dbd387cd1a91c</code></td></tr>
+<tr><td>S09</td><td>Yahoo Finance reads: one row per answer, with its fingerprint</td><td><code>1f91be8b7b1d5c417065bc4e8ecc8b6a875df6596aca45c73752d8a74909ee41</code></td></tr>
+<tr><td>S10</td><td>SEC filing-index rows kept (late-filing notices and quarterly reports), compressed</td><td><code>97d80cd44332c016d1f8fb83141be6b303bc7943afc0f793aa4d5ba80904cf50</code></td></tr>
+<tr><td>S11</td><td>SEC public-float rows, compressed</td><td><code>eddfaca7594532b064ff982803775ec58e574488d9c0c372a33ed37a35bae667</code></td></tr>
+<tr><td>S12</td><td>Window, count and screen code</td><td><code>6eaf9c7edaf4ed74c5324cb0f9317f0391ec22e69ba1f952b9a91556110d83fd</code></td></tr>
+<tr><td>S13</td><td>Run code (ledger, results, placebo)</td><td><code>95bb48e6476b4783752e0924ff85b9377462795a103468b8445f62881ee7341c</code></td></tr>
+<tr><td>S14</td><td>Nvidia&#x27;s late-filing notice, as read from SEC EDGAR</td><td><code>452655cd27be72253b45b8f000494a831216252e7321d926ad37cfd068e0d5da</code></td></tr>
+<tr><td>S15</td><td>News notes and official calendar</td><td><code>8419116ff5dcadabee41a44fb08cb1cb95a85ba6d69f57892bbb8b00c0839c95</code></td></tr>
+<tr><td>S16</td><td>News readback (every quotation, one line each)</td><td><code>f279b1f376358267e7fe551890faca41cba511ae17fabde1154cd048532b1431</code></td></tr>
+<tr><td>S17</td><td>Film facts</td><td>working file</td></tr>
+<tr><td>S18</td><td>Narration</td><td>working file</td></tr>
+<tr><td>S19</td><td>Screen wording</td><td>working file</td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01, S02 · The sealed rules and the sealed notice list, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S03 to S08 · The count: results, the ledger (downloadable above), the late filings the prices could not cover, the screen record, the news checks and the method controls.</li>
+  <li>S09 to S11 · The Yahoo Finance reads and the SEC rows the count was built from. S12, S13 · The code the rules describe.</li>
+  <li>S14 to S16 · Nvidia’s notice, the news notes and the quotation readback, linked under “What the news said”.</li>
+  <li>S17 to S19 · The film’s own facts, narration and screen wording, each composed from the files above.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Daily closes: Yahoo Finance (finance.yahoo.com), daily closes, read December 5, 2026; one source, not cross-checked against a second source. Late-filing notices, quarterly reports, public floats and tickers: sec.gov (SEC EDGAR), public information, cited as the source. Fed calendar: federalreserve.gov (Federal Reserve Board), public domain.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
