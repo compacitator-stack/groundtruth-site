@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Tesla fell 10% or more in a day, was it ahead of the market 20 and 250 sessions later? — Full Test Report | Ground Truth</title>
+<meta name="description" content="Of 34 days Tesla closed 10% or more lower since 2010, 31 have a full 250 sessions after them: Tesla was ahead of SPY after 27 of the 31. One stock, overlapping windows; not a forecast.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+  p code{overflow-wrap:anywhere;white-space:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>After Tesla fell 10% or more in a day, was it ahead of the market 20 and 250 sessions later?</h1>
+<p class="meta">Every day Tesla closed 10% or more lower, June 29, 2010 to December 9, 2026: 34 falls found, 31 counted · prices from Yahoo Finance, read December 10, 2026</p>
+<div class="verdict-box"><p class="v">Ahead of SPY 250 sessions after 27 of 31 falls; no clear lean at 20 sessions (19 of 31)</p>
+<p>Tesla was ahead of SPY 250 sessions after 27 of these 31 falls, more often than not; after 9 of the 31 it closed at least 27% below the fall day&#x27;s close at some point on the way. 20 sessions later, Tesla was ahead of SPY after 19 of 31 falls: no clear lean either way. The two horizons do not read the same: the record is mixed.</p>
+<p>Within the next 250 sessions, Tesla closed at least 27% below the fall day&#x27;s close after 9 of 31 falls: at least one in four, but fewer than half. Counting only falls at least 20 sessions apart leaves 22: ahead of SPY after 18 of 22 at 250 sessions and 12 of 22 at 20, and a close at least 27% lower after 7 of 22. At 250 sessions the spaced falls lean the same way.</p>
+<p>On the other days with a full window, Tesla was ahead of SPY 59% of the time at 250 sessions and 53% at 20, and closed at least 27% lower within 250 sessions 36% of the time. After a fall, it was ahead at 250 sessions more often than on other days, and closed 27% lower on the way about as often as on other days; on 31 falls that share windows, a gap can be chance. Two lean counts are read, so by chance alone at least one of them would show a lean up to about 10% of the time.</p>
+<p>This counts what followed Tesla&#x27;s own past falls. It does not test the analyst&#x27;s reasons, and it does not say whether the $268 target or the Underperform rating is right. The question is Ground Truth’s, not the analyst’s: the article makes no claim about what Tesla does after a big one-day fall. Nothing here forecasts Tesla’s stock or the EU committee.</p></div>
+<h2>What the news said</h2>
+<p>Under the headline “BNP Paribas cuts Tesla to Underperform after SpaceX merger talks end”, Investing.com’s Sam Boughedda reported on December 8, 2026 (printed there as “Published 08/12/2026, 15:04”): “BNP Paribas has cut Tesla to Underperform from Neutral and lowered its price target to $268 from $420 after Tesla and SpaceX ended their merger discussions.” The analyst is James Picariello. In the analyst’s own words, as quoted there: “We have consistently viewed TSLA&#x27;s valuation as rich, requiring success well beyond our bullish AI-led forecast”. Two more lines are the article’s own words, not a quotation of the analyst: “The lower target removes the takeout premium of about $152 per share that BNP had built in.” and “Picariello said a vote on EU-wide FSD approval on Dec. 15 is a major catalyst.” (<a href="https://uk.investing.com/news/stock-market-news/bnp-paribas-cuts-tesla-to-underperform-after-spacex-merger-talks-end-5025217">Investing.com, December 8, 2026</a>). The article does not say what Underperform is measured against, and it gives the target no date.</p>
+<p>How it got here, in date order, from the filings and statements themselves: on October 22, 2026, Tesla’s quarterly report said its board had formed a special committee “to explore deepening Tesla&#x27;s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination” (<a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm">Tesla, Form 10-Q, filed October 22, 2026</a>). On December 7, 2026, Tesla reported that the two companies’ special committees “have been unable to reach agreement on the terms, including among other things, with respect to valuation”, and that “the companies have terminated discussions regarding a potential business combination” (<a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm">Tesla, Form 8-K, December 7, 2026</a>). On December 9, 2026, the Fed said: “The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent…” (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve, statement, December 9, 2026</a>). The count draws no link between them.</p>
+<p>SPY, a fund that tracks the S&amp;P 500, is our stand-in for the market; it is not the analyst’s benchmark. Not a repeat of an earlier film: one earlier Ground Truth film counted what chip stocks did after clusters of crash days, and another asked about a late Nvidia filing. This one measures Tesla after its own one-day falls, beside a named analyst’s target.</p>
+
+<h2>The rules</h2>
+<p>These rules, and the code that applies them, were sealed 2026-12-10 at 14:15 UTC, before any Tesla or SPY price history was pulled for this test (seal <code>a47-prereg-lock-1</code>, fingerprint <code>f64c2ce621f182713bd41f194d482f3fdb6a1f11d08fc0eb1bbafa1e4ea2e803</code>). The rules also list what we already knew by then: press reports of the December 7, 2026 fall, and from general knowledge that Tesla’s stock has risen many-fold since 2010 and fell by well over half in 2022.</p>
+<p><b>A fall.</b> A session on which Tesla closed 10% or more below the close before, with no rounding. Every such session from Tesla’s first day of trading (June 29, 2010) to December 9, 2026 is found by the code; none is added or removed by hand.</p>
+<p><b>Counted.</b> A fall is counted only if 250 sessions after it are inside the record. 3 of the 34 are not: July 23, 2026; November 5, 2026; December 7, 2026. They enter no count.</p>
+<p><b>Ahead of SPY.</b> From the fall day’s close, Tesla’s return over the next 20 and 250 sessions (about a trading month and a trading year) is greater than SPY’s over the same sessions. Both use Yahoo’s adjusted closes, so SPY’s dividends and Tesla’s two stock splits are taken in. A tie would be left out; there was none.</p>
+<p><b>27% lower on the way.</b> Tesla’s lowest close in the 250 sessions after the fall is 27% or more below the fall day’s close. The line was fixed before prices were pulled: it stands for how far the $268 target sat below the December 7, 2026 close.</p>
+<p><b>The verdict rule.</b> Falls that come close together share most of a 250-session window, so a coin-flip test would count one stretch many times. Instead the count is set against 10,000 random walks with no edge either way, with the falls on exactly the same sessions; p is the share of those walks that split at least as unevenly, either way. With fewer than 15 falls: TOO THIN TO JUDGE. Otherwise a p of 0.05 or less is a lean (ahead or behind), and anything else is NO CLEAR LEAN. The 27% count has no even split to test against, so it gets a plain band instead.</p>
+<p><b>One check on the count.</b> The same three counts using only falls 20 or more sessions after the last one kept. It was chosen because bunched falls are the known trouble with this record. Two lean counts are read, so by chance alone at least one of them would show a lean up to about 10% of the time.</p>
+<p><b>Description only.</b> Ordinary days: every other session with a finished 250-session window, read the same way.</p>
+
+<h2>The screen and the news checks</h2>
+<p>A sealed screen read all 4,138 sessions for missing closes, zero volume, repeated closes, unexplained price adjustments and very large moves. It flagged 37: 25 for a Tesla day move of 15% or more and 16 for a SPY day move of 5% or more (4 sessions carry both). Nothing else was flagged. The figures on this page read 139 sessions; 15 of those are flagged.</p>
+<p>The 8 flagged Tesla moves that a figure reads were each checked against a dated news report. Only a report of Tesla’s own move that differs from Yahoo’s by more than 1 percentage point would drop a fall. All 8 of 8 agreed, so no fall was dropped.</p>
+<div class="tblwrap"><table>
+<tr><th>Session</th><th>Yahoo day move</th><th>What the report said</th><th>Report</th><th>Result</th></tr>
+<tr><td>2020-09-08</td><td>-21.06%</td><td>“stock sank more than 21%, its worst daily decline ever”</td><td><a href="https://fortune.com/2020/09/08/teslas-stock-drop-tech-sp-500-share/">Fortune, September 8, 2020</a></td><td>Kept</td></tr>
+<tr><td>2012-01-13</td><td>-19.33%</td><td>“January 13, 2012, when the share price fell by 19.3%”</td><td><a href="https://fortune.com/2020/02/05/tesla-shares-plunge/">Fortune, February 5, 2020</a></td><td>Kept</td></tr>
+<tr><td>2020-03-16</td><td>-18.58%</td><td>“Stock Drops by 18.6%”</td><td><a href="https://wccftech.com/tesla-global-europe-deliveries-stock/amp/">Wccftech, March 17, 2020</a></td><td>Kept</td></tr>
+<tr><td>2020-02-05</td><td>-17.18%</td><td>“shares plunged more than 17% to $734.70”</td><td><a href="https://fortune.com/2020/02/05/tesla-shares-plunge/">Fortune, February 5, 2020</a></td><td>Kept</td></tr>
+<tr><td>2010-07-06</td><td>-16.09%</td><td>“Tesla shares slid 16% to $16.11”</td><td><a href="https://www.priuschat.com/goto/post?id=1148127">MarketWatch, quoted in a dated forum post (PriusChat), July 6, 2010</a></td><td>Kept</td></tr>
+<tr><td>2020-03-18</td><td>-16.03%</td><td>“TSLA stock closed at $361.22, 16.03% down”</td><td><a href="https://www.coinspeaker.com/tsla-stock-down-antirecord-16-03-after-tesla-factory-shutdown-order">Coinspeaker, March 19, 2020</a></td><td>Kept</td></tr>
+<tr><td>2025-03-10</td><td>-15.43%</td><td>“Tesla shares declined 15.4% during Monday&#x27;s trading session”</td><td><a href="https://www.foxbusiness.com/markets/tesla-shares-slide-amid-market-sell-off-recession-worries-tariff-uncertainty">Fox Business, March 10, 2025</a></td><td>Kept</td></tr>
+<tr><td>2010-12-27</td><td>-15.09%</td><td>“saw its stock drop 15 percent Monday”</td><td><a href="https://www.automotive-fleet.com/73414/tesla-stock-drops-15">Automotive Fleet, December 28, 2010</a></td><td>Kept</td></tr>
+</table></div>
+<p>The 7 other flagged sessions that a figure reads are SPY moves (2020-03-09, 2020-03-12, 2020-03-13, 2020-03-17, 2020-03-26, 2020-04-06, 2025-04-04); they are listed here, not checked against news. 2 sessions sit within a quarter point of the 10% line: 2012-09-25 at -9.79% (not a fall); 2013-11-18 at -10.24% (counted as a fall). Tesla’s two splits (2020-08-31, 5-for-1; 2022-08-25, 3-for-1) leave no split-sized jump in the closes. The other 22 flagged sessions are in the screen record (S04): no figure reads them.</p>
+
+<h2>The count</h2>
+<p>250 sessions later, Tesla was ahead of SPY after 27 of 31 falls: more often than not. 20 sessions later, Tesla was ahead of SPY after 19 of 31 falls: no clear lean either way. The two horizons do not read the same: the record is mixed.</p>
+<div class="tblwrap"><table>
+<tr><th>After a fall</th><th>Falls counted</th><th>Tesla ahead</th><th>Tesla behind</th><th>p (random walks)</th><th>Verdict</th><th>Median gap to SPY</th><th>Ordinary days: share ahead</th></tr>
+<tr><td>250 sessions later</td><td>31</td><td>27</td><td>4</td><td>0.0121</td><td>AHEAD OF SPY MORE OFTEN THAN BEHIND</td><td>+58.1 points</td><td>59.2% of 3,856</td></tr>
+<tr><td>20 sessions later</td><td>31</td><td>19</td><td>12</td><td>0.3775</td><td>NO CLEAR LEAN</td><td>+5.5 points</td><td>53.0% of 3,856</td></tr>
+</table></div>
+<p>The 4 falls Tesla trailed after at 250 sessions: 2018-09-28, 2021-11-09, 2022-01-27, 2022-04-26. On the other days with a full window, Tesla was ahead of SPY 59% of the time at 250 sessions and 53% at 20, and closed at least 27% lower within 250 sessions 36% of the time. After a fall, it was ahead at 250 sessions more often than on other days, and closed 27% lower on the way about as often as on other days; on 31 falls that share windows, a gap can be chance. Tesla’s long rise sits inside this record, which is why the ordinary days are printed beside the count.</p>
+<h3>Falls that bunch</h3>
+<p>9 of the 31 falls came in 2020, and 250-session windows overlap. Laid end to end with no session shared, only 10 full windows fit, so 31 falls are not 31 separate tests. A plain coin-flip test, which ignores that, would give p = 0.000034 at 250 sessions; the random-walk yardstick gives 0.0121. Counting only falls at least 20 sessions apart leaves 22: ahead of SPY after 18 of 22 at 250 sessions and 12 of 22 at 20, and a close at least 27% lower after 7 of 22. At 250 sessions the spaced falls lean the same way.</p>
+<div class="tblwrap"><table>
+<tr><th>Spaced falls only</th><th>Falls counted</th><th>Tesla ahead</th><th>Tesla behind</th><th>p (random walks)</th><th>Verdict</th><th>Median gap to SPY</th></tr>
+<tr><td>250 sessions later</td><td>22</td><td>18</td><td>4</td><td>0.0339</td><td>AHEAD OF SPY MORE OFTEN THAN BEHIND</td><td>+42.9 points</td></tr>
+<tr><td>20 sessions later</td><td>22</td><td>12</td><td>10</td><td>0.8329</td><td>NO CLEAR LEAN</td><td>+2.5 points</td></tr>
+</table></div>
+<p>Counted falls by year: 2010: 3, 2012: 1, 2013: 3, 2014: 1, 2016: 1, 2018: 1, 2019: 2, 2020: 9, 2021: 1, 2022: 3, 2023: 1, 2024: 2, 2025: 3. Two lean counts are read, so by chance alone at least one of them would show a lean up to about 10% of the time.</p>
+<h3>27% lower on the way</h3>
+<p>Within the next 250 sessions, Tesla closed at least 27% below the fall day&#x27;s close after 9 of 31 falls: at least one in four, but fewer than half. On Tesla’s ordinary days the share was 35.5% (1,370 of 3,856).</p>
+<div class="tblwrap"><table>
+<tr><th>Set</th><th>Falls counted</th><th>Closed 27% lower</th><th>Band</th><th>Median lowest close</th><th>Of those, still ahead of SPY at 250 sessions</th></tr>
+<tr><td>All counted falls</td><td>31</td><td>9</td><td>AT LEAST ONE IN FOUR, FEWER THAN HALF</td><td>-7.7%</td><td>5 of 9</td></tr>
+<tr><td>Spaced falls</td><td>22</td><td>7</td><td>AT LEAST ONE IN FOUR, FEWER THAN HALF</td><td>-12.9%</td><td>3 of 7</td></tr>
+</table></div>
+<h3>The size of the moves (described, no verdict)</h3>
+<div class="tblwrap"><table>
+<tr><th>After a fall</th><th>Tesla higher than the fall day</th><th>Median Tesla return</th><th>Median SPY return</th><th>Widest gap, Tesla ahead</th><th>Widest gap, Tesla behind</th></tr>
+<tr><td>250 sessions later</td><td>27 of 31</td><td>+89.3%</td><td>+26.0%</td><td>+768.9 points (2020-03-18)</td><td>-44.2 points (2022-04-26)</td></tr>
+<tr><td>20 sessions later</td><td>23 of 31</td><td>+9.0%</td><td>+3.9%</td><td>+89.3 points (2020-03-18)</td><td>-23.0 points (2022-04-26)</td></tr>
+</table></div>
+
+<h2>Checks on the method</h2>
+<p>Before any result was read, the run fired 14 controls on made-up prices, each with a sealed answer to give. 14 of 14 gave it.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Control</th><th>Result</th><th>What it showed</th></tr>
+<tr><td>C1 the fall finder</td><td>passed</td><td>found 24 of 24 planted falls and no other day; -10.000 % counted True, -9.999 % left out True</td></tr>
+<tr><td>C2 planted gain after each fall</td><td>passed</td><td>h20 ahead 24 of 24 -&gt; AHEAD OF SPY MORE OFTEN THAN BEHIND; h250 ahead 24 of 24 -&gt; AHEAD OF SPY MORE OFTEN THAN BEHIND</td></tr>
+<tr><td>C3 planted loss after each fall</td><td>passed</td><td>h20 ahead 0 of 24 -&gt; BEHIND SPY MORE OFTEN THAN AHEAD; h250 ahead 0 of 24 -&gt; BEHIND SPY MORE OFTEN THAN AHEAD; a close 27 % lower after 24 of 24</td></tr>
+<tr><td>C4 null (200 seeds)</td><td>passed</td><td>no edge either way, windows overlapping: NO CLEAR LEAN {&#x27;h20&#x27;: 193, &#x27;h250&#x27;: 195} of 200 (need 180 of each)</td></tr>
+<tr><td>C5 thin (14 falls)</td><td>passed</td><td>n 14 -&gt; TOO THIN on 3 of 3 counts</td></tr>
+<tr><td>C6 alignment</td><td>passed</td><td>a +10 % jump on d, d+20, d+21, d+250, d+251 gives (20, 250) = [(0.0, 0.0), (0.1, 0.1), (0.0, 0.1), (0.0, 0.1), (0.0, 0.0)]</td></tr>
+<tr><td>C7 the low count</td><td>passed</td><td>one close 27 % lower on d+1, d+250, d+251 -&gt; [True, True, False]; 26.99 % lower -&gt; False</td></tr>
+<tr><td>C8 the low count&#x27;s bands</td><td>passed</td><td>0, 4, 5, 9, 10, 11, 20 of 20 and 7 of 14 -&gt; [&#x27;IT NEVER HAPPENED&#x27;, &#x27;FEWER THAN ONE IN FOUR&#x27;, &#x27;AT LEAST ONE IN FOUR, FEWER THAN HALF&#x27;, &#x27;AT LEAST ONE IN FOUR, FEWER THAN HALF&#x27;, &#x27;EXACTLY HALF&#x27;, &#x27;MORE THAN HALF, NOT EVERY TIME&#x27;, &#x27;EVERY TIME&#x27;, &#x27;TOO THIN TO JUDGE&#x27;]</td></tr>
+<tr><td>C9 the lean rule</td><td>passed</td><td>15 falls that share no window: 12, 11, 3, 4 of 15 -&gt; [&#x27;AHEAD OF SPY MORE OFTEN THAN BEHIND&#x27;, &#x27;NO CLEAR LEAN&#x27;, &#x27;BEHIND SPY MORE OFTEN THAN AHEAD&#x27;, &#x27;NO CLEAR LEAN&#x27;], and fair_p is within 0.02 of the coin-flip p at every split; 14 of 14 -&gt; TOO THIN TO JUDGE</td></tr>
+<tr><td>C10 spacing</td><td>passed</td><td>20 sessions apart counts and 19 does not, measured from the last fall KEPT; fresh 250-session windows share no session</td></tr>
+<tr><td>C11 missing and unfinished windows</td><td>passed</td><td>a missing close leaves the fall out and is never filled; a window one session short is unfinished</td></tr>
+<tr><td>C12 ordinary days</td><td>passed</td><td>4040 ordinary days = 4041 sessions with a move and a full window, less the 1 fall; a steady riser is ahead after 100%</td></tr>
+<tr><td>C13 scale</td><td>passed</td><td>dividing a whole series by 15 (a split adjustment) changes no outcome</td></tr>
+<tr><td>C14 bunched falls</td><td>passed</td><td>20 falls on 20 sessions in a row, all 20 ahead after 250: fair_p 0.79 = no lean (they are nearly one window); the coin-flip p would say 0.000002</td></tr>
+</table></div>
+<p>On the real calendar, before any count: 4138 of 4138 Tesla sessions are also SPY sessions, 0 closes are missing, and the last row, December 9, 2026, is a finished session.</p>
+
+<h2>What this cannot settle</h2>
+<ul>
+  <li>The call. Whether the $268 target or the Underperform rating is right. The analyst’s case rests on valuation, cash burn and AI progress; a count of past falls can weigh none of them.</li>
+  <li>Cause. The count does not sort the falls by cause, so it cannot say what usually follows a fall like the one on December 7, 2026 in particular.</li>
+  <li>Independence. 9 of the 31 falls came in 2020, and 250-session windows overlap. Laid end to end with no session shared, only 10 full windows fit, so 31 falls are not 31 separate tests.</li>
+  <li>Two lean counts are read, so by chance alone at least one of them would show a lean up to about 10% of the time.</li>
+  <li>One stock’s luck. Tesla is famous partly because it rose. A count from one winner does not carry to other stocks, or forward.</li>
+  <li>The path. “27% lower on the way” uses closes, not the day’s lows, and says nothing about how long the price stayed there.</li>
+  <li>One source. Prices are Yahoo Finance (finance.yahoo.com), daily closes, one source, not cross-checked against a second source.</li>
+  <li>Not advice. No fees, taxes or trading are modelled, and nothing here is a reason to buy or sell anything.</li>
+</ul>
+<p>A second price source could confirm the closes; a longer record comes only with time.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per fall found, every one named. 31 are counted; the 3 whose 250 sessions are not finished are shown with what has passed so far and enter no count.</p>
+<p><a href="a47-tesla-after-10-percent-falls.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Fall day</th><th>Tesla on the day (%)</th><th>Status</th><th>Kept when spaced</th><th>20th session after</th><th>Tesla, 20 sessions (%)</th><th>SPY, 20 sessions (%)</th><th>Gap, 20 sessions (points)</th><th>250th session after</th><th>Tesla, 250 sessions (%)</th><th>SPY, 250 sessions (%)</th><th>Gap, 250 sessions (points)</th><th>Lowest close on the way (%)</th><th>Lowest close on</th><th>Closed 27% lower</th><th>First such close</th></tr><tr><td class="dim">1</td><td>2010-07-02</td><td>-12.568</td><td>Counted</td><td>Yes</td><td>2010-08-02</td><td>8.958</td><td>10.333</td><td>-1.374</td><td>2011-06-29</td><td>47.344</td><td>30.472</td><td>16.871</td><td>-17.708</td><td>2010-07-07</td><td>No</td><td></td></tr>
+<tr><td class="dim">2</td><td>2010-07-06</td><td>-16.094</td><td>Counted</td><td>No</td><td>2010-08-03</td><td>36.251</td><td>9.089</td><td>27.162</td><td>2011-06-30</td><td>80.819</td><td>30.862</td><td>49.957</td><td>-1.924</td><td>2010-07-07</td><td>No</td><td></td></tr>
+<tr><td class="dim">3</td><td>2010-12-27</td><td>-15.088</td><td>Counted</td><td>Yes</td><td>2011-01-25</td><td>-3.405</td><td>2.801</td><td>-6.207</td><td>2011-12-21</td><td>7.906</td><td>0.895</td><td>7.011</td><td>-14.560</td><td>2011-02-23</td><td>No</td><td></td></tr>
+<tr><td class="dim">4</td><td>2012-01-13</td><td>-19.327</td><td>Counted</td><td>Yes</td><td>2012-02-13</td><td>38.175</td><td>5.061</td><td>33.114</td><td>2013-01-14</td><td>45.941</td><td>16.601</td><td>29.340</td><td>14.524</td><td>2012-08-02</td><td>No</td><td></td></tr>
+<tr><td class="dim">5</td><td>2013-07-16</td><td>-14.309</td><td>Counted</td><td>Yes</td><td>2013-08-13</td><td>33.361</td><td>1.248</td><td>32.113</td><td>2014-07-14</td><td>107.886</td><td>20.274</td><td>87.612</td><td>9.152</td><td>2013-07-18</td><td>No</td><td></td></tr>
+<tr><td class="dim">6</td><td>2013-11-06</td><td>-14.507</td><td>Counted</td><td>Yes</td><td>2013-12-05</td><td>-7.065</td><td>0.999</td><td>-8.064</td><td>2014-11-04</td><td>58.064</td><td>15.697</td><td>42.367</td><td>-20.283</td><td>2013-11-26</td><td>No</td><td></td></tr>
+<tr><td class="dim">7</td><td>2013-11-18</td><td>-10.240</td><td>Counted</td><td>No</td><td>2013-12-17</td><td>25.399</td><td>-0.429</td><td>25.828</td><td>2014-11-14</td><td>112.765</td><td>16.047</td><td>96.718</td><td>-0.888</td><td>2013-11-26</td><td>No</td><td></td></tr>
+<tr><td class="dim">8</td><td>2014-05-08</td><td>-11.304</td><td>Counted</td><td>Yes</td><td>2014-06-06</td><td>16.563</td><td>4.103</td><td>12.460</td><td>2015-05-06</td><td>29.027</td><td>13.020</td><td>16.007</td><td>2.055</td><td>2014-05-09</td><td>No</td><td></td></tr>
+<tr><td class="dim">9</td><td>2016-06-22</td><td>-10.450</td><td>Counted</td><td>Yes</td><td>2016-07-21</td><td>12.122</td><td>3.926</td><td>8.196</td><td>2017-06-20</td><td>89.281</td><td>19.149</td><td>70.132</td><td>-7.734</td><td>2016-11-14</td><td>No</td><td></td></tr>
+<tr><td class="dim">10</td><td>2018-09-28</td><td>-13.902</td><td>Counted</td><td>Yes</td><td>2018-10-26</td><td>24.976</td><td>-8.733</td><td>33.710</td><td>2019-09-27</td><td>-8.551</td><td>3.629</td><td>-12.180</td><td>-32.405</td><td>2019-06-03</td><td>Yes</td><td>2019-05-22</td></tr>
+<tr><td class="dim">11</td><td>2019-01-18</td><td>-12.971</td><td>Counted</td><td>Yes</td><td>2019-02-19</td><td>1.118</td><td>4.275</td><td>-3.156</td><td>2020-01-16</td><td>69.884</td><td>26.543</td><td>43.341</td><td>-40.789</td><td>2019-06-03</td><td>Yes</td><td>2019-05-17</td></tr>
+<tr><td class="dim">12</td><td>2019-07-25</td><td>-13.614</td><td>Counted</td><td>Yes</td><td>2019-08-22</td><td>-2.915</td><td>-2.547</td><td>-0.368</td><td>2020-07-22</td><td>595.888</td><td>11.128</td><td>584.759</td><td>-7.613</td><td>2019-08-23</td><td>No</td><td></td></tr>
+<tr><td class="dim">13</td><td>2020-02-05</td><td>-17.176</td><td>Counted</td><td>Yes</td><td>2020-03-05</td><td>-1.383</td><td>-9.133</td><td>7.750</td><td>2021-02-02</td><td>493.977</td><td>16.768</td><td>477.209</td><td>-50.834</td><td>2020-03-18</td><td>Yes</td><td>2020-03-16</td></tr>
+<tr><td class="dim">14</td><td>2020-02-27</td><td>-12.815</td><td>Counted</td><td>No</td><td>2020-03-26</td><td>-22.215</td><td>-11.688</td><td>-10.527</td><td>2021-02-24</td><td>446.406</td><td>34.142</td><td>412.264</td><td>-46.801</td><td>2020-03-18</td><td>Yes</td><td>2020-03-16</td></tr>
+<tr><td class="dim">15</td><td>2020-03-09</td><td>-13.573</td><td>Counted</td><td>Yes</td><td>2020-04-06</td><td>-15.092</td><td>-2.849</td><td>-12.243</td><td>2021-03-05</td><td>391.735</td><td>42.506</td><td>349.229</td><td>-40.589</td><td>2020-03-18</td><td>Yes</td><td>2020-03-17</td></tr>
+<tr><td class="dim">16</td><td>2020-03-12</td><td>-11.617</td><td>Counted</td><td>No</td><td>2020-04-09</td><td>2.221</td><td>12.787</td><td>-10.566</td><td>2021-03-10</td><td>495.897</td><td>59.951</td><td>435.946</td><td>-35.560</td><td>2020-03-18</td><td>Yes</td><td>2020-03-18</td></tr>
+<tr><td class="dim">17</td><td>2020-03-16</td><td>-18.578</td><td>Counted</td><td>No</td><td>2020-04-14</td><td>59.501</td><td>19.016</td><td>40.485</td><td>2021-03-12</td><td>679.349</td><td>67.363</td><td>611.987</td><td>-18.840</td><td>2020-03-18</td><td>No</td><td></td></tr>
+<tr><td class="dim">18</td><td>2020-03-18</td><td>-16.034</td><td>Counted</td><td>No</td><td>2020-04-16</td><td>106.304</td><td>16.975</td><td>89.328</td><td>2021-03-16</td><td>836.936</td><td>68.043</td><td>768.893</td><td>18.357</td><td>2020-03-20</td><td>No</td><td></td></tr>
+<tr><td class="dim">19</td><td>2020-05-01</td><td>-10.303</td><td>Counted</td><td>Yes</td><td>2020-06-01</td><td>28.059</td><td>8.048</td><td>20.010</td><td>2021-04-29</td><td>382.661</td><td>50.923</td><td>331.738</td><td>8.537</td><td>2020-05-04</td><td>No</td><td></td></tr>
+<tr><td class="dim">20</td><td>2020-09-08</td><td>-21.063</td><td>Counted</td><td>Yes</td><td>2020-10-06</td><td>25.369</td><td>0.919</td><td>24.450</td><td>2021-09-03</td><td>122.153</td><td>38.000</td><td>84.153</td><td>10.923</td><td>2020-09-09</td><td>No</td><td></td></tr>
+<tr><td class="dim">21</td><td>2020-09-23</td><td>-10.341</td><td>Counted</td><td>No</td><td>2020-10-21</td><td>11.116</td><td>6.227</td><td>4.889</td><td>2021-09-21</td><td>94.390</td><td>36.294</td><td>58.096</td><td>1.953</td><td>2020-09-24</td><td>No</td><td></td></tr>
+<tr><td class="dim">22</td><td>2021-11-09</td><td>-11.990</td><td>Counted</td><td>Yes</td><td>2021-12-08</td><td>4.442</td><td>0.458</td><td>3.984</td><td>2022-11-07</td><td>-42.234</td><td>-17.476</td><td>-24.757</td><td>-42.234</td><td>2022-11-07</td><td>Yes</td><td>2022-05-11</td></tr>
+<tr><td class="dim">23</td><td>2022-01-27</td><td>-11.554</td><td>Counted</td><td>Yes</td><td>2022-02-25</td><td>-2.319</td><td>1.510</td><td>-3.829</td><td>2023-01-26</td><td>-42.008</td><td>-4.620</td><td>-37.388</td><td>-60.885</td><td>2023-01-03</td><td>Yes</td><td>2022-11-07</td></tr>
+<tr><td class="dim">24</td><td>2022-04-26</td><td>-12.184</td><td>Counted</td><td>Yes</td><td>2022-05-24</td><td>-28.327</td><td>-5.338</td><td>-22.989</td><td>2023-04-25</td><td>-45.002</td><td>-0.755</td><td>-44.248</td><td>-62.997</td><td>2023-01-03</td><td>Yes</td><td>2022-05-24</td></tr>
+<tr><td class="dim">25</td><td>2022-12-27</td><td>-11.409</td><td>Counted</td><td>Yes</td><td>2023-01-26</td><td>46.902</td><td>6.122</td><td>40.780</td><td>2023-12-26</td><td>135.206</td><td>26.607</td><td>108.599</td><td>-0.917</td><td>2023-01-03</td><td>No</td><td></td></tr>
+<tr><td class="dim">26</td><td>2023-01-03</td><td>-12.242</td><td>Counted</td><td>No</td><td>2023-02-01</td><td>67.817</td><td>7.872</td><td>59.944</td><td>2024-01-02</td><td>129.806</td><td>26.000</td><td>103.806</td><td>2.072</td><td>2023-01-05</td><td>No</td><td></td></tr>
+<tr><td class="dim">27</td><td>2024-01-25</td><td>-12.125</td><td>Counted</td><td>Yes</td><td>2024-02-23</td><td>5.114</td><td>4.061</td><td>1.053</td><td>2025-01-24</td><td>122.625</td><td>26.174</td><td>96.451</td><td>-22.220</td><td>2024-04-22</td><td>No</td><td></td></tr>
+<tr><td class="dim">28</td><td>2024-07-24</td><td>-12.335</td><td>Counted</td><td>Yes</td><td>2024-08-21</td><td>3.371</td><td>3.583</td><td>-0.212</td><td>2025-07-24</td><td>41.349</td><td>18.678</td><td>22.671</td><td>-11.218</td><td>2024-08-07</td><td>No</td><td></td></tr>
+<tr><td class="dim">29</td><td>2025-03-10</td><td>-15.426</td><td>Counted</td><td>Yes</td><td>2025-04-07</td><td>5.015</td><td>-9.755</td><td>14.769</td><td>2026-03-09</td><td>79.464</td><td>22.415</td><td>57.049</td><td>-0.131</td><td>2025-04-08</td><td>No</td><td></td></tr>
+<tr><td class="dim">30</td><td>2025-04-04</td><td>-10.420</td><td>Counted</td><td>No</td><td>2025-05-05</td><td>17.053</td><td>11.524</td><td>5.529</td><td>2026-04-06</td><td>47.358</td><td>31.904</td><td>15.454</td><td>-7.338</td><td>2025-04-08</td><td>No</td><td></td></tr>
+<tr><td class="dim">31</td><td>2025-06-05</td><td>-14.260</td><td>Counted</td><td>Yes</td><td>2025-07-07</td><td>3.246</td><td>4.968</td><td>-1.723</td><td>2026-06-04</td><td>46.979</td><td>29.124</td><td>17.855</td><td>3.246</td><td>2025-07-07</td><td>No</td><td></td></tr>
+<tr><td class="dim">32</td><td>2026-07-23</td><td>-14.524</td><td>Window not finished</td><td></td><td>2026-08-20</td><td>7.958</td><td>3.308</td><td>4.650</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="dim">33</td><td>2026-11-05</td><td>-10.774</td><td>Window not finished</td><td></td><td>2026-12-04</td><td>19.483</td><td>-0.671</td><td>20.154</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class="dim">34</td><td>2026-12-07</td><td>-10.357</td><td>Window not finished</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>The fall&#x27;s number, in date order, over every fall found</td></tr>
+<tr><td>Fall day</td><td>A session Tesla closed 10% or more below the close before</td></tr>
+<tr><td>Tesla on the day (%)</td><td>Tesla&#x27;s change from the close before to that day&#x27;s close, Yahoo adjusted closes</td></tr>
+<tr><td>Status</td><td>Counted; or Window not finished: fewer than 250 sessions have passed since, so the fall enters no count</td></tr>
+<tr><td>Kept when spaced</td><td>Yes if the fall is in the spaced count: 20 or more sessions after the last one kept</td></tr>
+<tr><td>20th session after</td><td>The 20th trading session after the fall; the 20-session returns end at its close</td></tr>
+<tr><td>Tesla, 20 sessions (%)</td><td>Tesla&#x27;s change from the fall day&#x27;s close to the 20th session&#x27;s close</td></tr>
+<tr><td>SPY, 20 sessions (%)</td><td>SPY&#x27;s change over the same sessions, dividends taken in</td></tr>
+<tr><td>Gap, 20 sessions (points)</td><td>Tesla&#x27;s change less SPY&#x27;s, in percentage points; above zero means Tesla was ahead</td></tr>
+<tr><td>250th session after</td><td>The 250th trading session after the fall</td></tr>
+<tr><td>Tesla, 250 sessions (%)</td><td>Tesla&#x27;s change from the fall day&#x27;s close to the 250th session&#x27;s close</td></tr>
+<tr><td>SPY, 250 sessions (%)</td><td>SPY&#x27;s change over the same 250 sessions, dividends taken in</td></tr>
+<tr><td>Gap, 250 sessions (points)</td><td>Tesla&#x27;s change less SPY&#x27;s over the 250 sessions, in percentage points</td></tr>
+<tr><td>Lowest close on the way (%)</td><td>Tesla&#x27;s lowest close in the 250 sessions after the fall, against the fall day&#x27;s close</td></tr>
+<tr><td>Lowest close on</td><td>The session of that lowest close</td></tr>
+<tr><td>Closed 27% lower</td><td>Yes if any close in those 250 sessions was 27% or more below the fall day&#x27;s close</td></tr>
+<tr><td>First such close</td><td>The first session that was so</td></tr>
+</table></div>
+
+<h2>December 7, 2026, and the next date</h2>
+<p>On December 7, 2026, the day Tesla said the merger talks had ended, its stock closed 10.4% lower (Yahoo Finance, close to close). It is a fall of the size this film counts, but it is outside the count: the 250 sessions after it have not happened yet. BNP&#x27;s $268 target is 27.2% below that day&#x27;s close of $368.12 (Yahoo Finance). The plain close is used for that line; every return on this page uses adjusted closes.</p>
+<p>The next date is December 15, 2026. The European Commission’s Comitology Register lists a meeting of the Technical Committee on Motor Vehicles that day (meeting CMTD(2026)1974; <a href="https://ec.europa.eu/transparency/comitology-register/screen/home?lang=en">European Commission, Comitology Register</a>, its data read 2026-12-10 14:06 UTC). Filed for it is a draft titled “COMMISSION IMPLEMENTING DECISION of XXX on authorising the Kingdom of the Netherlands to grant EU type-approval for the &#x27;Tesla Assisted Driving&#x27; system”. The register does not print that a vote will be taken. The meeting has moved once already: “A meeting of the relevant EU expert committee which was first scheduled for December 1 has now been postponed to December 15.” (<a href="https://www.electrive.com/2026/11/26/eu-postpones-discussion-on-tesla-assisted-driving/">electrive, November 26, 2026</a>). Such committees “provide a formal opinion, usually in the form of a vote, on the Commission&#x27;s proposed measures” (<a href="https://commission.europa.eu/law/law-making-process/adopting-eu-law/implementing-and-delegated-acts/comitology_en">European Commission, Comitology page, read December 10, 2026</a>), and a vote can be put off. Nothing here forecasts it, and the count does not link it to a price.</p>
+
+<h2>Sources and checks</h2>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 10, 2026 from Yahoo’s chart data endpoint (query1.finance.yahoo.com), one answer for each ticker, fingerprinted (S07, S08). Readers can see the daily prices on Yahoo Finance’s history pages (<a href="https://finance.yahoo.com/quote/TSLA/history">TSLA</a>, <a href="https://finance.yahoo.com/quote/SPY/history">SPY</a>). Prices: one source, not cross-checked against a second source.</p>
+<p>Filings: Tesla, on the U.S. Securities and Exchange Commission’s EDGAR system (sec.gov). The rate decision: the Federal Reserve Board (federalreserve.gov). The committee meeting: the European Commission’s Comitology Register, reused under the Commission’s notice (<a href="https://commission.europa.eu/legal-notice_en">European Commission, legal notice, read December 10, 2026</a>; CC BY 4.0). The call itself is known here only through Investing.com’s article; we have not read the analyst’s note.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>twenty-seven percent</td><td>27</td><td><code>low_line</code></td><td>S09 key LOW</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>nine</td><td>9</td><td><code>low_m</code></td><td>S02 key main.low.m_hit</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>more often than not</td><td>AHEAD OF SPY MORE OFTEN THAN BEHIND</td><td><code>verdict250</code></td><td>S02 key main.h250.verdict</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">6</td><td>B01</td><td>twenty-seven</td><td>27</td><td><code>k250</code></td><td>S02 key main.h250.k_ahead</td></tr>
+<tr><td class="fig">7</td><td>B01</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">8</td><td>B01</td><td>ten percent</td><td>10</td><td><code>drop</code></td><td>S09 key DROP</td></tr>
+<tr><td class="fig">9</td><td>B01</td><td>ten point four percent</td><td>-10.4</td><td><code>dec7_move</code></td><td>S02 key dec7.move (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">10</td><td>B01</td><td>We have consistently viewed TSLA&#x27;s valuation as rich, requiring success well beyond our bullish AI-led forecast</td><td>We have consistently viewed TSLA&#x27;s valuation as rich, requiring success well beyond our bullish AI-led forecast</td><td><code>claim_quote</code></td><td>S13 key claim.reason (the analyst&#x27;s own words)</td></tr>
+<tr><td class="fig">11</td><td>B01</td><td>James Picariello</td><td>James Picariello</td><td><code>claim_by</code></td><td>S13 key claim.by</td></tr>
+<tr><td class="fig">12</td><td>B01</td><td>analyst</td><td>analyst</td><td><code>claim_role</code></td><td>S13 key claim.role</td></tr>
+<tr><td class="fig">13</td><td>B01</td><td>four hundred twenty</td><td>420</td><td><code>target_old</code></td><td>S13 key claim.target_old</td></tr>
+<tr><td class="fig">14</td><td>B01</td><td>two hundred sixty-eight dollars</td><td>268</td><td><code>target</code></td><td>S13 key claim.target</td></tr>
+<tr><td class="fig">15</td><td>B01</td><td>Neutral</td><td>Neutral</td><td><code>claim_rating_old</code></td><td>S13 key claim.rating_old</td></tr>
+<tr><td class="fig">16</td><td>B01</td><td>Underperform</td><td>Underperform</td><td><code>claim_rating</code></td><td>S13 key claim.rating</td></tr>
+<tr><td class="fig">17</td><td>B01</td><td>BNP Paribas</td><td>BNP Paribas</td><td><code>claim_firm</code></td><td>S13 key claim.firm</td></tr>
+<tr><td class="fig">18</td><td>B01</td><td>Investing.com</td><td>Investing.com</td><td><code>claim_platform</code></td><td>S13 key claim.platform</td></tr>
+<tr><td class="fig">19</td><td>B01</td><td>December eighth</td><td>2026-12-08</td><td><code>claim_date</code></td><td>S13 key claim.date</td></tr>
+<tr><td class="fig">20</td><td>B02</td><td>four to four and a quarter percent</td><td>4 to 4-1/4 percent</td><td><code>fed_range</code></td><td>S13 key fed_dec9.words</td></tr>
+<tr><td class="fig">21</td><td>B02</td><td>December ninth</td><td>2026-12-09</td><td><code>fed_date</code></td><td>S13 key fed_dec9.date</td></tr>
+<tr><td class="fig">22</td><td>B02</td><td>have been unable to reach agreement on the terms, including among other things, with respect to valuation</td><td>have been unable to reach agreement on the terms, including among other things, with respect to valuation</td><td><code>talks_quote</code></td><td>S13 key talks_end.words</td></tr>
+<tr><td class="fig">23</td><td>B02</td><td>December seventh</td><td>2026-12-07</td><td><code>dec7_date</code></td><td>S02 key dec7.date</td></tr>
+<tr><td class="fig">24</td><td>B02</td><td>a business combination</td><td>a business combination</td><td><code>committee_quote</code></td><td>S13 key committee.words_2 (its last words)</td></tr>
+<tr><td class="fig">25</td><td>B02</td><td>October twenty-second</td><td>2026-10-22</td><td><code>committee_date</code></td><td>S13 key committee.date</td></tr>
+<tr><td class="fig">26</td><td>B03</td><td>twenty-seven percent</td><td>27</td><td><code>low_line</code></td><td>S09 key LOW</td></tr>
+<tr><td class="fig">27</td><td>B03</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">28</td><td>B03</td><td>twenty</td><td>20</td><td><code>h20</code></td><td>S09 key H1</td></tr>
+<tr><td class="fig">29</td><td>B03</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">30</td><td>B03</td><td>December seventh</td><td>2026-12-07</td><td><code>dec7_date</code></td><td>S02 key dec7.date</td></tr>
+<tr><td class="fig">31</td><td>B03</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">32</td><td>B03</td><td>three</td><td>3</td><td><code>left_out</code></td><td>S02 key left_out (count)</td></tr>
+<tr><td class="fig">33</td><td>B03</td><td>thirty-four</td><td>34</td><td><code>found</code></td><td>S02 key falls_found</td></tr>
+<tr><td class="fig">34</td><td>B03</td><td>June twenty ten</td><td>2010-06-29</td><td><code>first_day</code></td><td>S02 key first (Tesla&#x27;s first Yahoo session)</td></tr>
+<tr><td class="fig">35</td><td>B03</td><td>ten percent</td><td>10</td><td><code>drop</code></td><td>S09 key DROP</td></tr>
+<tr><td class="fig">36</td><td>B04</td><td>no</td><td>0</td><td><code>dropped</code></td><td>S05 key dropped</td></tr>
+<tr><td class="fig">37</td><td>B04</td><td>eight</td><td>8</td><td><code>kept</code></td><td>S05 key kept</td></tr>
+<tr><td class="fig">38</td><td>B04</td><td>eight</td><td>8</td><td><code>checked</code></td><td>S05 key n</td></tr>
+<tr><td class="fig">39</td><td>B05</td><td>fifty-nine percent</td><td>59</td><td><code>base250</code></td><td>S02 key D1_ordinary.h250.share (rounded)</td></tr>
+<tr><td class="fig">40</td><td>B05</td><td>twenty twenty-two</td><td>2022</td><td><code>behind_y3</code></td><td>S02 key rows with h250.diff below 0, year 3 of 3</td></tr>
+<tr><td class="fig">41</td><td>B05</td><td>twenty twenty-one</td><td>2021</td><td><code>behind_y2</code></td><td>S02 key rows with h250.diff below 0, year 2 of 3</td></tr>
+<tr><td class="fig">42</td><td>B05</td><td>twenty eighteen</td><td>2018</td><td><code>behind_y1</code></td><td>S02 key rows with h250.diff below 0, year 1 of 3</td></tr>
+<tr><td class="fig">43</td><td>B05</td><td>four</td><td>4</td><td><code>behind250</code></td><td>S02 key main.h250.k_behind</td></tr>
+<tr><td class="fig">44</td><td>B05</td><td>fifty-eight point one percentage points</td><td>58.1</td><td><code>median250</code></td><td>S02 key main.h250.median_diff (x100, 1 dp)</td></tr>
+<tr><td class="fig">45</td><td>B05</td><td>more often than not</td><td>AHEAD OF SPY MORE OFTEN THAN BEHIND</td><td><code>verdict250</code></td><td>S02 key main.h250.verdict</td></tr>
+<tr><td class="fig">46</td><td>B05</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">47</td><td>B05</td><td>twenty-seven</td><td>27</td><td><code>k250</code></td><td>S02 key main.h250.k_ahead</td></tr>
+<tr><td class="fig">48</td><td>B05</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">49</td><td>B06</td><td>ten percent</td><td>10</td><td><code>chance</code></td><td>S01 key section 6 (two counts at the 5 % level)</td></tr>
+<tr><td class="fig">50</td><td>B06</td><td>two</td><td>2</td><td><code>tests</code></td><td>S01 key section 6 (&#x27;Two lean counts are read&#x27;)</td></tr>
+<tr><td class="fig">51</td><td>B06</td><td>twenty-two</td><td>22</td><td><code>s_n</code></td><td>S02 key S1_spaced.n_falls</td></tr>
+<tr><td class="fig">52</td><td>B06</td><td>eighteen</td><td>18</td><td><code>s_k250</code></td><td>S02 key S1_spaced.h250.k_ahead</td></tr>
+<tr><td class="fig">53</td><td>B06</td><td>twenty-two</td><td>22</td><td><code>s_n</code></td><td>S02 key S1_spaced.n_falls</td></tr>
+<tr><td class="fig">54</td><td>B06</td><td>twenty</td><td>20</td><td><code>h20</code></td><td>S09 key H1</td></tr>
+<tr><td class="fig">55</td><td>B06</td><td>one point two percent</td><td>1.2</td><td><code>fair250</code></td><td>S02 key main.h250.p (x100, 1 dp)</td></tr>
+<tr><td class="fig">56</td><td>B06</td><td>ten thousand</td><td>10000</td><td><code>walks</code></td><td>S09 key WALKS</td></tr>
+<tr><td class="fig">57</td><td>B06</td><td>ten</td><td>10</td><td><code>fresh</code></td><td>S02 key D2_fresh_windows.n</td></tr>
+<tr><td class="fig">58</td><td>B06</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">59</td><td>B06</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">60</td><td>B06</td><td>twenty twenty</td><td>2020</td><td><code>y2020</code></td><td>S02 key by_year (the year with the most)</td></tr>
+<tr><td class="fig">61</td><td>B06</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">62</td><td>B06</td><td>nine</td><td>9</td><td><code>n2020</code></td><td>S02 key by_year.2020 (the largest)</td></tr>
+<tr><td class="fig">63</td><td>B07</td><td>two</td><td>2</td><td><code>tests</code></td><td>S01 key section 6 (&#x27;Two lean counts are read&#x27;)</td></tr>
+<tr><td class="fig">64</td><td>B07</td><td>fifty-three percent</td><td>53</td><td><code>base20</code></td><td>S02 key D1_ordinary.h20.share (rounded)</td></tr>
+<tr><td class="fig">65</td><td>B07</td><td>no clear lean either way</td><td>NO CLEAR LEAN</td><td><code>verdict20</code></td><td>S02 key main.h20.verdict</td></tr>
+<tr><td class="fig">66</td><td>B07</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">67</td><td>B07</td><td>nineteen</td><td>19</td><td><code>k20</code></td><td>S02 key main.h20.k_ahead</td></tr>
+<tr><td class="fig">68</td><td>B07</td><td>twenty</td><td>20</td><td><code>h20</code></td><td>S09 key H1</td></tr>
+<tr><td class="fig">69</td><td>B08</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">70</td><td>B08</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">71</td><td>B08</td><td>nine</td><td>9</td><td><code>low_m</code></td><td>S02 key main.low.m_hit</td></tr>
+<tr><td class="fig">72</td><td>B08</td><td>five</td><td>5</td><td><code>low_ahead</code></td><td>S02 key main.low.hit_and_ahead</td></tr>
+<tr><td class="fig">73</td><td>B08</td><td>thirty-six percent</td><td>36</td><td><code>base_low</code></td><td>S02 key D1_ordinary.low.share (rounded)</td></tr>
+<tr><td class="fig">74</td><td>B08</td><td>at least one in four, but fewer than half</td><td>AT LEAST ONE IN FOUR, FEWER THAN HALF</td><td><code>low_band</code></td><td>S02 key main.low.verdict</td></tr>
+<tr><td class="fig">75</td><td>B08</td><td>thirty-one</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">76</td><td>B08</td><td>nine</td><td>9</td><td><code>low_m</code></td><td>S02 key main.low.m_hit</td></tr>
+<tr><td class="fig">77</td><td>B08</td><td>twenty-seven percent</td><td>27</td><td><code>low_line</code></td><td>S09 key LOW</td></tr>
+<tr><td class="fig">78</td><td>B08</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">79</td><td>B09</td><td>Underperform</td><td>Underperform</td><td><code>claim_rating</code></td><td>S13 key claim.rating</td></tr>
+<tr><td class="fig">80</td><td>B09</td><td>two hundred sixty-eight dollars</td><td>268</td><td><code>target</code></td><td>S13 key claim.target</td></tr>
+<tr><td class="fig">81</td><td>B10</td><td>December first</td><td>2026-12-01</td><td><code>eu_was</code></td><td>S13 key eu_moved.was</td></tr>
+<tr><td class="fig">82</td><td>B10</td><td>Picariello said a vote on EU-wide FSD approval on December fifteenth is a major catalyst</td><td>Picariello said a vote on EU-wide FSD approval on Dec. 15 is a major catalyst</td><td><code>claim_eu</code></td><td>S13 key claim.eu (Investing.com&#x27;s paraphrase; its &#x27;Dec. 15&#x27; said as a date)</td></tr>
+<tr><td class="fig">83</td><td>B10</td><td>Investing.com</td><td>Investing.com</td><td><code>claim_platform</code></td><td>S13 key claim.platform</td></tr>
+<tr><td class="fig">84</td><td>B10</td><td>December fifteenth</td><td>2026-12-15</td><td><code>eu_date</code></td><td>S13 key eu_meeting.date</td></tr>
+<tr><td class="fig">85</td><td>B10</td><td>three hundred sixty-eight dollars and twelve cents</td><td>368.12</td><td><code>dec7_close</code></td><td>S02 key dec7.close</td></tr>
+<tr><td class="fig">86</td><td>B10</td><td>twenty-seven point two percent</td><td>-27.2</td><td><code>target_gap</code></td><td>S02 key dec7.target_gap (x100, 1 dp; below the close)</td></tr>
+<tr><td class="fig">87</td><td>B10</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">88</td><td>B10</td><td>December seventh, twenty twenty-six</td><td>2026-12-07</td><td><code>dec7_full</code></td><td>S02 key dec7.date (with its year)</td></tr>
+<tr><td class="fig">89</td><td>Planned for the screen; placed from the final cut at the build</td><td>BNP Paribas: Underperform, from Neutral · target $268, from $420</td><td>BNP Paribas, Underperform, Neutral, 268, 420</td><td><code>claim_firm + claim_rating + claim_rating_old + target + target_old</code></td><td>S13 key claim.firm; S13 key claim.rating; S13 key claim.rating_old; S13 key claim.target; S13 key claim.target_old</td></tr>
+<tr><td class="fig">90</td><td>Planned for the screen; placed from the final cut at the build</td><td>Reported by Investing.com · Dec 8, 2026</td><td>Investing.com, 2026-12-08</td><td><code>claim_platform + claim_date</code></td><td>S13 key claim.platform; S13 key claim.date</td></tr>
+<tr><td class="fig">91</td><td>Planned for the screen; placed from the final cut at the build</td><td>James Picariello, BNP Paribas, via Investing.com · Dec 8, 2026</td><td>James Picariello, BNP Paribas, Investing.com, 2026-12-08</td><td><code>claim_by + claim_firm + claim_platform + claim_date</code></td><td>S13 key claim.by; S13 key claim.firm; S13 key claim.platform; S13 key claim.date</td></tr>
+<tr><td class="fig">92</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 7, 2026: Tesla closed 10.4% lower · Yahoo Finance</td><td>-10.4, 2026-12-07</td><td><code>dec7_move + dec7_full</code></td><td>S02 key dec7.move (x100, 1 dp; a fall); S02 key dec7.date (with its year)</td></tr>
+<tr><td class="fig">93</td><td>Planned for the screen; placed from the final cut at the build</td><td>27 of 31</td><td>27, 31</td><td><code>k250 + n</code></td><td>S02 key main.h250.k_ahead; S02 key counted</td></tr>
+<tr><td class="fig">94</td><td>Planned for the screen; placed from the final cut at the build</td><td>Ahead of SPY 250 sessions later</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">95</td><td>Planned for the screen; placed from the final cut at the build</td><td>250 sessions later: ahead of SPY more often than not</td><td>250, AHEAD OF SPY MORE OFTEN THAN BEHIND</td><td><code>h250 + verdict250</code></td><td>S09 key H2; S02 key main.h250.verdict</td></tr>
+<tr><td class="fig">96</td><td>Planned for the screen; placed from the final cut at the build</td><td>9 of 31</td><td>9, 31</td><td><code>low_m + n</code></td><td>S02 key main.low.m_hit; S02 key counted</td></tr>
+<tr><td class="fig">97</td><td>Planned for the screen; placed from the final cut at the build</td><td>Closed 27% lower on the way</td><td>27</td><td><code>low_line</code></td><td>S09 key LOW</td></tr>
+<tr><td class="fig">98</td><td>Planned for the screen; placed from the final cut at the build</td><td>Oct 22 · Tesla: a special committee on SpaceX</td><td>2026-10-22</td><td><code>committee_date</code></td><td>S13 key committee.date</td></tr>
+<tr><td class="fig">99</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 7 · Tesla: the merger talks are over</td><td>2026-12-07</td><td><code>dec7_date</code></td><td>S02 key dec7.date</td></tr>
+<tr><td class="fig">100</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 9 · Fed raised its range to 4 to 4-1/4 percent</td><td>2026-12-09, 4 to 4-1/4 percent</td><td><code>fed_date + fed_range</code></td><td>S13 key fed_dec9.date; S13 key fed_dec9.words</td></tr>
+<tr><td class="fig">101</td><td>Planned for the screen; placed from the final cut at the build</td><td>A fall: Tesla closes 10% or more below the day before</td><td>10</td><td><code>drop</code></td><td>S09 key DROP</td></tr>
+<tr><td class="fig">102</td><td>Planned for the screen; placed from the final cut at the build</td><td>34 falls since Jun 2010 · 3 too recent · 31 counted</td><td>34, 2010-06-29, 3, 31</td><td><code>found + first_day + left_out + n</code></td><td>S02 key falls_found; S02 key first (Tesla&#x27;s first Yahoo session); S02 key left_out (count); S02 key counted</td></tr>
+<tr><td class="fig">103</td><td>Planned for the screen; placed from the final cut at the build</td><td>Tesla against SPY: 20 sessions later · 250 sessions later</td><td>20, 250</td><td><code>h20 + h250</code></td><td>S09 key H1; S09 key H2</td></tr>
+<tr><td class="fig">104</td><td>Planned for the screen; placed from the final cut at the build</td><td>Also: any close at least 27% lower on the way</td><td>27</td><td><code>low_line</code></td><td>S09 key LOW</td></tr>
+<tr><td class="fig">105</td><td>Planned for the screen; placed from the final cut at the build</td><td>8 big moves checked against dated news · 8 matched · 0 dropped</td><td>8, 8, 0</td><td><code>checked + kept + dropped</code></td><td>S05 key n; S05 key kept; S05 key dropped</td></tr>
+<tr><td class="fig">106</td><td>Planned for the screen; placed from the final cut at the build</td><td>27 of 31</td><td>27, 31</td><td><code>k250 + n</code></td><td>S02 key main.h250.k_ahead; S02 key counted</td></tr>
+<tr><td class="fig">107</td><td>Planned for the screen; placed from the final cut at the build</td><td>+58.1 points</td><td>58.1</td><td><code>median250</code></td><td>S02 key main.h250.median_diff (x100, 1 dp)</td></tr>
+<tr><td class="fig">108</td><td>Planned for the screen; placed from the final cut at the build</td><td>Median gap to SPY, 250 sessions</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">109</td><td>Planned for the screen; placed from the final cut at the build</td><td>Behind SPY after: 2018-09-28 · 2021-11-09 · 2022-01-27 · 2022-04-26</td><td>2018-09-28, 2021-11-09, 2022-01-27, 2022-04-26</td><td><code>behind_dates</code></td><td>S02 key rows with h250.diff below 0 (shown, not spoken)</td></tr>
+<tr><td class="fig">110</td><td>Planned for the screen; placed from the final cut at the build</td><td>Tesla&#x27;s other days: ahead of SPY 59% of the time</td><td>59</td><td><code>base250</code></td><td>S02 key D1_ordinary.h250.share (rounded)</td></tr>
+<tr><td class="fig">111</td><td>Planned for the screen; placed from the final cut at the build</td><td>9 of the 31 falls came in 2020</td><td>9, 31, 2020</td><td><code>n2020 + n + y2020</code></td><td>S02 key by_year.2020 (the largest); S02 key counted; S02 key by_year (the year with the most)</td></tr>
+<tr><td class="fig">112</td><td>Planned for the screen; placed from the final cut at the build</td><td>Only 10 full windows fit with no session shared</td><td>10</td><td><code>fresh</code></td><td>S02 key D2_fresh_windows.n</td></tr>
+<tr><td class="fig">113</td><td>Planned for the screen; placed from the final cut at the build</td><td>10,000 random histories: at least this uneven in 1.2%</td><td>1.2, 10000</td><td><code>fair250 + walks</code></td><td>S02 key main.h250.p (x100, 1 dp); S09 key WALKS</td></tr>
+<tr><td class="fig">114</td><td>Planned for the screen; placed from the final cut at the build</td><td>18 of 22</td><td>18, 22</td><td><code>s_k250 + s_n</code></td><td>S02 key S1_spaced.h250.k_ahead; S02 key S1_spaced.n_falls</td></tr>
+<tr><td class="fig">115</td><td>Planned for the screen; placed from the final cut at the build</td><td>Spaced falls: ahead after 250 sessions</td><td>250</td><td><code>h250</code></td><td>S09 key H2</td></tr>
+<tr><td class="fig">116</td><td>Planned for the screen; placed from the final cut at the build</td><td>Falls at least 20 sessions apart: 22</td><td>20, 22</td><td><code>h20 + s_n</code></td><td>S09 key H1; S02 key S1_spaced.n_falls</td></tr>
+<tr><td class="fig">117</td><td>Planned for the screen; placed from the final cut at the build</td><td>2 lean counts · a lean by chance alone: up to about 10%</td><td>2, 10</td><td><code>tests + chance</code></td><td>S01 key section 6 (&#x27;Two lean counts are read&#x27;); S01 key section 6 (two counts at the 5 % level)</td></tr>
+<tr><td class="fig">118</td><td>Planned for the screen; placed from the final cut at the build</td><td>19 of 31</td><td>19, 31</td><td><code>k20 + n</code></td><td>S02 key main.h20.k_ahead; S02 key counted</td></tr>
+<tr><td class="fig">119</td><td>Planned for the screen; placed from the final cut at the build</td><td>Ahead of SPY 20 sessions later</td><td>20</td><td><code>h20</code></td><td>S09 key H1</td></tr>
+<tr><td class="fig">120</td><td>Planned for the screen; placed from the final cut at the build</td><td>20 sessions later: no clear lean either way</td><td>20, NO CLEAR LEAN</td><td><code>h20 + verdict20</code></td><td>S09 key H1; S02 key main.h20.verdict</td></tr>
+<tr><td class="fig">121</td><td>Planned for the screen; placed from the final cut at the build</td><td>Tesla&#x27;s other days: ahead of SPY 53% of the time</td><td>53</td><td><code>base20</code></td><td>S02 key D1_ordinary.h20.share (rounded)</td></tr>
+<tr><td class="fig">122</td><td>Planned for the screen; placed from the final cut at the build</td><td>Mixed: 20 and 250 sessions do not read the same</td><td>20, 250</td><td><code>h20 + h250</code></td><td>S09 key H1; S09 key H2</td></tr>
+<tr><td class="fig">123</td><td>Planned for the screen; placed from the final cut at the build</td><td>9 of 31</td><td>9, 31</td><td><code>low_m + n</code></td><td>S02 key main.low.m_hit; S02 key counted</td></tr>
+<tr><td class="fig">124</td><td>Planned for the screen; placed from the final cut at the build</td><td>Other days: 27% lower on the way 36% of the time</td><td>27, 36</td><td><code>low_line + base_low</code></td><td>S09 key LOW; S02 key D1_ordinary.low.share (rounded)</td></tr>
+<tr><td class="fig">125</td><td>Planned for the screen; placed from the final cut at the build</td><td>5 of 9</td><td>5, 9</td><td><code>low_ahead + low_m</code></td><td>S02 key main.low.hit_and_ahead; S02 key main.low.m_hit</td></tr>
+<tr><td class="fig">126</td><td>Planned for the screen; placed from the final cut at the build</td><td>31 falls share windows: a gap can be chance</td><td>31</td><td><code>n</code></td><td>S02 key counted</td></tr>
+<tr><td class="fig">127</td><td>Planned for the screen; placed from the final cut at the build</td><td>No verdict on the $268 target or the Underperform rating</td><td>268, Underperform</td><td><code>target + claim_rating</code></td><td>S13 key claim.target; S13 key claim.rating</td></tr>
+<tr><td class="fig">128</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 7, 2026: outside the count · its 250 sessions have not happened</td><td>2026-12-07, 250</td><td><code>dec7_full + h250</code></td><td>S02 key dec7.date (with its year); S09 key H2</td></tr>
+<tr><td class="fig">129</td><td>Planned for the screen; placed from the final cut at the build</td><td>$268 target: 27.2% below the Dec 7 close of $368.12</td><td>268, -27.2, 368.12, 2026-12-07</td><td><code>target + target_gap + dec7_close + dec7_date</code></td><td>S13 key claim.target; S02 key dec7.target_gap (x100, 1 dp; below the close); S02 key dec7.close; S02 key dec7.date</td></tr>
+<tr><td class="fig">130</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 15 · EU Technical Committee on Motor Vehicles, listed to meet</td><td>2026-12-15</td><td><code>eu_date</code></td><td>S13 key eu_meeting.date</td></tr>
+<tr><td class="fig">131</td><td>Planned for the screen; placed from the final cut at the build</td><td>“Picariello said a vote on EU-wide FSD approval on Dec. 15 is a major catalyst.”</td><td>Picariello said a vote on EU-wide FSD approval on Dec. 15 is a major catalyst</td><td><code>claim_eu</code></td><td>S13 key claim.eu (Investing.com&#x27;s paraphrase; its &#x27;Dec. 15&#x27; said as a date)</td></tr>
+<tr><td class="fig">132</td><td>Planned for the screen; placed from the final cut at the build</td><td>Investing.com, on the analyst · Dec 8, 2026</td><td>Investing.com, 2026-12-08</td><td><code>claim_platform + claim_date</code></td><td>S13 key claim.platform; S13 key claim.date</td></tr>
+<tr><td class="fig">133</td><td>Planned for the screen; placed from the final cut at the build</td><td>Moved once already, from Dec 1 · a vote can be put off</td><td>2026-12-01</td><td><code>eu_was</code></td><td>S13 key eu_moved.was</td></tr>
+<tr><td class="fig">134</td><td>Film fact, not spoken</td><td>fifteen</td><td>15</td><td><code>min_n</code></td><td>S09 key MINN</td></tr>
+<tr><td class="fig">135</td><td>Film fact, not spoken</td><td>five point five percentage points</td><td>5.5</td><td><code>median20</code></td><td>S02 key main.h20.median_diff (x100, 1 dp)</td></tr>
+<tr><td class="fig">136</td><td>Film fact, not spoken</td><td>2018-09-28, 2021-11-09, 2022-01-27, 2022-04-26</td><td>2018-09-28, 2021-11-09, 2022-01-27, 2022-04-26</td><td><code>behind_dates</code></td><td>S02 key rows with h250.diff below 0 (shown, not spoken)</td></tr>
+<tr><td class="fig">137</td><td>Film fact, not spoken</td><td>twelve</td><td>12</td><td><code>s_k20</code></td><td>S02 key S1_spaced.h20.k_ahead</td></tr>
+<tr><td class="fig">138</td><td>Film fact, not spoken</td><td>seven</td><td>7</td><td><code>s_low</code></td><td>S02 key S1_spaced.low.m_hit</td></tr>
+<tr><td class="fig">139</td><td>Film fact, not spoken</td><td>December tenth</td><td>2026-12-10</td><td><code>yahoo_read</code></td><td>S02 key meta.data.TSLA.read_utc</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the saved bytes, line endings as stored) lets you tell whether two copies are the same. Files S01 to S14 are the test and its news notes; S15 to S18 are working files for the film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>f64c2ce621f182713bd41f194d482f3fdb6a1f11d08fc0eb1bbafa1e4ea2e803</code></td></tr>
+<tr><td>S02</td><td>Results</td><td><code>21dfa34bcef28f1844aaded2fc79f708edc2f38d49c37a9d481c0c2386f9c519</code></td></tr>
+<tr><td>S03</td><td>Ledger as counted (one row per fall found)</td><td><code>b1782ebe0f470fec3508abb9dbc4faafe43c02d8e4ecf119f7c40d5b5531041d</code></td></tr>
+<tr><td>S04</td><td>Screen record</td><td><code>888449b1fa97f2b14509bb19a12a71dc54f2e15e5ede301641a237d2e961a54b</code></td></tr>
+<tr><td>S05</td><td>News checks of the flagged sessions</td><td><code>cf4d57f88d7bcc24de1b8e2f9e085b2a37766c269ed93731a008c080ef5929b3</code></td></tr>
+<tr><td>S06</td><td>Method controls</td><td><code>12f0434f024acd1898cf5f98a3a45f7ced3ca87bcbf15549aa5b94bbb3ef7825</code></td></tr>
+<tr><td>S07</td><td>Yahoo Finance answer for TSLA, as saved</td><td><code>322b86d656b8e339569a21f2aec49ee3dd352554fbb0c431b79964a3be7f3770</code></td></tr>
+<tr><td>S08</td><td>Yahoo Finance answer for SPY, as saved</td><td><code>8f776d9cafde05f5cd4ffd9780f4538c0262bb6c6663a9dc71ae39ea1a675f97</code></td></tr>
+<tr><td>S09</td><td>Shared rule code: the falls, the windows, the fair-walk yardstick, the verdict words, the ordinary days</td><td><code>d0b23474945a40760c2275405c01fded16540b9374cd4ec69c5c496b8c3379f1</code></td></tr>
+<tr><td>S10</td><td>The sealed sentences, as code</td><td><code>af7a8bc396c9f9ed3e528d793e138fe41db4cd95d71cef579a57509c67e217d7</code></td></tr>
+<tr><td>S11</td><td>Run code (calendar, screen, results, ledger)</td><td><code>c6845b87d870eb734a6e1c86589638c661047d2680b6e9451a8d6ed85658666b</code></td></tr>
+<tr><td>S12</td><td>Control code</td><td><code>3e1c5e2aae6c1c29c391b3129bde109e1a2595046add806b6fee314f5b94997f</code></td></tr>
+<tr><td>S13</td><td>News notes and the next date</td><td><code>574e5853159bc8c7968016da32f15c3c7a87b41406b5ae9481836c9395f4bd48</code></td></tr>
+<tr><td>S14</td><td>News readback (every quotation, one line each)</td><td><code>5f7df04247f783b41cdcc4769598a504e1724f9bf2d9680e95e9099314200b43</code></td></tr>
+<tr><td>S15</td><td>Film facts</td><td>working file</td></tr>
+<tr><td>S16</td><td>Narration</td><td>working file</td></tr>
+<tr><td>S17</td><td>Screen text</td><td>working file</td></tr>
+<tr><td>S18</td><td>How the claim was read</td><td>working file</td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · The sealed rules, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S02 to S06 · The count: results, the ledger (downloadable above), the screen record, the news checks and the method controls.</li>
+  <li>S07 and S08 · The two Yahoo Finance answers the count was built from. S09 to S12 · The code the rules describe.</li>
+  <li>S13 and S14 · The news notes and the quotation readback, linked under “What the news said” and “the next date”.</li>
+  <li>S15 to S18 · The film’s own facts, narration and screen text, each composed from the files above, and how the claim was read.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Daily closes: Yahoo Finance (finance.yahoo.com), daily closes, read December 10, 2026; one source, not cross-checked against a second source. Filings: sec.gov. Rate decision: federalreserve.gov. Committee meeting: European Commission, Comitology Register, CC BY 4.0.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
