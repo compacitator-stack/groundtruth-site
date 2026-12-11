@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After past days when four US stock indexes all fell 2.5% or more, was the S&amp;P 500's low already in? — Full Test Report | Ground Truth</title>
+<meta name="description" content="Since 1992 the S&amp;P 500, Dow, Nasdaq composite and Russell 2000 have all fallen 2.5% or more on the same day in 42 counted episodes. The low was already in after 6: no clear gap from any day. Not a forecast.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+  p code{overflow-wrap:anywhere;white-space:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>After past days when four US stock indexes all fell 2.5% or more, was the S&amp;P 500's low already in?</h1>
+<p class="meta">Every day the S&amp;P 500, the Dow, the Nasdaq composite and the Russell 2000 all closed 2.5% or more lower, January 2, 1992 to December 10, 2026: 109 fall days in 44 episodes, 42 counted · prices from Yahoo Finance, read December 11, 2026</p>
+<div class="verdict-box"><p class="v">The low was already in after 6 of 42 episodes: no clear gap from any day</p>
+<p>After 6 of these 42 episodes the low was already in: the S&amp;P 500 had no lower close in the next 60 sessions. After the other 36, it closed lower. Starting from any day in the record, that happened 11% of the time: no clear gap from any day, by our sealed check.</p>
+<p>Within 20 sessions, there was no lower close after 8 of 42, against 17% from any day: no clear gap from any day, by our sealed check. If &#x27;near the low&#x27; means within 3%, it was near after 19 of 42, against 50% from any day (described, not tested). The lowest close of the next 60 sessions was, in the middle case, 5.2% below the first day&#x27;s close; in the worst, 39.2%.</p>
+<p>All five counts read the same way against any day. With 42 episodes, only a large gap from any day would stand out. No clear gap means this record cannot tell the two apart; it does not mean they are the same.</p>
+<p>This counts what the S&amp;P 500 did after past days when all four indexes fell together. It does not say whether Tom Lee is right this time, and it does not test falling volume or a buyers strike. The question, the 2.5% line and the 20-, 60- and 250-session windows are Ground Truth’s, not Tom Lee’s: the page gives no number, window or date for “closer to ending”. Nothing here forecasts the market.</p></div>
+<h2>The claim</h2>
+<p>On December 10, 2026 (printed there as “Thu, December 10, 2026 | 11:10PM ET”), a Fundstrat page called Macro Minute carried this heading under the byline “Tom Lee, CFA AC”, “HEAD OF RESEARCH”: “All 4 major indices fell 3% on falling volume, as a &quot;buyers strike&quot; keeps investors sidelined. While many are wary of a Fed policy error, synchronous declines are signs selling closer to ending” (<a href="https://fundstratdirect.com/macro-strategy/macro-minute/2026/12/10/video-macro-minute-all-4-major-indices-fell-3-on-falling-volume-as-a-buyers/">Fundstrat, Macro Minute, December 10, 2026</a>). The first sentence describes the day. The second is the claim: falls that come together are a sign the selling is closer to ending. The heading gives no further reason. We quote that heading only; we do not claim to know what the video or the firm’s paid research says.</p>
+<p>The page says “All 4 major indices” and names none of them; the four here are our choice.</p>
+<h2>What the news said</h2>
+<p>In date order, from the releases themselves. On December 4, 2026, the Bureau of Labor Statistics said: “Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent…” (<a href="https://www.bls.gov/news.release/empsit.nr0.htm">Bureau of Labor Statistics, Employment Situation, December 4, 2026</a>). On December 9, 2026, the Fed said: “The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent…” (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve, statement, December 9, 2026</a>). On December 10, 2026, the Bureau of Labor Statistics said: “Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.” (<a href="https://www.bls.gov/news.release/cpi.nr0.htm">Bureau of Labor Statistics, Consumer Price Index, December 10, 2026</a>). After that day’s close, the Associated Press reported: “The S&amp;P 500 dropped 2.9% Thursday and is back to 9.9% below its all-time high.” Its four closes: “The S&amp;P 500 fell 211.50 points, or 2.9%, to 7,046.57. The Dow Jones Industrial Average fell 1,586.58 points, or 3.1%, to 49,148.59. The Nasdaq composite fell 729.04 points, or 3%, to 23,334.34. The Russell 2000 fell 81.83 points, or 3%, to 2,653.03.” (<a href="https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-thursday-12-10-2026/">The Associated Press, in The Seattle Times, December 10, 2026</a>). The count draws no link between these.</p>
+<p>Not a repeat of an earlier film: one earlier Ground Truth film tested another claim by Tom Lee, about years that follow losing years for high-yield bonds; another measured chip stocks after clusters of crash days. This one measures the whole market after same-day falls of four indexes.</p>
+
+<h2>The rules</h2>
+<p>These rules, and the code that applies them, were sealed 2026-12-11 at 14:14 UTC, before any index price history was pulled for this test (seal <code>a48-prereg-lock-1</code>, fingerprint <code>0d6c08a9c0f68ad55271b3b8adc5cc61132d4d9dfe7a5ed618f02523b62ecbc8</code>). The rules also list what we already knew by then: press reports of the December 10, 2026 fall, and from general knowledge that days like it bunch in a few hard stretches.</p>
+<p><b>A fall day.</b> A session on which each of the four indexes closed 2.5% or more below its close before, with no rounding. The claim says the indexes “fell 3%”, but on December 10 the S&amp;P 500 fell 2.9%, so a strict 3% line would leave out the very day behind the claim. 2.5% is the loosest fall that still rounds to 3%.</p>
+<p><b>An episode.</b> Falls like these come in runs, so one slide is counted once. An episode opens on a fall day that comes 20 or more sessions after the last fall day. The day measured is its first fall day, the only one nobody needs hindsight to pick. That is the harder choice for the claim when a slide runs on; the check below shows the other.</p>
+<p><b>Counted.</b> An episode is counted only if 250 sessions after its first fall day are inside the record. 2 of the 44 are not: November 5, 2026; December 10, 2026. They enter no count.</p>
+<p><b>The low was already in.</b> No S&amp;P 500 close in the next 60 sessions (or 20) was below the first fall day’s close. An equal close is not lower. <b>Higher later</b> means the close 20, 60 or 250 sessions later was above it.</p>
+<p><b>Any day.</b> The same five questions asked of every session in the record with a finished 250-session window (8,547 of them, January 3, 1992 to December 11, 2025), fall days included.</p>
+<p><b>The verdict rule.</b> Episodes bunch, so a plain coin-flip test would overstate what they show. Instead the same pattern of dates is slid to every position on the calendar and counted again; p is the share of positions whose count is at least as far from the average as ours. With fewer than 10 episodes: TOO THIN TO JUDGE. A p of 0.01 or less is MORE (or LESS) OFTEN THAN ON ANY DAY; anything else is NO CLEAR GAP FROM ANY DAY. The line is 0.01 because five counts are read: at 1% each, the odds that chance alone gives any gap at all stay at about 5% or under.</p>
+<p><b>One check on the count.</b> The same five counts on every fall day with a finished window, not one per episode.</p>
+<p><b>Description only.</b> How often the lowest close of the next 60 sessions was no more than 3% below the first day’s close, how much further the index closed down, the years, and the middle moves.</p>
+
+<h2>The screen and the news checks</h2>
+<p>A sealed screen read all 8,798 sessions for a missing close, a close repeated three times, and any index move of 5% or more. It flagged 126. The figures on this page read 535 sessions; 59 of those are flagged, every one for a large move.</p>
+<p>The 12 counted opening days with the largest moves were each checked against a dated news report. Only a report of the same index that differs from Yahoo by more than 1 percentage point would drop an episode. All 12 of 12 agreed, on 30 index moves (the widest gap was 0.055 of a point), so none was dropped. Where a report prints points and a level, the percentage is worked out from them.</p>
+<div class="tblwrap"><table>
+<tr><th>Session</th><th>The report's moves</th><th>Yahoo's moves</th><th>Report</th><th>Result</th></tr>
+<tr><td>2000-04-14</td><td>Dow -5.60%; Nasdaq composite -9.70%</td><td>-5.66%; -9.67%</td><td><a href="https://archives.starbulletin.com/2000/04/14/business/market.html">Associated Press, Honolulu Star-Bulletin, 2000-04-14</a></td><td>Kept</td></tr>
+<tr><td>2020-06-11</td><td>Dow -6.90%; S&amp;P 500 -5.90%; Nasdaq composite -5.30%</td><td>-6.90%; -5.89%; -5.26%</td><td><a href="https://www.cnbc.com/2020/06/10/stock-market-futures-open-to-close-news.html">CNBC, 2020-06-11</a></td><td>Kept</td></tr>
+<tr><td>1997-10-27</td><td>Dow -7.18%</td><td>-7.18%</td><td><a href="https://www.sec.gov/news/studies/tradrep.htm">SEC staff report, 1998-09</a></td><td>Kept</td></tr>
+<tr><td>2001-09-17</td><td>Dow -7.13%; Nasdaq composite -6.80%; Russell 2000 -5.23%</td><td>-7.13%; -6.83%; -5.23%</td><td><a href="https://archives.starbulletin.com/2001/09/17/business/market.html">Associated Press, Honolulu Star-Bulletin, 2001-09-17</a></td><td>Kept</td></tr>
+<tr><td>2000-12-20</td><td>Dow -2.51%; Nasdaq composite -7.12%; Russell 2000 -3.27%</td><td>-2.51%; -7.12%; -3.27%</td><td><a href="https://archives.starbulletin.com/2000/12/20/business/market.html">Honolulu Star-Bulletin news services, 2000-12-20</a></td><td>Kept</td></tr>
+<tr><td>2025-04-03</td><td>Dow -3.98%; S&amp;P 500 -4.84%; Nasdaq composite -5.97%</td><td>-3.98%; -4.84%; -5.97%</td><td><a href="https://www.cnbc.com/2025/04/02/stock-market-today-live-updates-trump-tariffs.html">CNBC, 2025-04-03</a></td><td>Kept</td></tr>
+<tr><td>2001-03-12</td><td>Dow -4.10%; Nasdaq composite -6.30%; Russell 2000 -3.22%</td><td>-4.10%; -6.30%; -3.22%</td><td><a href="https://archives.starbulletin.com/2001/03/12/business/market.html">Associated Press, Honolulu Star-Bulletin, 2001-03-12</a></td><td>Kept</td></tr>
+<tr><td>2011-08-04</td><td>Dow -4.31%; Nasdaq composite -5.08%</td><td>-4.31%; -5.08%</td><td><a href="https://www.nbcnews.com/id/wbna44000197">NBC News, 2011-08-04</a></td><td>Kept</td></tr>
+<tr><td>2000-01-04</td><td>Dow -3.17%; Nasdaq composite -5.56%; Russell 2000 -3.63%</td><td>-3.17%; -5.55%; -3.63%</td><td><a href="https://archives.starbulletin.com/2000/01/04/business/market.html">Associated Press, Honolulu Star-Bulletin, 2000-01-04</a></td><td>Kept</td></tr>
+<tr><td>2020-09-03</td><td>Dow -2.80%; S&amp;P 500 -3.50%; Nasdaq composite -5.00%</td><td>-2.78%; -3.51%; -4.96%</td><td><a href="https://ttnews.com/articles/tech-rout-sends-stock-market-biggest-loss-june">Associated Press, Transport Topics, 2020-09-03</a></td><td>Kept</td></tr>
+<tr><td>2011-11-09</td><td>Dow -3.20%; S&amp;P 500 -3.67%; Nasdaq composite -3.88%</td><td>-3.20%; -3.67%; -3.88%</td><td><a href="https://www.cnbc.com/2011/11/09/stocks-end-down-over-3-on-euro-zone-fears.html">CNBC, 2011-11-09</a></td><td>Kept</td></tr>
+<tr><td>1998-10-01</td><td>Dow -2.68%</td><td>-2.68%</td><td><a href="https://mndaily.com/188448/uncategorized/dow-sinks-deeper-second-day-200-point-losses">Associated Press, Minnesota Daily, 1998-10-02</a></td><td>Kept</td></tr>
+</table></div>
+<p>The other 30 counted opening days were listed, not checked against news: 1996-03-08, 1996-07-15, 1998-01-09, 1998-08-04, 2002-07-19, 2002-09-03, 2007-02-27, 2007-10-19, 2008-02-05, 2008-06-06, 2008-09-04, 2009-01-07, 2009-07-02, 2009-10-30, 2010-02-04, 2010-05-06, 2011-09-22, 2015-08-24, 2016-06-24, 2018-02-05, 2018-10-10, 2018-12-04, 2019-08-05, 2020-02-24, 2020-05-01, 2020-10-28, 2022-04-22, 2022-08-26, 2024-08-05, 2024-12-18. 55 sessions sit within a quarter point of the 2.5% line, 23 of them fall days: at a slightly different line the list of days would differ.</p>
+
+<h2>The count</h2>
+<p>The low was already in after 6 of 42: fewer than one in four. Starting from any day in the record, that happened 11% of the time: no clear gap from any day, by our sealed check. The 6: 1997-10-27, 1998-01-09, 2000-04-14, 2009-10-30, 2020-06-11, 2024-08-05.</p>
+<div class="tblwrap"><table>
+<tr><th>Question</th><th>Count</th><th>Share</th><th>Any day</th><th>p (slid calendar)</th><th>Verdict</th></tr>
+<tr><td>No lower close, 60 sessions</td><td>6 of 42</td><td>14.3%</td><td>11.3%</td><td>0.6112</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>No lower close, 20 sessions</td><td>8 of 42</td><td>19.0%</td><td>17.0%</td><td>0.8311</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>Higher 20 sessions later</td><td>28 of 42</td><td>66.7%</td><td>63.9%</td><td>0.7348</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>Higher 60 sessions later</td><td>28 of 42</td><td>66.7%</td><td>70.0%</td><td>0.7180</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>Higher 250 sessions later</td><td>31 of 42</td><td>73.8%</td><td>80.0%</td><td>0.2799</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+</table></div>
+<p>20 sessions later the S&amp;P 500 was higher after 28 of 42, against 64% from any day: no clear gap from any day, by our sealed check. 60 sessions later the S&amp;P 500 was higher after 28 of 42, against 70% from any day: no clear gap from any day, by our sealed check. 250 sessions later the S&amp;P 500 was higher after 31 of 42, against 80% from any day: no clear gap from any day, by our sealed check.</p>
+<h3>A looser look (described, not tested)</h3>
+<p>Closer to ending is not the same as ended, so a looser look is printed beside the strict count. If &#x27;near the low&#x27; means within 3%, it was near after 19 of 42, against 50% from any day (described, not tested). The lowest close of the next 60 sessions was, in the middle case, 5.2% below the first day&#x27;s close; in the worst, 39.2%. The worst opened on September 4, 2008. From any day, the middle lowest close was 3.0% below.</p>
+<div class="tblwrap"><table>
+<tr><th>Set (no verdict)</th><th>Middle lowest close, 60 sessions</th><th>Middle move, 20 sessions</th><th>Middle move, 60 sessions</th><th>Middle move, 250 sessions</th></tr>
+<tr><td>All counted episodes</td><td>-5.2%</td><td>+2.4%</td><td>+6.2%</td><td>+15.2%</td></tr>
+<tr><td>Every counted fall day</td><td>-6.7%</td><td>+1.4%</td><td>+5.4%</td><td>+21.7%</td></tr>
+</table></div>
+<h3>Every fall day, not one per episode</h3>
+<p>Counting every fall day instead of one per episode gives 107: the low was already in after 13 of 107 at 60 sessions and 20 of 107 at 20. Days late in a slide sit closer to its low by construction, and nobody knows on the day which day is the late one. At 60 sessions the days read the same way as the episodes.</p>
+<div class="tblwrap"><table>
+<tr><th>Question</th><th>Count</th><th>Share</th><th>Any day</th><th>p (slid calendar)</th><th>Verdict</th></tr>
+<tr><td>No lower close, 60 sessions</td><td>13 of 107</td><td>12.1%</td><td>11.3%</td><td>0.9028</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>No lower close, 20 sessions</td><td>20 of 107</td><td>18.7%</td><td>17.0%</td><td>0.7318</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>Higher 20 sessions later</td><td>64 of 107</td><td>59.8%</td><td>63.9%</td><td>0.6226</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>Higher 60 sessions later</td><td>69 of 107</td><td>64.5%</td><td>70.0%</td><td>0.5817</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>Higher 250 sessions later</td><td>86 of 107</td><td>80.4%</td><td>80.0%</td><td>1.0000</td><td>NO CLEAR GAP FROM ANY DAY</td></tr>
+</table></div>
+<h3>Episodes that bunch</h3>
+<p>The 42 episodes fall in 19 calendar years; the busiest year holds 5 (2020). By year: 1996: 2, 1997: 1, 1998: 3, 2000: 3, 2001: 2, 2002: 2, 2007: 2, 2008: 3, 2009: 3, 2010: 2, 2011: 3, 2015: 1, 2016: 1, 2018: 3, 2019: 1, 2020: 5, 2022: 2, 2024: 2, 2025: 1.</p>
+
+<h2>Checks on the method</h2>
+<p>Before any result was read, the run fired 13 controls on made-up prices, each with a sealed answer to give. 13 of 13 gave it.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Control</th><th>Result</th><th>What it showed</th></tr>
+<tr><td>C1 the finder</td><td>passed</td><td>found 24 of 24 planted days and no other</td></tr>
+<tr><td>C2 all four, at the line</td><td>passed</td><td>-2.500 % counts; -2.499 %, a missing close, or one index up does not</td></tr>
+<tr><td>C3 episodes</td><td>passed</td><td>a new episode needs 20 sessions after the LAST fall day: 15 and 19 do not open one, 20 does</td></tr>
+<tr><td>C4 no lower close</td><td>passed</td><td>a lower close on d+1, d+20, d+21, d+60, d+61 -&gt; (20, 60) = [(False, False), (False, False), (True, False), (True, False), (True, True)]</td></tr>
+<tr><td>C5 higher later</td><td>passed</td><td>a higher close on d+20, d+60, d+250, d+251 -&gt; [(True, False, False), (False, True, False), (False, False, True), (False, False, False)]</td></tr>
+<tr><td>C6 equal closes</td><td>passed</td><td>an equal close is not lower, and not higher</td></tr>
+<tr><td>C7 within 3 %</td><td>passed</td><td>a lowest close 3.00 % below counts as near, 3.01 % does not</td></tr>
+<tr><td>C8 planted rebound</td><td>passed</td><td>held20 15 of 24 MORE OFTEN THAN ON ANY DAY; held60 15 of 24 MORE OFTEN THAN ON ANY DAY; up20 24 of 24 MORE OFTEN THAN ON ANY DAY; up60 24 of 24 MORE OFTEN THAN ON ANY DAY; up250 22 of 24 NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>C9 planted slide</td><td>passed</td><td>held20 0 of 35 NO CLEAR GAP FROM ANY DAY; held60 0 of 35 NO CLEAR GAP FROM ANY DAY; up20 1 of 35 LESS OFTEN THAN ON ANY DAY; up60 0 of 35 LESS OFTEN THAN ON ANY DAY; up250 2 of 35 NO CLEAR GAP FROM ANY DAY</td></tr>
+<tr><td>C10 null (200 seeds)</td><td>passed</td><td>falls followed by nothing special: NO CLEAR GAP {&#x27;held20&#x27;: 197, &#x27;held60&#x27;: 200, &#x27;up20&#x27;: 199, &#x27;up60&#x27;: 198, &#x27;up250&#x27;: 198} of 200 (need 190 of each)</td></tr>
+<tr><td>C11 thin</td><td>passed</td><td>9 episodes -&gt; TOO THIN on 5 of 5 counts</td></tr>
+<tr><td>C12 bunching</td><td>passed</td><td>20 days in a row, all inside one good stretch: p 0.23 (no lean); 20 spread days that all hit a rare pattern: p 0.0023</td></tr>
+<tr><td>C13 unfinished windows</td><td>passed</td><td>a missing close or a window one session short leaves the day out</td></tr>
+</table></div>
+<p>On the real calendar, before any count: the record starts on January 2, 1992, the first Dow close in Yahoo’s answer. All four indexes have a close on 8,798 of 8,798 sessions, and the last row, December 10, 2026, is a finished session.</p>
+
+<h2>What this cannot settle</h2>
+<ul>
+  <li>This time. Whether the selling of December 2026 is near its end. The count looks back, and it does not say whether Tom Lee is right.</li>
+  <li>The rest of the claim. “Falling volume” and the “buyers strike” are the page’s description; neither is tested here, and nothing here is about a Fed policy error.</li>
+  <li>The cause. Days are not sorted by what drove them, or by how far the market had already fallen. On December 10, 2026 the S&amp;P 500 was 9.9% below its all-time high by the Associated Press’s report; the count does not match on that.</li>
+  <li>Independence. The 42 episodes fall in 19 calendar years; the busiest year holds 5 (2020). 250-session windows overlap.</li>
+  <li>Small numbers. With 42 episodes, only a large gap from any day would stand out. No clear gap means this record cannot tell the two apart; it does not mean they are the same.</li>
+  <li>The line. At another line than 2.5% the list of days would differ.</li>
+  <li>Closes only. Lows during the day are not read, and dividends are not counted, for the episodes and for any day alike.</li>
+  <li>One source. Prices are Yahoo Finance (finance.yahoo.com), daily closes, one source, not cross-checked against a second source.</li>
+  <li>Not advice. No fees, taxes or trading are modelled, and nothing here is a reason to buy or sell anything.</li>
+</ul>
+<p>A second price source could confirm the closes; a longer record comes only with time.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per fall day found, every one named: 109 days. 107 have a finished window; 42 of those opened an episode and are the main count. The 2 without one enter no count.</p>
+<p><a href="a48-after-four-indexes-fall-together.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Fall day</th><th>S&amp;P 500 (%)</th><th>Dow (%)</th><th>Nasdaq composite (%)</th><th>Russell 2000 (%)</th><th>Opens an episode</th><th>Status</th><th>No lower close, 20 sessions</th><th>No lower close, 60 sessions</th><th>Lowest close, 60 sessions (%)</th><th>Lowest close on</th><th>S&amp;P 500, 20 sessions (%)</th><th>S&amp;P 500, 60 sessions (%)</th><th>S&amp;P 500, 250 sessions (%)</th></tr><tr><td class="dim">1</td><td>1996-03-08</td><td>-3.083</td><td>-3.035</td><td>-2.689</td><td>-2.507</td><td>Yes</td><td>Counted</td><td>Yes</td><td>No</td><td>-0.366</td><td>1996-04-11</td><td>1.695</td><td>6.166</td><td>26.597</td></tr>
+<tr><td class="dim">2</td><td>1996-07-15</td><td>-2.536</td><td>-2.923</td><td>-3.924</td><td>-2.771</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-0.500</td><td>1996-07-24</td><td>5.711</td><td>11.248</td><td>45.091</td></tr>
+<tr><td class="dim">3</td><td>1997-10-27</td><td>-6.866</td><td>-7.183</td><td>-7.158</td><td>-6.122</td><td>Yes</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>1997-10-30</td><td>7.945</td><td>9.191</td><td>22.085</td></tr>
+<tr><td class="dim">4</td><td>1998-01-09</td><td>-2.966</td><td>-2.848</td><td>-3.363</td><td>-2.997</td><td>Yes</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>1998-01-12</td><td>8.952</td><td>19.604</td><td>36.870</td></tr>
+<tr><td class="dim">5</td><td>1998-08-04</td><td>-3.624</td><td>-3.408</td><td>-3.536</td><td>-2.838</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-10.711</td><td>1998-08-31</td><td>-7.262</td><td>-0.376</td><td>23.871</td></tr>
+<tr><td class="dim">6</td><td>1998-08-27</td><td>-3.837</td><td>-4.193</td><td>-4.622</td><td>-3.764</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-8.183</td><td>1998-08-31</td><td>0.207</td><td>11.602</td><td>32.534</td></tr>
+<tr><td class="dim">7</td><td>1998-08-31</td><td>-6.801</td><td>-6.367</td><td>-8.564</td><td>-5.743</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>1998-10-08</td><td>9.583</td><td>23.578</td><td>40.844</td></tr>
+<tr><td class="dim">8</td><td>1998-10-01</td><td>-3.011</td><td>-2.679</td><td>-4.812</td><td>-3.727</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-2.732</td><td>1998-10-08</td><td>10.091</td><td>24.240</td><td>28.587</td></tr>
+<tr><td class="dim">9</td><td>2000-01-04</td><td>-3.834</td><td>-3.166</td><td>-5.554</td><td>-3.634</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-4.721</td><td>2000-02-25</td><td>0.693</td><td>6.324</td><td>-5.655</td></tr>
+<tr><td class="dim">10</td><td>2000-04-14</td><td>-5.828</td><td>-5.655</td><td>-9.669</td><td>-7.256</td><td>Yes</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2000-05-23</td><td>7.062</td><td>10.052</td><td>-12.757</td></tr>
+<tr><td class="dim">11</td><td>2000-12-20</td><td>-3.130</td><td>-2.508</td><td>-7.124</td><td>-3.265</td><td>Yes</td><td>Counted</td><td>Yes</td><td>No</td><td>-9.656</td><td>2001-03-20</td><td>6.180</td><td>-9.656</td><td>-9.495</td></tr>
+<tr><td class="dim">12</td><td>2001-03-12</td><td>-4.318</td><td>-4.099</td><td>-6.304</td><td>-3.220</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-6.517</td><td>2001-04-04</td><td>-3.607</td><td>7.615</td><td>-2.298</td></tr>
+<tr><td class="dim">13</td><td>2001-04-03</td><td>-3.439</td><td>-2.989</td><td>-6.168</td><td>-2.911</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-0.290</td><td>2001-04-04</td><td>14.548</td><td>10.822</td><td>1.702</td></tr>
+<tr><td class="dim">14</td><td>2001-09-17</td><td>-4.922</td><td>-7.129</td><td>-6.832</td><td>-5.232</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-7.025</td><td>2001-09-21</td><td>4.930</td><td>9.433</td><td>-14.340</td></tr>
+<tr><td class="dim">15</td><td>2001-09-20</td><td>-3.106</td><td>-4.372</td><td>-3.722</td><td>-3.857</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-1.903</td><td>2001-09-21</td><td>8.539</td><td>14.073</td><td>-11.689</td></tr>
+<tr><td class="dim">16</td><td>2002-07-19</td><td>-3.835</td><td>-4.640</td><td>-2.786</td><td>-2.649</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-8.374</td><td>2002-10-09</td><td>9.557</td><td>-0.744</td><td>15.804</td></tr>
+<tr><td class="dim">17</td><td>2002-09-03</td><td>-4.154</td><td>-4.103</td><td>-3.880</td><td>-3.026</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-11.533</td><td>2002-10-09</td><td>-3.429</td><td>4.019</td><td>14.805</td></tr>
+<tr><td class="dim">18</td><td>2002-09-19</td><td>-3.006</td><td>-2.815</td><td>-2.850</td><td>-2.975</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-7.893</td><td>2002-10-09</td><td>4.255</td><td>5.474</td><td>21.658</td></tr>
+<tr><td class="dim">19</td><td>2007-02-27</td><td>-3.473</td><td>-3.293</td><td>-3.859</td><td>-3.767</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-1.781</td><td>2007-03-05</td><td>2.114</td><td>8.809</td><td>-1.947</td></tr>
+<tr><td class="dim">20</td><td>2007-10-19</td><td>-2.562</td><td>-2.642</td><td>-2.649</td><td>-3.180</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-8.492</td><td>2008-01-16</td><td>-2.791</td><td>-8.492</td><td>-36.931</td></tr>
+<tr><td class="dim">21</td><td>2007-11-07</td><td>-2.937</td><td>-2.642</td><td>-2.705</td><td>-3.219</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-11.190</td><td>2008-01-22</td><td>2.150</td><td>-9.418</td><td>-31.842</td></tr>
+<tr><td class="dim">22</td><td>2008-02-05</td><td>-3.200</td><td>-2.929</td><td>-3.075</td><td>-3.024</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-4.734</td><td>2008-03-10</td><td>-0.220</td><td>5.439</td><td>-38.245</td></tr>
+<tr><td class="dim">23</td><td>2008-02-29</td><td>-2.709</td><td>-2.510</td><td>-2.577</td><td>-2.769</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-4.303</td><td>2008-03-10</td><td>-0.596</td><td>4.112</td><td>-43.423</td></tr>
+<tr><td class="dim">24</td><td>2008-06-06</td><td>-3.089</td><td>-3.131</td><td>-2.956</td><td>-3.000</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-10.713</td><td>2008-07-15</td><td>-7.964</td><td>-6.107</td><td>-30.736</td></tr>
+<tr><td class="dim">25</td><td>2008-09-04</td><td>-2.992</td><td>-2.988</td><td>-3.200</td><td>-3.139</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-39.164</td><td>2008-11-20</td><td>-9.908</td><td>-27.537</td><td>-19.307</td></tr>
+<tr><td class="dim">26</td><td>2008-09-15</td><td>-4.714</td><td>-4.417</td><td>-3.598</td><td>-4.235</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-36.913</td><td>2008-11-20</td><td>-15.876</td><td>-25.491</td><td>-12.574</td></tr>
+<tr><td class="dim">27</td><td>2008-09-17</td><td>-4.714</td><td>-4.063</td><td>-4.939</td><td>-4.822</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-34.932</td><td>2008-11-20</td><td>-21.494</td><td>-24.455</td><td>-8.973</td></tr>
+<tr><td class="dim">28</td><td>2008-09-22</td><td>-3.824</td><td>-3.273</td><td>-4.174</td><td>-4.418</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-37.665</td><td>2008-11-20</td><td>-18.366</td><td>-24.349</td><td>-11.498</td></tr>
+<tr><td class="dim">29</td><td>2008-09-29</td><td>-8.807</td><td>-6.979</td><td>-9.142</td><td>-6.679</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-31.993</td><td>2008-11-20</td><td>-23.273</td><td>-21.986</td><td>-5.607</td></tr>
+<tr><td class="dim">30</td><td>2008-10-02</td><td>-4.029</td><td>-3.215</td><td>-4.479</td><td>-5.051</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-32.473</td><td>2008-11-20</td><td>-14.376</td><td>-21.975</td><td>-5.133</td></tr>
+<tr><td class="dim">31</td><td>2008-10-06</td><td>-3.852</td><td>-3.582</td><td>-4.336</td><td>-3.792</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-28.806</td><td>2008-11-20</td><td>-8.571</td><td>-14.537</td><td>-2.997</td></tr>
+<tr><td class="dim">32</td><td>2008-10-07</td><td>-5.739</td><td>-5.107</td><td>-5.802</td><td>-6.202</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-24.471</td><td>2008-11-20</td><td>0.956</td><td>-6.467</td><td>4.440</td></tr>
+<tr><td class="dim">33</td><td>2008-10-09</td><td>-7.617</td><td>-7.333</td><td>-5.471</td><td>-8.667</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-17.307</td><td>2008-11-20</td><td>-0.554</td><td>2.723</td><td>16.228</td></tr>
+<tr><td class="dim">34</td><td>2008-10-15</td><td>-9.035</td><td>-7.873</td><td>-8.470</td><td>-9.473</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-17.118</td><td>2008-11-20</td><td>-6.118</td><td>-4.139</td><td>18.214</td></tr>
+<tr><td class="dim">35</td><td>2008-10-21</td><td>-3.080</td><td>-2.501</td><td>-4.144</td><td>-2.961</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-21.215</td><td>2008-11-20</td><td>-10.044</td><td>-10.987</td><td>14.958</td></tr>
+<tr><td class="dim">36</td><td>2008-10-22</td><td>-6.101</td><td>-5.695</td><td>-4.770</td><td>-5.405</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-16.095</td><td>2008-11-20</td><td>-10.058</td><td>-10.210</td><td>21.664</td></tr>
+<tr><td class="dim">37</td><td>2008-10-24</td><td>-3.451</td><td>-3.593</td><td>-3.235</td><td>-3.837</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-14.180</td><td>2008-11-20</td><td>-8.753</td><td>-5.619</td><td>24.652</td></tr>
+<tr><td class="dim">38</td><td>2008-11-05</td><td>-5.268</td><td>-5.049</td><td>-5.532</td><td>-5.738</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-21.026</td><td>2008-11-20</td><td>-11.288</td><td>-11.992</td><td>9.723</td></tr>
+<tr><td class="dim">39</td><td>2008-11-06</td><td>-5.026</td><td>-4.852</td><td>-4.337</td><td>-3.653</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-16.846</td><td>2008-11-20</td><td>-3.184</td><td>-8.029</td><td>15.651</td></tr>
+<tr><td class="dim">40</td><td>2008-11-12</td><td>-5.189</td><td>-4.731</td><td>-5.167</td><td>-6.115</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-11.717</td><td>2008-11-20</td><td>2.498</td><td>-2.950</td><td>28.242</td></tr>
+<tr><td class="dim">41</td><td>2008-11-14</td><td>-4.170</td><td>-3.825</td><td>-5.001</td><td>-7.066</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-13.838</td><td>2008-11-20</td><td>-0.540</td><td>-4.363</td><td>24.499</td></tr>
+<tr><td class="dim">42</td><td>2008-11-19</td><td>-6.116</td><td>-5.074</td><td>-6.529</td><td>-7.850</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-6.712</td><td>2008-11-20</td><td>9.757</td><td>-2.251</td><td>37.658</td></tr>
+<tr><td class="dim">43</td><td>2008-11-20</td><td>-6.712</td><td>-5.564</td><td>-5.071</td><td>-6.564</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2009-02-19</td><td>18.000</td><td>3.522</td><td>47.493</td></tr>
+<tr><td class="dim">44</td><td>2008-12-01</td><td>-8.930</td><td>-7.701</td><td>-8.954</td><td>-11.851</td><td>No</td><td>Counted</td><td>Yes</td><td>No</td><td>-9.939</td><td>2009-02-27</td><td>9.119</td><td>-9.939</td><td>33.727</td></tr>
+<tr><td class="dim">45</td><td>2008-12-04</td><td>-2.931</td><td>-2.508</td><td>-3.137</td><td>-3.136</td><td>No</td><td>Counted</td><td>Yes</td><td>No</td><td>-17.616</td><td>2009-03-03</td><td>9.729</td><td>-15.659</td><td>31.237</td></tr>
+<tr><td class="dim">46</td><td>2009-01-07</td><td>-3.001</td><td>-2.722</td><td>-3.227</td><td>-3.421</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-25.381</td><td>2009-03-09</td><td>-6.706</td><td>-7.076</td><td>25.354</td></tr>
+<tr><td class="dim">47</td><td>2009-01-14</td><td>-3.346</td><td>-2.940</td><td>-3.674</td><td>-4.352</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-19.711</td><td>2009-03-09</td><td>-0.882</td><td>1.912</td><td>34.844</td></tr>
+<tr><td class="dim">48</td><td>2009-01-20</td><td>-5.282</td><td>-4.011</td><td>-5.785</td><td>-7.032</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-15.982</td><td>2009-03-09</td><td>-2.086</td><td>7.461</td><td>41.083</td></tr>
+<tr><td class="dim">49</td><td>2009-01-29</td><td>-3.312</td><td>-2.704</td><td>-3.241</td><td>-4.182</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-19.951</td><td>2009-03-09</td><td>-13.022</td><td>1.464</td><td>29.860</td></tr>
+<tr><td class="dim">50</td><td>2009-02-10</td><td>-4.912</td><td>-4.619</td><td>-4.199</td><td>-4.738</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-18.210</td><td>2009-03-09</td><td>-12.791</td><td>9.699</td><td>27.755</td></tr>
+<tr><td class="dim">51</td><td>2009-02-17</td><td>-4.556</td><td>-3.794</td><td>-4.152</td><td>-4.340</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-14.273</td><td>2009-03-09</td><td>-1.400</td><td>12.006</td><td>36.284</td></tr>
+<tr><td class="dim">52</td><td>2009-02-23</td><td>-3.470</td><td>-3.406</td><td>-3.713</td><td>-3.986</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-8.987</td><td>2009-03-09</td><td>10.707</td><td>22.171</td><td>49.216</td></tr>
+<tr><td class="dim">53</td><td>2009-03-02</td><td>-4.662</td><td>-4.242</td><td>-3.991</td><td>-5.455</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-3.466</td><td>2009-03-09</td><td>12.373</td><td>27.431</td><td>57.600</td></tr>
+<tr><td class="dim">54</td><td>2009-03-05</td><td>-4.253</td><td>-4.093</td><td>-4.000</td><td>-5.885</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-0.882</td><td>2009-03-09</td><td>22.245</td><td>38.139</td><td>63.913</td></tr>
+<tr><td class="dim">55</td><td>2009-03-30</td><td>-3.482</td><td>-3.268</td><td>-2.809</td><td>-3.037</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2009-03-31</td><td>8.588</td><td>14.401</td><td>48.133</td></tr>
+<tr><td class="dim">56</td><td>2009-04-20</td><td>-4.279</td><td>-3.562</td><td>-3.877</td><td>-5.607</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2009-04-22</td><td>9.289</td><td>12.048</td><td>43.218</td></tr>
+<tr><td class="dim">57</td><td>2009-07-02</td><td>-2.914</td><td>-2.626</td><td>-2.666</td><td>-3.913</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-1.929</td><td>2009-07-10</td><td>10.158</td><td>18.581</td><td>14.981</td></tr>
+<tr><td class="dim">58</td><td>2009-10-30</td><td>-2.806</td><td>-2.508</td><td>-2.500</td><td>-3.007</td><td>Yes</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2009-11-02</td><td>5.736</td><td>4.665</td><td>14.244</td></tr>
+<tr><td class="dim">59</td><td>2010-02-04</td><td>-3.114</td><td>-2.613</td><td>-2.989</td><td>-3.436</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-0.599</td><td>2010-02-08</td><td>7.110</td><td>13.089</td><td>22.997</td></tr>
+<tr><td class="dim">60</td><td>2010-05-06</td><td>-3.235</td><td>-3.189</td><td>-3.440</td><td>-3.772</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-9.358</td><td>2010-07-02</td><td>-5.608</td><td>-0.203</td><td>20.252</td></tr>
+<tr><td class="dim">61</td><td>2010-05-20</td><td>-3.898</td><td>-3.603</td><td>-4.106</td><td>-5.095</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-4.574</td><td>2010-07-02</td><td>4.285</td><td>0.727</td><td>24.019</td></tr>
+<tr><td class="dim">62</td><td>2010-06-04</td><td>-3.441</td><td>-3.153</td><td>-3.641</td><td>-5.005</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-3.972</td><td>2010-07-02</td><td>-3.972</td><td>-1.499</td><td>23.446</td></tr>
+<tr><td class="dim">63</td><td>2010-06-29</td><td>-3.102</td><td>-2.646</td><td>-3.849</td><td>-3.987</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-1.792</td><td>2010-07-02</td><td>6.232</td><td>8.028</td><td>21.821</td></tr>
+<tr><td class="dim">64</td><td>2010-07-16</td><td>-2.882</td><td>-2.523</td><td>-3.114</td><td>-3.818</td><td>No</td><td>Counted</td><td>Yes</td><td>No</td><td>-1.658</td><td>2010-08-26</td><td>1.349</td><td>9.432</td><td>23.744</td></tr>
+<tr><td class="dim">65</td><td>2011-08-04</td><td>-4.782</td><td>-4.310</td><td>-5.075</td><td>-5.950</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-8.403</td><td>2011-10-03</td><td>0.362</td><td>7.085</td><td>14.603</td></tr>
+<tr><td class="dim">66</td><td>2011-08-08</td><td>-6.663</td><td>-5.546</td><td>-6.899</td><td>-8.910</td><td>No</td><td>Counted</td><td>Yes</td><td>No</td><td>-1.807</td><td>2011-10-03</td><td>4.089</td><td>8.827</td><td>24.255</td></tr>
+<tr><td class="dim">67</td><td>2011-08-10</td><td>-4.415</td><td>-4.625</td><td>-4.087</td><td>-5.164</td><td>No</td><td>Counted</td><td>Yes</td><td>No</td><td>-1.921</td><td>2011-10-03</td><td>5.812</td><td>12.526</td><td>25.036</td></tr>
+<tr><td class="dim">68</td><td>2011-08-18</td><td>-4.459</td><td>-3.678</td><td>-5.218</td><td>-5.897</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-3.631</td><td>2011-10-03</td><td>6.607</td><td>10.801</td><td>23.222</td></tr>
+<tr><td class="dim">69</td><td>2011-09-22</td><td>-3.188</td><td>-3.515</td><td>-3.251</td><td>-3.184</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-2.685</td><td>2011-10-03</td><td>7.599</td><td>7.977</td><td>29.347</td></tr>
+<tr><td class="dim">70</td><td>2011-11-09</td><td>-3.670</td><td>-3.198</td><td>-3.880</td><td>-4.821</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-5.730</td><td>2011-11-25</td><td>0.427</td><td>9.596</td><td>12.075</td></tr>
+<tr><td class="dim">71</td><td>2015-08-24</td><td>-3.941</td><td>-3.575</td><td>-3.820</td><td>-3.899</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-1.352</td><td>2015-08-25</td><td>2.616</td><td>8.305</td><td>15.353</td></tr>
+<tr><td class="dim">72</td><td>2015-09-01</td><td>-2.958</td><td>-2.842</td><td>-2.940</td><td>-2.708</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-1.676</td><td>2015-09-28</td><td>0.323</td><td>9.145</td><td>13.926</td></tr>
+<tr><td class="dim">73</td><td>2016-06-24</td><td>-3.592</td><td>-3.389</td><td>-4.115</td><td>-3.812</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-1.810</td><td>2016-06-27</td><td>6.433</td><td>5.024</td><td>19.490</td></tr>
+<tr><td class="dim">74</td><td>2018-02-05</td><td>-4.098</td><td>-4.605</td><td>-3.776</td><td>-3.631</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-2.565</td><td>2018-02-08</td><td>2.989</td><td>-0.501</td><td>2.866</td></tr>
+<tr><td class="dim">75</td><td>2018-02-08</td><td>-3.754</td><td>-4.149</td><td>-3.897</td><td>-2.930</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2018-04-02</td><td>7.965</td><td>3.550</td><td>4.845</td></tr>
+<tr><td class="dim">76</td><td>2018-10-10</td><td>-3.286</td><td>-3.147</td><td>-4.083</td><td>-2.865</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-15.600</td><td>2018-12-24</td><td>1.013</td><td>-7.584</td><td>4.800</td></tr>
+<tr><td class="dim">77</td><td>2018-12-04</td><td>-3.236</td><td>-3.095</td><td>-3.804</td><td>-4.404</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-12.924</td><td>2018-12-24</td><td>-6.227</td><td>3.318</td><td>14.560</td></tr>
+<tr><td class="dim">78</td><td>2019-08-05</td><td>-2.978</td><td>-2.897</td><td>-3.474</td><td>-3.016</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-0.146</td><td>2019-08-14</td><td>2.163</td><td>6.755</td><td>14.988</td></tr>
+<tr><td class="dim">79</td><td>2019-08-14</td><td>-2.929</td><td>-3.046</td><td>-3.024</td><td>-2.851</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2019-08-23</td><td>5.948</td><td>8.610</td><td>17.359</td></tr>
+<tr><td class="dim">80</td><td>2020-02-24</td><td>-3.351</td><td>-3.558</td><td>-3.710</td><td>-3.009</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-30.642</td><td>2020-03-23</td><td>-30.642</td><td>-9.391</td><td>21.105</td></tr>
+<tr><td class="dim">81</td><td>2020-02-25</td><td>-3.028</td><td>-3.145</td><td>-2.773</td><td>-3.452</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-28.477</td><td>2020-03-23</td><td>-21.766</td><td>-5.006</td><td>23.921</td></tr>
+<tr><td class="dim">82</td><td>2020-02-27</td><td>-4.416</td><td>-4.418</td><td>-4.613</td><td>-3.535</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-24.888</td><td>2020-03-23</td><td>-11.706</td><td>-0.783</td><td>31.781</td></tr>
+<tr><td class="dim">83</td><td>2020-03-05</td><td>-3.392</td><td>-3.579</td><td>-3.099</td><td>-3.421</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-26.010</td><td>2020-03-23</td><td>-16.437</td><td>1.051</td><td>26.316</td></tr>
+<tr><td class="dim">84</td><td>2020-03-09</td><td>-7.597</td><td>-7.786</td><td>-7.287</td><td>-9.369</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-18.538</td><td>2020-03-23</td><td>-3.018</td><td>13.701</td><td>39.882</td></tr>
+<tr><td class="dim">85</td><td>2020-03-11</td><td>-4.887</td><td>-5.856</td><td>-4.700</td><td>-6.411</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-18.384</td><td>2020-03-23</td><td>0.314</td><td>16.508</td><td>41.368</td></tr>
+<tr><td class="dim">86</td><td>2020-03-12</td><td>-9.511</td><td>-9.988</td><td>-9.435</td><td>-11.182</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-9.806</td><td>2020-03-23</td><td>12.464</td><td>30.305</td><td>57.170</td></tr>
+<tr><td class="dim">87</td><td>2020-03-16</td><td>-11.984</td><td>-12.927</td><td>-12.321</td><td>-14.272</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-6.233</td><td>2020-03-23</td><td>19.275</td><td>33.695</td><td>65.261</td></tr>
+<tr><td class="dim">88</td><td>2020-03-18</td><td>-5.183</td><td>-6.302</td><td>-4.703</td><td>-10.425</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-6.701</td><td>2020-03-23</td><td>16.740</td><td>26.822</td><td>65.244</td></tr>
+<tr><td class="dim">89</td><td>2020-03-20</td><td>-4.336</td><td>-4.546</td><td>-3.791</td><td>-4.237</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-2.929</td><td>2020-03-23</td><td>22.484</td><td>35.568</td><td>69.874</td></tr>
+<tr><td class="dim">90</td><td>2020-03-27</td><td>-3.369</td><td>-4.059</td><td>-3.785</td><td>-4.095</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-2.792</td><td>2020-04-01</td><td>13.260</td><td>23.208</td><td>53.829</td></tr>
+<tr><td class="dim">91</td><td>2020-04-01</td><td>-4.414</td><td>-4.442</td><td>-4.409</td><td>-7.034</td><td>No</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2020-04-03</td><td>17.888</td><td>21.799</td><td>60.233</td></tr>
+<tr><td class="dim">92</td><td>2020-05-01</td><td>-2.806</td><td>-2.555</td><td>-3.202</td><td>-3.829</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-0.378</td><td>2020-05-13</td><td>7.949</td><td>13.697</td><td>48.778</td></tr>
+<tr><td class="dim">93</td><td>2020-06-11</td><td>-5.894</td><td>-6.898</td><td>-5.265</td><td>-7.576</td><td>Yes</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2020-06-26</td><td>6.094</td><td>14.152</td><td>40.553</td></tr>
+<tr><td class="dim">94</td><td>2020-09-03</td><td>-3.513</td><td>-2.776</td><td>-4.963</td><td>-2.990</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-6.314</td><td>2020-09-23</td><td>-3.086</td><td>4.821</td><td>30.941</td></tr>
+<tr><td class="dim">95</td><td>2020-10-28</td><td>-3.529</td><td>-3.435</td><td>-3.731</td><td>-2.982</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-0.033</td><td>2020-10-30</td><td>10.964</td><td>17.688</td><td>39.858</td></tr>
+<tr><td class="dim">96</td><td>2022-04-22</td><td>-2.774</td><td>-2.821</td><td>-2.545</td><td>-2.551</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-14.163</td><td>2022-06-16</td><td>-8.671</td><td>-7.301</td><td>-3.237</td></tr>
+<tr><td class="dim">97</td><td>2022-04-29</td><td>-3.628</td><td>-2.769</td><td>-4.171</td><td>-2.807</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-11.258</td><td>2022-06-16</td><td>0.637</td><td>-2.622</td><td>0.909</td></tr>
+<tr><td class="dim">98</td><td>2022-05-05</td><td>-3.565</td><td>-3.121</td><td>-4.992</td><td>-4.040</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-11.577</td><td>2022-06-16</td><td>-0.924</td><td>-1.343</td><td>-2.065</td></tr>
+<tr><td class="dim">99</td><td>2022-05-18</td><td>-4.040</td><td>-3.566</td><td>-4.726</td><td>-3.556</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-6.548</td><td>2022-06-16</td><td>-6.548</td><td>9.518</td><td>5.992</td></tr>
+<tr><td class="dim">100</td><td>2022-06-10</td><td>-2.911</td><td>-2.727</td><td>-3.524</td><td>-2.733</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-6.001</td><td>2022-06-16</td><td>-2.104</td><td>2.025</td><td>10.203</td></tr>
+<tr><td class="dim">101</td><td>2022-06-13</td><td>-3.877</td><td>-2.791</td><td>-4.681</td><td>-4.760</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-2.210</td><td>2022-06-16</td><td>1.391</td><td>6.842</td><td>15.716</td></tr>
+<tr><td class="dim">102</td><td>2022-08-26</td><td>-3.369</td><td>-3.029</td><td>-3.937</td><td>-3.299</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-11.845</td><td>2022-10-12</td><td>-9.922</td><td>-2.655</td><td>8.578</td></tr>
+<tr><td class="dim">103</td><td>2022-09-13</td><td>-4.324</td><td>-3.942</td><td>-5.159</td><td>-3.910</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-9.044</td><td>2022-10-12</td><td>-8.743</td><td>0.031</td><td>13.457</td></tr>
+<tr><td class="dim">104</td><td>2024-08-05</td><td>-2.997</td><td>-2.602</td><td>-3.434</td><td>-3.326</td><td>Yes</td><td>Counted</td><td>Yes</td><td>Yes</td><td>0.000</td><td>2024-08-07</td><td>6.606</td><td>12.467</td><td>21.458</td></tr>
+<tr><td class="dim">105</td><td>2024-12-18</td><td>-2.949</td><td>-2.585</td><td>-3.562</td><td>-4.394</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-5.971</td><td>2025-03-13</td><td>3.016</td><td>-3.353</td><td>15.371</td></tr>
+<tr><td class="dim">106</td><td>2025-04-03</td><td>-4.840</td><td>-3.977</td><td>-5.968</td><td>-6.591</td><td>Yes</td><td>Counted</td><td>No</td><td>No</td><td>-7.667</td><td>2025-04-08</td><td>5.377</td><td>14.852</td><td>21.980</td></tr>
+<tr><td class="dim">107</td><td>2025-04-04</td><td>-5.975</td><td>-5.503</td><td>-5.817</td><td>-4.372</td><td>No</td><td>Counted</td><td>No</td><td>No</td><td>-1.800</td><td>2025-04-08</td><td>11.358</td><td>22.730</td><td>30.306</td></tr>
+<tr><td class="dim">108</td><td>2026-11-05</td><td>-4.356</td><td>-3.436</td><td>-5.523</td><td>-4.447</td><td>Yes</td><td>Window not finished</td><td>No</td><td></td><td></td><td></td><td>-0.770</td><td></td><td></td></tr>
+<tr><td class="dim">109</td><td>2026-12-10</td><td>-2.914</td><td>-3.127</td><td>-3.030</td><td>-2.992</td><td>Yes</td><td>Outside the count</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>The fall day&#x27;s number, in date order, over every fall day found</td></tr>
+<tr><td>Fall day</td><td>A session on which all four indexes closed 2.5% or more below the close before</td></tr>
+<tr><td>S&amp;P 500 (%)</td><td>The S&amp;P 500&#x27;s change on the day, close to close, Yahoo Finance</td></tr>
+<tr><td>Dow (%)</td><td>The Dow Jones Industrial Average&#x27;s change on the day</td></tr>
+<tr><td>Nasdaq composite (%)</td><td>The Nasdaq composite&#x27;s change on the day</td></tr>
+<tr><td>Russell 2000 (%)</td><td>The Russell 2000&#x27;s change on the day</td></tr>
+<tr><td>Opens an episode</td><td>Yes if 20 or more sessions had passed since the last fall day</td></tr>
+<tr><td>Status</td><td>Counted; Window not finished: fewer than 250 sessions have passed since; or Outside the count: December 10, 2026</td></tr>
+<tr><td>No lower close, 20 sessions</td><td>Yes if no S&amp;P 500 close in the next 20 sessions was below that day&#x27;s close</td></tr>
+<tr><td>No lower close, 60 sessions</td><td>The same question over the next 60 sessions</td></tr>
+<tr><td>Lowest close, 60 sessions (%)</td><td>The S&amp;P 500&#x27;s lowest close of the next 60 sessions against that day&#x27;s close; 0 if none was lower</td></tr>
+<tr><td>Lowest close on</td><td>The session of the lowest of those 60 closes</td></tr>
+<tr><td>S&amp;P 500, 20 sessions (%)</td><td>The S&amp;P 500&#x27;s change from that day&#x27;s close to the close 20 sessions later, no dividends</td></tr>
+<tr><td>S&amp;P 500, 60 sessions (%)</td><td>The same, 60 sessions later</td></tr>
+<tr><td>S&amp;P 500, 250 sessions (%)</td><td>The same, 250 sessions later</td></tr>
+</table></div>
+
+<h2>December 10, 2026, and the next dates</h2>
+<p>On December 10, 2026, the S&amp;P 500 closed 2.9% lower, the Dow 3.1%, the Nasdaq composite 3.0% and the Russell 2000 3.0% (Yahoo Finance). It is a fall day by our rule, and it would open a new episode. It is outside the count: the sessions after it have not happened yet.</p>
+<p>Three dates come next, from the calendars themselves. The December 17, 2026 close is the fifth session after December 10, and the December 24, 2026 close is the tenth; the New York Stock Exchange lists an early close that day: “Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Thursday, December 24, 2026.” (<a href="https://www.nyse.com/markets/hours-calendars">New York Stock Exchange, holidays and trading hours, read December 11, 2026</a>). In between, on December 23, 2026 at 8:30 a.m. ET, the Bureau of Economic Analysis lists “Personal Income and Outlays, November 2026” and “GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026” (<a href="https://www.bea.gov/news/schedule">Bureau of Economic Analysis, release schedule, read December 11, 2026</a>). A schedule can move. Nothing here forecasts any of it, and the count does not link it to a price.</p>
+
+<h2>Sources and checks</h2>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 11, 2026 from Yahoo’s chart data endpoint (query1.finance.yahoo.com), one answer for each index, fingerprinted (S07 to S10). Readers can see the daily prices on Yahoo Finance’s history pages (<a href="https://finance.yahoo.com/quote/%5EGSPC/history">S&amp;P 500</a>, <a href="https://finance.yahoo.com/quote/%5EDJI/history">Dow</a>, <a href="https://finance.yahoo.com/quote/%5EIXIC/history">Nasdaq composite</a>, <a href="https://finance.yahoo.com/quote/%5ERUT/history">Russell 2000</a>). Prices: one source, not cross-checked against a second source. The Associated Press’s closes are quoted as its own and enter no count.</p>
+<p>Data releases: the Bureau of Labor Statistics (bls.gov) and the Bureau of Economic Analysis (bea.gov). The rate decision: the Federal Reserve Board (federalreserve.gov). The claim: the public heading of one Fundstrat page, quoted once, dated and linked; none of the firm’s figures is used.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>no clear gap from any day</td><td>NO CLEAR GAP FROM ANY DAY</td><td><code>verdict</code></td><td>S02 key main.held60.verdict (the same in all five counts)</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>eleven percent</td><td>11</td><td><code>k60_any</code></td><td>S02 key main.held60.base (x100, rounded)</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>thirty-six</td><td>36</td><td><code>rest60</code></td><td>S02 key main.n less main.held60.k</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>sixty</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">6</td><td>B01</td><td>six</td><td>6</td><td><code>k60</code></td><td>S02 key main.held60.k</td></tr>
+<tr><td class="fig">7</td><td>B01</td><td>four</td><td>4</td><td><code>four</code></td><td>S01 key section 4 (the four indexes)</td></tr>
+<tr><td class="fig">8</td><td>B01</td><td>December tenth</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">9</td><td>B01</td><td>While many are wary of a Fed policy error, synchronous declines are signs selling closer to ending</td><td>While many are wary of a Fed policy error, synchronous declines are signs selling closer to ending</td><td><code>claim_quote</code></td><td>S15 key claim.reason (the heading under Lee&#x27;s byline, verbatim)</td></tr>
+<tr><td class="fig">10</td><td>B01</td><td>Macro Minute</td><td>Macro Minute</td><td><code>claim_page</code></td><td>S15 key claim.page_name</td></tr>
+<tr><td class="fig">11</td><td>B01</td><td>Fundstrat</td><td>Fundstrat</td><td><code>claim_firm</code></td><td>S15 key claim.firm</td></tr>
+<tr><td class="fig">12</td><td>B01</td><td>head of research</td><td>head of research</td><td><code>claim_role</code></td><td>S15 key claim.role</td></tr>
+<tr><td class="fig">13</td><td>B01</td><td>Tom Lee</td><td>Tom Lee</td><td><code>claim_by</code></td><td>S15 key claim.by</td></tr>
+<tr><td class="fig">14</td><td>B01</td><td>three percent</td><td>3</td><td><code>about</code></td><td>S02 key dec10.moves (each rounds to 3)</td></tr>
+<tr><td class="fig">15</td><td>B01</td><td>December tenth</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">16</td><td>B02</td><td>nine point nine percent</td><td>9.9</td><td><code>below_high</code></td><td>S15 key ap_dec10.below_high</td></tr>
+<tr><td class="fig">17</td><td>B02</td><td>three point seven percent</td><td>3.7</td><td><code>cpi_yoy</code></td><td>S15 key cpi.yoy</td></tr>
+<tr><td class="fig">18</td><td>B02</td><td>December tenth</td><td>2026-12-10</td><td><code>cpi_date</code></td><td>S15 key cpi.date</td></tr>
+<tr><td class="fig">19</td><td>B02</td><td>four to four and a quarter percent</td><td>4 to 4-1/4 percent</td><td><code>fed_range</code></td><td>S15 key fed_dec9.words</td></tr>
+<tr><td class="fig">20</td><td>B02</td><td>December ninth</td><td>2026-12-09</td><td><code>fed_date</code></td><td>S15 key fed_dec9.date</td></tr>
+<tr><td class="fig">21</td><td>B02</td><td>six thousand</td><td>-6000</td><td><code>jobs_change</code></td><td>S15 key jobs.change (a fall)</td></tr>
+<tr><td class="fig">22</td><td>B02</td><td>December fourth</td><td>2026-12-04</td><td><code>jobs_date</code></td><td>S15 key jobs.date</td></tr>
+<tr><td class="fig">23</td><td>B03</td><td>twenty</td><td>20</td><td><code>gap</code></td><td>S11 key GAP</td></tr>
+<tr><td class="fig">24</td><td>B03</td><td>four</td><td>4</td><td><code>four</code></td><td>S01 key section 4 (the four indexes)</td></tr>
+<tr><td class="fig">25</td><td>B03</td><td>two point nine percent</td><td>-2.9</td><td><code>sp_dec10</code></td><td>S02 key dec10.moves.^GSPC (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">26</td><td>B03</td><td>December tenth</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">27</td><td>B03</td><td>three percent</td><td>3</td><td><code>strict</code></td><td>S01 key section 4 (the claim&#x27;s 3 %)</td></tr>
+<tr><td class="fig">28</td><td>B03</td><td>two point five percent</td><td>2.5</td><td><code>drop</code></td><td>S11 key DROP</td></tr>
+<tr><td class="fig">29</td><td>B03</td><td>four</td><td>4</td><td><code>four</code></td><td>S01 key section 4 (the four indexes)</td></tr>
+<tr><td class="fig">30</td><td>B04</td><td>none</td><td>0</td><td><code>dropped</code></td><td>S05 key n less kept</td></tr>
+<tr><td class="fig">31</td><td>B04</td><td>twelve</td><td>12</td><td><code>checked</code></td><td>S05 key n</td></tr>
+<tr><td class="fig">32</td><td>B04</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">33</td><td>B04</td><td>December tenth</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">34</td><td>B04</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S11 key HMAX</td></tr>
+<tr><td class="fig">35</td><td>B04</td><td>two</td><td>2</td><td><code>left_out</code></td><td>S02 key episodes_found less main.n</td></tr>
+<tr><td class="fig">36</td><td>B04</td><td>forty-four</td><td>44</td><td><code>found</code></td><td>S02 key episodes_found</td></tr>
+<tr><td class="fig">37</td><td>B04</td><td>one hundred nine</td><td>109</td><td><code>fall_days</code></td><td>S02 key fall_days</td></tr>
+<tr><td class="fig">38</td><td>B04</td><td>January nineteen ninety-two</td><td>1992-01-02</td><td><code>first_day</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">39</td><td>B05</td><td>no clear gap from any day</td><td>NO CLEAR GAP FROM ANY DAY</td><td><code>verdict</code></td><td>S02 key main.held60.verdict (the same in all five counts)</td></tr>
+<tr><td class="fig">40</td><td>B05</td><td>seventeen percent</td><td>17</td><td><code>k20_any</code></td><td>S02 key main.held20.base (x100, rounded)</td></tr>
+<tr><td class="fig">41</td><td>B05</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">42</td><td>B05</td><td>eight</td><td>8</td><td><code>k20</code></td><td>S02 key main.held20.k</td></tr>
+<tr><td class="fig">43</td><td>B05</td><td>twenty</td><td>20</td><td><code>h20</code></td><td>S11 key HS[0]</td></tr>
+<tr><td class="fig">44</td><td>B05</td><td>eleven percent</td><td>11</td><td><code>k60_any</code></td><td>S02 key main.held60.base (x100, rounded)</td></tr>
+<tr><td class="fig">45</td><td>B05</td><td>fewer than one in four</td><td>fewer than one in four</td><td><code>band60</code></td><td>S12 key band (main.held60.k of main.n)</td></tr>
+<tr><td class="fig">46</td><td>B05</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">47</td><td>B05</td><td>six</td><td>6</td><td><code>k60</code></td><td>S02 key main.held60.k</td></tr>
+<tr><td class="fig">48</td><td>B05</td><td>sixty</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">49</td><td>B06</td><td>September two thousand eight</td><td>2008-09-04</td><td><code>worst_date</code></td><td>S02 key rows with the lowest low60, date</td></tr>
+<tr><td class="fig">50</td><td>B06</td><td>thirty-nine point two percent</td><td>-39.2</td><td><code>low_worst</code></td><td>S02 key main.worst_low60 (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">51</td><td>B06</td><td>five point two percent</td><td>-5.2</td><td><code>low_mid</code></td><td>S02 key main.median_low60 (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">52</td><td>B06</td><td>sixty</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">53</td><td>B06</td><td>fifty percent</td><td>50</td><td><code>near_any</code></td><td>S02 key main.near60.base (x100, rounded)</td></tr>
+<tr><td class="fig">54</td><td>B06</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">55</td><td>B06</td><td>nineteen</td><td>19</td><td><code>near_k</code></td><td>S02 key main.near60.k</td></tr>
+<tr><td class="fig">56</td><td>B06</td><td>three percent</td><td>3</td><td><code>near_line</code></td><td>S11 key NEAR</td></tr>
+<tr><td class="fig">57</td><td>B07</td><td>no clear gap from any day</td><td>NO CLEAR GAP FROM ANY DAY</td><td><code>verdict</code></td><td>S02 key main.held60.verdict (the same in all five counts)</td></tr>
+<tr><td class="fig">58</td><td>B07</td><td>eighty percent</td><td>80</td><td><code>u250_any</code></td><td>S02 key main.up250.base (x100, rounded)</td></tr>
+<tr><td class="fig">59</td><td>B07</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">60</td><td>B07</td><td>thirty-one</td><td>31</td><td><code>u250</code></td><td>S02 key main.up250.k</td></tr>
+<tr><td class="fig">61</td><td>B07</td><td>two hundred fifty</td><td>250</td><td><code>h250</code></td><td>S11 key HMAX</td></tr>
+<tr><td class="fig">62</td><td>B07</td><td>seventy percent</td><td>70</td><td><code>u60_any</code></td><td>S02 key main.up60.base (x100, rounded)</td></tr>
+<tr><td class="fig">63</td><td>B07</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">64</td><td>B07</td><td>twenty-eight</td><td>28</td><td><code>u60</code></td><td>S02 key main.up60.k</td></tr>
+<tr><td class="fig">65</td><td>B07</td><td>sixty</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">66</td><td>B07</td><td>sixty-four percent</td><td>64</td><td><code>u20_any</code></td><td>S02 key main.up20.base (x100, rounded)</td></tr>
+<tr><td class="fig">67</td><td>B07</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">68</td><td>B07</td><td>twenty-eight</td><td>28</td><td><code>u20</code></td><td>S02 key main.up20.k</td></tr>
+<tr><td class="fig">69</td><td>B07</td><td>twenty</td><td>20</td><td><code>h20</code></td><td>S11 key HS[0]</td></tr>
+<tr><td class="fig">70</td><td>B08</td><td>forty-two</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">71</td><td>B08</td><td>five</td><td>5</td><td><code>n_top</code></td><td>S02 key by_year.2020 (the largest)</td></tr>
+<tr><td class="fig">72</td><td>B08</td><td>twenty twenty</td><td>2020</td><td><code>y_top</code></td><td>S02 key by_year (the year with the most)</td></tr>
+<tr><td class="fig">73</td><td>B08</td><td>nineteen</td><td>19</td><td><code>years</code></td><td>S02 key by_year (years)</td></tr>
+<tr><td class="fig">74</td><td>B08</td><td>thirteen</td><td>13</td><td><code>s_k60</code></td><td>S02 key S1_every_day.held60.k</td></tr>
+<tr><td class="fig">75</td><td>B08</td><td>sixty</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">76</td><td>B08</td><td>one hundred seven</td><td>107</td><td><code>s_n</code></td><td>S02 key S1_every_day.n</td></tr>
+<tr><td class="fig">77</td><td>B09</td><td>Tom Lee</td><td>Tom Lee</td><td><code>claim_by</code></td><td>S15 key claim.by</td></tr>
+<tr><td class="fig">78</td><td>B09</td><td>four</td><td>4</td><td><code>four</code></td><td>S01 key section 4 (the four indexes)</td></tr>
+<tr><td class="fig">79</td><td>B10</td><td>December twenty-third</td><td>2026-12-23</td><td><code>bea_date</code></td><td>S15 key bea.date</td></tr>
+<tr><td class="fig">80</td><td>B10</td><td>tenth</td><td>10</td><td><code>tenth</code></td><td>S15 key sessions.rule (the tenth)</td></tr>
+<tr><td class="fig">81</td><td>B10</td><td>December twenty-fourth</td><td>2026-12-24</td><td><code>tenth_date</code></td><td>S15 key sessions.tenth</td></tr>
+<tr><td class="fig">82</td><td>B10</td><td>fifth</td><td>5</td><td><code>fifth</code></td><td>S15 key sessions.rule (the fifth weekday after 10 December)</td></tr>
+<tr><td class="fig">83</td><td>B10</td><td>December seventeenth</td><td>2026-12-17</td><td><code>fifth_date</code></td><td>S15 key sessions.fifth</td></tr>
+<tr><td class="fig">84</td><td>B10</td><td>December tenth</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">85</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10, 2026 · outside the count · Yahoo Finance</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">86</td><td>Planned for the screen; placed from the final cut at the build</td><td>S&amp;P 500 -2.9%</td><td>-2.9</td><td><code>sp_dec10</code></td><td>S02 key dec10.moves.^GSPC (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">87</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dow -3.1%</td><td>-3.1</td><td><code>dow_dec10</code></td><td>S02 key dec10.moves.^DJI (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">88</td><td>Planned for the screen; placed from the final cut at the build</td><td>Nasdaq composite -3.0%</td><td>-3.0</td><td><code>nq_dec10</code></td><td>S02 key dec10.moves.^IXIC (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">89</td><td>Planned for the screen; placed from the final cut at the build</td><td>Russell 2000 -3.0%</td><td>-3.0</td><td><code>rut_dec10</code></td><td>S02 key dec10.moves.^RUT (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">90</td><td>Planned for the screen; placed from the final cut at the build</td><td>Tom Lee’s Macro Minute page, Fundstrat · Dec 10, 2026</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">91</td><td>Planned for the screen; placed from the final cut at the build</td><td>6 of 42</td><td>6, 42</td><td><code>k60 + n</code></td><td>S02 key main.held60.k; S02 key main.n</td></tr>
+<tr><td class="fig">92</td><td>Planned for the screen; placed from the final cut at the build</td><td>No lower close in 60 sessions</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">93</td><td>Planned for the screen; placed from the final cut at the build</td><td>14% of episodes · 11% from any day</td><td>14, 11</td><td><code>k60_pct + k60_any</code></td><td>S02 key main.held60.k over main.n (x100, rounded; shown, not spoken); S02 key main.held60.base (x100, rounded)</td></tr>
+<tr><td class="fig">94</td><td>Planned for the screen; placed from the final cut at the build</td><td>60 sessions: no clear gap from any day</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">95</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 4 · November jobs: -6,000, essentially unchanged</td><td>-6000, 2026-12-04</td><td><code>jobs_change + jobs_date</code></td><td>S15 key jobs.change (a fall); S15 key jobs.date</td></tr>
+<tr><td class="fig">96</td><td>Planned for the screen; placed from the final cut at the build</td><td>-6,000</td><td>-6,000</td><td><code>jobs_page</code></td><td>S15 key jobs.words (as printed on the page picture)</td></tr>
+<tr><td class="fig">97</td><td>Planned for the screen; placed from the final cut at the build</td><td>4.0 percent</td><td>4.0 percent</td><td><code>jobs_rate</code></td><td>S15 key jobs.words (on the page picture)</td></tr>
+<tr><td class="fig">98</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 9 · Fed raised its range to 4 to 4-1/4 percent</td><td>4 to 4-1/4 percent, 2026-12-09</td><td><code>fed_range + fed_date</code></td><td>S15 key fed_dec9.words; S15 key fed_dec9.date</td></tr>
+<tr><td class="fig">99</td><td>Planned for the screen; placed from the final cut at the build</td><td>1/4 percentage point</td><td>1/4 percentage point</td><td><code>fed_step</code></td><td>S15 key fed_dec9.words (on the page picture)</td></tr>
+<tr><td class="fig">100</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10 · consumer prices up 3.7% in a year</td><td>3.7, 2026-12-10</td><td><code>cpi_yoy + cpi_date</code></td><td>S15 key cpi.yoy; S15 key cpi.date</td></tr>
+<tr><td class="fig">101</td><td>Planned for the screen; placed from the final cut at the build</td><td>12 months</td><td>12 months</td><td><code>cpi_span</code></td><td>S15 key cpi.words (on the page picture)</td></tr>
+<tr><td class="fig">102</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10 · AP: S&amp;P 500 9.9% below its all-time high</td><td>9.9, 2026-12-10</td><td><code>below_high + claim_date</code></td><td>S15 key ap_dec10.below_high; S15 key claim.date</td></tr>
+<tr><td class="fig">103</td><td>Planned for the screen; placed from the final cut at the build</td><td>Fall day: each index closes 2.5% or more lower</td><td>2.5</td><td><code>drop</code></td><td>S11 key DROP</td></tr>
+<tr><td class="fig">104</td><td>Planned for the screen; placed from the final cut at the build</td><td>A strict 3% line would leave out Dec 10</td><td>3, 2026-12-10</td><td><code>strict + claim_date</code></td><td>S01 key section 4 (the claim&#x27;s 3 %); S15 key claim.date</td></tr>
+<tr><td class="fig">105</td><td>Planned for the screen; placed from the final cut at the build</td><td>New episode: 20 or more sessions after the last fall day</td><td>20</td><td><code>gap</code></td><td>S11 key GAP</td></tr>
+<tr><td class="fig">106</td><td>Planned for the screen; placed from the final cut at the build</td><td>Since Jan 1992 · 109 fall days · 44 episodes</td><td>1992-01-02, 109, 44</td><td><code>first_day + fall_days + found</code></td><td>S02 key first; S02 key fall_days; S02 key episodes_found</td></tr>
+<tr><td class="fig">107</td><td>Planned for the screen; placed from the final cut at the build</td><td>2 too recent · 42 counted</td><td>2, 42</td><td><code>left_out + n</code></td><td>S02 key episodes_found less main.n; S02 key main.n</td></tr>
+<tr><td class="fig">108</td><td>Planned for the screen; placed from the final cut at the build</td><td>12 largest opening days checked against dated news · 0 dropped</td><td>12, 0</td><td><code>checked + dropped</code></td><td>S05 key n; S05 key n less kept</td></tr>
+<tr><td class="fig">109</td><td>Planned for the screen; placed from the final cut at the build</td><td>6 of 42</td><td>6, 42</td><td><code>k60 + n</code></td><td>S02 key main.held60.k; S02 key main.n</td></tr>
+<tr><td class="fig">110</td><td>Planned for the screen; placed from the final cut at the build</td><td>8 of 42</td><td>8, 42</td><td><code>k20 + n</code></td><td>S02 key main.held20.k; S02 key main.n</td></tr>
+<tr><td class="fig">111</td><td>Planned for the screen; placed from the final cut at the build</td><td>No lower close in 20 sessions</td><td>20</td><td><code>h20</code></td><td>S11 key HS[0]</td></tr>
+<tr><td class="fig">112</td><td>Planned for the screen; placed from the final cut at the build</td><td>19% of episodes · 17% from any day</td><td>19, 17</td><td><code>k20_pct + k20_any</code></td><td>S02 key main.held20.k over main.n (x100, rounded; shown, not spoken); S02 key main.held20.base (x100, rounded)</td></tr>
+<tr><td class="fig">113</td><td>Planned for the screen; placed from the final cut at the build</td><td>20 sessions: no clear gap from any day</td><td>20</td><td><code>h20</code></td><td>S11 key HS[0]</td></tr>
+<tr><td class="fig">114</td><td>Planned for the screen; placed from the final cut at the build</td><td>19 of 42</td><td>19, 42</td><td><code>near_k + n</code></td><td>S02 key main.near60.k; S02 key main.n</td></tr>
+<tr><td class="fig">115</td><td>Planned for the screen; placed from the final cut at the build</td><td>Low within 3%, 60 sessions</td><td>3, 60</td><td><code>near_line + h60</code></td><td>S11 key NEAR; S11 key HS[1]</td></tr>
+<tr><td class="fig">116</td><td>Planned for the screen; placed from the final cut at the build</td><td>45% of episodes · 50% from any day</td><td>45, 50</td><td><code>near_pct + near_any</code></td><td>S02 key main.near60.k over main.n (x100, rounded; shown, not spoken); S02 key main.near60.base (x100, rounded)</td></tr>
+<tr><td class="fig">117</td><td>Planned for the screen; placed from the final cut at the build</td><td>-5.2%</td><td>-5.2</td><td><code>low_mid</code></td><td>S02 key main.median_low60 (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">118</td><td>Planned for the screen; placed from the final cut at the build</td><td>Middle lowest close, 60 sessions</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">119</td><td>Planned for the screen; placed from the final cut at the build</td><td>-39.2%</td><td>-39.2</td><td><code>low_worst</code></td><td>S02 key main.worst_low60 (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">120</td><td>Planned for the screen; placed from the final cut at the build</td><td>Worst lowest close, 60 sessions</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">121</td><td>Planned for the screen; placed from the final cut at the build</td><td>That episode opened Sep 4, 2008</td><td>2008-09-04</td><td><code>worst_date</code></td><td>S02 key rows with the lowest low60, date</td></tr>
+<tr><td class="fig">122</td><td>Planned for the screen; placed from the final cut at the build</td><td>28 of 42</td><td>28, 42</td><td><code>u20 + n</code></td><td>S02 key main.up20.k; S02 key main.n</td></tr>
+<tr><td class="fig">123</td><td>Planned for the screen; placed from the final cut at the build</td><td>Higher 20 sessions later</td><td>20</td><td><code>h20</code></td><td>S11 key HS[0]</td></tr>
+<tr><td class="fig">124</td><td>Planned for the screen; placed from the final cut at the build</td><td>67% of episodes · 64% from any day</td><td>67, 64</td><td><code>u20_pct + u20_any</code></td><td>S02 key main.up20.k over main.n (x100, rounded; shown, not spoken); S02 key main.up20.base (x100, rounded)</td></tr>
+<tr><td class="fig">125</td><td>Planned for the screen; placed from the final cut at the build</td><td>28 of 42</td><td>28, 42</td><td><code>u60 + n</code></td><td>S02 key main.up60.k; S02 key main.n</td></tr>
+<tr><td class="fig">126</td><td>Planned for the screen; placed from the final cut at the build</td><td>Higher 60 sessions later</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">127</td><td>Planned for the screen; placed from the final cut at the build</td><td>67% of episodes · 70% from any day</td><td>67, 70</td><td><code>u60_pct + u60_any</code></td><td>S02 key main.up60.k over main.n (x100, rounded; shown, not spoken); S02 key main.up60.base (x100, rounded)</td></tr>
+<tr><td class="fig">128</td><td>Planned for the screen; placed from the final cut at the build</td><td>31 of 42</td><td>31, 42</td><td><code>u250 + n</code></td><td>S02 key main.up250.k; S02 key main.n</td></tr>
+<tr><td class="fig">129</td><td>Planned for the screen; placed from the final cut at the build</td><td>Higher 250 sessions later</td><td>250</td><td><code>h250</code></td><td>S11 key HMAX</td></tr>
+<tr><td class="fig">130</td><td>Planned for the screen; placed from the final cut at the build</td><td>74% of episodes · 80% from any day</td><td>74, 80</td><td><code>u250_pct + u250_any</code></td><td>S02 key main.up250.k over main.n (x100, rounded; shown, not spoken); S02 key main.up250.base (x100, rounded)</td></tr>
+<tr><td class="fig">131</td><td>Planned for the screen; placed from the final cut at the build</td><td>20, 60 and 250 sessions: no clear gap from any day</td><td>20, 60, 250</td><td><code>h20 + h60 + h250</code></td><td>S11 key HS[0]; S11 key HS[1]; S11 key HMAX</td></tr>
+<tr><td class="fig">132</td><td>Planned for the screen; placed from the final cut at the build</td><td>13 of 107</td><td>13, 107</td><td><code>s_k60 + s_n</code></td><td>S02 key S1_every_day.held60.k; S02 key S1_every_day.n</td></tr>
+<tr><td class="fig">133</td><td>Planned for the screen; placed from the final cut at the build</td><td>Every fall day, 60 sessions</td><td>60</td><td><code>h60</code></td><td>S11 key HS[1]</td></tr>
+<tr><td class="fig">134</td><td>Planned for the screen; placed from the final cut at the build</td><td>42 episodes in 19 calendar years · 5 in 2020</td><td>42, 19, 5, 2020</td><td><code>n + years + n_top + y_top</code></td><td>S02 key main.n; S02 key by_year (years); S02 key by_year.2020 (the largest); S02 key by_year (the year with the most)</td></tr>
+<tr><td class="fig">135</td><td>Planned for the screen; placed from the final cut at the build</td><td>With 42 episodes, only a large gap would stand out</td><td>42</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">136</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10, 2026: outside the count, its sessions still to come</td><td>2026-12-10</td><td><code>claim_date</code></td><td>S15 key claim.date</td></tr>
+<tr><td class="fig">137</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 17 · 5th session after Dec 10</td><td>2026-12-17, 5, 2026-12-10</td><td><code>fifth_date + fifth + claim_date</code></td><td>S15 key sessions.fifth; S15 key sessions.rule (the fifth weekday after 10 December); S15 key claim.date</td></tr>
+<tr><td class="fig">138</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 23 · BEA: personal income and outlays, November</td><td>2026-12-23</td><td><code>bea_date</code></td><td>S15 key bea.date</td></tr>
+<tr><td class="fig">139</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 24 · 10th session · NYSE closes early</td><td>2026-12-24, 10</td><td><code>tenth_date + tenth</code></td><td>S15 key sessions.tenth; S15 key sessions.rule (the tenth)</td></tr>
+<tr><td class="fig">140</td><td>Film fact, not spoken</td><td>ten</td><td>10</td><td><code>min_n</code></td><td>S11 key MINN</td></tr>
+<tr><td class="fig">141</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>14</td><td><code>k60_pct</code></td><td>S02 key main.held60.k over main.n (x100, rounded; shown, not spoken)</td></tr>
+<tr><td class="fig">142</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>19</td><td><code>k20_pct</code></td><td>S02 key main.held20.k over main.n (x100, rounded; shown, not spoken)</td></tr>
+<tr><td class="fig">143</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>45</td><td><code>near_pct</code></td><td>S02 key main.near60.k over main.n (x100, rounded; shown, not spoken)</td></tr>
+<tr><td class="fig">144</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>67</td><td><code>u20_pct</code></td><td>S02 key main.up20.k over main.n (x100, rounded; shown, not spoken)</td></tr>
+<tr><td class="fig">145</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>67</td><td><code>u60_pct</code></td><td>S02 key main.up60.k over main.n (x100, rounded; shown, not spoken)</td></tr>
+<tr><td class="fig">146</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>74</td><td><code>u250_pct</code></td><td>S02 key main.up250.k over main.n (x100, rounded; shown, not spoken)</td></tr>
+<tr><td class="fig">147</td><td>Film fact, not spoken</td><td>twenty</td><td>20</td><td><code>s_k20</code></td><td>S02 key S1_every_day.held20.k</td></tr>
+<tr><td class="fig">148</td><td>Film fact, not spoken</td><td>three point one percent</td><td>-3.1</td><td><code>dow_dec10</code></td><td>S02 key dec10.moves.^DJI (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">149</td><td>Film fact, not spoken</td><td>three point zero percent</td><td>-3.0</td><td><code>nq_dec10</code></td><td>S02 key dec10.moves.^IXIC (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">150</td><td>Film fact, not spoken</td><td>three point zero percent</td><td>-3.0</td><td><code>rut_dec10</code></td><td>S02 key dec10.moves.^RUT (x100, 1 dp; a fall)</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the saved bytes, line endings as stored) lets you tell whether two copies are the same. Files S01 to S16 are the test and its news notes; S17 to S20 are working files for the film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>0d6c08a9c0f68ad55271b3b8adc5cc61132d4d9dfe7a5ed618f02523b62ecbc8</code></td></tr>
+<tr><td>S02</td><td>Results</td><td><code>f89262e7216a8e9e0fb92538be6e8bd256ba26d985f01b083a0d57f66de4e721</code></td></tr>
+<tr><td>S03</td><td>Ledger as counted (one row per fall day found)</td><td><code>7ece0719ca3fcc30387852980af19463ee2657e6d82dc5f42bd7bc7e742d788e</code></td></tr>
+<tr><td>S04</td><td>Screen record</td><td><code>449d30358015688b1cc3677f1c1e899a263b74461961738e1311d5a6a2b80845</code></td></tr>
+<tr><td>S05</td><td>News checks of the 12 largest opening days</td><td><code>70eea47f79aff9ea89e9dee9c7ee1140289c371b86ec0c763903f269373ff86f</code></td></tr>
+<tr><td>S06</td><td>Method controls</td><td><code>fbe2272935a2b178c8e5c58519596e76844a4114c65be4f669cde3393246403c</code></td></tr>
+<tr><td>S07</td><td>Yahoo Finance answer for the S&amp;P 500, as saved</td><td><code>8d04bc914e6c94361d77fda01a99f02bf6126dfd3825d3ba4703b3e039398b02</code></td></tr>
+<tr><td>S08</td><td>Yahoo Finance answer for the Dow, as saved</td><td><code>efd338f1f44a51dacca55635fc10663f2a0b655b70c0b69cdcf6e548450f20e8</code></td></tr>
+<tr><td>S09</td><td>Yahoo Finance answer for the Nasdaq composite, as saved</td><td><code>592ecf6a83feb23a660a6d172a2447ff369549865f8936a058c9620fee3decdd</code></td></tr>
+<tr><td>S10</td><td>Yahoo Finance answer for the Russell 2000, as saved</td><td><code>69cd11b7bf3a4fd22988e2de4eaa2583bb593f7ed5a2b544f7470e11141667be</code></td></tr>
+<tr><td>S11</td><td>Shared rule code: the fall days, the episodes, the windows, the any-day shares, the yardstick</td><td><code>6d9591a72d8762ff627f5ac9e9742fa83f17df91eab3ff0388c509d206881b27</code></td></tr>
+<tr><td>S12</td><td>The sealed sentences, as code</td><td><code>2ce852f5a361b43fbe59522d273f4fa0c5ecf3bd5da3aaba17094e9b5fa31110</code></td></tr>
+<tr><td>S13</td><td>Run code (calendar, screen, results, ledger)</td><td><code>60e30a038aca137eeb0cf53c947fe35dbbc03bbd0ba673d073d47956da6e4582</code></td></tr>
+<tr><td>S14</td><td>Control code</td><td><code>6e54989cf8fe1b53dc5c3e9b6aaf95ba74092e35f6554e53ce6fdebcbc229263</code></td></tr>
+<tr><td>S15</td><td>News notes and the next dates</td><td><code>e87fe026e4a0b8c3071930a437c7cc5964d24478db5eccf7c26b5c574a4762f2</code></td></tr>
+<tr><td>S16</td><td>News readback (every quotation, one line each)</td><td><code>cc937e8fc29030fa944e8194c29c2436195b9a5c5b596b7ce358e2e0fe3acbce</code></td></tr>
+<tr><td>S17</td><td>Film facts</td><td>working file</td></tr>
+<tr><td>S18</td><td>Narration</td><td>working file</td></tr>
+<tr><td>S19</td><td>Screen text</td><td>working file</td></tr>
+<tr><td>S20</td><td>How the claim was read</td><td>working file</td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · The sealed rules, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S02 to S06 · The count: results, the ledger (downloadable above), the screen record, the news checks and the method controls.</li>
+  <li>S07 to S10 · The four Yahoo Finance answers the count was built from. S11 to S14 · The code the rules describe.</li>
+  <li>S15 and S16 · The news notes and the quotation readback, linked under “What the news said” and “the next dates”.</li>
+  <li>S17 to S20 · The film’s own facts, narration and screen text, each composed from the files above, and how the claim was read.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Daily closes: Yahoo Finance (finance.yahoo.com), daily closes, read December 11, 2026; one source, not cross-checked against a second source. Data releases: bls.gov, bea.gov. Rate decision: federalreserve.gov. Trading hours: nyse.com.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
