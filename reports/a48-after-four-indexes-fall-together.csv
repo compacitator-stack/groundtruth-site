@@ -1,4 +1,4 @@
-Row,Fall day,S&P 500 (%),Dow (%),Nasdaq composite (%),Russell 2000 (%),Opens an episode,Status,"No lower close, 20 sessions","No lower close, 60 sessions","Lowest close, 60 sessions (%)",Lowest close on,"S&P 500, 20 sessions (%)","S&P 500, 60 sessions (%)","S&P 500, 250 sessions (%)"
+Row,Fall day,SP500 (%),Dow (%),Nasdaq composite (%),Russell 2000 (%),Opens an episode,Status,"No lower close, 20 sessions","No lower close, 60 sessions","Lowest close, 60 sessions (%)",Lowest close on,"SP500, 20 sessions (%)","SP500, 60 sessions (%)","SP500, 250 sessions (%)"
 1,1996-03-08,-3.083,-3.035,-2.689,-2.507,Yes,Counted,Yes,No,-0.366,1996-04-11,1.695,6.166,26.597
 2,1996-07-15,-2.536,-2.923,-3.924,-2.771,Yes,Counted,No,No,-0.500,1996-07-24,5.711,11.248,45.091
 3,1997-10-27,-6.866,-7.183,-7.158,-6.122,Yes,Counted,Yes,Yes,0.000,1997-10-30,7.945,9.191,22.085
