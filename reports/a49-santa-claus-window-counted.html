@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How often did the S&amp;P 500 rise in the Santa Claus window, and what followed the years it fell? — Full Test Report | Ground Truth</title>
+<meta name="description" content="From December 1950 to January 2026 the S&amp;P 500 rose in the Santa Claus window in 58 of 76 years, more often than other seven-session windows. After failed windows it was higher a year later 13 of 17 times: no clear gap. Not a forecast.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+  p code{overflow-wrap:anywhere;white-space:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>How often did the S&amp;P 500 rise in the Santa Claus window, and what followed the years it fell?</h1>
+<p class="meta">The last five sessions of December and the first two of January, every year from December 1950 to January 2026: 76 windows · prices from Yahoo Finance, read December 12, 2026</p>
+<div class="verdict-box"><p class="v">The window rose in 58 of 76 years: more often than other seven-session windows</p>
+<p>The same seven sessions slid to 240 other spots in each year rose 57.6% of the time; no spot rose more often than the window, and 1 tied it (p = 0.0083, two-sided, by rank among the spots).</p>
+<p>After the 17 failed windows with a full year after them, the S&amp;P 500 was higher a year later after 13 of 17, against 40 of 58 after windows that rose: no clear gap after failed windows (p = 0.761). A fall of 10% or more within that year came after 4 of 17 failed windows and 22 of 58 others: no clear gap (p = 0.391).</p>
+<p>On SPY, from its first window in December 1993, the window rose in 23 of 33 years: no clear gap from other windows (p = 0.2708). No clear gap means this record cannot tell the two apart; it does not mean they are the same.</p>
+<p>The Almanac itself calls the window an indicator, not a trading strategy. Nothing here forecasts the December 2026 window or the market.</p></div>
+<h2>The claim</h2>
+<p>On December 9, 2026, the Stock Trader’s Almanac posted a webinar, “Santa Claus Rally &amp; Year-end Outlook”. Its description opens with the line: “If Santa Claus should fail to call, bears may come to Broad and Wall.” (<a href="https://www.youtube.com/watch?v=Cq0oH7ZoOjo">Stock Trader’s Almanac, video description, December 9, 2026</a>). The description names “Jeff Hirsch, editor-in-chief of the Stock Trader&#x27;s Almanac and Almanac Investor”.</p>
+<p>In the video, in the automatic captions, Jeff Hirsch calls it “Yale&#x27;s famous line that if Santa Claus had failed to call, bears may come to Broad…” (3:22), defines the window as “seven trading days, the last five days of the year, the first two of the new year” (3:03), dates this year’s “from the close on the 23rd through the close on the 5th” (2:33), and says “it&#x27;s an indicator, not a trading strategy” (3:41) and “It&#x27;s a warning sign.” (3:51). The captions misspell some words; we quote only lines they print whole.</p>
+<p>On December 10, 2026, on Schwab Network (<a href="https://www.youtube.com/watch?v=PS7NBIpDDmA">Schwab Network, video, December 10, 2026</a>), Andrew Arons said, in the automatic captions: “I wouldn&#x27;t be surprised if we saw the market really start … rally probably the last week of the year here” (2:00; the captions lose a word at the cut). The reasons given, in the same captions: “the market is driven by earnings. And earnings have been great” (1:05) and “the S&amp;P 500 is still positive on the year here” (2:34). Those reasons are not tested here, and “the last week of the year” is close to the Almanac’s seven sessions, not the same. The firm is not printed in the title or description, so it is left out.</p>
+<h2>What the news said</h2>
+<p>In date order, from the releases themselves. On December 4, 2026, the Bureau of Labor Statistics said: “Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent…” (<a href="https://www.bls.gov/news.release/empsit.nr0.htm">Bureau of Labor Statistics, Employment Situation, December 4, 2026</a>). On December 9, 2026, the Fed said: “The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent…” (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve, statement, December 9, 2026</a>). On December 10, 2026, the Bureau of Labor Statistics said: “Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.” (<a href="https://www.bls.gov/news.release/cpi.nr0.htm">Bureau of Labor Statistics, Consumer Price Index, December 10, 2026</a>). At the December 11, 2026 close, the S&amp;P 500 was 9.6% below its highest close of the past 250 sessions, by Yahoo Finance: outside the count. The count draws no link between these.</p>
+<p>Not a repeat of an earlier film: one earlier Ground Truth film measured the S&amp;P 500 after same-day falls of four indexes; another measured years after losing years for high-yield bonds. This one measures one calendar window against every other window of the same length.</p>
+
+<h2>The rules</h2>
+<p>These rules, and the code that applies them, were sealed 2026-12-12 at 17:14 UTC, before any price history was pulled for this test (seal <code>a49-prereg-lock-1</code>, fingerprint <code>592b58ea60f8929cb9732f6fcba70b1c2a97a63c6b547a5500ead223c21bf519</code>). The rules also list what we already knew by then: the window is famous and widely written about, and the years Jeff Hirsch named in the video.</p>
+<p><b>The window.</b> For each year, the last five Yahoo Finance sessions dated in December, then the first two dated in January. It starts at the close of the session just before the first of the seven and ends at the close of the seventh. <b>Rose</b> means the end close is above the start close. <b>Failed</b> (Santa failed to call) means at or below it.</p>
+<p><b>The main series.</b> The S&amp;P 500 index, daily closes from January 3, 1950: 76 windows, December 1950 to January 2026. A price index: dividends are not in it.</p>
+<p><b>The comparison.</b> In every counted year, the same seven-session window slid by m sessions, for every m from -126 to -7 and from +7 to +126: 240 spots, none touching that year’s window. Each spot gets its own count of rising years. p is the share of spots whose count is at least as far from the spots’ average as the window’s. Neighbouring spots overlap, so the pooled share overstates how many independent cases there are; the test ranks spots instead of pooling them.</p>
+<p><b>What followed.</b> From the window’s end close: higher 250 sessions (about a trading year) later, and a fall of 10% or more in the lowest close of those 250 sessions. Failed years against years the window rose. p is the share of 20,000 shuffles of the failed and rose labels whose gap is at least as large.</p>
+<p><b>Well below the high.</b> The start close 8% or more below the highest close of the 250 sessions ending at the start (fewer in 1950). The same shuffle test.</p>
+<p><b>The verdict rule.</b> p of 0.05 or less, two-sided, is a gap; anything else is NO CLEAR GAP. Fewer than 10 years in a group: TOO FEW TO JUDGE. <b>One sensitivity:</b> the window count on SPY, the S&amp;P 500 fund, from its first window in December 1993.</p>
+<p>The 240 comparison spots, the 250-session year, the 10% fall and the 8% cut are Ground Truth’s choices, sealed before any price was read.</p>
+
+<h2>The screen</h2>
+<p>A sealed screen read every session a figure on this page uses (760 sessions) for a move of 5% or more, a volume of 0 or none, and a close repeated three times. It flagged 2, each for a large move. One is inside a counted window: January 3, 2001, +5.01% by Yahoo Finance, the day the Federal Open Market Committee said: “The Federal Open Market Committee decided today to lower its target for the federal funds rate by 50 basis points to 6 percent.” (<a href="https://www.federalreserve.gov/boarddocs/press/general/2001/20010103/">Federal Reserve Board, press release, January 3, 2001</a>). The sealed rule checks such a session against a dated news report. A web search found dated reports of that day’s surge but none whose words give the S&amp;P 500’s move, and the one site we considered opening bars automated reading in its terms, so no report was read. Under the sealed rule a session with no report found is kept and counted. The other flagged session is outside the windows: 2008-11-20 (-6.71%).</p>
+
+<h2>How often did the window rise?</h2>
+<div class="tblwrap"><table>
+<tr><th>Series</th><th>Windows that rose</th><th>Share</th><th>Other spots (pooled)</th><th>Rank among the spots</th><th>p</th><th>Verdict</th></tr>
+<tr><td>S&amp;P 500, 1950 to 2025</td><td>58 of 76</td><td>76.3%</td><td>57.6%</td><td>1 of 241 (1 tied)</td><td>0.0083</td><td>ROSE MORE OFTEN THAN OTHER SEVEN-SESSION WINDOWS</td></tr>
+<tr><td>SPY, 1993 to 2025 (sensitivity)</td><td>23 of 33</td><td>69.7%</td><td>58.7%</td><td>29 of 241</td><td>0.2708</td><td>NO CLEAR GAP FROM OTHER WINDOWS</td></tr>
+</table></div>
+<p>The spots’ counts ran from 29 to 58 rising years of 76. The middle window changed +1.2%, against +0.4% for the middle window at the other spots; the average window changed +1.2%. The best window was December 2008; the lowest, December 1999. Over every seven-session stretch in the record, not only these spots, 57.9% rose (described, not tested).</p>
+<p>SPY’s shorter record, 33 windows, gives no clear gap: with that few years only a large gap could show. The main count, sealed before any price was read, is the S&amp;P 500’s.</p>
+
+<h2>After the years the window failed</h2>
+<p>The window failed in 18 years, every one named below. 2025 has no full year after it yet, so 17 enter the two tests.</p>
+<div class="tblwrap"><table>
+<tr><th>Test</th><th>After failed windows</th><th>After windows that rose</th><th>p</th><th>Verdict</th></tr>
+<tr><td>Higher 250 sessions later</td><td>13 of 17</td><td>40 of 58</td><td>0.761</td><td>NO CLEAR GAP AFTER FAILED WINDOWS</td></tr>
+<tr><td>A fall of 10% or more within those 250 sessions</td><td>4 of 17</td><td>22 of 58</td><td>0.391</td><td>NO CLEAR GAP AFTER FAILED WINDOWS</td></tr>
+</table></div>
+<p>Described, not tested: to the last close of January, the S&amp;P 500 was higher after 10 of 18 failed windows and 35 of 58 others; over 250 sessions the middle change was +7.9% after failed windows and +11.4% after the others; a fall of 20% or more came after 1 of 17 failed windows and 10 of 58 others.</p>
+<div class="tblwrap"><table>
+<tr><th>Window (December of)</th><th>Window</th><th>To January end</th><th>A year after</th><th>Lowest close within the year</th><th>Fall of 10%</th><th>Fall of 20%</th></tr>
+<tr><td>1955</td><td>-0.9%</td><td>-2.6%</td><td>+2.7%</td><td>-4.2%</td><td>No</td><td>No</td></tr>
+<tr><td>1966</td><td>-1.4%</td><td>+7.5%</td><td>+19.3%</td><td>+1.3%</td><td>No</td><td>No</td></tr>
+<tr><td>1968</td><td>-1.2%</td><td>-0.9%</td><td>-10.1%</td><td>-14.2%</td><td>Yes</td><td>No</td></tr>
+<tr><td>1977</td><td>-0.3%</td><td>-4.6%</td><td>+2.8%</td><td>-7.1%</td><td>No</td><td>No</td></tr>
+<tr><td>1979</td><td>-2.2%</td><td>+8.5%</td><td>+28.6%</td><td>-6.7%</td><td>No</td><td>No</td></tr>
+<tr><td>1981</td><td>-1.8%</td><td>+0.3%</td><td>+16.9%</td><td>-14.7%</td><td>Yes</td><td>No</td></tr>
+<tr><td>1984</td><td>-0.6%</td><td>+9.2%</td><td>+28.4%</td><td>-0.5%</td><td>No</td><td>No</td></tr>
+<tr><td>1990</td><td>-3.0%</td><td>+6.8%</td><td>+29.0%</td><td>-3.2%</td><td>No</td><td>No</td></tr>
+<tr><td>1992</td><td>-1.1%</td><td>+1.0%</td><td>+7.9%</td><td>-1.2%</td><td>No</td><td>No</td></tr>
+<tr><td>1993</td><td>-0.1%</td><td>+3.2%</td><td>-1.6%</td><td>-6.0%</td><td>No</td><td>No</td></tr>
+<tr><td>1999</td><td>-4.0%</td><td>-0.4%</td><td>-5.7%</td><td>-9.6%</td><td>No</td><td>No</td></tr>
+<tr><td>2004</td><td>-1.8%</td><td>-0.6%</td><td>+5.1%</td><td>-4.3%</td><td>No</td><td>No</td></tr>
+<tr><td>2007</td><td>-2.5%</td><td>-4.7%</td><td>-38.5%</td><td>-48.0%</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>2014</td><td>-3.0%</td><td>-1.3%</td><td>+1.2%</td><td>-7.6%</td><td>No</td><td>No</td></tr>
+<tr><td>2015</td><td>-2.3%</td><td>-3.8%</td><td>+11.0%</td><td>-9.3%</td><td>No</td><td>No</td></tr>
+<tr><td>2023</td><td>-0.9%</td><td>+3.0%</td><td>+25.0%</td><td>-0.3%</td><td>No</td><td>No</td></tr>
+<tr><td>2024</td><td>-0.5%</td><td>+1.7%</td><td>+16.1%</td><td>-16.1%</td><td>Yes</td><td>No</td></tr>
+<tr><td>2025</td><td>-0.1%</td><td>+0.5%</td><td></td><td></td><td></td><td></td></tr>
+</table></div>
+<h3>The years named in the video (described, not tested)</h3>
+<p>Jeff Hirsch named years after failed windows in the video. On this record, each one followed a failed window: 9 of 9.</p>
+<div class="tblwrap"><table>
+<tr><th>Year named</th><th>Window (December of)</th><th>Window change</th><th>A year after</th></tr>
+<tr><td>1994</td><td>1993</td><td>-0.1%</td><td>-1.6%</td></tr>
+<tr><td>2000</td><td>1999</td><td>-4.0%</td><td>-5.7%</td></tr>
+<tr><td>2005</td><td>2004</td><td>-1.8%</td><td>+5.1%</td></tr>
+<tr><td>2008</td><td>2007</td><td>-2.5%</td><td>-38.5%</td></tr>
+<tr><td>2015</td><td>2014</td><td>-3.0%</td><td>+1.2%</td></tr>
+<tr><td>2016</td><td>2015</td><td>-2.3%</td><td>+11.0%</td></tr>
+<tr><td>2024</td><td>2023</td><td>-0.9%</td><td>+25.0%</td></tr>
+<tr><td>2025</td><td>2024</td><td>-0.5%</td><td>+16.1%</td></tr>
+<tr><td>2026</td><td>2025</td><td>-0.1%</td><td></td></tr>
+</table></div>
+<h2>Years that came in well below the high</h2>
+<p>In 18 years the start close was 8% or more below the highest close of the year before. The window rose in 14 of 18 of them, against 44 of 58 other years: NO CLEAR GAP (p = 1.000). At the December 11, 2026 close the S&amp;P 500 was 9.6% below its highest close of the past 250 sessions: outside the count, and not the window’s start, which has not happened.</p>
+
+<h2>Checks on the method</h2>
+<p>Before any result was read, the run fired 8 controls on made-up calendars and prices, each with a sealed answer to give. 8 of 8 gave it.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Control</th><th>Result</th><th>What it showed</th></tr>
+<tr><td>1 window dates</td><td>passed</td><td>1999 start 1999-12-23 sessions 1999-12-24..2000-01-04; 2000 ends 2001-01-04; 1950 has a Saturday 1950-12-30</td></tr>
+<tr><td>2 planted rise</td><td>passed</td><td>k 76 of 76, slots 36-59, p 0.0000, ROSE MORE OFTEN THAN OTHER SEVEN-SESSION WINDOWS</td></tr>
+<tr><td>3 planted fall</td><td>passed</td><td>k 0 of 76, p 0.0000, ROSE LESS OFTEN THAN OTHER SEVEN-SESSION WINDOWS</td></tr>
+<tr><td>4 no pattern</td><td>passed</td><td>k 42 of 76, slots 36-58, p 0.3500, NO CLEAR GAP FROM OTHER WINDOWS</td></tr>
+<tr><td>5 planted fall after failed windows</td><td>passed</td><td>failed 41: up250 0.56 vs 0.86 p 0.0078; drop10 0.46 vs 0.11 p 0.0016</td></tr>
+<tr><td>6 too few</td><td>passed</td><td>8 failed -&gt; TOO FEW TO JUDGE; 9 below -&gt; TOO FEW TO JUDGE</td></tr>
+<tr><td>7 flat window fails</td><td>passed</td><td>end = start counts as failed; a cent up counts as rose</td></tr>
+<tr><td>8 unfinished span left out</td><td>passed</td><td>end+250 = 50 -&gt; done False; one earlier -&gt; done True</td></tr>
+</table></div>
+<p>On the real calendar, before any count: 19,359 sessions from January 3, 1950 to December 11, 2026; 76 of 76 years have their five December and two January sessions (0 missing), 0 closes are empty, and 0 rows were dropped as unfinished on the read day.</p>
+
+<h2>What this cannot settle</h2>
+<ul>
+  <li>This year. The December 2026 window starts at the December 23 close and ends at the January 5, 2027 close; none of it has happened, and it is outside the count.</li>
+  <li>The cause. A count is not a cause: the record does not say why the window rose more often, and it does not sort years by what drove them.</li>
+  <li>The claim’s reach. The Almanac calls a failed window a warning sign, not a trading strategy; this page tests only how often the window rose and what followed failed windows by its own measures (a year later, a fall of 10%).</li>
+  <li>Andrew Arons’s reasons. Earnings and the year’s gain are not tested; “the last week of the year” is not the Almanac’s window.</li>
+  <li>Overlap. The comparison spots overlap one another and so do the years that follow; the rank test respects that, the pooled share does not.</li>
+  <li>Small numbers. Only 17 failed windows have a full year after them. No clear gap means this record cannot tell the two apart; it does not mean they are the same.</li>
+  <li>Our choices. Another window length, another year length or another cut would give other counts.</li>
+  <li>Closes only. Lows during the day are not read, and dividends are not counted.</li>
+  <li>One source. Prices are Yahoo Finance (finance.yahoo.com), daily closes, one source, not cross-checked against a second source.</li>
+  <li>Not advice. No fees, taxes or trading are modelled, and nothing here is a reason to buy or sell anything.</li>
+</ul>
+<p>A second price source could confirm the closes; a longer record comes only with time.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per counted window, every one named: 76 windows, December 1950 to January 2026.</p>
+<p><a href="a49-santa-claus-window-counted.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Window (December of)</th><th>Start (close before)</th><th>First session</th><th>End (seventh session)</th><th>Start close</th><th>End close</th><th>Window change (%)</th><th>Rose</th><th>Below the year high (%)</th><th>8% or more below</th><th>January end</th><th>To January end (%)</th><th>A year after (%)</th><th>Lowest close within the year (%)</th><th>Lowest close on</th><th>Fall of 10% within the year</th><th>Fall of 20% within the year</th></tr><tr><td class="dim">1</td><td>1950</td><td>1950-12-21</td><td>1950-12-22</td><td>1951-01-03</td><td>19.98</td><td>20.69</td><td>3.554</td><td>Yes</td><td>-1.673</td><td>No</td><td>1951-01-31</td><td>4.688</td><td>15.611</td><td>0.773</td><td>1951-01-10</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">2</td><td>1951</td><td>1951-12-21</td><td>1951-12-24</td><td>1952-01-03</td><td>23.51</td><td>23.88</td><td>1.574</td><td>Yes</td><td>-1.426</td><td>No</td><td>1952-01-31</td><td>1.089</td><td>11.642</td><td>-3.308</td><td>1952-02-20</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">3</td><td>1952</td><td>1952-12-23</td><td>1952-12-24</td><td>1953-01-05</td><td>26.19</td><td>26.66</td><td>1.795</td><td>Yes</td><td>-0.418</td><td>No</td><td>1953-01-30</td><td>-1.050</td><td>-6.414</td><td>-14.816</td><td>1953-09-14</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">4</td><td>1953</td><td>1953-12-23</td><td>1953-12-24</td><td>1954-01-05</td><td>24.69</td><td>25.10</td><td>1.661</td><td>Yes</td><td>-7.389</td><td>No</td><td>1954-01-29</td><td>3.904</td><td>43.347</td><td>-1.195</td><td>1954-01-11</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">5</td><td>1954</td><td>1954-12-23</td><td>1954-12-27</td><td>1955-01-04</td><td>35.37</td><td>36.42</td><td>2.969</td><td>Yes</td><td>-1.531</td><td>No</td><td>1955-01-31</td><td>0.577</td><td>24.876</td><td>-5.052</td><td>1955-01-17</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">6</td><td>1955</td><td>1955-12-22</td><td>1955-12-23</td><td>1956-01-04</td><td>45.41</td><td>45.00</td><td>-0.903</td><td>No</td><td>-2.155</td><td>No</td><td>1956-01-31</td><td>-2.622</td><td>2.667</td><td>-4.200</td><td>1956-01-23</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">7</td><td>1956</td><td>1956-12-20</td><td>1956-12-21</td><td>1957-01-03</td><td>46.07</td><td>46.60</td><td>1.150</td><td>Yes</td><td>-7.192</td><td>No</td><td>1957-01-31</td><td>-4.034</td><td>-14.185</td><td>-16.352</td><td>1957-10-22</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">8</td><td>1957</td><td>1957-12-23</td><td>1957-12-24</td><td>1958-01-03</td><td>39.48</td><td>40.87</td><td>3.521</td><td>Yes</td><td>-19.642</td><td>Yes</td><td>1958-01-31</td><td>2.031</td><td>35.087</td><td>-1.223</td><td>1958-01-10</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">9</td><td>1958</td><td>1958-12-22</td><td>1958-12-23</td><td>1959-01-05</td><td>53.71</td><td>55.66</td><td>3.631</td><td>Yes</td><td>-0.813</td><td>No</td><td>1959-01-30</td><td>-0.377</td><td>7.384</td><td>-3.737</td><td>1959-02-09</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">10</td><td>1959</td><td>1959-12-23</td><td>1959-12-24</td><td>1960-01-05</td><td>58.96</td><td>60.39</td><td>2.425</td><td>Yes</td><td>-2.883</td><td>No</td><td>1960-01-29</td><td>-7.915</td><td>-3.775</td><td>-13.562</td><td>1960-10-25</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">11</td><td>1960</td><td>1960-12-22</td><td>1960-12-23</td><td>1961-01-04</td><td>57.39</td><td>58.36</td><td>1.690</td><td>Yes</td><td>-4.968</td><td>No</td><td>1961-01-31</td><td>5.860</td><td>21.881</td><td>0.069</td><td>1961-01-06</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">12</td><td>1961</td><td>1961-12-21</td><td>1961-12-22</td><td>1962-01-03</td><td>70.86</td><td>71.13</td><td>0.381</td><td>Yes</td><td>-2.450</td><td>No</td><td>1962-01-31</td><td>-3.219</td><td>-11.289</td><td>-26.445</td><td>1962-06-26</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">13</td><td>1962</td><td>1962-12-21</td><td>1962-12-24</td><td>1963-01-03</td><td>62.64</td><td>63.72</td><td>1.724</td><td>Yes</td><td>-12.624</td><td>Yes</td><td>1963-01-31</td><td>3.892</td><td>18.377</td><td>0.596</td><td>1963-03-01</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">14</td><td>1963</td><td>1963-12-23</td><td>1963-12-24</td><td>1964-01-03</td><td>73.81</td><td>75.50</td><td>2.290</td><td>Yes</td><td>-1.244</td><td>No</td><td>1964-01-31</td><td>2.040</td><td>11.656</td><td>0.225</td><td>1964-01-06</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">15</td><td>1964</td><td>1964-12-23</td><td>1964-12-24</td><td>1965-01-05</td><td>84.15</td><td>84.63</td><td>0.570</td><td>Yes</td><td>-2.469</td><td>No</td><td>1965-01-29</td><td>3.462</td><td>9.217</td><td>-3.580</td><td>1965-06-28</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">16</td><td>1965</td><td>1965-12-23</td><td>1965-12-27</td><td>1966-01-04</td><td>92.19</td><td>92.26</td><td>0.076</td><td>Yes</td><td>-0.475</td><td>No</td><td>1966-01-31</td><td>0.672</td><td>-12.931</td><td>-20.659</td><td>1966-10-07</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">17</td><td>1966</td><td>1966-12-22</td><td>1966-12-23</td><td>1967-01-04</td><td>81.69</td><td>80.55</td><td>-1.396</td><td>No</td><td>-13.151</td><td>Yes</td><td>1967-01-31</td><td>7.523</td><td>19.317</td><td>1.304</td><td>1967-01-05</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">18</td><td>1967</td><td>1967-12-21</td><td>1967-12-22</td><td>1968-01-03</td><td>95.38</td><td>95.67</td><td>0.304</td><td>Yes</td><td>-2.265</td><td>No</td><td>1968-01-31</td><td>-3.585</td><td>8.226</td><td>-8.310</td><td>1968-03-05</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">19</td><td>1968</td><td>1968-12-23</td><td>1968-12-24</td><td>1969-01-03</td><td>105.21</td><td>103.99</td><td>-1.160</td><td>No</td><td>-2.916</td><td>No</td><td>1969-01-31</td><td>-0.942</td><td>-10.126</td><td>-14.223</td><td>1969-12-17</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">20</td><td>1969</td><td>1969-12-23</td><td>1969-12-24</td><td>1970-01-05</td><td>90.23</td><td>93.46</td><td>3.580</td><td>Yes</td><td>-15.006</td><td>Yes</td><td>1970-01-30</td><td>-9.031</td><td>-1.477</td><td>-25.861</td><td>1970-05-26</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">21</td><td>1970</td><td>1970-12-23</td><td>1970-12-24</td><td>1971-01-05</td><td>90.10</td><td>91.80</td><td>1.887</td><td>Yes</td><td>-3.595</td><td>No</td><td>1971-01-29</td><td>4.444</td><td>10.871</td><td>-1.786</td><td>1971-11-23</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">22</td><td>1971</td><td>1971-12-23</td><td>1971-12-27</td><td>1972-01-04</td><td>100.74</td><td>102.09</td><td>1.340</td><td>Yes</td><td>-3.847</td><td>No</td><td>1972-01-31</td><td>1.812</td><td>16.662</td><td>0.402</td><td>1972-01-26</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">23</td><td>1972</td><td>1972-12-20</td><td>1972-12-21</td><td>1973-01-03</td><td>115.95</td><td>119.57</td><td>3.122</td><td>Yes</td><td>-2.661</td><td>No</td><td>1973-01-31</td><td>-2.961</td><td>-18.416</td><td>-22.924</td><td>1973-12-05</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">24</td><td>1973</td><td>1973-12-21</td><td>1973-12-24</td><td>1974-01-03</td><td>93.54</td><td>99.80</td><td>6.692</td><td>Yes</td><td>-22.206</td><td>Yes</td><td>1974-01-31</td><td>-3.236</td><td>-32.705</td><td>-37.595</td><td>1974-10-03</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">25</td><td>1974</td><td>1974-12-23</td><td>1974-12-24</td><td>1975-01-03</td><td>65.96</td><td>70.71</td><td>7.201</td><td>Yes</td><td>-33.908</td><td>Yes</td><td>1975-01-31</td><td>8.867</td><td>26.955</td><td>-0.948</td><td>1975-01-08</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">26</td><td>1975</td><td>1975-12-23</td><td>1975-12-24</td><td>1976-01-05</td><td>88.73</td><td>92.58</td><td>4.339</td><td>Yes</td><td>-7.196</td><td>No</td><td>1976-01-30</td><td>8.944</td><td>15.446</td><td>1.026</td><td>1976-01-06</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">27</td><td>1976</td><td>1976-12-23</td><td>1976-12-27</td><td>1977-01-04</td><td>104.84</td><td>105.70</td><td>0.820</td><td>Yes</td><td>-2.773</td><td>No</td><td>1977-01-31</td><td>-3.472</td><td>-10.028</td><td>-14.182</td><td>1977-11-02</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">28</td><td>1977</td><td>1977-12-22</td><td>1977-12-23</td><td>1978-01-04</td><td>93.80</td><td>93.52</td><td>-0.299</td><td>No</td><td>-12.712</td><td>Yes</td><td>1978-01-31</td><td>-4.566</td><td>2.769</td><td>-7.079</td><td>1978-03-06</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">29</td><td>1978</td><td>1978-12-21</td><td>1978-12-22</td><td>1979-01-03</td><td>94.71</td><td>97.80</td><td>3.263</td><td>Yes</td><td>-11.478</td><td>Yes</td><td>1979-01-31</td><td>2.178</td><td>10.266</td><td>-1.708</td><td>1979-02-27</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">30</td><td>1979</td><td>1979-12-21</td><td>1979-12-24</td><td>1980-01-03</td><td>107.59</td><td>105.22</td><td>-2.203</td><td>No</td><td>-3.307</td><td>No</td><td>1980-01-31</td><td>8.496</td><td>28.616</td><td>-6.653</td><td>1980-03-27</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">31</td><td>1980</td><td>1980-12-23</td><td>1980-12-24</td><td>1981-01-05</td><td>135.30</td><td>137.97</td><td>1.973</td><td>Yes</td><td>-3.715</td><td>No</td><td>1981-01-30</td><td>-6.103</td><td>-11.358</td><td>-18.265</td><td>1981-09-25</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">32</td><td>1981</td><td>1981-12-23</td><td>1981-12-24</td><td>1982-01-05</td><td>122.31</td><td>120.05</td><td>-1.848</td><td>No</td><td>-11.447</td><td>Yes</td><td>1982-01-29</td><td>0.292</td><td>16.893</td><td>-14.686</td><td>1982-08-12</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">33</td><td>1982</td><td>1982-12-23</td><td>1982-12-27</td><td>1983-01-04</td><td>139.72</td><td>141.36</td><td>1.174</td><td>Yes</td><td>-2.307</td><td>No</td><td>1983-01-31</td><td>2.787</td><td>16.624</td><td>-0.983</td><td>1983-01-24</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">34</td><td>1983</td><td>1983-12-22</td><td>1983-12-23</td><td>1984-01-04</td><td>163.53</td><td>166.78</td><td>1.987</td><td>Yes</td><td>-5.282</td><td>No</td><td>1984-01-31</td><td>-2.021</td><td>-0.312</td><td>-11.368</td><td>1984-07-24</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">35</td><td>1984</td><td>1984-12-21</td><td>1984-12-24</td><td>1985-01-03</td><td>165.51</td><td>164.57</td><td>-0.568</td><td>No</td><td>-2.875</td><td>No</td><td>1985-01-31</td><td>9.151</td><td>28.383</td><td>-0.541</td><td>1985-01-04</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">36</td><td>1985</td><td>1985-12-23</td><td>1985-12-24</td><td>1986-01-03</td><td>208.57</td><td>210.88</td><td>1.108</td><td>Yes</td><td>-1.627</td><td>No</td><td>1986-01-31</td><td>0.427</td><td>15.407</td><td>-3.504</td><td>1986-01-22</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">37</td><td>1986</td><td>1986-12-23</td><td>1986-12-24</td><td>1987-01-05</td><td>246.34</td><td>252.19</td><td>2.375</td><td>Yes</td><td>-3.016</td><td>No</td><td>1987-01-30</td><td>8.680</td><td>-1.717</td><td>-11.210</td><td>1987-12-04</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">38</td><td>1987</td><td>1987-12-23</td><td>1987-12-24</td><td>1988-01-05</td><td>253.16</td><td>258.63</td><td>2.161</td><td>Yes</td><td>-24.827</td><td>Yes</td><td>1988-01-29</td><td>-0.603</td><td>8.031</td><td>-6.186</td><td>1988-01-20</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">39</td><td>1988</td><td>1988-12-22</td><td>1988-12-23</td><td>1989-01-04</td><td>276.87</td><td>279.43</td><td>0.925</td><td>Yes</td><td>-2.394</td><td>No</td><td>1989-01-31</td><td>6.456</td><td>26.472</td><td>0.208</td><td>1989-01-05</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">40</td><td>1989</td><td>1989-12-21</td><td>1989-12-22</td><td>1990-01-03</td><td>344.78</td><td>358.76</td><td>4.055</td><td>Yes</td><td>-4.175</td><td>No</td><td>1990-01-31</td><td>-8.273</td><td>-8.373</td><td>-17.644</td><td>1990-10-11</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">41</td><td>1990</td><td>1990-12-21</td><td>1990-12-24</td><td>1991-01-03</td><td>331.75</td><td>321.91</td><td>-2.966</td><td>No</td><td>-10.083</td><td>Yes</td><td>1991-01-31</td><td>6.840</td><td>28.962</td><td>-3.237</td><td>1991-01-09</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">42</td><td>1991</td><td>1991-12-23</td><td>1991-12-24</td><td>1992-01-03</td><td>396.82</td><td>419.34</td><td>5.675</td><td>Yes</td><td>-0.148</td><td>No</td><td>1992-01-31</td><td>-2.518</td><td>4.445</td><td>-5.924</td><td>1992-04-08</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">43</td><td>1992</td><td>1992-12-23</td><td>1992-12-24</td><td>1993-01-05</td><td>439.03</td><td>434.34</td><td>-1.068</td><td>No</td><td>-0.510</td><td>No</td><td>1993-01-29</td><td>1.022</td><td>7.897</td><td>-1.218</td><td>1993-01-08</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">44</td><td>1993</td><td>1993-12-23</td><td>1993-12-27</td><td>1994-01-04</td><td>467.38</td><td>466.89</td><td>-0.105</td><td>No</td><td>-0.452</td><td>No</td><td>1994-01-31</td><td>3.153</td><td>-1.632</td><td>-5.991</td><td>1994-04-04</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">45</td><td>1994</td><td>1994-12-22</td><td>1994-12-23</td><td>1995-01-04</td><td>459.68</td><td>460.71</td><td>0.224</td><td>Yes</td><td>-4.631</td><td>No</td><td>1995-01-31</td><td>2.108</td><td>33.691</td><td>-0.080</td><td>1995-01-05</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">46</td><td>1995</td><td>1995-12-21</td><td>1995-12-22</td><td>1996-01-03</td><td>610.49</td><td>621.32</td><td>1.774</td><td>Yes</td><td>-1.802</td><td>No</td><td>1996-01-31</td><td>2.366</td><td>21.804</td><td>-3.676</td><td>1996-01-10</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">47</td><td>1996</td><td>1996-12-23</td><td>1996-12-24</td><td>1997-01-03</td><td>746.92</td><td>748.03</td><td>0.149</td><td>Yes</td><td>-1.335</td><td>No</td><td>1997-01-31</td><td>5.097</td><td>29.786</td><td>-1.388</td><td>1997-04-11</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">48</td><td>1997</td><td>1997-12-23</td><td>1997-12-24</td><td>1998-01-05</td><td>939.13</td><td>977.07</td><td>4.040</td><td>Yes</td><td>-4.540</td><td>No</td><td>1998-01-30</td><td>0.329</td><td>25.808</td><td>-5.054</td><td>1998-01-09</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">49</td><td>1998</td><td>1998-12-23</td><td>1998-12-24</td><td>1999-01-05</td><td>1228.54</td><td>1244.78</td><td>1.322</td><td>Yes</td><td>0.000</td><td>No</td><td>1999-01-29</td><td>2.800</td><td>18.033</td><td>-2.618</td><td>1999-01-14</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">50</td><td>1999</td><td>1999-12-23</td><td>1999-12-27</td><td>2000-01-04</td><td>1458.34</td><td>1399.42</td><td>-4.040</td><td>No</td><td>0.000</td><td>No</td><td>2000-01-31</td><td>-0.354</td><td>-5.655</td><td>-9.624</td><td>2000-12-20</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">51</td><td>2000</td><td>2000-12-21</td><td>2000-12-22</td><td>2001-01-03</td><td>1274.86</td><td>1347.56</td><td>5.703</td><td>Yes</td><td>-16.537</td><td>Yes</td><td>2001-01-31</td><td>1.369</td><td>-13.556</td><td>-28.330</td><td>2001-09-21</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">52</td><td>2001</td><td>2001-12-21</td><td>2001-12-24</td><td>2002-01-03</td><td>1144.89</td><td>1165.27</td><td>1.780</td><td>Yes</td><td>-16.658</td><td>Yes</td><td>2002-01-31</td><td>-3.010</td><td>-24.496</td><td>-33.341</td><td>2002-10-09</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">53</td><td>2002</td><td>2002-12-23</td><td>2002-12-24</td><td>2003-01-03</td><td>897.38</td><td>908.59</td><td>1.249</td><td>Yes</td><td>-23.465</td><td>Yes</td><td>2003-01-31</td><td>-5.821</td><td>22.379</td><td>-11.871</td><td>2003-03-11</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">54</td><td>2003</td><td>2003-12-23</td><td>2003-12-24</td><td>2004-01-05</td><td>1096.02</td><td>1122.22</td><td>2.390</td><td>Yes</td><td>0.000</td><td>No</td><td>2004-01-30</td><td>0.794</td><td>7.993</td><td>-5.257</td><td>2004-08-12</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">55</td><td>2004</td><td>2004-12-23</td><td>2004-12-27</td><td>2005-01-04</td><td>1210.13</td><td>1188.05</td><td>-1.825</td><td>No</td><td>0.000</td><td>No</td><td>2005-01-31</td><td>-0.571</td><td>5.070</td><td>-4.255</td><td>2005-04-20</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">56</td><td>2005</td><td>2005-12-22</td><td>2005-12-23</td><td>2006-01-04</td><td>1268.12</td><td>1273.46</td><td>0.421</td><td>Yes</td><td>-0.363</td><td>No</td><td>2006-01-31</td><td>0.520</td><td>11.240</td><td>-3.908</td><td>2006-06-13</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">57</td><td>2006</td><td>2006-12-21</td><td>2006-12-22</td><td>2007-01-04</td><td>1418.30</td><td>1418.34</td><td>0.003</td><td>Yes</td><td>-0.616</td><td>No</td><td>2007-01-31</td><td>1.403</td><td>2.032</td><td>-3.118</td><td>2007-03-05</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">58</td><td>2007</td><td>2007-12-21</td><td>2007-12-24</td><td>2008-01-03</td><td>1484.46</td><td>1447.16</td><td>-2.513</td><td>No</td><td>-5.155</td><td>No</td><td>2008-01-31</td><td>-4.741</td><td>-38.456</td><td>-48.006</td><td>2008-11-20</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">59</td><td>2008</td><td>2008-12-23</td><td>2008-12-24</td><td>2009-01-05</td><td>863.16</td><td>927.45</td><td>7.448</td><td>Yes</td><td>-41.619</td><td>Yes</td><td>2009-01-30</td><td>-10.952</td><td>20.233</td><td>-27.055</td><td>2009-03-09</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">60</td><td>2009</td><td>2009-12-23</td><td>2009-12-24</td><td>2010-01-05</td><td>1120.59</td><td>1136.52</td><td>1.422</td><td>Yes</td><td>0.000</td><td>No</td><td>2010-01-29</td><td>-5.512</td><td>10.657</td><td>-10.025</td><td>2010-07-02</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">61</td><td>2010</td><td>2010-12-23</td><td>2010-12-27</td><td>2011-01-04</td><td>1256.77</td><td>1270.20</td><td>1.069</td><td>Yes</td><td>-0.164</td><td>No</td><td>2011-01-31</td><td>1.253</td><td>-0.992</td><td>-13.460</td><td>2011-10-03</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">62</td><td>2011</td><td>2011-12-22</td><td>2011-12-23</td><td>2012-01-04</td><td>1254.00</td><td>1277.30</td><td>1.858</td><td>Yes</td><td>-8.038</td><td>Yes</td><td>2012-01-31</td><td>2.749</td><td>14.254</td><td>0.040</td><td>2012-01-06</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">63</td><td>2012</td><td>2012-12-21</td><td>2012-12-24</td><td>2013-01-03</td><td>1430.15</td><td>1459.37</td><td>2.043</td><td>Yes</td><td>-2.430</td><td>No</td><td>2013-01-31</td><td>2.655</td><td>26.655</td><td>-0.152</td><td>2013-01-08</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">64</td><td>2013</td><td>2013-12-23</td><td>2013-12-24</td><td>2014-01-03</td><td>1827.99</td><td>1831.37</td><td>0.185</td><td>Yes</td><td>0.000</td><td>No</td><td>2014-01-31</td><td>-2.664</td><td>12.424</td><td>-4.886</td><td>2014-02-03</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">65</td><td>2014</td><td>2014-12-23</td><td>2014-12-24</td><td>2015-01-05</td><td>2082.17</td><td>2020.58</td><td>-2.958</td><td>No</td><td>0.000</td><td>No</td><td>2015-01-30</td><td>-1.266</td><td>1.156</td><td>-7.571</td><td>2015-08-25</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">66</td><td>2015</td><td>2015-12-23</td><td>2015-12-24</td><td>2016-01-05</td><td>2064.29</td><td>2016.71</td><td>-2.305</td><td>No</td><td>-3.122</td><td>No</td><td>2016-01-29</td><td>-3.792</td><td>11.014</td><td>-9.304</td><td>2016-02-11</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">67</td><td>2016</td><td>2016-12-22</td><td>2016-12-23</td><td>2017-01-04</td><td>2260.96</td><td>2270.75</td><td>0.433</td><td>Yes</td><td>-0.474</td><td>No</td><td>2017-01-31</td><td>0.358</td><td>18.719</td><td>-0.311</td><td>2017-01-19</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">68</td><td>2017</td><td>2017-12-21</td><td>2017-12-22</td><td>2018-01-03</td><td>2684.57</td><td>2713.06</td><td>1.061</td><td>Yes</td><td>-0.208</td><td>No</td><td>2018-01-31</td><td>4.082</td><td>-7.483</td><td>-13.341</td><td>2018-12-24</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">69</td><td>2018</td><td>2018-12-21</td><td>2018-12-24</td><td>2019-01-03</td><td>2416.62</td><td>2447.89</td><td>1.294</td><td>Yes</td><td>-17.543</td><td>Yes</td><td>2019-01-31</td><td>10.467</td><td>31.982</td><td>3.434</td><td>2019-01-04</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">70</td><td>2019</td><td>2019-12-23</td><td>2019-12-24</td><td>2020-01-03</td><td>3224.01</td><td>3234.85</td><td>0.336</td><td>Yes</td><td>0.000</td><td>No</td><td>2020-01-31</td><td>-0.288</td><td>15.370</td><td>-30.835</td><td>2020-03-23</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">71</td><td>2020</td><td>2020-12-23</td><td>2020-12-24</td><td>2021-01-05</td><td>3690.01</td><td>3726.86</td><td>0.999</td><td>Yes</td><td>-0.872</td><td>No</td><td>2021-01-29</td><td>-0.339</td><td>27.887</td><td>-0.339</td><td>2021-01-29</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">72</td><td>2021</td><td>2021-12-23</td><td>2021-12-27</td><td>2022-01-04</td><td>4725.79</td><td>4793.54</td><td>1.434</td><td>Yes</td><td>0.000</td><td>No</td><td>2022-01-31</td><td>-5.799</td><td>-20.223</td><td>-25.378</td><td>2022-10-12</td><td>Yes</td><td>Yes</td></tr>
+<tr><td class="dim">73</td><td>2022</td><td>2022-12-22</td><td>2022-12-23</td><td>2023-01-04</td><td>3822.39</td><td>3852.97</td><td>0.800</td><td>Yes</td><td>-20.310</td><td>Yes</td><td>2023-01-31</td><td>5.804</td><td>22.109</td><td>-1.165</td><td>2023-01-05</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">74</td><td>2023</td><td>2023-12-21</td><td>2023-12-22</td><td>2024-01-03</td><td>4746.75</td><td>4704.81</td><td>-0.884</td><td>No</td><td>-0.453</td><td>No</td><td>2024-01-31</td><td>2.994</td><td>25.013</td><td>-0.343</td><td>2024-01-04</td><td>No</td><td>No</td></tr>
+<tr><td class="dim">75</td><td>2024</td><td>2024-12-23</td><td>2024-12-24</td><td>2025-01-03</td><td>5974.07</td><td>5942.47</td><td>-0.529</td><td>No</td><td>-1.908</td><td>No</td><td>2025-01-31</td><td>1.650</td><td>16.148</td><td>-16.150</td><td>2025-04-08</td><td>Yes</td><td>No</td></tr>
+<tr><td class="dim">76</td><td>2025</td><td>2025-12-23</td><td>2025-12-24</td><td>2026-01-05</td><td>6909.79</td><td>6902.05</td><td>-0.112</td><td>No</td><td>0.000</td><td>No</td><td>2026-01-30</td><td>0.536</td><td></td><td></td><td></td><td></td><td></td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>The window&#x27;s number, in date order</td></tr>
+<tr><td>Window (December of)</td><td>The year whose last five sessions open the window; its first two January sessions close it</td></tr>
+<tr><td>Start (close before)</td><td>The session whose close the window is measured from: the one just before its first session</td></tr>
+<tr><td>First session</td><td>The first of the seven sessions</td></tr>
+<tr><td>End (seventh session)</td><td>The session whose close ends the window</td></tr>
+<tr><td>Start close</td><td>The S&amp;P 500&#x27;s close on the start session, Yahoo Finance, no dividends</td></tr>
+<tr><td>End close</td><td>The S&amp;P 500&#x27;s close on the seventh session</td></tr>
+<tr><td>Window change (%)</td><td>End close against start close</td></tr>
+<tr><td>Rose</td><td>Yes if the end close is above the start close; No (Santa failed to call) if at or below</td></tr>
+<tr><td>Below the year high (%)</td><td>The start close against the highest close of the 250 sessions ending at the start (fewer in 1950)</td></tr>
+<tr><td>8% or more below</td><td>Yes if the start close was 8% or more below that high</td></tr>
+<tr><td>January end</td><td>The last session of the following January</td></tr>
+<tr><td>To January end (%)</td><td>The S&amp;P 500&#x27;s change from the window&#x27;s end to the last close of that January</td></tr>
+<tr><td>A year after (%)</td><td>The change from the window&#x27;s end to the close 250 sessions later; empty if those sessions have not passed</td></tr>
+<tr><td>Lowest close within the year (%)</td><td>The lowest close of those 250 sessions against the window&#x27;s end</td></tr>
+<tr><td>Lowest close on</td><td>The session of that lowest close</td></tr>
+<tr><td>Fall of 10% within the year</td><td>Yes if that lowest close was 10% or more below the window&#x27;s end</td></tr>
+<tr><td>Fall of 20% within the year</td><td>Yes if it was 20% or more below</td></tr>
+</table></div>
+
+<h2>This year’s window, and the next dates</h2>
+<p>By the Almanac’s own dates, this year’s window runs from the December 23, 2026 close to the January 5, 2027 close. It is outside the count. Three dates follow, from the calendars themselves: the Bureau of Labor Statistics lists its December 2026 jobs report for January 8, 2027 at 8:30 a.m. ET (<a href="https://www.bls.gov/schedule/news_release/empsit.htm">Bureau of Labor Statistics, release schedule</a>) and its December 2026 consumer price report for January 13, 2027 at 8:30 a.m. ET (<a href="https://www.bls.gov/schedule/news_release/cpi.htm">Bureau of Labor Statistics, release schedule</a>); the Federal Reserve lists “2027 FOMC Meetings January 26-27” (<a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve Board, meeting calendar</a>). A schedule can move. Nothing here forecasts any of it, or the market, and the count does not link it to a price.</p>
+
+<h2>Sources and checks</h2>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 12, 2026 from Yahoo’s chart data endpoint (query1.finance.yahoo.com), one answer for the S&amp;P 500 index and one for SPY, fingerprinted (S07 and S08). Readers can see the daily prices on Yahoo Finance’s history pages (<a href="https://finance.yahoo.com/quote/%5EGSPC/history">S&amp;P 500</a>, <a href="https://finance.yahoo.com/quote/SPY/history">SPY</a>). Prices: one source, not cross-checked against a second source.</p>
+<p>Data releases and schedules: the Bureau of Labor Statistics (bls.gov). Rate decisions and the meeting calendar: the Federal Reserve Board (federalreserve.gov). The claims: the Stock Trader’s Almanac video of December 9, 2026 (its description and its automatic captions) and the Schwab Network video of December 10, 2026 (its automatic captions), both on YouTube, read December 12, 2026, quoted and linked; none of either source’s figures enters the count.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>seven</td><td>7</td><td><code>seven</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>seventy-six</td><td>76</td><td><code>n</code></td><td>S02 key Q1.n</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>fifty-eight</td><td>58</td><td><code>k</code></td><td>S02 key Q1.k</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>nineteen fifty</td><td>1950</td><td><code>first_year</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>seven</td><td>7</td><td><code>seven</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">6</td><td>B01</td><td>two</td><td>2</td><td><code>two</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">7</td><td>B01</td><td>five</td><td>5</td><td><code>five</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">8</td><td>B01</td><td>seven</td><td>7</td><td><code>seven</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">9</td><td>B01</td><td>Jeff Hirsch</td><td>Jeff Hirsch</td><td><code>alm_who</code></td><td>S12 key almanac.who (named in the description)</td></tr>
+<tr><td class="fig">10</td><td>B01</td><td>If Santa Claus should fail to call, bears may come to Broad and Wall</td><td>If Santa Claus should fail to call, bears may come to Broad and Wall.</td><td><code>alm_line</code></td><td>S12 key almanac.line (the video description, verbatim)</td></tr>
+<tr><td class="fig">11</td><td>B01</td><td>December ninth</td><td>2026-12-09</td><td><code>alm_date</code></td><td>S12 key almanac.date</td></tr>
+<tr><td class="fig">12</td><td>B02</td><td>nine point six percent</td><td>9.6</td><td><code>now_below</code></td><td>S02 key secondaries.latest.below_high (x100, 1 dp; outside the count)</td></tr>
+<tr><td class="fig">13</td><td>B02</td><td>December eleventh</td><td>2026-12-11</td><td><code>last_date</code></td><td>S02 key secondaries.latest.date</td></tr>
+<tr><td class="fig">14</td><td>B02</td><td>three point seven percent</td><td>3.7</td><td><code>cpi_yoy</code></td><td>S12 key cpi.yoy</td></tr>
+<tr><td class="fig">15</td><td>B02</td><td>December tenth</td><td>2026-12-10</td><td><code>cpi_date</code></td><td>S12 key cpi.date</td></tr>
+<tr><td class="fig">16</td><td>B02</td><td>four to four and a quarter percent</td><td>4 to 4-1/4 percent</td><td><code>fed_range</code></td><td>S12 key fed_dec9.words</td></tr>
+<tr><td class="fig">17</td><td>B02</td><td>December ninth</td><td>2026-12-09</td><td><code>fed_date</code></td><td>S12 key fed_dec9.date</td></tr>
+<tr><td class="fig">18</td><td>B02</td><td>six thousand</td><td>-6000</td><td><code>jobs_change</code></td><td>S12 key jobs.change (a fall)</td></tr>
+<tr><td class="fig">19</td><td>B02</td><td>December fourth</td><td>2026-12-04</td><td><code>jobs_date</code></td><td>S12 key jobs.date</td></tr>
+<tr><td class="fig">20</td><td>B03</td><td>Andrew Arons</td><td>Andrew Arons</td><td><code>arons_who</code></td><td>S12 key arons.who (the video title)</td></tr>
+<tr><td class="fig">21</td><td>B03</td><td>December tenth</td><td>2026-12-10</td><td><code>arons_date</code></td><td>S12 key arons.date</td></tr>
+<tr><td class="fig">22</td><td>B04</td><td>two hundred forty</td><td>240</td><td><code>slots</code></td><td>S09 key SLOTS</td></tr>
+<tr><td class="fig">23</td><td>B04</td><td>seventh</td><td>7</td><td><code>seventh</code></td><td>S09 key windows (end = start + 7)</td></tr>
+<tr><td class="fig">24</td><td>B05</td><td>five point zero percent</td><td>5.0</td><td><code>flag_move</code></td><td>S04 key to_check[0].move_pct (1 dp; a rise)</td></tr>
+<tr><td class="fig">25</td><td>B05</td><td>January third, two thousand one</td><td>2001-01-03</td><td><code>flag_date</code></td><td>S04 key to_check[0].date</td></tr>
+<tr><td class="fig">26</td><td>B05</td><td>one</td><td>1</td><td><code>in_win</code></td><td>S04 key flagged_in_windows</td></tr>
+<tr><td class="fig">27</td><td>B05</td><td>January twenty twenty-six</td><td>2026-01</td><td><code>last_jan</code></td><td>S02 key rows[-1].end_date</td></tr>
+<tr><td class="fig">28</td><td>B05</td><td>nineteen fifty</td><td>1950</td><td><code>first_year</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">29</td><td>B05</td><td>seventy-six</td><td>76</td><td><code>n</code></td><td>S02 key Q1.n</td></tr>
+<tr><td class="fig">30</td><td>B05</td><td>nineteen fifty</td><td>1950</td><td><code>first_year</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">31</td><td>B06</td><td>rose more often than other seven-session windows</td><td>ROSE MORE OFTEN THAN OTHER SEVEN-SESSION WINDOWS</td><td><code>verdict1</code></td><td>S02 key Q1.verdict</td></tr>
+<tr><td class="fig">32</td><td>B06</td><td>zero point four percent</td><td>0.4</td><td><code>med_other</code></td><td>S02 key Q1.slot_median_change (x100, 1 dp)</td></tr>
+<tr><td class="fig">33</td><td>B06</td><td>one point two percent</td><td>1.2</td><td><code>med_chg</code></td><td>S02 key Q1.median_change (x100, 1 dp)</td></tr>
+<tr><td class="fig">34</td><td>B06</td><td>one</td><td>1</td><td><code>ties</code></td><td>S02 key Q1.ties (slots with the same count; rank 1)</td></tr>
+<tr><td class="fig">35</td><td>B06</td><td>fifty-eight percent</td><td>58</td><td><code>pooled</code></td><td>S02 key Q1.pooled_slot_share (x100, rounded)</td></tr>
+<tr><td class="fig">36</td><td>B06</td><td>seven</td><td>7</td><td><code>seven</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">37</td><td>B06</td><td>seventy-six percent</td><td>76</td><td><code>k_pct</code></td><td>S02 key Q1.share (x100, rounded)</td></tr>
+<tr><td class="fig">38</td><td>B06</td><td>seventy-six</td><td>76</td><td><code>n</code></td><td>S02 key Q1.n</td></tr>
+<tr><td class="fig">39</td><td>B06</td><td>fifty-eight</td><td>58</td><td><code>k</code></td><td>S02 key Q1.k</td></tr>
+<tr><td class="fig">40</td><td>B07</td><td>thirty-three</td><td>33</td><td><code>spy_n</code></td><td>S02 key S1_spy.n</td></tr>
+<tr><td class="fig">41</td><td>B07</td><td>no clear gap from other windows</td><td>NO CLEAR GAP FROM OTHER WINDOWS</td><td><code>spy_verdict</code></td><td>S02 key S1_spy.verdict</td></tr>
+<tr><td class="fig">42</td><td>B07</td><td>thirty-three</td><td>33</td><td><code>spy_n</code></td><td>S02 key S1_spy.n</td></tr>
+<tr><td class="fig">43</td><td>B07</td><td>twenty-three</td><td>23</td><td><code>spy_k</code></td><td>S02 key S1_spy.k</td></tr>
+<tr><td class="fig">44</td><td>B07</td><td>nineteen ninety-three</td><td>1993</td><td><code>spy_first</code></td><td>S02 key S1_spy.first_year</td></tr>
+<tr><td class="fig">45</td><td>B08</td><td>no clear gap after failed windows</td><td>NO CLEAR GAP AFTER FAILED WINDOWS</td><td><code>verdict2</code></td><td>S02 key Q2a.verdict and Q2b.verdict (the same)</td></tr>
+<tr><td class="fig">46</td><td>B08</td><td>fifty-eight</td><td>58</td><td><code>n_rose</code></td><td>S02 key Q2a.n_rose</td></tr>
+<tr><td class="fig">47</td><td>B08</td><td>twenty-two</td><td>22</td><td><code>d_rose</code></td><td>S02 key Q2b.k_rose</td></tr>
+<tr><td class="fig">48</td><td>B08</td><td>seventeen</td><td>17</td><td><code>n_failed</code></td><td>S02 key Q2a.n_failed</td></tr>
+<tr><td class="fig">49</td><td>B08</td><td>four</td><td>4</td><td><code>d_failed</code></td><td>S02 key Q2b.k_failed</td></tr>
+<tr><td class="fig">50</td><td>B08</td><td>ten percent</td><td>10</td><td><code>drop10</code></td><td>S09 key DROP10</td></tr>
+<tr><td class="fig">51</td><td>B08</td><td>fifty-eight</td><td>58</td><td><code>n_rose</code></td><td>S02 key Q2a.n_rose</td></tr>
+<tr><td class="fig">52</td><td>B08</td><td>forty</td><td>40</td><td><code>k_rose</code></td><td>S02 key Q2a.k_rose</td></tr>
+<tr><td class="fig">53</td><td>B08</td><td>seventeen</td><td>17</td><td><code>n_failed</code></td><td>S02 key Q2a.n_failed</td></tr>
+<tr><td class="fig">54</td><td>B08</td><td>thirteen</td><td>13</td><td><code>k_failed</code></td><td>S02 key Q2a.k_failed</td></tr>
+<tr><td class="fig">55</td><td>B08</td><td>seventeen</td><td>17</td><td><code>n_failed</code></td><td>S02 key Q2a.n_failed</td></tr>
+<tr><td class="fig">56</td><td>B08</td><td>eighteen</td><td>18</td><td><code>n_failed_all</code></td><td>S02 key secondaries.failed_years (count)</td></tr>
+<tr><td class="fig">57</td><td>B09</td><td>December twenty twenty-three</td><td>2023</td><td><code>best_year</code></td><td>S02 key secondaries.hirsch.window_year</td></tr>
+<tr><td class="fig">58</td><td>B09</td><td>twenty-five percent</td><td>25</td><td><code>best_250</code></td><td>S02 key secondaries.hirsch highest ret250</td></tr>
+<tr><td class="fig">59</td><td>B09</td><td>December two thousand seven</td><td>2007</td><td><code>worst_year</code></td><td>S02 key secondaries.hirsch.window_year</td></tr>
+<tr><td class="fig">60</td><td>B09</td><td>thirty-eight point five percent</td><td>38.5</td><td><code>worst_250</code></td><td>S02 key secondaries.hirsch lowest ret250 (a fall)</td></tr>
+<tr><td class="fig">61</td><td>B09</td><td>nine</td><td>9</td><td><code>hirsch_n</code></td><td>S02 key secondaries.hirsch (all failed)</td></tr>
+<tr><td class="fig">62</td><td>B09</td><td>nineteen ninety-four, two thousand, two thousand five, two thousand eight, twenty fifteen, twenty sixteen, twenty twenty-four, twenty twenty-five and this year</td><td>[1994, 2000, 2005, 2008, 2015, 2016, 2024, 2025, 2026]</td><td><code>hirsch_years</code></td><td>S01 key section 7 (Hirsch&#x27;s named years)</td></tr>
+<tr><td class="fig">63</td><td>B10</td><td>nine point six percent</td><td>9.6</td><td><code>now_below</code></td><td>S02 key secondaries.latest.below_high (x100, 1 dp; outside the count)</td></tr>
+<tr><td class="fig">64</td><td>B10</td><td>no clear gap</td><td>NO CLEAR GAP</td><td><code>verdict3</code></td><td>S02 key Q3.verdict</td></tr>
+<tr><td class="fig">65</td><td>B10</td><td>fifty-eight</td><td>58</td><td><code>n_other</code></td><td>S02 key Q3.n_other</td></tr>
+<tr><td class="fig">66</td><td>B10</td><td>forty-four</td><td>44</td><td><code>k_other</code></td><td>S02 key Q3.k_other</td></tr>
+<tr><td class="fig">67</td><td>B10</td><td>fourteen</td><td>14</td><td><code>k_below</code></td><td>S02 key Q3.k_below</td></tr>
+<tr><td class="fig">68</td><td>B10</td><td>eighteen</td><td>18</td><td><code>n_below</code></td><td>S02 key Q3.n_below</td></tr>
+<tr><td class="fig">69</td><td>B10</td><td>eight percent</td><td>8</td><td><code>cut</code></td><td>S09 key CUT</td></tr>
+<tr><td class="fig">70</td><td>B12</td><td>January twenty-sixth and twenty-seventh</td><td>2027-01-26/27</td><td><code>fomc_next</code></td><td>S12 key fomc_next.words</td></tr>
+<tr><td class="fig">71</td><td>B12</td><td>January thirteenth</td><td>2027-01-13</td><td><code>cpi_next</code></td><td>S12 key cpi_next.date</td></tr>
+<tr><td class="fig">72</td><td>B12</td><td>January eighth</td><td>2027-01-08</td><td><code>jobs_next</code></td><td>S12 key jobs_next.date</td></tr>
+<tr><td class="fig">73</td><td>B12</td><td>January fifth</td><td>2027-01-05</td><td><code>win_end</code></td><td>S12 key almanac.dates_words (the close on the 5th)</td></tr>
+<tr><td class="fig">74</td><td>B12</td><td>December twenty-third</td><td>2026-12-23</td><td><code>win_start</code></td><td>S12 key almanac.dates_words (the close on the 23rd)</td></tr>
+<tr><td class="fig">75</td><td>Planned for the screen; placed from the final cut at the build</td><td>Stock Trader’s Almanac, video description · Dec 9, 2026</td><td>2026-12-09</td><td><code>alm_date</code></td><td>S12 key almanac.date</td></tr>
+<tr><td class="fig">76</td><td>Planned for the screen; placed from the final cut at the build</td><td>Last 5 sessions of December + first 2 of January</td><td>5, 2</td><td><code>five + two</code></td><td>S12 key almanac.window_words</td></tr>
+<tr><td class="fig">77</td><td>Planned for the screen; placed from the final cut at the build</td><td>58 of 76</td><td>58, 76</td><td><code>k + n</code></td><td>S02 key Q1.k; S02 key Q1.n</td></tr>
+<tr><td class="fig">78</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 4 · November jobs: -6,000, essentially unchanged</td><td>-6000, 2026-12-04</td><td><code>jobs_change + jobs_date</code></td><td>S12 key jobs.change (a fall); S12 key jobs.date</td></tr>
+<tr><td class="fig">79</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 9 · Fed raised its range to 4 to 4-1/4 percent</td><td>4 to 4-1/4 percent, 2026-12-09</td><td><code>fed_range + fed_date</code></td><td>S12 key fed_dec9.words; S12 key fed_dec9.date</td></tr>
+<tr><td class="fig">80</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10 · consumer prices up 3.7% in a year</td><td>3.7, 2026-12-10</td><td><code>cpi_yoy + cpi_date</code></td><td>S12 key cpi.yoy; S12 key cpi.date</td></tr>
+<tr><td class="fig">81</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 11 · S&amp;P 500 9.6% below its year high</td><td>9.6, 2026-12-11</td><td><code>now_below + last_date</code></td><td>S02 key secondaries.latest.below_high (x100, 1 dp; outside the count); S02 key secondaries.latest.date</td></tr>
+<tr><td class="fig">82</td><td>Planned for the screen; placed from the final cut at the build</td><td>Andrew Arons, Schwab Network · Dec 10, 2026 · captions</td><td>2026-12-10</td><td><code>arons_date</code></td><td>S12 key arons.date</td></tr>
+<tr><td class="fig">83</td><td>Planned for the screen; placed from the final cut at the build</td><td>The same window, slid to 240 other spots a year</td><td>240</td><td><code>slots</code></td><td>S09 key SLOTS</td></tr>
+<tr><td class="fig">84</td><td>Planned for the screen; placed from the final cut at the build</td><td>S&amp;P 500 index since Jan 1950 · 76 windows</td><td>1,950, 76</td><td><code>first_year + n</code></td><td>S02 key first; S02 key Q1.n</td></tr>
+<tr><td class="fig">85</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jan 3, 2001: +5.0% · no report read, kept</td><td>2001-01-03, 5.0</td><td><code>flag_date + flag_move</code></td><td>S04 key to_check[0].date; S04 key to_check[0].move_pct (1 dp; a rise)</td></tr>
+<tr><td class="fig">86</td><td>Planned for the screen; placed from the final cut at the build</td><td>58 of 76</td><td>58, 76</td><td><code>k + n</code></td><td>S02 key Q1.k; S02 key Q1.n</td></tr>
+<tr><td class="fig">87</td><td>Planned for the screen; placed from the final cut at the build</td><td>76% of windows · 58% elsewhere in the year</td><td>76, 58</td><td><code>k_pct + pooled</code></td><td>S02 key Q1.share (x100, rounded); S02 key Q1.pooled_slot_share (x100, rounded)</td></tr>
+<tr><td class="fig">88</td><td>Planned for the screen; placed from the final cut at the build</td><td>No other spot rose more often · 1 tied</td><td>1</td><td><code>ties</code></td><td>S02 key Q1.ties (slots with the same count; rank 1)</td></tr>
+<tr><td class="fig">89</td><td>Planned for the screen; placed from the final cut at the build</td><td>Middle window: +1.2% · elsewhere +0.4%</td><td>1.2, 0.4</td><td><code>med_chg + med_other</code></td><td>S02 key Q1.median_change (x100, 1 dp); S02 key Q1.slot_median_change (x100, 1 dp)</td></tr>
+<tr><td class="fig">90</td><td>Planned for the screen; placed from the final cut at the build</td><td>23 of 33</td><td>23, 33</td><td><code>spy_k + spy_n</code></td><td>S02 key S1_spy.k; S02 key S1_spy.n</td></tr>
+<tr><td class="fig">91</td><td>Planned for the screen; placed from the final cut at the build</td><td>SPY fund, windows since 1993</td><td>1,993</td><td><code>spy_first</code></td><td>S02 key S1_spy.first_year</td></tr>
+<tr><td class="fig">92</td><td>Planned for the screen; placed from the final cut at the build</td><td>18 failed windows · 17 with a full year after</td><td>18, 17</td><td><code>n_failed_all + n_failed</code></td><td>S02 key secondaries.failed_years (count); S02 key Q2a.n_failed</td></tr>
+<tr><td class="fig">93</td><td>Planned for the screen; placed from the final cut at the build</td><td>13 of 17</td><td>13, 17</td><td><code>k_failed + n_failed</code></td><td>S02 key Q2a.k_failed; S02 key Q2a.n_failed</td></tr>
+<tr><td class="fig">94</td><td>Planned for the screen; placed from the final cut at the build</td><td>After windows that rose: 40 of 58</td><td>40, 58</td><td><code>k_rose + n_rose</code></td><td>S02 key Q2a.k_rose; S02 key Q2a.n_rose</td></tr>
+<tr><td class="fig">95</td><td>Planned for the screen; placed from the final cut at the build</td><td>4 of 17</td><td>4, 17</td><td><code>d_failed + n_failed</code></td><td>S02 key Q2b.k_failed; S02 key Q2a.n_failed</td></tr>
+<tr><td class="fig">96</td><td>Planned for the screen; placed from the final cut at the build</td><td>A 10% fall within the year, after failures</td><td>10</td><td><code>drop10</code></td><td>S09 key DROP10</td></tr>
+<tr><td class="fig">97</td><td>Planned for the screen; placed from the final cut at the build</td><td>After windows that rose: 22 of 58</td><td>22, 58</td><td><code>d_rose + n_rose</code></td><td>S02 key Q2b.k_rose; S02 key Q2a.n_rose</td></tr>
+<tr><td class="fig">98</td><td>Planned for the screen; placed from the final cut at the build</td><td>Years Hirsch named: 1994, 2000, 2005, 2008, 2015</td><td>1,994, 2,000, 2,005, 2,008, 2,015, 2,016, 2,024, 2,025, 2,026</td><td><code>hirsch_years</code></td><td>S01 key section 7 (Hirsch&#x27;s named years)</td></tr>
+<tr><td class="fig">99</td><td>Planned for the screen; placed from the final cut at the build</td><td>2016, 2024, 2025, 2026</td><td>1,994, 2,000, 2,005, 2,008, 2,015, 2,016, 2,024, 2,025, 2,026</td><td><code>hirsch_years</code></td><td>S01 key section 7 (Hirsch&#x27;s named years)</td></tr>
+<tr><td class="fig">100</td><td>Planned for the screen; placed from the final cut at the build</td><td>Each came after a failed window: 9 of 9</td><td>9</td><td><code>hirsch_n</code></td><td>S02 key secondaries.hirsch (all failed)</td></tr>
+<tr><td class="fig">101</td><td>Planned for the screen; placed from the final cut at the build</td><td>After the Dec 2007 window: -38.5% in a year</td><td>2,007, 38.5</td><td><code>worst_year + worst_250</code></td><td>S02 key secondaries.hirsch.window_year; S02 key secondaries.hirsch lowest ret250 (a fall)</td></tr>
+<tr><td class="fig">102</td><td>Planned for the screen; placed from the final cut at the build</td><td>After the Dec 2023 window: +25% in a year</td><td>2,023, 25</td><td><code>best_year + best_250</code></td><td>S02 key secondaries.hirsch.window_year; S02 key secondaries.hirsch highest ret250</td></tr>
+<tr><td class="fig">103</td><td>Planned for the screen; placed from the final cut at the build</td><td>14 of 18</td><td>14, 18</td><td><code>k_below + n_below</code></td><td>S02 key Q3.k_below; S02 key Q3.n_below</td></tr>
+<tr><td class="fig">104</td><td>Planned for the screen; placed from the final cut at the build</td><td>Rose, in years 8%+ below the high</td><td>8</td><td><code>cut</code></td><td>S09 key CUT</td></tr>
+<tr><td class="fig">105</td><td>Planned for the screen; placed from the final cut at the build</td><td>Other years: 44 of 58</td><td>44, 58</td><td><code>k_other + n_other</code></td><td>S02 key Q3.k_other; S02 key Q3.n_other</td></tr>
+<tr><td class="fig">106</td><td>Planned for the screen; placed from the final cut at the build</td><td>8%+ below the high: no clear gap</td><td>8</td><td><code>cut</code></td><td>S09 key CUT</td></tr>
+<tr><td class="fig">107</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 11, 2026: 9.6% below · outside the count</td><td>2026-12-11, 9.6</td><td><code>last_date + now_below</code></td><td>S02 key secondaries.latest.date; S02 key secondaries.latest.below_high (x100, 1 dp; outside the count)</td></tr>
+<tr><td class="fig">108</td><td>Planned for the screen; placed from the final cut at the build</td><td>This year: close Dec 23 to close Jan 5</td><td>2026-12-23, 2027-01-05</td><td><code>win_start + win_end</code></td><td>S12 key almanac.dates_words (the close on the 23rd); S12 key almanac.dates_words (the close on the 5th)</td></tr>
+<tr><td class="fig">109</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jan 8 · BLS: December jobs</td><td>2027-01-08</td><td><code>jobs_next</code></td><td>S12 key jobs_next.date</td></tr>
+<tr><td class="fig">110</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jan 13 · BLS: consumer prices</td><td>2027-01-13</td><td><code>cpi_next</code></td><td>S12 key cpi_next.date</td></tr>
+<tr><td class="fig">111</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jan 26-27 · Fed meeting</td><td>2027-01-26/27</td><td><code>fomc_next</code></td><td>S12 key fomc_next.words</td></tr>
+<tr><td class="fig">112</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>0.0083</td><td><code>q1_p</code></td><td>S02 key Q1.p (shown, not spoken)</td></tr>
+<tr><td class="fig">113</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>58</td><td><code>slot_max</code></td><td>S02 key Q1.slot_max (shown)</td></tr>
+<tr><td class="fig">114</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>241</td><td><code>of</code></td><td>S02 key Q1.of (shown)</td></tr>
+<tr><td class="fig">115</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>0.761</td><td><code>q2a_p</code></td><td>S02 key Q2a.p (shown)</td></tr>
+<tr><td class="fig">116</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>0.391</td><td><code>q2b_p</code></td><td>S02 key Q2b.p (shown)</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the saved bytes, line endings as stored) lets you tell whether two copies are the same. Files S01 to S13 are the test and its news notes; S14 to S17 are working files for the film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>592b58ea60f8929cb9732f6fcba70b1c2a97a63c6b547a5500ead223c21bf519</code></td></tr>
+<tr><td>S02</td><td>Results</td><td><code>72a11014bf00530c64e11f7560e51180480c1fb105294cf84a308afb818a3019</code></td></tr>
+<tr><td>S03</td><td>Ledger as counted (one row per window)</td><td><code>5e099e58bc412fbe05a3303e21ae61a29bf087702f26e787942947e313ecaa89</code></td></tr>
+<tr><td>S04</td><td>Screen record</td><td><code>44f5f12fc609949bd3c1c17fef94019138c379b23584a4c64ad81fbec08094eb</code></td></tr>
+<tr><td>S05</td><td>News check of the one flagged session inside a window</td><td><code>e38c9219e3915efe37890fc2a52b820024b498966a06ab9b470e4873f6b56ca9</code></td></tr>
+<tr><td>S06</td><td>Method controls</td><td><code>7be61a17f59ab70baff03df575aef0838cd2288d2cdc76ab3cfa88e8ad057f48</code></td></tr>
+<tr><td>S07</td><td>Yahoo Finance answer for the S&amp;P 500, as saved</td><td><code>f309bd2fa69ba3a5df753b524fcde464323ae5a1e72fb581dd8e1a021158b193</code></td></tr>
+<tr><td>S08</td><td>Yahoo Finance answer for SPY, as saved</td><td><code>f8bcaa92f6658cf7b159b7381eff980cfd73c311488e335e8c7eb5cedd73f8c8</code></td></tr>
+<tr><td>S09</td><td>Shared rule code: the window, the slots, what followed, the distance from the high, the verdicts</td><td><code>97b6d7586511cfd7b68e89ae496ac649565aa1625df1769a646eedc7fa6b771f</code></td></tr>
+<tr><td>S10</td><td>Run code (calendar, screen, results, ledger)</td><td><code>d617275b9cb2609a7c6c32d69b315814cc994b70863d61d2c39666d55a5ca809</code></td></tr>
+<tr><td>S11</td><td>Control code</td><td><code>a719f43eab6f46ea76afae0a62fe745c8c50dbda8c47037667e5276c4dca3156</code></td></tr>
+<tr><td>S12</td><td>News notes and the next dates</td><td><code>086f1b6867552d558aea7db0503bcd4963080ac38ce487414faffc3d136e8e74</code></td></tr>
+<tr><td>S13</td><td>News readback (every quotation, one line each)</td><td><code>33d05bc582d05295dd9b3652a525255734b6acc2dc7e8ac22a4616830a1c4f9b</code></td></tr>
+<tr><td>S14</td><td>Film facts</td><td>working file</td></tr>
+<tr><td>S15</td><td>Narration</td><td>working file</td></tr>
+<tr><td>S16</td><td>Screen text</td><td>working file</td></tr>
+<tr><td>S17</td><td>How the two claims were read</td><td>working file</td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · The sealed rules, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S02 to S06 · The count: results, the ledger (downloadable above), the screen record, the news check and the method controls.</li>
+  <li>S07 and S08 · The two Yahoo Finance answers the count was built from. S09 to S11 · The code the rules describe.</li>
+  <li>S12 and S13 · The news notes and the quotation readback, linked under “The claim”, “What the news said” and “the next dates”.</li>
+  <li>S14 to S17 · The film’s own facts, narration and screen text, each composed from the files above, and how the two claims were read.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Daily closes: Yahoo Finance (finance.yahoo.com), daily closes, read December 12, 2026; one source, not cross-checked against a second source. Data releases: bls.gov. Rate decisions: federalreserve.gov.</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
