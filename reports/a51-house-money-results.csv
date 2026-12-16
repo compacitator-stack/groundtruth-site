@@ -1,0 +1,170 @@
+Row,Question,Group,Figure,Result,Unit,Range from,Range to,Range kind,Behind it
+1,How big is the test?,All,Sessions,573,sessions,,,,
+2,How big is the test?,All,Sessions with 2 or more trades,549,sessions,,,,
+3,How big is the test?,All,Simulated trades,3684,trades,,,,
+4,How big is the test?,All,Trades in the middle session,7,trades,,,,
+5,How big is the test?,All,"Opened green, second trade on",1203,trades,,,,
+6,How big is the test?,All,"Opened red, second trade on",1537,trades,,,,
+7,How big is the test?,All,"Opened with the day at exactly zero, second trade on",371,trades,,,,
+8,How did every trade do?,All trades,Share that won,33.6,% of trades,,,,3684 trades
+9,How did every trade do?,All trades,Average result,-1.8,cents per dollar risked,,,,3684 trades
+10,Green or red on the day?,Opened green,Share that won,31.9,% of trades,,,,1203 trades
+11,Green or red on the day?,Opened green,Average result,-6.8,cents per dollar risked,,,,1203 trades
+12,Green or red on the day?,Opened red,Share that won,34.0,% of trades,,,,1537 trades
+13,Green or red on the day?,Opened red,Average result,-0.9,cents per dollar risked,,,,1537 trades
+14,Green or red on the day?,Opened at exactly zero,Share that won,33.7,% of trades,,,,371 trades
+15,Green or red on the day?,Opened at exactly zero,Average result,-0.1,cents per dollar risked,,,,371 trades
+16,Green or red on the day?,Green minus red,"Gap, same clock hour",-5.5,cents per dollar risked,-16.2,5.1,95% of redraws,2740 trades
+17,Green or red on the day?,Green minus red,Smallest gap usually caught,15.2,cents per dollar risked,,,,
+18,Green or red on the day?,Green minus red,"Gap, first half of the sessions",-2.0,cents per dollar risked,,,,
+19,Green or red on the day?,Green minus red,"Gap, second half of the sessions",-9.4,cents per dollar risked,,,,
+20,Green or red on the day?,Coin runs,Gap when a coin picks each direction,0.1,cents per dollar risked,-8.8,8.5,middle 90% of coin runs,1000 runs
+21,Green or red on the day?,Coin runs,Share of coin runs our gap is above,16.0,% of coin runs,,,,1000 runs
+22,Last trade won or lost?,After a win,Share that won,32.2,% of trades,,,,995 trades
+23,Last trade won or lost?,After a win,Average result,-5.0,cents per dollar risked,,,,995 trades
+24,Last trade won or lost?,After a loss,Share that won,33.6,% of trades,,,,2116 trades
+25,Last trade won or lost?,After a loss,Average result,-2.2,cents per dollar risked,,,,2116 trades
+26,Last trade won or lost?,After a win minus after a loss,"Gap, same clock hour",-2.3,cents per dollar risked,-13.1,8.4,95% of redraws,3111 trades
+27,Last trade won or lost?,After a win minus after a loss,Smallest gap usually caught,15.4,cents per dollar risked,,,,
+28,Last trade won or lost?,After a win minus after a loss,"Gap, first half of the sessions",2.4,cents per dollar risked,,,,
+29,Last trade won or lost?,After a win minus after a loss,"Gap, second half of the sessions",-7.9,cents per dollar risked,,,,
+30,Directional by our rule?,Opened green,Share that won,34.4,% of trades,,,,765 trades
+31,Directional by our rule?,Opened green,Average result,0.3,cents per dollar risked,,,,765 trades
+32,Directional by our rule?,Opened red,Share that won,35.2,% of trades,,,,596 trades
+33,Directional by our rule?,Opened red,Average result,3.2,cents per dollar risked,,,,596 trades
+34,Directional by our rule?,Green minus red,"Gap, same clock hour",-2.1,cents per dollar risked,-18.3,13.5,95% of redraws,1361 trades
+35,Directional by our rule?,Green minus red,Smallest gap usually caught,22.6,cents per dollar risked,,,,
+36,Directional by our rule?,Green minus red,"Gap, first half of the sessions",2.6,cents per dollar risked,,,,
+37,Directional by our rule?,Green minus red,"Gap, second half of the sessions",-6.8,cents per dollar risked,,,,
+38,Not directional by our rule?,Opened green,Share that won,27.6,% of trades,,,,438 trades
+39,Not directional by our rule?,Opened green,Average result,-19.2,cents per dollar risked,,,,438 trades
+40,Not directional by our rule?,Opened red,Share that won,33.2,% of trades,,,,941 trades
+41,Not directional by our rule?,Opened red,Average result,-3.4,cents per dollar risked,,,,941 trades
+42,Not directional by our rule?,Green minus red,"Gap, same clock hour",-14.2,cents per dollar risked,-28.9,-0.1,95% of redraws,1379 trades
+43,Not directional by our rule?,Green minus red,Smallest gap usually caught,20.6,cents per dollar risked,,,,
+44,Not directional by our rule?,Green minus red,"Gap, first half of the sessions",-13.2,cents per dollar risked,,,,
+45,Not directional by our rule?,Green minus red,"Gap, second half of the sessions",-16.0,cents per dollar risked,,,,
+46,Which trade of the day?,"Trade 2, opened green",Share that won,27.9,% of trades,,,,190 trades
+47,Which trade of the day?,"Trade 2, opened green",Average result,-16.0,cents per dollar risked,,,,190 trades
+48,Which trade of the day?,"Trade 2, opened red",Share that won,35.9,% of trades,,,,359 trades
+49,Which trade of the day?,"Trade 2, opened red",Average result,6.2,cents per dollar risked,,,,359 trades
+50,Which trade of the day?,"Trade 2, after a win",Share that won,27.9,% of trades,,,,190 trades
+51,Which trade of the day?,"Trade 2, after a win",Average result,-16.0,cents per dollar risked,,,,190 trades
+52,Which trade of the day?,"Trade 2, after a loss",Share that won,35.9,% of trades,,,,359 trades
+53,Which trade of the day?,"Trade 2, after a loss",Average result,6.2,cents per dollar risked,,,,359 trades
+54,Which trade of the day?,"Trade 3, opened green",Share that won,32.9,% of trades,,,,304 trades
+55,Which trade of the day?,"Trade 3, opened green",Average result,-2.0,cents per dollar risked,,,,304 trades
+56,Which trade of the day?,"Trade 3, opened red",Share that won,36.7,% of trades,,,,229 trades
+57,Which trade of the day?,"Trade 3, opened red",Average result,11.0,cents per dollar risked,,,,229 trades
+58,Which trade of the day?,"Trade 3, after a win",Share that won,32.7,% of trades,,,,171 trades
+59,Which trade of the day?,"Trade 3, after a win",Average result,-2.1,cents per dollar risked,,,,171 trades
+60,Which trade of the day?,"Trade 3, after a loss",Share that won,35.4,% of trades,,,,362 trades
+61,Which trade of the day?,"Trade 3, after a loss",Average result,6.3,cents per dollar risked,,,,362 trades
+62,Which trade of the day?,"Trade 4, opened green",Share that won,34.7,% of trades,,,,121 trades
+63,Which trade of the day?,"Trade 4, opened green",Average result,2.5,cents per dollar risked,,,,121 trades
+64,Which trade of the day?,"Trade 4, opened red",Share that won,34.8,% of trades,,,,138 trades
+65,Which trade of the day?,"Trade 4, opened red",Average result,1.2,cents per dollar risked,,,,138 trades
+66,Which trade of the day?,"Trade 4, after a win",Share that won,34.9,% of trades,,,,169 trades
+67,Which trade of the day?,"Trade 4, after a win",Average result,4.7,cents per dollar risked,,,,169 trades
+68,Which trade of the day?,"Trade 4, after a loss",Share that won,32.5,% of trades,,,,329 trades
+69,Which trade of the day?,"Trade 4, after a loss",Average result,-4.1,cents per dollar risked,,,,329 trades
+70,Which trade of the day?,"Trade 5, opened green",Share that won,28.3,% of trades,,,,180 trades
+71,Which trade of the day?,"Trade 5, opened green",Average result,-17.3,cents per dollar risked,,,,180 trades
+72,Which trade of the day?,"Trade 5, opened red",Share that won,31.6,% of trades,,,,275 trades
+73,Which trade of the day?,"Trade 5, opened red",Average result,-6.6,cents per dollar risked,,,,275 trades
+74,Which trade of the day?,"Trade 5, after a win",Share that won,26.7,% of trades,,,,150 trades
+75,Which trade of the day?,"Trade 5, after a win",Average result,-22.8,cents per dollar risked,,,,150 trades
+76,Which trade of the day?,"Trade 5, after a loss",Share that won,32.1,% of trades,,,,305 trades
+77,Which trade of the day?,"Trade 5, after a loss",Average result,-4.9,cents per dollar risked,,,,305 trades
+78,Which trade of the day?,"Trade 6 and later, opened green",Share that won,33.8,% of trades,,,,408 trades
+79,Which trade of the day?,"Trade 6 and later, opened green",Average result,-4.4,cents per dollar risked,,,,408 trades
+80,Which trade of the day?,"Trade 6 and later, opened red",Share that won,32.5,% of trades,,,,536 trades
+81,Which trade of the day?,"Trade 6 and later, opened red",Average result,-8.3,cents per dollar risked,,,,536 trades
+82,Which trade of the day?,"Trade 6 and later, after a win",Share that won,35.6,% of trades,,,,315 trades
+83,Which trade of the day?,"Trade 6 and later, after a win",Average result,3.3,cents per dollar risked,,,,315 trades
+84,Which trade of the day?,"Trade 6 and later, after a loss",Share that won,32.7,% of trades,,,,761 trades
+85,Which trade of the day?,"Trade 6 and later, after a loss",Average result,-8.2,cents per dollar risked,,,,761 trades
+86,"What did the size rule do, before costs?",Fixed size,Average day,-0.032,% of the account,-0.101,0.041,95% of redraws,573 sessions
+87,"What did the size rule do, before costs?",Fixed size,End result,-18.379,"% of the account, whole test",-41.764,15.315,middle 90% of redraws,573 sessions
+88,"What did the size rule do, before costs?",Fixed size,Deepest fall from a high,28.916,% of the account,,,,
+89,"What did the size rule do, before costs?",Fixed size,Average risk on a trade,0.250,% of the account,,,,
+90,"What did the size rule do, before costs?",Fixed size,Largest risk on a trade,0.250,% of the account,,,,
+91,"What did the size rule do, before costs?",Fixed size,Best day,3.256,% of the account,,,,
+92,"What did the size rule do, before costs?",Fixed size,Worst day,-2.000,% of the account,,,,
+93,"What did the size rule do, before costs?",Fixed size,Sessions that ended up,258,sessions,,,,573 sessions
+94,"What did the size rule do, before costs?",Pressing,Average day,-0.038,% of the account,-0.147,0.080,95% of redraws,573 sessions
+95,"What did the size rule do, before costs?",Pressing,End result,-23.873,"% of the account, whole test",-54.710,31.228,middle 90% of redraws,573 sessions
+96,"What did the size rule do, before costs?",Pressing,Deepest fall from a high,40.602,% of the account,,,,
+97,"What did the size rule do, before costs?",Pressing,Average risk on a trade,0.323,% of the account,,,,
+98,"What did the size rule do, before costs?",Pressing,Largest risk on a trade,1.000,% of the account,,,,
+99,"What did the size rule do, before costs?",Pressing,Best day,10.525,% of the account,,,,
+100,"What did the size rule do, before costs?",Pressing,Worst day,-2.000,% of the account,,,,
+101,"What did the size rule do, before costs?",Pressing,Sessions that ended up,172,sessions,,,,573 sessions
+102,"What did the size rule do, before costs?",Same average size as pressing,Average day,-0.036,% of the account,-0.125,0.056,95% of redraws,573 sessions
+103,"What did the size rule do, before costs?",Same average size as pressing,End result,-21.533,"% of the account, whole test",-48.705,21.755,middle 90% of redraws,573 sessions
+104,"What did the size rule do, before costs?",Same average size as pressing,Deepest fall from a high,33.124,% of the account,,,,
+105,"What did the size rule do, before costs?",Same average size as pressing,Average risk on a trade,0.320,% of the account,,,,
+106,"What did the size rule do, before costs?",Same average size as pressing,Largest risk on a trade,0.323,% of the account,,,,
+107,"What did the size rule do, before costs?",Same average size as pressing,Best day,4.203,% of the account,,,,
+108,"What did the size rule do, before costs?",Same average size as pressing,Worst day,-2.008,% of the account,,,,
+109,"What did the size rule do, before costs?",Same average size as pressing,Sessions that ended up,258,sessions,,,,573 sessions
+110,"What did the size rule do, before costs?",Gentler press,Average day,-0.055,% of the account,-0.141,0.035,95% of redraws,573 sessions
+111,"What did the size rule do, before costs?",Gentler press,End result,-29.546,"% of the account, whole test",-53.527,9.186,middle 90% of redraws,573 sessions
+112,"What did the size rule do, before costs?",Gentler press,Deepest fall from a high,40.755,% of the account,,,,
+113,"What did the size rule do, before costs?",Gentler press,Average risk on a trade,0.296,% of the account,,,,
+114,"What did the size rule do, before costs?",Gentler press,Largest risk on a trade,0.500,% of the account,,,,
+115,"What did the size rule do, before costs?",Gentler press,Best day,6.012,% of the account,,,,
+116,"What did the size rule do, before costs?",Gentler press,Worst day,-2.000,% of the account,,,,
+117,"What did the size rule do, before costs?",Gentler press,Sessions that ended up,197,sessions,,,,573 sessions
+118,"What did the size rule do, before costs?",Same average size as the gentler press,Average day,-0.037,% of the account,-0.120,0.049,95% of redraws,573 sessions
+119,"What did the size rule do, before costs?",Same average size as the gentler press,End result,-21.618,"% of the account, whole test",-47.277,17.815,middle 90% of redraws,573 sessions
+120,"What did the size rule do, before costs?",Same average size as the gentler press,Deepest fall from a high,32.325,% of the account,,,,
+121,"What did the size rule do, before costs?",Same average size as the gentler press,Average risk on a trade,0.295,% of the account,,,,
+122,"What did the size rule do, before costs?",Same average size as the gentler press,Largest risk on a trade,0.296,% of the account,,,,
+123,"What did the size rule do, before costs?",Same average size as the gentler press,Best day,3.852,% of the account,,,,
+124,"What did the size rule do, before costs?",Same average size as the gentler press,Worst day,-2.000,% of the account,,,,
+125,"What did the size rule do, before costs?",Same average size as the gentler press,Sessions that ended up,258,sessions,,,,573 sessions
+126,"What did the size rule do, before costs?",Pressing minus same average size,Average day,-0.002,% of the account,-0.060,0.061,95% of redraws,573 sessions
+127,"What did the size rule do, before costs?",Gentler press minus same average size,Average day,-0.018,% of the account,-0.048,0.013,95% of redraws,573 sessions
+128,"What did the size rule do, after costs?",Fixed size,Average day,-0.111,% of the account,-0.181,-0.038,95% of redraws,573 sessions
+129,"What did the size rule do, after costs?",Fixed size,End result,-48.226,"% of the account, whole test",-63.117,-26.728,middle 90% of redraws,573 sessions
+130,"What did the size rule do, after costs?",Fixed size,Deepest fall from a high,52.650,% of the account,,,,
+131,"What did the size rule do, after costs?",Fixed size,Average risk on a trade,0.250,% of the account,,,,
+132,"What did the size rule do, after costs?",Fixed size,Largest risk on a trade,0.250,% of the account,,,,
+133,"What did the size rule do, after costs?",Fixed size,Best day,3.131,% of the account,,,,
+134,"What did the size rule do, after costs?",Fixed size,Worst day,-2.008,% of the account,,,,
+135,"What did the size rule do, after costs?",Fixed size,Sessions that ended up,254,sessions,,,,573 sessions
+136,"What did the size rule do, after costs?",Pressing,Average day,-0.136,% of the account,-0.240,-0.022,95% of redraws,573 sessions
+137,"What did the size rule do, after costs?",Pressing,End result,-56.381,"% of the account, whole test",-73.494,-25.921,middle 90% of redraws,573 sessions
+138,"What did the size rule do, after costs?",Pressing,Deepest fall from a high,62.687,% of the account,,,,
+139,"What did the size rule do, after costs?",Pressing,Average risk on a trade,0.316,% of the account,,,,
+140,"What did the size rule do, after costs?",Pressing,Largest risk on a trade,1.000,% of the account,,,,
+141,"What did the size rule do, after costs?",Pressing,Best day,10.102,% of the account,,,,
+142,"What did the size rule do, after costs?",Pressing,Worst day,-2.008,% of the account,,,,
+143,"What did the size rule do, after costs?",Pressing,Sessions that ended up,162,sessions,,,,573 sessions
+144,"What did the size rule do, after costs?",Same average size as pressing,Average day,-0.134,% of the account,-0.221,-0.043,95% of redraws,573 sessions
+145,"What did the size rule do, after costs?",Same average size as pressing,End result,-55.066,"% of the account, whole test",-70.441,-30.862,middle 90% of redraws,573 sessions
+146,"What did the size rule do, after costs?",Same average size as pressing,Deepest fall from a high,59.541,% of the account,,,,
+147,"What did the size rule do, after costs?",Same average size as pressing,Average risk on a trade,0.313,% of the account,,,,
+148,"What did the size rule do, after costs?",Same average size as pressing,Largest risk on a trade,0.316,% of the account,,,,
+149,"What did the size rule do, after costs?",Same average size as pressing,Best day,3.964,% of the account,,,,
+150,"What did the size rule do, after costs?",Same average size as pressing,Worst day,-2.015,% of the account,,,,
+151,"What did the size rule do, after costs?",Same average size as pressing,Sessions that ended up,254,sessions,,,,573 sessions
+152,"What did the size rule do, after costs?",Gentler press,Average day,-0.112,% of the account,-0.191,-0.027,95% of redraws,573 sessions
+153,"What did the size rule do, after costs?",Gentler press,End result,-48.797,"% of the account, whole test",-65.164,-23.579,middle 90% of redraws,573 sessions
+154,"What did the size rule do, after costs?",Gentler press,Deepest fall from a high,54.545,% of the account,,,,
+155,"What did the size rule do, after costs?",Gentler press,Average risk on a trade,0.273,% of the account,,,,
+156,"What did the size rule do, after costs?",Gentler press,Largest risk on a trade,0.500,% of the account,,,,
+157,"What did the size rule do, after costs?",Gentler press,Best day,5.325,% of the account,,,,
+158,"What did the size rule do, after costs?",Gentler press,Worst day,-2.008,% of the account,,,,
+159,"What did the size rule do, after costs?",Gentler press,Sessions that ended up,226,sessions,,,,573 sessions
+160,"What did the size rule do, after costs?",Same average size as the gentler press,Average day,-0.120,% of the account,-0.196,-0.040,95% of redraws,573 sessions
+161,"What did the size rule do, after costs?",Same average size as the gentler press,End result,-51.068,"% of the account, whole test",-66.086,-28.791,middle 90% of redraws,573 sessions
+162,"What did the size rule do, after costs?",Same average size as the gentler press,Deepest fall from a high,55.515,% of the account,,,,
+163,"What did the size rule do, after costs?",Same average size as the gentler press,Average risk on a trade,0.273,% of the account,,,,
+164,"What did the size rule do, after costs?",Same average size as the gentler press,Largest risk on a trade,0.273,% of the account,,,,
+165,"What did the size rule do, after costs?",Same average size as the gentler press,Best day,3.420,% of the account,,,,
+166,"What did the size rule do, after costs?",Same average size as the gentler press,Worst day,-2.012,% of the account,,,,
+167,"What did the size rule do, after costs?",Same average size as the gentler press,Sessions that ended up,254,sessions,,,,573 sessions
+168,"What did the size rule do, after costs?",Pressing minus same average size,Average day,-0.002,% of the account,-0.057,0.057,95% of redraws,573 sessions
+169,"What did the size rule do, after costs?",Gentler press minus same average size,Average day,0.008,% of the account,-0.013,0.031,95% of redraws,573 sessions
