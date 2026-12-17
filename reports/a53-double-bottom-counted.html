@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the S&amp;P 500 came back to its low, did the old low hold? — Full Test Report | Ground Truth</title>
+<meta name="description" content="The S&amp;P 500 fell 10%, bounced 5% and came back to its low 20 times since 1950. The old low held in 10 and broke in 10: not more than half, so no by our sealed rule. A small record. Not a forecast.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+  p code{overflow-wrap:anywhere;white-space:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>When the S&amp;P 500 came back to its low, did the old low hold?</h1>
+<p class="meta">The S&amp;P 500 from January 3, 1950 to December 16, 2026: 20 retests counted · prices from Yahoo Finance, read December 17, 2026</p>
+<div class="verdict-box"><p class="v">By our sealed rule, no: the old low held in 10 of 20 past retests, not more than half. The other half of the rule passed: the middle change 60 sessions after the retest was 4.0% higher, against 2.6% higher from any day.</p>
+<p><b>How firm is it?</b> The margin is one case. With 1 more hold the rule would have read yes, but a yes that luck can explain. Judged by the two distances alone, a price that drifts neither way would hold about 7 of 20. Such a price would hold 10 or more of 20 11% of the time. Slide the same pattern of dates to every other place on the calendar, and 19% of the places show a middle change at least as high. Our line for luck is 5%, and both halves have to be under it.</p>
+<p>Before these rules were written, we had read three closes of this fall, video headlines asking the same question, and a search summary of one strategist’s opinion on the retest. We had read no count of past double bottoms. This counts what followed past retests. It does not say what this one will do.</p></div>
+<h2>The claim</h2>
+<p>On December 17, 2026, Cameron Dawson of NewEdge Wealth said on Schwab Network: “So there is some hope that we could see … what you might call a double bottom, that you could then rally from here.” (<a href="https://youtu.be/UMmv2sMlvfk?t=36">Schwab Network on YouTube, December 17, 2026, at 0:36</a>). We read it in the video’s captions. One garbled word is left out, and the cut is marked.</p>
+<p>A double bottom, in plain words: a fall, a bounce, then another visit to the old low. Dawson&#x27;s line is a soft one: there is some hope. The bar is ours. The bar for calling it a signal is Ground Truth’s, not Cameron Dawson’s. Dawson gives no level that has to hold, no date and no rule for what counts.</p>
+<p>The reason comes just before: the index was slightly oversold, Dawson says, “…when we retested that support at 7000 on the S&amp;P 500 or slightly below it” (<a href="https://youtu.be/UMmv2sMlvfk?t=32">Schwab Network on YouTube, December 17, 2026, at 0:32</a>). We test the return to the low. We do not test “oversold”.</p>
+<p>Dawson also says what could drive more volatility if a bottom is not durable: cuts to “…earnings estimates not just for semiconductors but for the S&amp;P 500 in totality…” (<a href="https://youtu.be/UMmv2sMlvfk?t=239">Schwab Network on YouTube, December 17, 2026, at 3:59</a>). Later, in an answer about chip stocks: “…at least we need to see some estimate trimming cuts for us to see that true durable low.” (<a href="https://youtu.be/UMmv2sMlvfk?t=356">Schwab Network on YouTube, December 17, 2026, at 5:56</a>). We do not test earnings estimates either.</p>
+<p>The video also covers the Nasdaq-100. This count tests the S&amp;P 500 only.</p>
+<h2>What the news said</h2>
+<p>In date order, from the releases themselves. On December 4, 2026, the Bureau of Labor Statistics said: “Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent…” (<a href="https://www.bls.gov/news.release/empsit.nr0.htm">Bureau of Labor Statistics, Employment Situation, December 4, 2026</a>). On December 9, 2026, the Federal Open Market Committee said: “The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent…” (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Open Market Committee, statement, December 9, 2026</a>). On December 10, 2026, the Bureau of Labor Statistics said: “Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.” (<a href="https://www.bls.gov/news.release/cpi.nr0.htm">Bureau of Labor Statistics, Consumer Price Index, December 10, 2026</a>). The count draws no link between these and the index.</p>
+<p>Not a repeat of an earlier film: an earlier Ground Truth film asked how much further the S&amp;P 500 went after a second close below its 10% line. This one asks whether the first low held when it was tested again. Many of the same falls appear in both.</p>
+
+<h2>The rules</h2>
+<p>These rules, and the code that applies them, were sealed 2026-12-17 at 14:44 UTC, before this test read a price (seal <code>a53-prereg-lock-1</code>, fingerprint <code>0cb26cf4ced276f685aa75c6367729c5b2c2006002467a570f2e615745c69382</code>). Before these rules were written, we had read three closes of this fall, video headlines asking the same question, and a search summary of one strategist’s opinion on the retest. We had read no count of past double bottoms.</p>
+<p><b>The fall.</b> The record is the highest close so far, counted from January 3, 1950. A fall counts when a close is 10% or more under the record.</p>
+<p><b>The old low.</b> The lowest close so far at the moment a later close is 5% or more above it. On that day it is the low anyone could see; using the fall’s final low would look ahead.</p>
+<p><b>The retest.</b> The first later close within 2% of the old low, or below it. One case per fall, at its first retest.</p>
+<p><b>Held or broke.</b> The old low held if a close above the top of the bounce comes first. It broke if a close more than 2% under the old low comes first.</p>
+<p><b>The verdict rule.</b> It is a yes only if both are true: the old low held in more than half of the cases, and the middle change (the median) 60 sessions after the retest beats the middle 60-session change from any day since 1950. If either fails, it is a no. Under 10 cases: TOO FEW TO JUDGE.</p>
+<p><b>The luck check.</b> Two questions. How often would a price that drifts neither way hold at least as many times, given only how far each retest was from its two lines? And if the same pattern of dates is slid to every place on the calendar, how many places do as well? A yes is called beyond luck only if both answers are 5% or less.</p>
+<p>The 10, 5, 2 and 60 are our yardstick, not Dawson’s. They were fixed before the result and not changed after it.</p>
+
+<h2>The screen</h2>
+<p>A sealed screen read every session a case uses (135 sessions) for a move of 5% or more, a missing volume, and a close repeated three times. It flagged 9, all for a large move. The rule looks for a dated public account of such a day and drops the case if it differs by more than 1 percentage point. 4 agreed, 5 are not in the table we read, and no case was dropped.</p>
+<div class="tblwrap"><table>
+<tr><th>Session</th><th>Yahoo Finance</th><th>The dated table</th><th>Outcome</th></tr>
+<tr><td>October 19, 1987</td><td>-20.47%</td><td>-20.47%</td><td>Agrees</td></tr>
+<tr><td>October 21, 1987</td><td>+9.10%</td><td>+9.10%</td><td>Agrees</td></tr>
+<tr><td>October 26, 1987</td><td>-8.28%</td><td>-8.28%</td><td>Agrees</td></tr>
+<tr><td>March 9, 2020</td><td>-7.60%</td><td>-7.60%</td><td>Agrees</td></tr>
+<tr><td>August 31, 1998</td><td>-6.80%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>May 28, 1962</td><td>-6.68%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>April 14, 2000</td><td>-5.83%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>October 20, 1987</td><td>+5.33%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>September 8, 1998</td><td>+5.09%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+</table></div>
+<p>The table is by Wikipedia contributors, <a href="https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_S%26P_500_Index">List of largest daily changes in the S&amp;P 500 Index</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), read December 17, 2026, an encyclopedia table, not a news report. The spans from any day were not screened.</p>
+
+<h2>Did the old low hold?</h2>
+<p>Verdict: NO BY OUR RULE. The first half of the rule fails, the second passes.</p>
+<div class="tblwrap"><table>
+<tr><th>Half of the rule</th><th>What we counted</th><th>What it had to beat</th><th>Result</th></tr>
+<tr><td>The old low held</td><td>10 of 20</td><td>more than half</td><td>Fails: exactly half</td></tr>
+<tr><td>Middle change after 60 sessions</td><td>+4.0%</td><td>+2.6% from any day</td><td>Passes</td></tr>
+</table></div>
+<p>Since 1950, 26 finished falls reached 10%. In 6, the index bounced and set a new record without coming back to its low. In 20, it came back. The old low held in 10 of 20 past retests and broke in 10. The middle wait from the retest to the deciding close was 12 sessions.</p>
+<p>In the 10 falls where it broke, the index&#x27;s lowest close was in the middle case 11.4% under the old low. The deepest, in the fall from the record of October 9, 2007, was 51.9% under it. After 4 of the 10 that held, a later close in the same fall still went more than 2% under the old low.</p>
+<p>The index was higher 60 sessions later after 15 of 20 retests, 75%, against 67% from any day. The worst case was 5.1% lower; the best was 26.5% higher. The any-day spans overlap, so their count is far larger than the number of separate cases.</p>
+<div class="tblwrap"><table>
+<tr><th>Row</th><th>Record close</th><th>Old low</th><th>Retest</th><th>Outcome</th><th>Decided</th><th>After 60 sessions</th><th>Lowest close of the fall against the old low</th></tr>
+<tr><td>1</td><td>January 5, 1953</td><td>June 10, 1953</td><td>August 25, 1953</td><td>Broke</td><td>September 14, 1953</td><td>+1.8%</td><td>-3.5%</td></tr>
+<tr><td>2</td><td>August 2, 1956</td><td>November 29, 1956</td><td>January 15, 1957</td><td>Broke</td><td>February 8, 1957</td><td>-0.4%</td><td>-12.2%</td></tr>
+<tr><td>3</td><td>August 3, 1959</td><td>March 8, 1960</td><td>April 29, 1960</td><td>Held</td><td>June 6, 1960</td><td>+0.3%</td><td>-2.4%</td></tr>
+<tr><td>4</td><td>December 12, 1961</td><td>May 28, 1962</td><td>June 12, 1962</td><td>Broke</td><td>June 14, 1962</td><td>+3.6%</td><td>-5.7%</td></tr>
+<tr><td>5</td><td>February 9, 1966</td><td>August 29, 1966</td><td>October 3, 1966</td><td>Held</td><td>October 27, 1966</td><td>+7.3%</td><td>-1.8%</td></tr>
+<tr><td>6</td><td>November 29, 1968</td><td>July 29, 1969</td><td>December 8, 1969</td><td>Broke</td><td>January 27, 1970</td><td>-0.9%</td><td>-22.6%</td></tr>
+<tr><td>7</td><td>January 11, 1973</td><td>May 21, 1973</td><td>June 1, 1973</td><td>Held</td><td>June 12, 1973</td><td>-1.5%</td><td>-39.4%</td></tr>
+<tr><td>8</td><td>November 28, 1980</td><td>September 25, 1981</td><td>January 13, 1982</td><td>Broke</td><td>March 4, 1982</td><td>+1.2%</td><td>-9.2%</td></tr>
+<tr><td>9</td><td>August 25, 1987</td><td>October 19, 1987</td><td>October 26, 1987</td><td>Held</td><td>January 5, 1988</td><td>+6.8%</td><td>-0.4%</td></tr>
+<tr><td>10</td><td>October 9, 1989</td><td>January 30, 1990</td><td>April 27, 1990</td><td>Held</td><td>May 11, 1990</td><td>+8.1%</td><td>0.0%</td></tr>
+<tr><td>11</td><td>July 16, 1990</td><td>August 23, 1990</td><td>September 20, 1990</td><td>Broke</td><td>October 10, 1990</td><td>+4.9%</td><td>-3.8%</td></tr>
+<tr><td>12</td><td>July 17, 1998</td><td>August 31, 1998</td><td>October 7, 1998</td><td>Held</td><td>October 21, 1998</td><td>+26.5%</td><td>0.0%</td></tr>
+<tr><td>13</td><td>July 16, 1999</td><td>September 29, 1999</td><td>October 13, 1999</td><td>Held</td><td>October 28, 1999</td><td>+12.1%</td><td>-1.7%</td></tr>
+<tr><td>14</td><td>March 24, 2000</td><td>April 14, 2000</td><td>May 10, 2000</td><td>Held</td><td>June 15, 2000</td><td>+5.8%</td><td>-42.7%</td></tr>
+<tr><td>15</td><td>October 9, 2007</td><td>November 26, 2007</td><td>January 4, 2008</td><td>Broke</td><td>January 16, 2008</td><td>-3.1%</td><td>-51.9%</td></tr>
+<tr><td>16</td><td>May 21, 2015</td><td>August 25, 2015</td><td>September 28, 2015</td><td>Held</td><td>October 7, 2015</td><td>+8.4%</td><td>-2.1%</td></tr>
+<tr><td>17</td><td>January 26, 2018</td><td>February 8, 2018</td><td>March 23, 2018</td><td>Held</td><td>June 12, 2018</td><td>+6.7%</td><td>0.0%</td></tr>
+<tr><td>18</td><td>September 20, 2018</td><td>November 23, 2018</td><td>December 7, 2018</td><td>Broke</td><td>December 17, 2018</td><td>+4.4%</td><td>-10.7%</td></tr>
+<tr><td>19</td><td>February 19, 2020</td><td>February 28, 2020</td><td>March 6, 2020</td><td>Broke</td><td>March 9, 2020</td><td>+3.6%</td><td>-24.3%</td></tr>
+<tr><td>20</td><td>January 3, 2022</td><td>March 8, 2022</td><td>April 26, 2022</td><td>Broke</td><td>May 9, 2022</td><td>-5.1%</td><td>-14.2%</td></tr>
+</table></div>
+<p>The 6 falls that set a new record without a retest, by record date: June 12, 1950; September 23, 1955; September 25, 1967; October 10, 1983; October 7, 1997; February 19, 2025. Falls that came close to 10% and are not counted: March 20, 1956 (-9.8%); May 13, 1965 (-9.6%); February 18, 1997 (-9.6%); September 2, 2020 (-9.6%).</p>
+<h2>Could it be luck?</h2>
+<p>It is a no, so there is no signal here for luck to explain. The sealed figures are printed whatever the verdict. Judged by the two distances alone, a price that drifts neither way would hold about 7 of 20. Such a price would hold 10 or more of 20 11% of the time. Slide the same pattern of dates to every other place on the calendar, and 19% of the places show a middle change at least as high. Our line for luck is 5%, and both halves have to be under it. Neither is.</p>
+<p>Worked out after the result, and changing nothing in it: with 11 of 20 held, the first half would have passed, and the verdict would have been “yes by our rule, but luck can explain it”.</p>
+<h2>This fall, outside the count</h2>
+<p>The index closed at a record 7,818.93 on October 6, 2026, and at its old low 6,910.39 on November 20, 2026, 11.6% lower. It bounced to 7,405.98 on December 3, 2026, and closed at 7,046.57 on December 10, 2026: the retest. Its lowest close since was 6,893.46 on December 15, 2026, under the old low by less than 2%.</p>
+<p>At the close of December 16, 2026, 6,974.08, neither line had been reached: a close above 7,405.98 would mean the old low held, a close below 6,772.18 that it broke. The fall of 2026 is outside the count: it has not finished.</p>
+
+<h2>Checks on the method</h2>
+<p>Before any result was read, the run fired 16 controls on made-up prices, each with a sealed answer to give. 16 of 16 gave it.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Control</th><th>Result</th><th>What it showed</th></tr>
+<tr><td>C1 the finder</td><td>passed</td><td>hand-read record, low, bounce, high, return, decision: sessions 1, 3, 5, 6, 8, 10, held</td></tr>
+<tr><td>C2 broke first</td><td>passed</td><td>a close over 2% under the low comes before the new high: sessions 1, 3, 4, 5, 6, 7, broke</td></tr>
+<tr><td>C3 straight through</td><td>passed</td><td>a first return already over 2% under the low broke that day</td></tr>
+<tr><td>C4 a small new low is not a break</td><td>passed</td><td>closes up to 2% under the first low do not end it, and the first low stays the yardstick</td></tr>
+<tr><td>C5 lines count as reached</td><td>passed</td><td>exactly 10% down, exactly 5% up and exactly 2% above all count</td></tr>
+<tr><td>C6 under 10 % is no fall</td><td>passed</td><td>a 9.9% fall is not a case</td></tr>
+<tr><td>C7 the low moves until the bounce</td><td>passed</td><td>bounces before the fall is 10% deep, or under 5%, do not fix the low</td></tr>
+<tr><td>C8 never came back</td><td>passed</td><td>a new record without a return is no case</td></tr>
+<tr><td>C9 one case per fall</td><td>passed</td><td>a second, lower retest in the same fall is not a new case</td></tr>
+<tr><td>C10 an open fall</td><td>passed</td><td>a return with neither line reached by the last session stays undecided</td></tr>
+<tr><td>C11 the distance yardstick</td><td>passed</td><td>1,389 cases on 200 walks with no drift: held 515, the distances alone say 480</td></tr>
+<tr><td>C12 nothing planted</td><td>passed</td><td>200 walks with a steady small rise: yes and beyond luck 1, yes but luck can explain it 16, no 143, too few 37; BEYOND LUCK allowed in at most 10</td></tr>
+<tr><td>C13 planted holds</td><td>passed</td><td>held 16 of 16, luck shares 0.0000 and 0.0099: YES BY OUR RULE, AND BEYOND LUCK</td></tr>
+<tr><td>C14 planted breaks</td><td>passed</td><td>held 0 of 16: NO BY OUR RULE</td></tr>
+<tr><td>C15 too few</td><td>passed</td><td>9 cases: TOO FEW TO JUDGE, whatever they show</td></tr>
+<tr><td>C16 exact odds</td><td>passed</td><td>two or more heads in four tosses = 11 in 16</td></tr>
+</table></div>
+<p>C11 shows a known lean: closes can jump over a line, so the distance yardstick runs a little low. It made the luck bar slightly easier to clear. It was not cleared.</p>
+<p>On the real calendar: 19,362 sessions from January 3, 1950 to December 16, 2026; 0 closes are empty, 0 fall on a weekend, and 1 row was dropped as unfinished on the read day. After the result, a second program that shares none of the rule code read the same saved prices again: 20 of 20 cases, this fall and both luck shares came out the same. That checks our arithmetic, not the prices.</p>
+
+<h2>What this cannot settle</h2>
+<ul>
+  <li>This time. This counts what followed past retests. It does not say what this one will do.</li>
+  <li>The retest or the fall. A retest comes after a fall of 10% or more, so part of any rise that follows may belong to the fall and not to the retest. This count cannot separate them.</li>
+  <li>The reason. The falls are not sorted by cause. Dawson’s points about oversold prices and earnings estimates are not tested.</li>
+  <li>The pattern’s edges. Chart readers draw a double bottom in many ways. At other lines than 10, 5, 2 and 60 the list of cases would differ.</li>
+  <li>Small numbers. 20 cases in 76 years.</li>
+  <li>Closes only. Dividends, interest, fees and taxes are not counted, and an index cannot be bought directly.</li>
+  <li>One source. Prices are Yahoo Finance (finance.yahoo.com), daily closes, one source, not cross-checked against a second source.</li>
+  <li>Not advice. Nothing here is a reason to buy or sell anything.</li>
+</ul>
+<p>A second price source could confirm the closes; more cases come only with time.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per counted retest, every one named: 20 cases, by record date from January 5, 1953 to January 3, 2022.</p>
+<p><a href="a53-double-bottom-counted.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Record close on</th><th>Record close</th><th>Old low on</th><th>Old low</th><th>Old low against record (%)</th><th>Top of the bounce on</th><th>Top of the bounce</th><th>Retest on</th><th>Retest close</th><th>Outcome</th><th>Decided on</th><th>60 sessions later</th><th>Change after 60 (%)</th><th>Lowest close of the fall on</th><th>Lowest close against old low (%)</th></tr><tr><td class="dim">1</td><td>1953-01-05</td><td>26.66</td><td>1953-06-10</td><td>23.54</td><td>-11.703</td><td>1953-08-03</td><td>24.84</td><td>1953-08-25</td><td>23.93</td><td>Broke</td><td>1953-09-14</td><td>1953-11-23</td><td>1.797</td><td>1953-09-14</td><td>-3.526</td></tr>
+<tr><td class="dim">2</td><td>1956-08-02</td><td>49.64</td><td>1956-11-29</td><td>44.38</td><td>-10.596</td><td>1956-12-07</td><td>47.04</td><td>1957-01-15</td><td>45.18</td><td>Broke</td><td>1957-02-08</td><td>1957-04-10</td><td>-0.443</td><td>1957-10-22</td><td>-12.168</td></tr>
+<tr><td class="dim">3</td><td>1959-08-03</td><td>60.71</td><td>1960-03-08</td><td>53.47</td><td>-11.926</td><td>1960-04-18</td><td>56.59</td><td>1960-04-29</td><td>54.37</td><td>Held</td><td>1960-06-06</td><td>1960-07-26</td><td>0.257</td><td>1960-10-25</td><td>-2.375</td></tr>
+<tr><td class="dim">4</td><td>1961-12-12</td><td>72.64</td><td>1962-05-28</td><td>55.50</td><td>-23.596</td><td>1962-05-31</td><td>59.63</td><td>1962-06-12</td><td>56.34</td><td>Broke</td><td>1962-06-14</td><td>1962-09-06</td><td>3.585</td><td>1962-06-26</td><td>-5.730</td></tr>
+<tr><td class="dim">5</td><td>1966-02-09</td><td>94.06</td><td>1966-08-29</td><td>74.53</td><td>-20.763</td><td>1966-09-15</td><td>80.08</td><td>1966-10-03</td><td>74.90</td><td>Held</td><td>1966-10-27</td><td>1966-12-29</td><td>7.303</td><td>1966-10-07</td><td>-1.785</td></tr>
+<tr><td class="dim">6</td><td>1968-11-29</td><td>108.37</td><td>1969-07-29</td><td>89.48</td><td>-17.431</td><td>1969-11-10</td><td>98.33</td><td>1969-12-08</td><td>90.84</td><td>Broke</td><td>1970-01-27</td><td>1970-03-05</td><td>-0.925</td><td>1970-05-26</td><td>-22.564</td></tr>
+<tr><td class="dim">7</td><td>1973-01-11</td><td>120.24</td><td>1973-05-21</td><td>102.73</td><td>-14.563</td><td>1973-05-25</td><td>107.94</td><td>1973-06-01</td><td>103.93</td><td>Held</td><td>1973-06-12</td><td>1973-08-27</td><td>-1.453</td><td>1974-10-03</td><td>-39.375</td></tr>
+<tr><td class="dim">8</td><td>1980-11-28</td><td>140.52</td><td>1981-09-25</td><td>112.77</td><td>-19.748</td><td>1981-11-30</td><td>126.35</td><td>1982-01-13</td><td>114.88</td><td>Broke</td><td>1982-03-04</td><td>1982-04-08</td><td>1.166</td><td>1982-08-12</td><td>-9.178</td></tr>
+<tr><td class="dim">9</td><td>1987-08-25</td><td>336.77</td><td>1987-10-19</td><td>224.84</td><td>-33.236</td><td>1987-10-21</td><td>258.38</td><td>1987-10-26</td><td>227.67</td><td>Held</td><td>1988-01-05</td><td>1988-01-21</td><td>6.795</td><td>1987-12-04</td><td>-0.409</td></tr>
+<tr><td class="dim">10</td><td>1989-10-09</td><td>359.80</td><td>1990-01-30</td><td>322.98</td><td>-10.233</td><td>1990-04-16</td><td>344.74</td><td>1990-04-27</td><td>329.11</td><td>Held</td><td>1990-05-11</td><td>1990-07-24</td><td>8.107</td><td>1990-01-30</td><td>0.000</td></tr>
+<tr><td class="dim">11</td><td>1990-07-16</td><td>368.95</td><td>1990-08-23</td><td>307.06</td><td>-16.775</td><td>1990-09-05</td><td>324.39</td><td>1990-09-20</td><td>311.48</td><td>Broke</td><td>1990-10-10</td><td>1990-12-14</td><td>4.925</td><td>1990-10-11</td><td>-3.778</td></tr>
+<tr><td class="dim">12</td><td>1998-07-17</td><td>1186.75</td><td>1998-08-31</td><td>957.28</td><td>-19.336</td><td>1998-09-23</td><td>1066.09</td><td>1998-10-07</td><td>970.68</td><td>Held</td><td>1998-10-21</td><td>1999-01-04</td><td>26.520</td><td>1998-08-31</td><td>0.000</td></tr>
+<tr><td class="dim">13</td><td>1999-07-16</td><td>1418.78</td><td>1999-09-29</td><td>1268.37</td><td>-10.601</td><td>1999-10-08</td><td>1336.02</td><td>1999-10-13</td><td>1285.55</td><td>Held</td><td>1999-10-28</td><td>2000-01-07</td><td>12.129</td><td>1999-10-15</td><td>-1.653</td></tr>
+<tr><td class="dim">14</td><td>2000-03-24</td><td>1527.46</td><td>2000-04-14</td><td>1356.56</td><td>-11.189</td><td>2000-04-25</td><td>1477.44</td><td>2000-05-10</td><td>1383.05</td><td>Held</td><td>2000-06-15</td><td>2000-08-04</td><td>5.776</td><td>2002-10-09</td><td>-42.740</td></tr>
+<tr><td class="dim">15</td><td>2007-10-09</td><td>1565.15</td><td>2007-11-26</td><td>1407.22</td><td>-10.090</td><td>2007-12-10</td><td>1515.96</td><td>2008-01-04</td><td>1411.63</td><td>Broke</td><td>2008-01-16</td><td>2008-04-02</td><td>-3.124</td><td>2009-03-09</td><td>-51.924</td></tr>
+<tr><td class="dim">16</td><td>2015-05-21</td><td>2130.82</td><td>2015-08-25</td><td>1867.61</td><td>-12.353</td><td>2015-09-16</td><td>1995.31</td><td>2015-09-28</td><td>1881.77</td><td>Held</td><td>2015-10-07</td><td>2015-12-22</td><td>8.354</td><td>2016-02-11</td><td>-2.063</td></tr>
+<tr><td class="dim">17</td><td>2018-01-26</td><td>2872.87</td><td>2018-02-08</td><td>2581.00</td><td>-10.160</td><td>2018-03-09</td><td>2786.57</td><td>2018-03-23</td><td>2588.26</td><td>Held</td><td>2018-06-12</td><td>2018-06-19</td><td>6.735</td><td>2018-02-08</td><td>0.000</td></tr>
+<tr><td class="dim">18</td><td>2018-09-20</td><td>2930.75</td><td>2018-11-23</td><td>2632.56</td><td>-10.175</td><td>2018-12-03</td><td>2790.37</td><td>2018-12-07</td><td>2633.08</td><td>Broke</td><td>2018-12-17</td><td>2019-03-07</td><td>4.400</td><td>2018-12-24</td><td>-10.691</td></tr>
+<tr><td class="dim">19</td><td>2020-02-19</td><td>3386.15</td><td>2020-02-28</td><td>2954.22</td><td>-12.756</td><td>2020-03-04</td><td>3130.12</td><td>2020-03-06</td><td>2972.37</td><td>Broke</td><td>2020-03-09</td><td>2020-06-02</td><td>3.649</td><td>2020-03-23</td><td>-24.264</td></tr>
+<tr><td class="dim">20</td><td>2022-01-03</td><td>4796.56</td><td>2022-03-08</td><td>4170.70</td><td>-13.048</td><td>2022-03-29</td><td>4631.60</td><td>2022-04-26</td><td>4175.20</td><td>Broke</td><td>2022-05-09</td><td>2022-07-22</td><td>-5.115</td><td>2022-10-12</td><td>-14.234</td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>The case&#x27;s number, in date order</td></tr>
+<tr><td>Record close on</td><td>The last record close before the fall (records counted since January 3, 1950)</td></tr>
+<tr><td>Record close</td><td>The S&amp;P 500&#x27;s close that day, Yahoo Finance, no dividends</td></tr>
+<tr><td>Old low on</td><td>The fall&#x27;s lowest close so far when a later close was 5% or more above it</td></tr>
+<tr><td>Old low</td><td>That close</td></tr>
+<tr><td>Old low against record (%)</td><td>The old low against the record close</td></tr>
+<tr><td>Top of the bounce on</td><td>The highest close between the 5% bounce and the retest</td></tr>
+<tr><td>Top of the bounce</td><td>That close</td></tr>
+<tr><td>Retest on</td><td>The first later close at or under the old low plus 2%</td></tr>
+<tr><td>Retest close</td><td>That close</td></tr>
+<tr><td>Outcome</td><td>Held if a close above the top of the bounce came first; Broke if a close more than 2% under the old low came first</td></tr>
+<tr><td>Decided on</td><td>The session of that close</td></tr>
+<tr><td>60 sessions later</td><td>The session 60 sessions after the retest</td></tr>
+<tr><td>Change after 60 (%)</td><td>The close on that session against the retest close</td></tr>
+<tr><td>Lowest close of the fall on</td><td>The lowest close before the next record</td></tr>
+<tr><td>Lowest close against old low (%)</td><td>That close against the old low; 0 if they are the same</td></tr>
+</table></div>
+
+<h2>The dates ahead</h2>
+<p>The Bureau of Economic Analysis lists two releases for December 23, 2026 at 8:30 a.m. ET: “Personal Income and Outlays, November 2026” and “GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026” (<a href="https://www.bea.gov/news/schedule">Bureau of Economic Analysis, release schedule</a>). A schedule can move. They are about the economy, not the pattern. Nothing here forecasts either one, or the market.</p>
+
+<h2>Sources and checks</h2>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 17, 2026 from Yahoo’s chart data endpoint (query1.finance.yahoo.com), one answer for the S&amp;P 500 index, fingerprinted (S07). Readers can see the daily prices on Yahoo Finance’s <a href="https://finance.yahoo.com/quote/%5EGSPC/history">S&amp;P 500 history page</a>. Prices: one source, not cross-checked against a second source.</p>
+<p>Data releases: the Bureau of Labor Statistics (bls.gov). The rate decision: the Federal Open Market Committee, in the release on federalreserve.gov. The release schedule: the Bureau of Economic Analysis (bea.gov). The claim: the captions of a Schwab Network video, read December 17, 2026, quoted and linked to each moment.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>half</td><td>half</td><td><code>half</code></td><td>S01 key section 6 (more than half)</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>twenty</td><td>20</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>ten</td><td>10</td><td><code>held</code></td><td>S02 key main.held</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>seven thousand</td><td>7000</td><td><code>support</code></td><td>S13 key support.words (Dawson)</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>So there is some hope that we could see … what you might call a double bottom, that you could then rally from here</td><td>So there is some hope that we could see … what you might call a double bottom, that you could then rally from here.</td><td><code>p_line</code></td><td>S13 key line.words (Dawson, from the captions; one garbled word cut, the cut marked)</td></tr>
+<tr><td class="fig">6</td><td>B01</td><td>Cameron Dawson</td><td>Cameron Dawson</td><td><code>p_who</code></td><td>S13 key line.who</td></tr>
+<tr><td class="fig">7</td><td>B01</td><td>December seventeenth</td><td>2026-12-17</td><td><code>claim_date</code></td><td>S13 key line.date</td></tr>
+<tr><td class="fig">8</td><td>B02</td><td>three point seven percent</td><td>3.7</td><td><code>cpi_yoy</code></td><td>S13 key cpi.yoy</td></tr>
+<tr><td class="fig">9</td><td>B02</td><td>December tenth</td><td>2026-12-10</td><td><code>cpi_date</code></td><td>S13 key cpi.date</td></tr>
+<tr><td class="fig">10</td><td>B02</td><td>four to four and a quarter percent</td><td>4 to 4-1/4 percent</td><td><code>fed_range</code></td><td>S13 key fed_dec9.words</td></tr>
+<tr><td class="fig">11</td><td>B02</td><td>December ninth</td><td>2026-12-09</td><td><code>fed_date</code></td><td>S13 key fed_dec9.date</td></tr>
+<tr><td class="fig">12</td><td>B02</td><td>six thousand</td><td>-6000</td><td><code>jobs_change</code></td><td>S13 key jobs.change (a fall)</td></tr>
+<tr><td class="fig">13</td><td>B02</td><td>December fourth</td><td>2026-12-04</td><td><code>jobs_date</code></td><td>S13 key jobs.date</td></tr>
+<tr><td class="fig">14</td><td>B02</td><td>December third</td><td>2026-12-03</td><td><code>high_date</code></td><td>S02 key open.high_date</td></tr>
+<tr><td class="fig">15</td><td>B02</td><td>seven point two percent</td><td>7.2</td><td><code>now_bounce</code></td><td>S02 key open.bounce_gain (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">16</td><td>B02</td><td>eleven point six percent</td><td>11.6</td><td><code>now_low</code></td><td>S02 key open.low_vs_record (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">17</td><td>B02</td><td>November twentieth</td><td>2026-11-20</td><td><code>low_date</code></td><td>S02 key open.low_date</td></tr>
+<tr><td class="fig">18</td><td>B02</td><td>October sixth</td><td>2026-10-06</td><td><code>rec_date</code></td><td>S02 key open.record_date</td></tr>
+<tr><td class="fig">19</td><td>B03</td><td>two percent</td><td>2</td><td><code>near</code></td><td>S08 key NEAR (x100)</td></tr>
+<tr><td class="fig">20</td><td>B03</td><td>two percent</td><td>2</td><td><code>near</code></td><td>S08 key NEAR (x100)</td></tr>
+<tr><td class="fig">21</td><td>B03</td><td>five percent</td><td>5</td><td><code>bounce</code></td><td>S08 key BOUNCE (x100)</td></tr>
+<tr><td class="fig">22</td><td>B03</td><td>ten percent</td><td>10</td><td><code>fall</code></td><td>S08 key FALL (x100)</td></tr>
+<tr><td class="fig">23</td><td>B04</td><td>three</td><td>3</td><td><code>seen</code></td><td>S01 key section 2 (three current closes)</td></tr>
+<tr><td class="fig">24</td><td>B04</td><td>three months</td><td>3</td><td><code>months</code></td><td>S08 key SPAN (21 sessions to a month, rounded)</td></tr>
+<tr><td class="fig">25</td><td>B04</td><td>sixty</td><td>60</td><td><code>span</code></td><td>S08 key SPAN</td></tr>
+<tr><td class="fig">26</td><td>B04</td><td>half</td><td>half</td><td><code>half</code></td><td>S01 key section 6 (more than half)</td></tr>
+<tr><td class="fig">27</td><td>B04</td><td>two</td><td>2</td><td><code>halves</code></td><td>S01 key section 6 (both halves)</td></tr>
+<tr><td class="fig">28</td><td>B05</td><td>at least we need to see some estimate trimming cuts for us to see that true durable low</td><td>at least we need to see some estimate trimming cuts for us to see that true durable low.</td><td><code>p_durable</code></td><td>S13 key durable.words (Dawson, the end of a longer sentence)</td></tr>
+<tr><td class="fig">29</td><td>B06</td><td>twenty</td><td>20</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">30</td><td>B06</td><td>six</td><td>6</td><td><code>back</code></td><td>S02 key summary.never_back</td></tr>
+<tr><td class="fig">31</td><td>B06</td><td>ten percent</td><td>10</td><td><code>fall</code></td><td>S08 key FALL (x100)</td></tr>
+<tr><td class="fig">32</td><td>B06</td><td>twenty-six</td><td>26</td><td><code>falls</code></td><td>S02 key summary.falls</td></tr>
+<tr><td class="fig">33</td><td>B06</td><td>January nineteen fifty</td><td>1950-01-03</td><td><code>first_month</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">34</td><td>B07</td><td>one</td><td>1</td><td><code>more</code></td><td>S02 key main.held + 1 is more than half of main.n; main.luck.ret_p over 0.05, so luck can explain it</td></tr>
+<tr><td class="fig">35</td><td>B07</td><td>exactly half</td><td>exactly half</td><td><code>band</code></td><td>S02 key main.held and main.broke (equal)</td></tr>
+<tr><td class="fig">36</td><td>B07</td><td>ten</td><td>10</td><td><code>broke</code></td><td>S02 key main.broke</td></tr>
+<tr><td class="fig">37</td><td>B07</td><td>ten</td><td>10</td><td><code>held</code></td><td>S02 key main.held</td></tr>
+<tr><td class="fig">38</td><td>B07</td><td>twenty</td><td>20</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">39</td><td>B08</td><td>five percent</td><td>5</td><td><code>alpha</code></td><td>S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">40</td><td>B08</td><td>eleven percent</td><td>11</td><td><code>hold_p</code></td><td>S02 key main.luck.hold_p (x100, rounded)</td></tr>
+<tr><td class="fig">41</td><td>B08</td><td>ten</td><td>10</td><td><code>held</code></td><td>S02 key main.held</td></tr>
+<tr><td class="fig">42</td><td>B08</td><td>twenty</td><td>20</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">43</td><td>B08</td><td>seven</td><td>7</td><td><code>expected</code></td><td>S02 key main.luck.hold_expected (rounded)</td></tr>
+<tr><td class="fig">44</td><td>B08</td><td>two</td><td>2</td><td><code>halves</code></td><td>S01 key section 6 (both halves)</td></tr>
+<tr><td class="fig">45</td><td>B08</td><td>ten</td><td>10</td><td><code>held</code></td><td>S02 key main.held</td></tr>
+<tr><td class="fig">46</td><td>B09</td><td>two percent</td><td>2</td><td><code>near</code></td><td>S08 key NEAR (x100)</td></tr>
+<tr><td class="fig">47</td><td>B09</td><td>ten</td><td>10</td><td><code>held</code></td><td>S02 key main.held</td></tr>
+<tr><td class="fig">48</td><td>B09</td><td>four</td><td>4</td><td><code>later</code></td><td>S02 key summary.held_then_broke</td></tr>
+<tr><td class="fig">49</td><td>B09</td><td>fifty-one point nine percent</td><td>51.9</td><td><code>deep</code></td><td>S02 key rows, broke, lowest fall_low_vs_old_low (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">50</td><td>B09</td><td>October two thousand seven</td><td>2007-10-09</td><td><code>deep_date</code></td><td>S02 key rows, broke, lowest fall_low_vs_old_low, record_date</td></tr>
+<tr><td class="fig">51</td><td>B09</td><td>eleven point four percent</td><td>11.4</td><td><code>further</code></td><td>S02 key summary.median_further (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">52</td><td>B09</td><td>ten</td><td>10</td><td><code>broke</code></td><td>S02 key main.broke</td></tr>
+<tr><td class="fig">53</td><td>B10</td><td>five percent</td><td>5</td><td><code>alpha</code></td><td>S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">54</td><td>B10</td><td>nineteen percent</td><td>19</td><td><code>ret_p</code></td><td>S02 key main.luck.ret_p (x100, rounded)</td></tr>
+<tr><td class="fig">55</td><td>B10</td><td>sixty-seven percent</td><td>67</td><td><code>up_b</code></td><td>S02 key main.base_share60 (x100, rounded)</td></tr>
+<tr><td class="fig">56</td><td>B10</td><td>seventy-five percent</td><td>75</td><td><code>up_s</code></td><td>S02 key main.higher60 over main.n60 (x100, rounded)</td></tr>
+<tr><td class="fig">57</td><td>B10</td><td>twenty</td><td>20</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">58</td><td>B10</td><td>fifteen</td><td>15</td><td><code>up</code></td><td>S02 key main.higher60</td></tr>
+<tr><td class="fig">59</td><td>B10</td><td>two point six percent</td><td>2.6</td><td><code>base</code></td><td>S02 key main.base_median60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">60</td><td>B10</td><td>four percent</td><td>4.0</td><td><code>med</code></td><td>S02 key main.median60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">61</td><td>B10</td><td>sixty</td><td>60</td><td><code>span</code></td><td>S08 key SPAN</td></tr>
+<tr><td class="fig">62</td><td>B11</td><td>seventy-six</td><td>76</td><td><code>years</code></td><td>S02 key first to last, whole years</td></tr>
+<tr><td class="fig">63</td><td>B11</td><td>twenty</td><td>20</td><td><code>n</code></td><td>S02 key main.n</td></tr>
+<tr><td class="fig">64</td><td>B12</td><td>third-quarter</td><td>3</td><td><code>quarter</code></td><td>S13 key bea_gdp.words (3rd Quarter 2026)</td></tr>
+<tr><td class="fig">65</td><td>B12</td><td>third</td><td>3</td><td><code>third</code></td><td>S13 key bea_gdp.words (third estimate)</td></tr>
+<tr><td class="fig">66</td><td>B12</td><td>eight-thirty in the morning</td><td>8:30 a.m. ET</td><td><code>bea_time</code></td><td>S01 key section 7 (the release schedule; BEA)</td></tr>
+<tr><td class="fig">67</td><td>B12</td><td>December twenty-third</td><td>2026-12-23</td><td><code>bea_date</code></td><td>S13 key bea_gdp.date and bea_pio.date</td></tr>
+<tr><td class="fig">68</td><td>B12</td><td>two</td><td>2</td><td><code>halves</code></td><td>S01 key section 6 (both halves)</td></tr>
+<tr><td class="fig">69</td><td>B12</td><td>December sixteenth</td><td>2026-12-16</td><td><code>last_date</code></td><td>S02 key last</td></tr>
+<tr><td class="fig">70</td><td>Planned for the screen; placed from the final cut at the build</td><td>Cameron Dawson on Schwab Network · Dec 17, 2026 · one garbled word left out</td><td>2026-12-17</td><td><code>claim_date</code></td><td>S13 key line.date</td></tr>
+<tr><td class="fig">71</td><td>Planned for the screen; placed from the final cut at the build</td><td>By our rule: no. Held in 10 of 20</td><td>10, 20</td><td><code>held + n</code></td><td>S02 key main.held; S02 key main.n</td></tr>
+<tr><td class="fig">72</td><td>Planned for the screen; placed from the final cut at the build</td><td>The rule needs more than half · past retests since 1950</td><td>1950-01-03</td><td><code>first_month</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">73</td><td>Planned for the screen; placed from the final cut at the build</td><td>Oct 6 record to Nov 20: -11.6%</td><td>11.6, 2026-10-06, 2026-11-20</td><td><code>now_low + rec_date + low_date</code></td><td>S02 key open.low_vs_record (x100, 1 dp; a fall); S02 key open.record_date; S02 key open.low_date</td></tr>
+<tr><td class="fig">74</td><td>Planned for the screen; placed from the final cut at the build</td><td>Bounce to Dec 3: +7.2%</td><td>7.2, 2026-12-03</td><td><code>now_bounce + high_date</code></td><td>S02 key open.bounce_gain (x100, 1 dp; a rise); S02 key open.high_date</td></tr>
+<tr><td class="fig">75</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 4 · November jobs: -6,000, essentially unchanged</td><td>-6000, 2026-12-04</td><td><code>jobs_change + jobs_date</code></td><td>S13 key jobs.change (a fall); S13 key jobs.date</td></tr>
+<tr><td class="fig">76</td><td>Planned for the screen; placed from the final cut at the build</td><td>-6,000</td><td>-6,000</td><td><code>jobs_page</code></td><td>S13 key jobs.words (as printed on the page picture)</td></tr>
+<tr><td class="fig">77</td><td>Planned for the screen; placed from the final cut at the build</td><td>4.0 percent</td><td>4.0 percent</td><td><code>jobs_rate</code></td><td>S13 key jobs.words (on the page picture)</td></tr>
+<tr><td class="fig">78</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 9 · Fed raised its range to 4 to 4-1/4 percent</td><td>4 to 4-1/4 percent, 2026-12-09</td><td><code>fed_range + fed_date</code></td><td>S13 key fed_dec9.words; S13 key fed_dec9.date</td></tr>
+<tr><td class="fig">79</td><td>Planned for the screen; placed from the final cut at the build</td><td>1/4 percentage point</td><td>1/4 percentage point</td><td><code>fed_step</code></td><td>S13 key fed_dec9.words (on the page picture)</td></tr>
+<tr><td class="fig">80</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10 · consumer prices up 3.7% in a year</td><td>3.7, 2026-12-10</td><td><code>cpi_yoy + cpi_date</code></td><td>S13 key cpi.yoy; S13 key cpi.date</td></tr>
+<tr><td class="fig">81</td><td>Planned for the screen; placed from the final cut at the build</td><td>12 months</td><td>12 months</td><td><code>cpi_span</code></td><td>S13 key cpi.words (on the page picture)</td></tr>
+<tr><td class="fig">82</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10 · S&amp;P 500 closes within 2% of its low</td><td>2026-12-10, 2</td><td><code>ret_date + near</code></td><td>S02 key open.ret_date; S08 key NEAR (x100)</td></tr>
+<tr><td class="fig">83</td><td>Planned for the screen; placed from the final cut at the build</td><td>Falls 10% or more from a record close</td><td>10</td><td><code>fall</code></td><td>S08 key FALL (x100)</td></tr>
+<tr><td class="fig">84</td><td>Planned for the screen; placed from the final cut at the build</td><td>Bounces 5% or more from its low</td><td>5</td><td><code>bounce</code></td><td>S08 key BOUNCE (x100)</td></tr>
+<tr><td class="fig">85</td><td>Planned for the screen; placed from the final cut at the build</td><td>Retest: back to within 2% of that low</td><td>2</td><td><code>near</code></td><td>S08 key NEAR (x100)</td></tr>
+<tr><td class="fig">86</td><td>Planned for the screen; placed from the final cut at the build</td><td>Broke: first closes over 2% under the old low</td><td>2</td><td><code>near</code></td><td>S08 key NEAR (x100)</td></tr>
+<tr><td class="fig">87</td><td>Planned for the screen; placed from the final cut at the build</td><td>Two: 60 sessions later, beats any day</td><td>60</td><td><code>span</code></td><td>S08 key SPAN</td></tr>
+<tr><td class="fig">88</td><td>Planned for the screen; placed from the final cut at the build</td><td>Cameron Dawson on Schwab Network · Dec 17, 2026</td><td>2026-12-17</td><td><code>claim_date</code></td><td>S13 key line.date</td></tr>
+<tr><td class="fig">89</td><td>Planned for the screen; placed from the final cut at the build</td><td>S&amp;P 500 since Jan 1950</td><td>1950-01-03</td><td><code>first_month</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">90</td><td>Planned for the screen; placed from the final cut at the build</td><td>26 finished falls of 10% or more</td><td>26, 10</td><td><code>falls + fall</code></td><td>S02 key summary.falls; S08 key FALL (x100)</td></tr>
+<tr><td class="fig">91</td><td>Planned for the screen; placed from the final cut at the build</td><td>6 set a new record first · 20 came back</td><td>6, 20</td><td><code>back + n</code></td><td>S02 key summary.never_back; S02 key main.n</td></tr>
+<tr><td class="fig">92</td><td>Planned for the screen; placed from the final cut at the build</td><td>2026: not finished, outside the count</td><td>2026-12-17</td><td><code>claim_date</code></td><td>S13 key line.date</td></tr>
+<tr><td class="fig">93</td><td>Planned for the screen; placed from the final cut at the build</td><td>10 of 20</td><td>10, 20</td><td><code>held + n</code></td><td>S02 key main.held; S02 key main.n</td></tr>
+<tr><td class="fig">94</td><td>Planned for the screen; placed from the final cut at the build</td><td>Held 10 · broke 10</td><td>10, 10</td><td><code>held + broke</code></td><td>S02 key main.held; S02 key main.broke</td></tr>
+<tr><td class="fig">95</td><td>Planned for the screen; placed from the final cut at the build</td><td>By distance alone: about 7 of 20 would hold</td><td>7, 20</td><td><code>expected + n</code></td><td>S02 key main.luck.hold_expected (rounded); S02 key main.n</td></tr>
+<tr><td class="fig">96</td><td>Planned for the screen; placed from the final cut at the build</td><td>10 or more: 11% of the time · our line: 5%</td><td>10, 11, 5</td><td><code>held + hold_p + alpha</code></td><td>S02 key main.held; S02 key main.luck.hold_p (x100, rounded); S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">97</td><td>Planned for the screen; placed from the final cut at the build</td><td>Where it broke: 11.4% under, in the middle case</td><td>11.4</td><td><code>further</code></td><td>S02 key summary.median_further (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">98</td><td>Planned for the screen; placed from the final cut at the build</td><td>Deepest, from Oct 2007: 51.9% under</td><td>51.9, 2007-10-09</td><td><code>deep + deep_date</code></td><td>S02 key rows, broke, lowest fall_low_vs_old_low (x100, 1 dp; a fall); S02 key rows, broke, lowest fall_low_vs_old_low, record_date</td></tr>
+<tr><td class="fig">99</td><td>Planned for the screen; placed from the final cut at the build</td><td>4 of the 10 that held: broken later, same fall</td><td>4, 10</td><td><code>later + held</code></td><td>S02 key summary.held_then_broke; S02 key main.held</td></tr>
+<tr><td class="fig">100</td><td>Planned for the screen; placed from the final cut at the build</td><td>Middle change: +4.0% · any day +2.6%</td><td>4.0, 2.6</td><td><code>med + base</code></td><td>S02 key main.median60 (x100, 1 dp; a rise); S02 key main.base_median60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">101</td><td>Planned for the screen; placed from the final cut at the build</td><td>15 of 20</td><td>15, 20</td><td><code>up + n</code></td><td>S02 key main.higher60; S02 key main.n</td></tr>
+<tr><td class="fig">102</td><td>Planned for the screen; placed from the final cut at the build</td><td>Higher 60 sessions later</td><td>60</td><td><code>span</code></td><td>S08 key SPAN</td></tr>
+<tr><td class="fig">103</td><td>Planned for the screen; placed from the final cut at the build</td><td>75%, against 67% from any day</td><td>75, 67</td><td><code>up_s + up_b</code></td><td>S02 key main.higher60 over main.n60 (x100, rounded); S02 key main.base_share60 (x100, rounded)</td></tr>
+<tr><td class="fig">104</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dates slid: 19% of places do as well · line: 5%</td><td>19, 5</td><td><code>ret_p + alpha</code></td><td>S02 key main.luck.ret_p (x100, rounded); S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">105</td><td>Planned for the screen; placed from the final cut at the build</td><td>20 cases in 76 years: a small record</td><td>20, 76</td><td><code>n + years</code></td><td>S02 key main.n; S02 key first to last, whole years</td></tr>
+<tr><td class="fig">106</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 16 close: 6,974.08, neither line reached</td><td>6974.08, 2026-12-16</td><td><code>last_close + last_date</code></td><td>S02 key last_close; S02 key last</td></tr>
+<tr><td class="fig">107</td><td>Planned for the screen; placed from the final cut at the build</td><td>Held: above 7,405.98 · broke: below 6,772.18</td><td>7405.98, 6772.18</td><td><code>hold_line + break_line</code></td><td>S02 key open.high_close (the top of the bounce); S02 key open.low_close x 0.98</td></tr>
+<tr><td class="fig">108</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 23 · BEA: personal income and outlays, November</td><td>2026-12-23</td><td><code>bea_date</code></td><td>S13 key bea_gdp.date and bea_pio.date</td></tr>
+<tr><td class="fig">109</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 23 · BEA: Q3 GDP, third estimate</td><td>2026-12-23, 3</td><td><code>bea_date + quarter</code></td><td>S13 key bea_gdp.date and bea_pio.date; S13 key bea_gdp.words (3rd Quarter 2026)</td></tr>
+<tr><td class="fig">110</td><td>Film fact, not spoken</td><td>December tenth</td><td>2026-12-10</td><td><code>ret_date</code></td><td>S02 key open.ret_date</td></tr>
+<tr><td class="fig">111</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>6974.08</td><td><code>last_close</code></td><td>S02 key last_close</td></tr>
+<tr><td class="fig">112</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>7405.98</td><td><code>hold_line</code></td><td>S02 key open.high_close (the top of the bounce)</td></tr>
+<tr><td class="fig">113</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>6772.18</td><td><code>break_line</code></td><td>S02 key open.low_close x 0.98</td></tr>
+<tr><td class="fig">114</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>NO BY OUR RULE</td><td><code>verdict</code></td><td>S02 key main.verdict</td></tr>
+<tr><td class="fig">115</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>5.1</td><td><code>worst</code></td><td>S02 key main.worst60 (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">116</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>26.5</td><td><code>best</code></td><td>S02 key main.best60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">117</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>9</td><td><code>checked</code></td><td>S04 key to_check (count)</td></tr>
+<tr><td class="fig">118</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>4</td><td><code>agree</code></td><td>S05 key checks (AGREES)</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the saved bytes, line endings as stored) lets you tell whether two copies are the same. Files S01 to S14 are the test and its news notes; S15 to S18 are working files for the film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>0cb26cf4ced276f685aa75c6367729c5b2c2006002467a570f2e615745c69382</code></td></tr>
+<tr><td>S02</td><td>Results</td><td><code>7dc01188eb7eaf8addcda7f0b30e9a4656b328bc1e312ca358e9e3bc04750dc0</code></td></tr>
+<tr><td>S03</td><td>Ledger as counted (one row per retest)</td><td><code>560008351807724589746df8227a4ee39e764a6f996e143e2aa02f7c4dcfb483</code></td></tr>
+<tr><td>S04</td><td>Screen record</td><td><code>8acaa63dfad4dc4547e775a98d5d2415ebd6546566129a9015198db356c6142f</code></td></tr>
+<tr><td>S05</td><td>Check of the nine large-move sessions against a dated table</td><td><code>ef2bb8e28e130d38d21e17150e72d016def26032c01194465beb71b2d03fa913</code></td></tr>
+<tr><td>S06</td><td>Method controls</td><td><code>63ea86831a4d732a7df37baecf41bbb7dc3f77dc45c07ce947740579d847521b</code></td></tr>
+<tr><td>S07</td><td>Yahoo Finance answer for the S&amp;P 500, as saved</td><td><code>4788f63170038ee8038405829e20022b0ffef373bac96d28eb57b0b9df74f582</code></td></tr>
+<tr><td>S08</td><td>Shared rule code: the falls, the retests, the outcomes, the luck check</td><td><code>04a4b70e4a4d648d23fdb9a8e14936ea787d2bbdd6902a1fbf01e2efd149b3e8</code></td></tr>
+<tr><td>S09</td><td>Run code (calendar, screen, results, ledger)</td><td><code>602f0088453b1417bf6229e6a4163915bcc6e4e848bed3e4d30c210be94a8365</code></td></tr>
+<tr><td>S10</td><td>Control code</td><td><code>1452e5b2f79fa3b2d869c921af5d8dfd580ccbec23350669ce7776309551c9e4</code></td></tr>
+<tr><td>S11</td><td>Sealed sentence code</td><td><code>301e3de80486debc31da21bf9eb86f488cca82215a41f5975e0576bb382ada1f</code></td></tr>
+<tr><td>S12</td><td>Second program: the recount</td><td><code>1e1600b4fb814f18d002292fbdf4ad7c70bf9417908e4c86818120fdaf3df71f</code></td></tr>
+<tr><td>S13</td><td>News notes and the dates ahead</td><td><code>1e2372ebbe52b06f38ce62c19949c660530ed7538acc2c36b4af413b1085513a</code></td></tr>
+<tr><td>S14</td><td>News readback (every quotation, one line each)</td><td><code>836ec76350ca5d78d8524c8b1fda5f800e3961201e7f654f28cf5e4c14e06fff</code></td></tr>
+<tr><td>S15</td><td>Film facts</td><td>working file</td></tr>
+<tr><td>S16</td><td>Narration</td><td>working file</td></tr>
+<tr><td>S17</td><td>Screen text</td><td>working file</td></tr>
+<tr><td>S18</td><td>How the claim was read</td><td>working file</td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · The sealed rules, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S02 to S06 · The count: results, the ledger (downloadable above), the screen record, the check of the nine large-move sessions and the method controls.</li>
+  <li>S07 · The Yahoo Finance answer the count was built from. S08 to S11 · The code the rules describe. S12 · The second program.</li>
+  <li>S13 and S14 · The news notes and the quotation readback, linked under “The claim”, “What the news said” and “The dates ahead”.</li>
+  <li>S15 to S18 · The film’s own facts, narration and screen text, each composed from the files above, and how the claim was read.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Daily closes: Yahoo Finance (finance.yahoo.com), daily closes, read December 17, 2026; one source, not cross-checked against a second source. Data releases: bls.gov and bea.gov. Rate decision: Federal Open Market Committee (federalreserve.gov).</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
