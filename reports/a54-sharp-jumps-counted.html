@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the S&amp;P 500 jumped 4% in two sessions off a 10% fall, did it give the gain back? — Full Test Report | Ground Truth</title>
+<meta name="description" content="Since 1950, 65 of 75 sharp two-session jumps in the S&amp;P 500 came off a fall of 10% or more, against 35% of sessions. 40 of 65 were given back before a new record, fewer than luck alone gives. Not a forecast.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+  p code{overflow-wrap:anywhere;white-space:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>When the S&amp;P 500 jumped 4% in two sessions off a 10% fall, did it give the gain back?</h1>
+<p class="meta">The S&amp;P 500 from January 3, 1950 to December 17, 2026: 75 jumps, 65 cases counted · prices from Yahoo Finance, read December 18, 2026</p>
+<div class="verdict-box"><p class="v">By our sealed rule, the first part holds, by more than luck usually gives: 65 of 75 sharp two-session jumps came off a fall of 10% or more, 87% of them, against 35% of all sessions.</p><p class="v">By our sealed rule, the second part holds, but luck can explain it: after 40 of 65 decided cases, the index closed below where the jump started before it set a new record.</p>
+<p><b>How firm is it?</b> Slide the same pattern of jump dates to every other place on the calendar, and under 1% of the places show a share at least as high. Judged by the two distances alone, a price that drifts neither way would close below the start first about 52 of 65 times: the start is nearer than the record. Such a price would do it 40 or more times in 65 about 100% of the time. Our line for luck is 5%.</p>
+<p>Before our rules were written, we had read this fall’s closes and averages, a live price on the day, and the titles of two news articles on the same rally, which we did not open; we knew the common saying that the biggest up days come in falling markets, but had read no count of them. This counts what followed past jumps. It does not say what this one will do.</p></div>
+<h2>The claim</h2>
+<p>On December 18, 2026, CNBC asked Peter Boockvar, chief investment officer at One Point BFG Wealth Partners (the title as the video’s description prints it), whether to trust the rally. Boockvar said: “I am not trusting it. … when you see moves like this, … it&#x27;s typical in a more difficult market.” (<a href="https://youtu.be/M5gd9mgSepg?t=9">CNBC Television on YouTube, December 18, 2026, at 0:09</a>). Later in the same answer: “…the rally we&#x27;ve seen this week is … more going to be fleeting rather than sustainable.” (<a href="https://youtu.be/M5gd9mgSepg?t=84">CNBC Television on YouTube, December 18, 2026, at 1:24</a>). We read both in the video’s machine captions; fillers (“uh”) and repeated words are left out, and each cut is marked.</p>
+<p>The S&amp;P 500 had closed 4.4% higher on December 17, 2026 than on December 15, 2026, two sessions earlier. The video’s title calls it “today’s” rally; those are the channel’s words, and Boockvar says “this week”.</p>
+<p>Boockvar&#x27;s line is a soft one: no level, no date and no time span for fleeting. The bar is ours. The bar is Ground Truth’s, not Peter Boockvar’s: it tests the pattern, not the person. Boockvar gave reasons for the view in the same answer; they lie outside the index’s own price record, and we do not test them.</p>
+<h2>What the news said</h2>
+<p>In date order, from the releases themselves. On December 4, 2026, the Bureau of Labor Statistics said: “Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent…” (<a href="https://www.bls.gov/news.release/empsit.nr0.htm">Bureau of Labor Statistics, Employment Situation, December 4, 2026</a>). On December 9, 2026, the Federal Open Market Committee said: “The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent…” (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Open Market Committee, statement, December 9, 2026</a>). On December 10, 2026, the Bureau of Labor Statistics said: “Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.” (<a href="https://www.bls.gov/news.release/cpi.nr0.htm">Bureau of Labor Statistics, Consumer Price Index, December 10, 2026</a>). The count draws no link between these and the index.</p>
+<p>Not a repeat of an earlier film: earlier Ground Truth films asked how far the S&amp;P 500 went after a second close below its 10% line, and whether a retested 10% low held. This one asks whether a sharp two-session jump off a 10% fall is typical of hard markets, and whether it was given back before a new record. Many of the same falls appear in all three; every number here was counted again.</p>
+
+<h2>The rules</h2>
+<p>These rules, and the code that applies them, were sealed 2026-12-18 at 15:49 UTC, before this test read a price (seal <code>a54-prereg-lock-1</code>, fingerprint <code>c26bb26ffcf424894eeaf72e9db4c8166cfd9f1599bb25307d1a27a505bceb09</code>). Before our rules were written, we had read this fall’s closes and averages, a live price on the day, and the titles of two news articles on the same rally, which we did not open; we knew the common saying that the biggest up days come in falling markets, but had read no count of them. The sealed note also names the rules and results of two earlier films of ours (read for method) and general knowledge of the big falls since 1950 and of famous rallies on both sides.</p>
+<p><b>The record.</b> The highest close so far, counted from January 3, 1950 (in the early 1950s, the highest since 1950, not of all time).</p>
+<p><b>A jump.</b> A close at least 4% above the close two sessions earlier. One per cluster: a jump within 20 sessions after a counted jump is not new. The cluster rule runs over all jumps, cases or not.</p>
+<p><b>A case.</b> A counted jump whose start close, the close two sessions before, was 10% or more below the record.</p>
+<p><b>Typical.</b> The claim’s first part holds if the share of jumps that are cases is at least twice the share of all possible start closes (every session from January 3, 1950 to December 14, 2026) that were 10% or more below the record.</p>
+<p><b>Fleeting.</b> For each case, which came first after the jump: a close below the start close, or a close above every earlier close (a new record)? The second part holds if a close below the start came first in more than half of the decided cases. A case with neither by the last close is undecided: named, not counted.</p>
+<p><b>The luck check.</b> Typical: the same pattern of start dates slid to every place on the calendar; how many places show a share as high? Fleeting: how often would a price that drifts neither way go below the start first at least as many times, given only the two distances of each case? Beyond luck needs 5% or less. The start close is only about 4% under the jump close, while the record is further above it, so a price that drifts neither way goes below the start first most of the time; on 200 made-up price paths with nothing planted, the fleeting bar was met on all 200.</p>
+<p><b>Sixty sessions later.</b> The middle change (the median) from each case’s jump close to the close 60 sessions later, beside the same change from any day since 1950. No verdict word; its luck figure is printed.</p>
+<p><b>This week’s jump</b>, from December 15, 2026 to December 17, 2026, is outside every count. The 4, 10, 20, 60 and “twice” are our yardstick, not Boockvar’s. They were fixed before the result and not changed after it.</p>
+
+<h2>The screen</h2>
+<p>A sealed screen read every session a figure uses (356 sessions) for a move of 5% or more, a missing volume, and a close repeated three times. It flagged 18, all for a large move. The rule checks the 12 largest against a dated public account of the day and drops a jump only if a report differs by more than 1 percentage point. 7 agreed, 5 are not in the table we read and no other page was searched, and no jump was dropped.</p>
+<div class="tblwrap"><table>
+<tr><th>Session</th><th>Yahoo Finance</th><th>The dated table</th><th>Outcome</th></tr>
+<tr><td>October 19, 1987</td><td>-20.47%</td><td>-20.47%</td><td>Agrees</td></tr>
+<tr><td>April 9, 2025</td><td>+9.52%</td><td>+9.52%</td><td>Agrees</td></tr>
+<tr><td>March 24, 2020</td><td>+9.38%</td><td>+9.38%</td><td>Agrees</td></tr>
+<tr><td>October 21, 1987</td><td>+9.10%</td><td>+9.10%</td><td>Agrees</td></tr>
+<tr><td>September 29, 2008</td><td>-8.81%</td><td>-8.79%</td><td>Agrees</td></tr>
+<tr><td>October 27, 1997</td><td>-6.87%</td><td>-6.87%</td><td>Agrees</td></tr>
+<tr><td>November 20, 2008</td><td>-6.71%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>May 28, 1962</td><td>-6.68%</td><td>-6.68%</td><td>Agrees</td></tr>
+<tr><td>November 24, 2008</td><td>+6.47%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>March 10, 2009</td><td>+6.37%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>November 21, 2008</td><td>+6.33%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+<tr><td>October 22, 2008</td><td>-6.10%</td><td>Not listed</td><td>No report found: kept, as the rule says</td></tr>
+</table></div>
+<p>Flagged, not checked (smaller moves, past the 12): April 14, 2000 (-5.83%); November 10, 2022 (+5.54%); October 20, 1987 (+5.33%); October 28, 1997 (+5.12%); September 8, 1998 (+5.09%); May 27, 1970 (+5.02%). The table is by Wikipedia contributors, <a href="https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_S%26P_500_Index">List of largest daily changes in the S&amp;P 500 Index</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), read December 18, 2026, an encyclopedia table, not a news report. The spans from any day were not screened.</p>
+
+<h2>Typical of hard markets?</h2>
+<p>Verdict, first part: HOLDS BY OUR RULE, AND BEYOND LUCK.</p>
+<div class="tblwrap"><table>
+<tr><th>What we counted</th><th>Share</th><th>What it had to beat</th><th>Result</th></tr>
+<tr><td>65 of 75 jumps were cases</td><td>86.7%</td><td>twice 35.2% of sessions = 70.3%</td><td>Holds</td></tr>
+</table></div>
+<p>Of 75 sharp two-session jumps since 1950, 65 started 10% or more below the record: 87%. Of all sessions, 35% closed that far below it. Slide the same pattern of jump dates to every other place on the calendar, and under 1% of the places show a share at least as high. Our line for luck is 5%. Before the cluster rule there were 154 jumps; one per cluster left 75.</p>
+<h2>Given back before a new record?</h2>
+<p>Verdict, second part: HOLDS BY OUR RULE, BUT LUCK CAN EXPLAIN IT.</p>
+<div class="tblwrap slim"><table>
+<tr><th>What we counted</th><th>What it had to beat</th><th>Result</th></tr>
+<tr><td>40 of 65 closed below the start first</td><td>more than half</td><td>Holds by the rule</td></tr>
+<tr><td>about 52 of 65 by the distances alone</td><td>luck line 5%</td><td>Luck can explain it</td></tr>
+</table></div>
+<p>Of 65 decided cases, the index closed below the jump&#x27;s start first after 40 and set a new record first after 25. Judged by the two distances alone, a price that drifts neither way would close below the start first about 52 of 65 times: the start is nearer than the record. Such a price would do it 40 or more times in 65 about 100% of the time. The start close is only about 4% under the jump close, while the record is further above it, so a price that drifts neither way goes below the start first most of the time. Fewer jumps were given back than the distances alone would give.</p>
+<p>When a jump was given back, it took 13.5 sessions in the middle case; when a new record came first, 291. The two outcomes are not the same size of event: a close below the start can come in days, a new record can take years.</p>
+<h2>Sixty sessions later</h2>
+<p>60 sessions after a case&#x27;s jump, the middle change was 2.4% higher; from any day it was 2.6% higher. The index was higher 60 sessions later after 38 of 64 cases, 59%, against 67% from any day. The worst case was 30.8% lower; the best was 31.0% higher. Slide the same pattern of dates to every other place on the calendar, and 56% of the places show a middle change at least as high. The any-day spans overlap, so their count is far larger than the number of separate cases. One case, the jump to November 24, 2026, has fewer than 60 sessions after it and is left out of this part, as the rules say.</p>
+<h2>Every case</h2>
+<div class="tblwrap"><table>
+<tr><th>Row</th><th>Start close</th><th>Start against record</th><th>Jump close</th><th>Two-session jump</th><th>First came</th><th>Decided</th><th>After 60 sessions</th></tr>
+<tr><td>1</td><td>July 17, 1950</td><td>-14.0%</td><td>July 19, 1950</td><td>+4.1%</td><td>New record</td><td>September 22, 1950</td><td>+14.3%</td></tr>
+<tr><td>2</td><td>October 21, 1957</td><td>-21.1%</td><td>October 23, 1957</td><td>+4.0%</td><td>New record</td><td>September 24, 1958</td><td>+1.4%</td></tr>
+<tr><td>3</td><td>November 26, 1957</td><td>-19.2%</td><td>November 29, 1957</td><td>+4.1%</td><td>Below the start</td><td>December 17, 1957</td><td>-2.7%</td></tr>
+<tr><td>4</td><td>May 28, 1962</td><td>-23.6%</td><td>May 31, 1962</td><td>+7.4%</td><td>Below the start</td><td>June 14, 1962</td><td>-0.1%</td></tr>
+<tr><td>5</td><td>June 27, 1962</td><td>-27.6%</td><td>June 29, 1962</td><td>+4.1%</td><td>New record</td><td>September 3, 1963</td><td>+4.0%</td></tr>
+<tr><td>6</td><td>May 26, 1970</td><td>-36.1%</td><td>May 28, 1970</td><td>+7.7%</td><td>New record</td><td>March 6, 1972</td><td>+6.2%</td></tr>
+<tr><td>7</td><td>August 20, 1970</td><td>-28.2%</td><td>August 24, 1970</td><td>+4.0%</td><td>New record</td><td>March 6, 1972</td><td>+3.1%</td></tr>
+<tr><td>8</td><td>August 13, 1971</td><td>-11.7%</td><td>August 17, 1971</td><td>+4.5%</td><td>Below the start</td><td>October 20, 1971</td><td>-6.6%</td></tr>
+<tr><td>9</td><td>December 5, 1973</td><td>-23.4%</td><td>December 7, 1973</td><td>+4.7%</td><td>Below the start</td><td>February 11, 1974</td><td>+1.5%</td></tr>
+<tr><td>10</td><td>July 11, 1974</td><td>-33.6%</td><td>July 15, 1974</td><td>+4.9%</td><td>Below the start</td><td>July 31, 1974</td><td>-22.6%</td></tr>
+<tr><td>11</td><td>September 17, 1974</td><td>-44.0%</td><td>September 19, 1974</td><td>+4.0%</td><td>Below the start</td><td>September 26, 1974</td><td>-4.3%</td></tr>
+<tr><td>12</td><td>October 28, 1974</td><td>-41.7%</td><td>October 30, 1974</td><td>+6.0%</td><td>Below the start</td><td>November 18, 1974</td><td>+1.4%</td></tr>
+<tr><td>13</td><td>December 30, 1974</td><td>-44.1%</td><td>January 2, 1975</td><td>+4.6%</td><td>New record</td><td>July 17, 1980</td><td>+18.7%</td></tr>
+<tr><td>14</td><td>September 17, 1975</td><td>-31.5%</td><td>September 19, 1975</td><td>+4.3%</td><td>New record</td><td>July 17, 1980</td><td>+2.6%</td></tr>
+<tr><td>15</td><td>October 29, 1981</td><td>-15.3%</td><td>November 2, 1981</td><td>+4.3%</td><td>Below the start</td><td>January 7, 1982</td><td>-4.3%</td></tr>
+<tr><td>16</td><td>January 27, 1982</td><td>-17.6%</td><td>January 29, 1982</td><td>+4.0%</td><td>Below the start</td><td>February 8, 1982</td><td>-2.0%</td></tr>
+<tr><td>17</td><td>August 13, 1982</td><td>-26.1%</td><td>August 17, 1982</td><td>+5.0%</td><td>New record</td><td>November 3, 1982</td><td>+29.5%</td></tr>
+<tr><td>18</td><td>October 5, 1982</td><td>-13.2%</td><td>October 7, 1982</td><td>+5.6%</td><td>New record</td><td>November 3, 1982</td><td>+7.4%</td></tr>
+<tr><td>19</td><td>July 31, 1984</td><td>-12.7%</td><td>August 2, 1984</td><td>+4.9%</td><td>New record</td><td>January 21, 1985</td><td>+4.6%</td></tr>
+<tr><td>20</td><td>October 19, 1987</td><td>-33.2%</td><td>October 21, 1987</td><td>+14.9%</td><td>Below the start</td><td>December 4, 1987</td><td>-2.5%</td></tr>
+<tr><td>21</td><td>December 4, 1987</td><td>-33.5%</td><td>December 8, 1987</td><td>+4.9%</td><td>New record</td><td>July 26, 1989</td><td>+13.8%</td></tr>
+<tr><td>22</td><td>May 27, 1988</td><td>-24.7%</td><td>June 1, 1988</td><td>+5.2%</td><td>New record</td><td>July 26, 1989</td><td>-2.8%</td></tr>
+<tr><td>23</td><td>August 23, 1990</td><td>-16.8%</td><td>August 27, 1990</td><td>+4.7%</td><td>Below the start</td><td>September 24, 1990</td><td>-1.9%</td></tr>
+<tr><td>24</td><td>September 27, 1990</td><td>-18.4%</td><td>October 1, 1990</td><td>+4.6%</td><td>Below the start</td><td>October 10, 1990</td><td>+5.1%</td></tr>
+<tr><td>25</td><td>January 15, 1991</td><td>-15.0%</td><td>January 17, 1991</td><td>+4.5%</td><td>New record</td><td>February 13, 1991</td><td>+16.2%</td></tr>
+<tr><td>26</td><td>October 27, 1997</td><td>-10.8%</td><td>October 29, 1997</td><td>+4.8%</td><td>New record</td><td>December 5, 1997</td><td>+5.4%</td></tr>
+<tr><td>27</td><td>September 3, 1998</td><td>-17.2%</td><td>September 8, 1998</td><td>+4.2%</td><td>Below the start</td><td>September 10, 1998</td><td>+14.4%</td></tr>
+<tr><td>28</td><td>October 13, 1998</td><td>-16.2%</td><td>October 15, 1998</td><td>+5.3%</td><td>New record</td><td>November 23, 1998</td><td>+18.3%</td></tr>
+<tr><td>29</td><td>April 14, 2000</td><td>-11.2%</td><td>April 18, 2000</td><td>+6.3%</td><td>Below the start</td><td>October 12, 2000</td><td>+4.7%</td></tr>
+<tr><td>30</td><td>October 18, 2000</td><td>-12.1%</td><td>October 20, 2000</td><td>+4.1%</td><td>Below the start</td><td>November 22, 2000</td><td>-3.5%</td></tr>
+<tr><td>31</td><td>December 1, 2000</td><td>-13.9%</td><td>December 5, 2000</td><td>+4.7%</td><td>Below the start</td><td>December 15, 2000</td><td>-9.8%</td></tr>
+<tr><td>32</td><td>April 3, 2001</td><td>-27.6%</td><td>April 5, 2001</td><td>+4.1%</td><td>Below the start</td><td>September 6, 2001</td><td>+7.4%</td></tr>
+<tr><td>33</td><td>September 21, 2001</td><td>-36.8%</td><td>September 25, 2001</td><td>+4.8%</td><td>Below the start</td><td>July 2, 2002</td><td>+13.6%</td></tr>
+<tr><td>34</td><td>February 28, 2002</td><td>-27.5%</td><td>March 4, 2002</td><td>+4.3%</td><td>Below the start</td><td>April 11, 2002</td><td>-7.5%</td></tr>
+<tr><td>35</td><td>May 10, 2002</td><td>-30.9%</td><td>May 14, 2002</td><td>+4.0%</td><td>Below the start</td><td>June 3, 2002</td><td>-17.5%</td></tr>
+<tr><td>36</td><td>July 2, 2002</td><td>-37.9%</td><td>July 5, 2002</td><td>+4.3%</td><td>Below the start</td><td>July 10, 2002</td><td>-17.6%</td></tr>
+<tr><td>37</td><td>August 5, 2002</td><td>-45.4%</td><td>August 7, 2002</td><td>+5.1%</td><td>Below the start</td><td>September 23, 2002</td><td>+1.0%</td></tr>
+<tr><td>38</td><td>September 24, 2002</td><td>-46.4%</td><td>September 26, 2002</td><td>+4.4%</td><td>Below the start</td><td>September 30, 2002</td><td>+4.8%</td></tr>
+<tr><td>39</td><td>November 19, 2002</td><td>-41.3%</td><td>November 21, 2002</td><td>+4.1%</td><td>Below the start</td><td>December 9, 2002</td><td>-10.4%</td></tr>
+<tr><td>40</td><td>February 13, 2003</td><td>-46.5%</td><td>February 18, 2003</td><td>+4.1%</td><td>Below the start</td><td>March 10, 2003</td><td>+10.4%</td></tr>
+<tr><td>41</td><td>November 26, 2007</td><td>-10.1%</td><td>November 28, 2007</td><td>+4.4%</td><td>Below the start</td><td>January 8, 2008</td><td>-6.0%</td></tr>
+<tr><td>42</td><td>March 28, 2008</td><td>-16.0%</td><td>April 1, 2008</td><td>+4.2%</td><td>Below the start</td><td>June 24, 2008</td><td>-3.5%</td></tr>
+<tr><td>43</td><td>July 28, 2008</td><td>-21.1%</td><td>July 30, 2008</td><td>+4.0%</td><td>Below the start</td><td>September 9, 2008</td><td>-29.3%</td></tr>
+<tr><td>44</td><td>September 17, 2008</td><td>-26.1%</td><td>September 19, 2008</td><td>+8.5%</td><td>Below the start</td><td>September 29, 2008</td><td>-30.8%</td></tr>
+<tr><td>45</td><td>October 16, 2008</td><td>-39.5%</td><td>October 20, 2008</td><td>+4.1%</td><td>Below the start</td><td>October 22, 2008</td><td>-14.4%</td></tr>
+<tr><td>46</td><td>November 20, 2008</td><td>-51.9%</td><td>November 24, 2008</td><td>+13.2%</td><td>Below the start</td><td>February 23, 2009</td><td>-12.7%</td></tr>
+<tr><td>47</td><td>December 30, 2008</td><td>-43.1%</td><td>January 2, 2009</td><td>+4.6%</td><td>Below the start</td><td>January 9, 2009</td><td>-14.4%</td></tr>
+<tr><td>48</td><td>February 4, 2009</td><td>-46.8%</td><td>February 6, 2009</td><td>+4.4%</td><td>Below the start</td><td>February 10, 2009</td><td>+4.1%</td></tr>
+<tr><td>49</td><td>March 6, 2009</td><td>-56.3%</td><td>March 10, 2009</td><td>+5.3%</td><td>New record</td><td>March 28, 2013</td><td>+31.0%</td></tr>
+<tr><td>50</td><td>April 7, 2009</td><td>-47.9%</td><td>April 9, 2009</td><td>+5.0%</td><td>New record</td><td>March 28, 2013</td><td>+2.9%</td></tr>
+<tr><td>51</td><td>May 7, 2010</td><td>-29.0%</td><td>May 11, 2010</td><td>+4.0%</td><td>Below the start</td><td>May 20, 2010</td><td>-2.6%</td></tr>
+<tr><td>52</td><td>July 6, 2010</td><td>-34.3%</td><td>July 8, 2010</td><td>+4.1%</td><td>New record</td><td>March 28, 2013</td><td>+7.1%</td></tr>
+<tr><td>53</td><td>August 10, 2011</td><td>-28.4%</td><td>August 12, 2011</td><td>+5.2%</td><td>Below the start</td><td>October 3, 2011</td><td>+7.0%</td></tr>
+<tr><td>54</td><td>October 3, 2011</td><td>-29.8%</td><td>October 5, 2011</td><td>+4.1%</td><td>New record</td><td>March 28, 2013</td><td>+9.9%</td></tr>
+<tr><td>55</td><td>November 28, 2011</td><td>-23.8%</td><td>November 30, 2011</td><td>+4.6%</td><td>New record</td><td>March 28, 2013</td><td>+10.0%</td></tr>
+<tr><td>56</td><td>December 28, 2012</td><td>-10.4%</td><td>January 2, 2013</td><td>+4.3%</td><td>New record</td><td>March 28, 2013</td><td>+6.8%</td></tr>
+<tr><td>57</td><td>August 25, 2015</td><td>-12.4%</td><td>August 27, 2015</td><td>+6.4%</td><td>Below the start</td><td>January 20, 2016</td><td>+5.1%</td></tr>
+<tr><td>58</td><td>December 24, 2018</td><td>-19.8%</td><td>December 27, 2018</td><td>+5.9%</td><td>New record</td><td>April 23, 2019</td><td>+13.2%</td></tr>
+<tr><td>59</td><td>March 20, 2020</td><td>-31.9%</td><td>March 24, 2020</td><td>+6.2%</td><td>New record</td><td>August 18, 2020</td><td>+27.3%</td></tr>
+<tr><td>60</td><td>March 14, 2022</td><td>-13.0%</td><td>March 16, 2022</td><td>+4.4%</td><td>Below the start</td><td>April 29, 2022</td><td>-10.5%</td></tr>
+<tr><td>61</td><td>May 25, 2022</td><td>-17.1%</td><td>May 27, 2022</td><td>+4.5%</td><td>Below the start</td><td>June 10, 2022</td><td>-0.4%</td></tr>
+<tr><td>62</td><td>September 30, 2022</td><td>-25.2%</td><td>October 4, 2022</td><td>+5.7%</td><td>Below the start</td><td>October 12, 2022</td><td>+1.5%</td></tr>
+<tr><td>63</td><td>November 9, 2022</td><td>-21.8%</td><td>November 11, 2022</td><td>+6.5%</td><td>New record</td><td>January 19, 2024</td><td>+2.2%</td></tr>
+<tr><td>64</td><td>April 7, 2025</td><td>-17.6%</td><td>April 9, 2025</td><td>+7.8%</td><td>New record</td><td>June 27, 2025</td><td>+14.1%</td></tr>
+<tr><td>65</td><td>November 20, 2026</td><td>-11.6%</td><td>November 24, 2026</td><td>+4.2%</td><td>Below the start</td><td>December 15, 2026</td><td></td></tr>
+</table></div>
+<h2>This week’s jump, outside the count</h2>
+<p>The index closed at a record 7,818.93 on October 6, 2026. On December 15, 2026 it closed at 6,893.46, 11.8% under the record, and on December 17, 2026 at 7,196.60, 4.4% higher: a jump at case depth. By the sealed cluster rule it is not a new jump: it came within 20 sessions of the jump to November 24, 2026, from November 20, 2026. That earlier jump is one of the 65 counted cases, and it was given back: the index closed below its start on December 15, 2026.</p>
+<p>At the close of December 17, 2026, 7,196.60, this week’s jump had done neither: a close below 6,893.46 would mean it was given back first, a close above 7,818.93 that a new record came first. This week&#x27;s jump is outside the count: on the last close, neither had happened.</p>
+
+<h2>Checks on the method</h2>
+<p>Before any result was read, the run fired 19 controls on made-up prices, each with a sealed answer to give. 19 of 19 gave it.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Control</th><th>Result</th><th>What it showed</th></tr>
+<tr><td>C1 the 4 % line</td><td>passed</td><td>exactly 4% above the close two sessions earlier counts; 3.99% does not</td></tr>
+<tr><td>C2 one per cluster</td><td>passed</td><td>a jump 20 sessions after a counted one is not new (sessions 5, 25 found, 5 counted); 21 after is (sessions 5, 26 counted)</td></tr>
+<tr><td>C3 the 10 % line</td><td>passed</td><td>a start close exactly 10% under the record is a case; 9.99% is not</td></tr>
+<tr><td>C4 the record so far</td><td>passed</td><td>the record is the highest close up to the start, not the first close</td></tr>
+<tr><td>C5 below the start first</td><td>passed</td><td>a close under the start close before any new record: start session 1, jump session 3, decided at session 4, below the start first</td></tr>
+<tr><td>C6 a new record first</td><td>passed</td><td>a close above every earlier close first: start session 1, jump session 3, decided at session 5, new record first</td></tr>
+<tr><td>C7 equal to the record is not new</td><td>passed</td><td>a close equal to the record does not decide it: start session 1, jump session 3, decided at session 5, below the start first</td></tr>
+<tr><td>C8 an open case</td><td>passed</td><td>neither has happened by the last close: undecided</td></tr>
+<tr><td>C9 the jump close itself</td><td>passed</td><td>a jump close above the old record is a new record first, that day</td></tr>
+<tr><td>C10 the shares</td><td>passed</td><td>sessions 13998, deep 11,490 by a second loop; jumps 131, cases 102</td></tr>
+<tr><td>C11 the bars</td><td>passed</td><td>share exactly twice holds, just under does not; 6 of 11 is more than half, 5 of 10 is not</td></tr>
+<tr><td>C12 too few</td><td>passed</td><td>9 decided cases: TOO FEW TO JUDGE</td></tr>
+<tr><td>C13 censored at the end</td><td>passed</td><td>a jump with no 60 sessions after it is left out of the 60-session half: 10 in, 2 censored</td></tr>
+<tr><td>C14 exact odds</td><td>passed</td><td>the chance of 2 or more of 4 fair tries is 11/16</td></tr>
+<tr><td>C15 the distance yardstick</td><td>passed</td><td>22,797 decided cases on 200 walks with no drift: below the start first 20514, the distances alone say 20554</td></tr>
+<tr><td>C16 nothing planted</td><td>passed</td><td>200 walks with a steady small rise: TYPICAL holds and beyond luck 0, holds but luck can explain it 0, does not hold 200, too few 0; FLEETING holds and beyond luck 4, holds but luck can explain it 196, does not hold 0, too few 0; BEYOND LUCK allowed in at most 10 each</td></tr>
+<tr><td>C17 planted TYPICAL</td><td>passed</td><td>big moves only when 10% under the record: 158 of 158 jumps are cases against 36% of sessions; HOLDS BY OUR RULE, AND BEYOND LUCK, slide p 0.000</td></tr>
+<tr><td>C18 planted FLEETING</td><td>passed</td><td>14 jumps each followed by a close under the start: HOLDS BY OUR RULE, AND BEYOND LUCK (luck p 0.0096)</td></tr>
+<tr><td>C19 planted NOT FLEETING</td><td>passed</td><td>14 jumps each followed by a new record: DOES NOT HOLD BY OUR RULE</td></tr>
+</table></div>
+<p>C16 is why the luck check carries the second part: on made-up prices that drift up a little and have nothing planted, the fleeting bar was met every time.</p>
+<p>On the real calendar: 19,363 sessions from January 3, 1950 to December 17, 2026; 0 closes are empty, 0 fall on a weekend, and 1 row was dropped as unfinished on the read day. The one gap of more than 5 days is the market closing after September 11, 2001. After the result, a second program that shares none of the rule code read the same saved prices again: 13 of 13 fields came out the same, the 65 case rows among them. That checks our arithmetic, not the prices.</p>
+
+<h2>What this cannot settle</h2>
+<ul>
+  <li>This time. This counts what followed past jumps. It does not say what this one will do.</li>
+  <li>The reason. The falls are not sorted by cause. Boockvar’s reasons are not tested.</li>
+  <li>The two outcomes. A close below the start can come in days; a new record can take years. The start close is only about 4% under the jump close, while the record is further above it, so a price that drifts neither way goes below the start first most of the time.</li>
+  <li>The pattern’s edges. “Moves like this” and “fleeting” have no stated size or time. At other lines than 4, 10, 20 and 60 the list of cases would differ.</li>
+  <li>Bunching. The jumps sit inside a few hard markets; the cases are not separate experiments.</li>
+  <li>Closes only. Dividends, interest, fees and taxes are not counted, and an index cannot be bought directly.</li>
+  <li>One source. Prices are Yahoo Finance (finance.yahoo.com), daily closes, one source, not cross-checked against a second source.</li>
+  <li>Not advice. Nothing here is a reason to buy or sell anything.</li>
+</ul>
+<p>A second price source could confirm the closes; more cases come only with time.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per counted case, every one named: 65 cases, by jump date from July 19, 1950 to November 24, 2026.</p>
+<p><a href="a54-sharp-jumps-counted.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Record close on</th><th>Record close</th><th>Start close on</th><th>Start close</th><th>Start against record (%)</th><th>Jump close on</th><th>Jump close</th><th>Two-session jump (%)</th><th>First came</th><th>Decided on</th><th>Sessions to decide</th><th>60 sessions later</th><th>Change after 60 (%)</th></tr><tr><td class="dim">1</td><td>1950-06-12</td><td>19.40</td><td>1950-07-17</td><td>16.68</td><td>-14.021</td><td>1950-07-19</td><td>17.36</td><td>4.077</td><td>New record</td><td>1950-09-22</td><td>46</td><td>1950-10-13</td><td>14.343</td></tr>
+<tr><td class="dim">2</td><td>1956-08-02</td><td>49.64</td><td>1957-10-21</td><td>39.15</td><td>-21.132</td><td>1957-10-23</td><td>40.73</td><td>4.036</td><td>New record</td><td>1958-09-24</td><td>232</td><td>1958-01-21</td><td>1.399</td></tr>
+<tr><td class="dim">3</td><td>1956-08-02</td><td>49.64</td><td>1957-11-26</td><td>40.09</td><td>-19.239</td><td>1957-11-29</td><td>41.72</td><td>4.066</td><td>Below the start</td><td>1957-12-17</td><td>12</td><td>1958-02-25</td><td>-2.661</td></tr>
+<tr><td class="dim">4</td><td>1961-12-12</td><td>72.64</td><td>1962-05-28</td><td>55.50</td><td>-23.596</td><td>1962-05-31</td><td>59.63</td><td>7.441</td><td>Below the start</td><td>1962-06-14</td><td>10</td><td>1962-08-24</td><td>-0.084</td></tr>
+<tr><td class="dim">5</td><td>1961-12-12</td><td>72.64</td><td>1962-06-27</td><td>52.60</td><td>-27.588</td><td>1962-06-29</td><td>54.75</td><td>4.087</td><td>New record</td><td>1963-09-03</td><td>296</td><td>1962-09-25</td><td>4.037</td></tr>
+<tr><td class="dim">6</td><td>1968-11-29</td><td>108.37</td><td>1970-05-26</td><td>69.29</td><td>-36.062</td><td>1970-05-28</td><td>74.61</td><td>7.678</td><td>New record</td><td>1972-03-06</td><td>449</td><td>1970-08-21</td><td>6.206</td></tr>
+<tr><td class="dim">7</td><td>1968-11-29</td><td>108.37</td><td>1970-08-20</td><td>77.84</td><td>-28.172</td><td>1970-08-24</td><td>80.99</td><td>4.047</td><td>New record</td><td>1972-03-06</td><td>388</td><td>1970-11-17</td><td>3.062</td></tr>
+<tr><td class="dim">8</td><td>1968-11-29</td><td>108.37</td><td>1971-08-13</td><td>95.69</td><td>-11.701</td><td>1971-08-17</td><td>99.99</td><td>4.494</td><td>Below the start</td><td>1971-10-20</td><td>45</td><td>1971-11-10</td><td>-6.581</td></tr>
+<tr><td class="dim">9</td><td>1973-01-11</td><td>120.24</td><td>1973-12-05</td><td>92.16</td><td>-23.353</td><td>1973-12-07</td><td>96.51</td><td>4.720</td><td>Below the start</td><td>1974-02-11</td><td>44</td><td>1974-03-06</td><td>1.523</td></tr>
+<tr><td class="dim">10</td><td>1973-01-11</td><td>120.24</td><td>1974-07-11</td><td>79.89</td><td>-33.558</td><td>1974-07-15</td><td>83.78</td><td>4.869</td><td>Below the start</td><td>1974-07-31</td><td>12</td><td>1974-10-08</td><td>-22.607</td></tr>
+<tr><td class="dim">11</td><td>1973-01-11</td><td>120.24</td><td>1974-09-17</td><td>67.38</td><td>-43.962</td><td>1974-09-19</td><td>70.09</td><td>4.022</td><td>Below the start</td><td>1974-09-26</td><td>5</td><td>1974-12-13</td><td>-4.309</td></tr>
+<tr><td class="dim">12</td><td>1973-01-11</td><td>120.24</td><td>1974-10-28</td><td>70.09</td><td>-41.708</td><td>1974-10-30</td><td>74.31</td><td>6.021</td><td>Below the start</td><td>1974-11-18</td><td>13</td><td>1975-01-27</td><td>1.426</td></tr>
+<tr><td class="dim">13</td><td>1973-01-11</td><td>120.24</td><td>1974-12-30</td><td>67.16</td><td>-44.145</td><td>1975-01-02</td><td>70.23</td><td>4.571</td><td>New record</td><td>1980-07-17</td><td>1400</td><td>1975-03-31</td><td>18.696</td></tr>
+<tr><td class="dim">14</td><td>1973-01-11</td><td>120.24</td><td>1975-09-17</td><td>82.37</td><td>-31.495</td><td>1975-09-19</td><td>85.88</td><td>4.261</td><td>New record</td><td>1980-07-17</td><td>1219</td><td>1975-12-15</td><td>2.573</td></tr>
+<tr><td class="dim">15</td><td>1980-11-28</td><td>140.52</td><td>1981-10-29</td><td>119.06</td><td>-15.272</td><td>1981-11-02</td><td>124.20</td><td>4.317</td><td>Below the start</td><td>1982-01-07</td><td>45</td><td>1982-01-28</td><td>-4.251</td></tr>
+<tr><td class="dim">16</td><td>1980-11-28</td><td>140.52</td><td>1982-01-27</td><td>115.74</td><td>-17.635</td><td>1982-01-29</td><td>120.40</td><td>4.026</td><td>Below the start</td><td>1982-02-08</td><td>6</td><td>1982-04-27</td><td>-1.993</td></tr>
+<tr><td class="dim">17</td><td>1980-11-28</td><td>140.52</td><td>1982-08-13</td><td>103.85</td><td>-26.096</td><td>1982-08-17</td><td>109.04</td><td>4.998</td><td>New record</td><td>1982-11-03</td><td>55</td><td>1982-11-10</td><td>29.457</td></tr>
+<tr><td class="dim">18</td><td>1980-11-28</td><td>140.52</td><td>1982-10-05</td><td>121.98</td><td>-13.194</td><td>1982-10-07</td><td>128.80</td><td>5.591</td><td>New record</td><td>1982-11-03</td><td>19</td><td>1983-01-03</td><td>7.407</td></tr>
+<tr><td class="dim">19</td><td>1983-10-10</td><td>172.65</td><td>1984-07-31</td><td>150.66</td><td>-12.737</td><td>1984-08-02</td><td>157.99</td><td>4.865</td><td>New record</td><td>1985-01-21</td><td>118</td><td>1984-10-26</td><td>4.621</td></tr>
+<tr><td class="dim">20</td><td>1987-08-25</td><td>336.77</td><td>1987-10-19</td><td>224.84</td><td>-33.236</td><td>1987-10-21</td><td>258.38</td><td>14.917</td><td>Below the start</td><td>1987-12-04</td><td>31</td><td>1988-01-18</td><td>-2.516</td></tr>
+<tr><td class="dim">21</td><td>1987-08-25</td><td>336.77</td><td>1987-12-04</td><td>223.92</td><td>-33.510</td><td>1987-12-08</td><td>234.91</td><td>4.908</td><td>New record</td><td>1989-07-26</td><td>412</td><td>1988-03-04</td><td>13.788</td></tr>
+<tr><td class="dim">22</td><td>1987-08-25</td><td>336.77</td><td>1988-05-27</td><td>253.42</td><td>-24.750</td><td>1988-06-01</td><td>266.69</td><td>5.236</td><td>New record</td><td>1989-07-26</td><td>291</td><td>1988-08-25</td><td>-2.816</td></tr>
+<tr><td class="dim">23</td><td>1990-07-16</td><td>368.95</td><td>1990-08-23</td><td>307.06</td><td>-16.775</td><td>1990-08-27</td><td>321.44</td><td>4.683</td><td>Below the start</td><td>1990-09-24</td><td>19</td><td>1990-11-20</td><td>-1.907</td></tr>
+<tr><td class="dim">24</td><td>1990-07-16</td><td>368.95</td><td>1990-09-27</td><td>300.97</td><td>-18.425</td><td>1990-10-01</td><td>314.94</td><td>4.642</td><td>Below the start</td><td>1990-10-10</td><td>7</td><td>1990-12-26</td><td>5.052</td></tr>
+<tr><td class="dim">25</td><td>1990-07-16</td><td>368.95</td><td>1991-01-15</td><td>313.73</td><td>-14.967</td><td>1991-01-17</td><td>327.97</td><td>4.539</td><td>New record</td><td>1991-02-13</td><td>19</td><td>1991-04-15</td><td>16.227</td></tr>
+<tr><td class="dim">26</td><td>1997-10-07</td><td>983.12</td><td>1997-10-27</td><td>876.99</td><td>-10.795</td><td>1997-10-29</td><td>919.16</td><td>4.808</td><td>New record</td><td>1997-12-05</td><td>26</td><td>1998-01-27</td><td>5.425</td></tr>
+<tr><td class="dim">27</td><td>1998-07-17</td><td>1186.75</td><td>1998-09-03</td><td>982.26</td><td>-17.231</td><td>1998-09-08</td><td>1023.46</td><td>4.194</td><td>Below the start</td><td>1998-09-10</td><td>2</td><td>1998-12-02</td><td>14.440</td></tr>
+<tr><td class="dim">28</td><td>1998-07-17</td><td>1186.75</td><td>1998-10-13</td><td>994.80</td><td>-16.174</td><td>1998-10-15</td><td>1047.49</td><td>5.297</td><td>New record</td><td>1998-11-23</td><td>27</td><td>1999-01-12</td><td>18.331</td></tr>
+<tr><td class="dim">29</td><td>2000-03-24</td><td>1527.46</td><td>2000-04-14</td><td>1356.56</td><td>-11.189</td><td>2000-04-18</td><td>1441.61</td><td>6.270</td><td>Below the start</td><td>2000-10-12</td><td>123</td><td>2000-07-14</td><td>4.743</td></tr>
+<tr><td class="dim">30</td><td>2000-03-24</td><td>1527.46</td><td>2000-10-18</td><td>1342.13</td><td>-12.133</td><td>2000-10-20</td><td>1396.93</td><td>4.083</td><td>Below the start</td><td>2000-11-22</td><td>23</td><td>2001-01-18</td><td>-3.505</td></tr>
+<tr><td class="dim">31</td><td>2000-03-24</td><td>1527.46</td><td>2000-12-01</td><td>1315.23</td><td>-13.894</td><td>2000-12-05</td><td>1376.54</td><td>4.662</td><td>Below the start</td><td>2000-12-15</td><td>8</td><td>2001-03-05</td><td>-9.817</td></tr>
+<tr><td class="dim">32</td><td>2000-03-24</td><td>1527.46</td><td>2001-04-03</td><td>1106.46</td><td>-27.562</td><td>2001-04-05</td><td>1151.44</td><td>4.065</td><td>Below the start</td><td>2001-09-06</td><td>106</td><td>2001-07-02</td><td>7.406</td></tr>
+<tr><td class="dim">33</td><td>2000-03-24</td><td>1527.46</td><td>2001-09-21</td><td>965.80</td><td>-36.771</td><td>2001-09-25</td><td>1012.27</td><td>4.812</td><td>Below the start</td><td>2002-07-02</td><td>193</td><td>2001-12-19</td><td>13.563</td></tr>
+<tr><td class="dim">34</td><td>2000-03-24</td><td>1527.46</td><td>2002-02-28</td><td>1106.73</td><td>-27.544</td><td>2002-03-04</td><td>1153.84</td><td>4.257</td><td>Below the start</td><td>2002-04-11</td><td>27</td><td>2002-05-29</td><td>-7.469</td></tr>
+<tr><td class="dim">35</td><td>2000-03-24</td><td>1527.46</td><td>2002-05-10</td><td>1054.99</td><td>-30.932</td><td>2002-05-14</td><td>1097.28</td><td>4.009</td><td>Below the start</td><td>2002-06-03</td><td>13</td><td>2002-08-08</td><td>-17.481</td></tr>
+<tr><td class="dim">36</td><td>2000-03-24</td><td>1527.46</td><td>2002-07-02</td><td>948.09</td><td>-37.930</td><td>2002-07-05</td><td>989.03</td><td>4.318</td><td>Below the start</td><td>2002-07-10</td><td>3</td><td>2002-09-30</td><td>-17.568</td></tr>
+<tr><td class="dim">37</td><td>2000-03-24</td><td>1527.46</td><td>2002-08-05</td><td>834.60</td><td>-45.360</td><td>2002-08-07</td><td>876.77</td><td>5.053</td><td>Below the start</td><td>2002-09-23</td><td>32</td><td>2002-10-31</td><td>1.025</td></tr>
+<tr><td class="dim">38</td><td>2000-03-24</td><td>1527.46</td><td>2002-09-24</td><td>819.29</td><td>-46.363</td><td>2002-09-26</td><td>854.95</td><td>4.353</td><td>Below the start</td><td>2002-09-30</td><td>2</td><td>2002-12-20</td><td>4.773</td></tr>
+<tr><td class="dim">39</td><td>2000-03-24</td><td>1527.46</td><td>2002-11-19</td><td>896.74</td><td>-41.292</td><td>2002-11-21</td><td>933.76</td><td>4.128</td><td>Below the start</td><td>2002-12-09</td><td>11</td><td>2003-02-20</td><td>-10.352</td></tr>
+<tr><td class="dim">40</td><td>2000-03-24</td><td>1527.46</td><td>2003-02-13</td><td>817.37</td><td>-46.488</td><td>2003-02-18</td><td>851.17</td><td>4.135</td><td>Below the start</td><td>2003-03-10</td><td>14</td><td>2003-05-14</td><td>10.352</td></tr>
+<tr><td class="dim">41</td><td>2007-10-09</td><td>1565.15</td><td>2007-11-26</td><td>1407.22</td><td>-10.090</td><td>2007-11-28</td><td>1469.02</td><td>4.392</td><td>Below the start</td><td>2008-01-08</td><td>27</td><td>2008-02-26</td><td>-5.972</td></tr>
+<tr><td class="dim">42</td><td>2007-10-09</td><td>1565.15</td><td>2008-03-28</td><td>1315.22</td><td>-15.968</td><td>2008-04-01</td><td>1370.18</td><td>4.179</td><td>Below the start</td><td>2008-06-24</td><td>59</td><td>2008-06-25</td><td>-3.519</td></tr>
+<tr><td class="dim">43</td><td>2007-10-09</td><td>1565.15</td><td>2008-07-28</td><td>1234.37</td><td>-21.134</td><td>2008-07-30</td><td>1284.26</td><td>4.042</td><td>Below the start</td><td>2008-09-09</td><td>28</td><td>2008-10-23</td><td>-29.289</td></tr>
+<tr><td class="dim">44</td><td>2007-10-09</td><td>1565.15</td><td>2008-09-17</td><td>1156.39</td><td>-26.116</td><td>2008-09-19</td><td>1255.08</td><td>8.534</td><td>Below the start</td><td>2008-09-29</td><td>6</td><td>2008-12-15</td><td>-30.796</td></tr>
+<tr><td class="dim">45</td><td>2007-10-09</td><td>1565.15</td><td>2008-10-16</td><td>946.43</td><td>-39.531</td><td>2008-10-20</td><td>985.40</td><td>4.118</td><td>Below the start</td><td>2008-10-22</td><td>2</td><td>2009-01-15</td><td>-14.376</td></tr>
+<tr><td class="dim">46</td><td>2007-10-09</td><td>1565.15</td><td>2008-11-20</td><td>752.44</td><td>-51.925</td><td>2008-11-24</td><td>851.81</td><td>13.206</td><td>Below the start</td><td>2009-02-23</td><td>60</td><td>2009-02-23</td><td>-12.735</td></tr>
+<tr><td class="dim">47</td><td>2007-10-09</td><td>1565.15</td><td>2008-12-30</td><td>890.64</td><td>-43.096</td><td>2009-01-02</td><td>931.80</td><td>4.621</td><td>Below the start</td><td>2009-01-09</td><td>5</td><td>2009-03-31</td><td>-14.373</td></tr>
+<tr><td class="dim">48</td><td>2007-10-09</td><td>1565.15</td><td>2009-02-04</td><td>832.23</td><td>-46.827</td><td>2009-02-06</td><td>868.60</td><td>4.370</td><td>Below the start</td><td>2009-02-10</td><td>2</td><td>2009-05-05</td><td>4.052</td></tr>
+<tr><td class="dim">49</td><td>2007-10-09</td><td>1565.15</td><td>2009-03-06</td><td>683.38</td><td>-56.338</td><td>2009-03-10</td><td>719.60</td><td>5.300</td><td>New record</td><td>2013-03-28</td><td>1020</td><td>2009-06-04</td><td>30.970</td></tr>
+<tr><td class="dim">50</td><td>2007-10-09</td><td>1565.15</td><td>2009-04-07</td><td>815.55</td><td>-47.893</td><td>2009-04-09</td><td>856.56</td><td>5.029</td><td>New record</td><td>2013-03-28</td><td>998</td><td>2009-07-07</td><td>2.857</td></tr>
+<tr><td class="dim">51</td><td>2007-10-09</td><td>1565.15</td><td>2010-05-07</td><td>1110.88</td><td>-29.024</td><td>2010-05-11</td><td>1155.79</td><td>4.043</td><td>Below the start</td><td>2010-05-20</td><td>7</td><td>2010-08-05</td><td>-2.594</td></tr>
+<tr><td class="dim">52</td><td>2007-10-09</td><td>1565.15</td><td>2010-07-06</td><td>1028.06</td><td>-34.316</td><td>2010-07-08</td><td>1070.25</td><td>4.104</td><td>New record</td><td>2013-03-28</td><td>685</td><td>2010-10-01</td><td>7.100</td></tr>
+<tr><td class="dim">53</td><td>2007-10-09</td><td>1565.15</td><td>2011-08-10</td><td>1120.76</td><td>-28.393</td><td>2011-08-12</td><td>1178.81</td><td>5.180</td><td>Below the start</td><td>2011-10-03</td><td>35</td><td>2011-11-07</td><td>6.982</td></tr>
+<tr><td class="dim">54</td><td>2007-10-09</td><td>1565.15</td><td>2011-10-03</td><td>1099.23</td><td>-29.768</td><td>2011-10-05</td><td>1144.03</td><td>4.076</td><td>New record</td><td>2013-03-28</td><td>370</td><td>2011-12-30</td><td>9.927</td></tr>
+<tr><td class="dim">55</td><td>2007-10-09</td><td>1565.15</td><td>2011-11-28</td><td>1192.55</td><td>-23.806</td><td>2011-11-30</td><td>1246.96</td><td>4.562</td><td>New record</td><td>2013-03-28</td><td>331</td><td>2012-02-28</td><td>10.042</td></tr>
+<tr><td class="dim">56</td><td>2007-10-09</td><td>1565.15</td><td>2012-12-28</td><td>1402.43</td><td>-10.396</td><td>2013-01-02</td><td>1462.42</td><td>4.278</td><td>New record</td><td>2013-03-28</td><td>59</td><td>2013-04-01</td><td>6.821</td></tr>
+<tr><td class="dim">57</td><td>2015-05-21</td><td>2130.82</td><td>2015-08-25</td><td>1867.61</td><td>-12.353</td><td>2015-08-27</td><td>1987.66</td><td>6.428</td><td>Below the start</td><td>2016-01-20</td><td>99</td><td>2015-11-20</td><td>5.107</td></tr>
+<tr><td class="dim">58</td><td>2018-09-20</td><td>2930.75</td><td>2018-12-24</td><td>2351.10</td><td>-19.778</td><td>2018-12-27</td><td>2488.83</td><td>5.858</td><td>New record</td><td>2019-04-23</td><td>79</td><td>2019-03-26</td><td>13.244</td></tr>
+<tr><td class="dim">59</td><td>2020-02-19</td><td>3386.15</td><td>2020-03-20</td><td>2304.92</td><td>-31.931</td><td>2020-03-24</td><td>2447.33</td><td>6.179</td><td>New record</td><td>2020-08-18</td><td>102</td><td>2020-06-18</td><td>27.295</td></tr>
+<tr><td class="dim">60</td><td>2022-01-03</td><td>4796.56</td><td>2022-03-14</td><td>4173.11</td><td>-12.998</td><td>2022-03-16</td><td>4357.86</td><td>4.427</td><td>Below the start</td><td>2022-04-29</td><td>31</td><td>2022-06-10</td><td>-10.487</td></tr>
+<tr><td class="dim">61</td><td>2022-01-03</td><td>4796.56</td><td>2022-05-25</td><td>3978.73</td><td>-17.050</td><td>2022-05-27</td><td>4158.24</td><td>4.512</td><td>Below the start</td><td>2022-06-10</td><td>9</td><td>2022-08-24</td><td>-0.420</td></tr>
+<tr><td class="dim">62</td><td>2022-01-03</td><td>4796.56</td><td>2022-09-30</td><td>3585.62</td><td>-25.246</td><td>2022-10-04</td><td>3790.93</td><td>5.726</td><td>Below the start</td><td>2022-10-12</td><td>6</td><td>2022-12-29</td><td>1.539</td></tr>
+<tr><td class="dim">63</td><td>2022-01-03</td><td>4796.56</td><td>2022-11-09</td><td>3748.57</td><td>-21.849</td><td>2022-11-11</td><td>3992.93</td><td>6.519</td><td>New record</td><td>2024-01-19</td><td>296</td><td>2023-02-09</td><td>2.218</td></tr>
+<tr><td class="dim">64</td><td>2025-02-19</td><td>6144.15</td><td>2025-04-07</td><td>5062.25</td><td>-17.609</td><td>2025-04-09</td><td>5456.90</td><td>7.796</td><td>New record</td><td>2025-06-27</td><td>54</td><td>2025-07-08</td><td>14.085</td></tr>
+<tr><td class="dim">65</td><td>2026-10-06</td><td>7818.93</td><td>2026-11-20</td><td>6910.39</td><td>-11.620</td><td>2026-11-24</td><td>7201.09</td><td>4.207</td><td>Below the start</td><td>2026-12-15</td><td>14</td><td></td><td></td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>The case&#x27;s number, in date order</td></tr>
+<tr><td>Record close on</td><td>The highest close from January 3, 1950 to the start close&#x27;s date</td></tr>
+<tr><td>Record close</td><td>The S&amp;P 500&#x27;s close that day, Yahoo Finance, no dividends</td></tr>
+<tr><td>Start close on</td><td>The close two sessions before the jump close</td></tr>
+<tr><td>Start close</td><td>That close</td></tr>
+<tr><td>Start against record (%)</td><td>The start close against the record close (10% or more below makes a case)</td></tr>
+<tr><td>Jump close on</td><td>The first close of a new cluster at least 4% above the close two sessions earlier</td></tr>
+<tr><td>Jump close</td><td>That close</td></tr>
+<tr><td>Two-session jump (%)</td><td>The jump close against the start close</td></tr>
+<tr><td>First came</td><td>Below the start: a close under the start close came first; New record: a close above every earlier close came first</td></tr>
+<tr><td>Decided on</td><td>The session of that close</td></tr>
+<tr><td>Sessions to decide</td><td>Sessions from the jump close to that close</td></tr>
+<tr><td>60 sessions later</td><td>The session 60 sessions after the jump close (empty: fewer than 60 sessions in the data)</td></tr>
+<tr><td>Change after 60 (%)</td><td>The close on that session against the jump close</td></tr>
+</table></div>
+
+<h2>The dates ahead</h2>
+<p>The Bureau of Economic Analysis lists two releases for December 23, 2026 at 8:30 a.m. (Eastern; the bureau’s page prints no zone): “Personal Income and Outlays, November 2026” and “GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026” (<a href="https://www.bea.gov/news/schedule">Bureau of Economic Analysis, release schedule</a>). A schedule can move. They are about the economy, not the pattern. Nothing here forecasts either one, or the market.</p>
+
+<h2>Sources and checks</h2>
+<p>Prices: Yahoo Finance (finance.yahoo.com), daily closes, read December 18, 2026 from Yahoo’s chart data endpoint (query1.finance.yahoo.com), one answer for the S&amp;P 500 index, fingerprinted (S07). Readers can see the daily prices on Yahoo Finance’s <a href="https://finance.yahoo.com/quote/%5EGSPC/history">S&amp;P 500 history page</a>. Prices: one source, not cross-checked against a second source.</p>
+<p>Data releases: the Bureau of Labor Statistics (bls.gov). The rate decision: the Federal Open Market Committee, in the release on federalreserve.gov. The release schedule: the Bureau of Economic Analysis (bea.gov). The claim: the machine captions of a CNBC Television video, “&#x27;Not trusting&#x27; today&#x27;s market rally: One Point BFG Wealth Partners”, published December 18, 2026, read December 18, 2026, quoted and linked to each moment.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>sixty-five</td><td>65</td><td><code>decided</code></td><td>S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>forty</td><td>40</td><td><code>below</code></td><td>S02 key main.fleeting.below_first</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>ten percent</td><td>10</td><td><code>deep</code></td><td>S08 key DEEP (x100)</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>seventy-five</td><td>75</td><td><code>jumps</code></td><td>S02 key main.typical.jumps</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>sixty-five</td><td>65</td><td><code>cases</code></td><td>S02 key main.typical.cases</td></tr>
+<tr><td class="fig">6</td><td>B01</td><td>…the rally we&#x27;ve seen this week is … more going to be fleeting rather than sustainable</td><td>…the rally we&#x27;ve seen this week is … more going to be fleeting rather than sustainable.</td><td><code>p_fleeting</code></td><td>S13 key fleeting.words (Boockvar, machine captions; fillers and a repeat cut, each cut marked)</td></tr>
+<tr><td class="fig">7</td><td>B01</td><td>I am not trusting it. … when you see moves like this, … it&#x27;s typical in a more difficult market</td><td>I am not trusting it. … when you see moves like this, … it&#x27;s typical in a more difficult market.</td><td><code>p_typical</code></td><td>S13 key typical.words (Boockvar, machine captions; fillers and a repeat cut, each cut marked)</td></tr>
+<tr><td class="fig">8</td><td>B01</td><td>December seventeenth</td><td>2026-12-17</td><td><code>this_date</code></td><td>S02 key this_week.jump_date</td></tr>
+<tr><td class="fig">9</td><td>B01</td><td>two</td><td>2</td><td><code>two</code></td><td>S01 key section 4 (the close two sessions earlier)</td></tr>
+<tr><td class="fig">10</td><td>B01</td><td>four point four percent</td><td>4.4</td><td><code>this_jump</code></td><td>S02 key this_week.jump (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">11</td><td>B01</td><td>Peter Boockvar</td><td>Peter Boockvar</td><td><code>p_who</code></td><td>S13 key typical.who</td></tr>
+<tr><td class="fig">12</td><td>B01</td><td>December eighteenth</td><td>2026-12-18</td><td><code>claim_date</code></td><td>S13 key typical.date</td></tr>
+<tr><td class="fig">13</td><td>B02</td><td>eleven point eight percent</td><td>11.8</td><td><code>this_depth</code></td><td>S02 key this_week.start_vs_record (x100, 1 dp; under the record)</td></tr>
+<tr><td class="fig">14</td><td>B02</td><td>December fifteenth</td><td>2026-12-15</td><td><code>nov_back</code></td><td>S02 key rows[2026-11-24].decided_date (below the start first)</td></tr>
+<tr><td class="fig">15</td><td>B02</td><td>three point seven percent</td><td>3.7</td><td><code>cpi_yoy</code></td><td>S13 key cpi.yoy</td></tr>
+<tr><td class="fig">16</td><td>B02</td><td>December tenth</td><td>2026-12-10</td><td><code>cpi_date</code></td><td>S13 key cpi.date</td></tr>
+<tr><td class="fig">17</td><td>B02</td><td>four to four and a quarter percent</td><td>4 to 4-1/4 percent</td><td><code>fed_range</code></td><td>S13 key fed_dec9.words</td></tr>
+<tr><td class="fig">18</td><td>B02</td><td>December ninth</td><td>2026-12-09</td><td><code>fed_date</code></td><td>S13 key fed_dec9.date</td></tr>
+<tr><td class="fig">19</td><td>B02</td><td>six thousand</td><td>-6000</td><td><code>jobs_change</code></td><td>S13 key jobs.change (a fall)</td></tr>
+<tr><td class="fig">20</td><td>B02</td><td>December fourth</td><td>2026-12-04</td><td><code>jobs_date</code></td><td>S13 key jobs.date</td></tr>
+<tr><td class="fig">21</td><td>B02</td><td>two</td><td>2</td><td><code>two</code></td><td>S01 key section 4 (the close two sessions earlier)</td></tr>
+<tr><td class="fig">22</td><td>B02</td><td>four point two percent</td><td>4.2</td><td><code>nov_jump</code></td><td>S02 key rows[2026-11-24].jump (x100, 1 dp)</td></tr>
+<tr><td class="fig">23</td><td>B02</td><td>November twentieth</td><td>2026-11-20</td><td><code>nov_start</code></td><td>S02 key rows[jump_date=2026-11-24].start_date</td></tr>
+<tr><td class="fig">24</td><td>B02</td><td>October sixth</td><td>2026-10-06</td><td><code>rec_date</code></td><td>S02 key this_week.record_date</td></tr>
+<tr><td class="fig">25</td><td>B03</td><td>ten percent</td><td>10</td><td><code>deep</code></td><td>S08 key DEEP (x100)</td></tr>
+<tr><td class="fig">26</td><td>B03</td><td>twenty</td><td>20</td><td><code>gap</code></td><td>S08 key GAP</td></tr>
+<tr><td class="fig">27</td><td>B03</td><td>two</td><td>2</td><td><code>two</code></td><td>S01 key section 4 (the close two sessions earlier)</td></tr>
+<tr><td class="fig">28</td><td>B03</td><td>four percent</td><td>4</td><td><code>jump</code></td><td>S08 key JUMP (x100)</td></tr>
+<tr><td class="fig">29</td><td>B03</td><td>two</td><td>2</td><td><code>two</code></td><td>S01 key section 4 (the close two sessions earlier)</td></tr>
+<tr><td class="fig">30</td><td>B04</td><td>half</td><td>half</td><td><code>half</code></td><td>S01 key section 6 (more than half)</td></tr>
+<tr><td class="fig">31</td><td>B04</td><td>twice</td><td>2.0</td><td><code>twice</code></td><td>S08 key TWICE</td></tr>
+<tr><td class="fig">32</td><td>B06</td><td>November twenty-fourth</td><td>2026-11-24</td><td><code>inside_of</code></td><td>S02 key this_week.inside_window_of</td></tr>
+<tr><td class="fig">33</td><td>B06</td><td>twenty</td><td>20</td><td><code>gap</code></td><td>S08 key GAP</td></tr>
+<tr><td class="fig">34</td><td>B06</td><td>seventy-five</td><td>75</td><td><code>jumps</code></td><td>S02 key main.typical.jumps</td></tr>
+<tr><td class="fig">35</td><td>B06</td><td>one hundred fifty-four</td><td>154</td><td><code>raw</code></td><td>S02 key summary.raw_jumps</td></tr>
+<tr><td class="fig">36</td><td>B06</td><td>January nineteen fifty</td><td>1950-01-03</td><td><code>first_month</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">37</td><td>B07</td><td>five percent</td><td>5</td><td><code>alpha</code></td><td>S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">38</td><td>B07</td><td>under one percent</td><td>under 1%</td><td><code>slide_t</code></td><td>S02 key main.typical.luck.p (under 0.005)</td></tr>
+<tr><td class="fig">39</td><td>B07</td><td>seventy percent</td><td>70</td><td><code>bar</code></td><td>S02 key main.typical.bar (twice the session share, x100, rounded)</td></tr>
+<tr><td class="fig">40</td><td>B07</td><td>twice</td><td>2.0</td><td><code>twice</code></td><td>S08 key TWICE</td></tr>
+<tr><td class="fig">41</td><td>B07</td><td>thirty-five percent</td><td>35</td><td><code>share_s</code></td><td>S02 key main.typical.share_sessions (x100, rounded)</td></tr>
+<tr><td class="fig">42</td><td>B07</td><td>eighty-seven percent</td><td>87</td><td><code>share_j</code></td><td>S02 key main.typical.share_jumps (x100, rounded)</td></tr>
+<tr><td class="fig">43</td><td>B07</td><td>ten percent</td><td>10</td><td><code>deep</code></td><td>S08 key DEEP (x100)</td></tr>
+<tr><td class="fig">44</td><td>B07</td><td>sixty-five</td><td>65</td><td><code>cases</code></td><td>S02 key main.typical.cases</td></tr>
+<tr><td class="fig">45</td><td>B07</td><td>seventy-five</td><td>75</td><td><code>jumps</code></td><td>S02 key main.typical.jumps</td></tr>
+<tr><td class="fig">46</td><td>B08</td><td>half</td><td>half</td><td><code>half</code></td><td>S01 key section 6 (more than half)</td></tr>
+<tr><td class="fig">47</td><td>B08</td><td>forty</td><td>40</td><td><code>below</code></td><td>S02 key main.fleeting.below_first</td></tr>
+<tr><td class="fig">48</td><td>B08</td><td>twenty-five</td><td>25</td><td><code>record</code></td><td>S02 key main.fleeting.record_first</td></tr>
+<tr><td class="fig">49</td><td>B08</td><td>sixty-five</td><td>65</td><td><code>decided</code></td><td>S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">50</td><td>B08</td><td>forty</td><td>40</td><td><code>below</code></td><td>S02 key main.fleeting.below_first</td></tr>
+<tr><td class="fig">51</td><td>B09</td><td>five percent</td><td>5</td><td><code>alpha</code></td><td>S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">52</td><td>B09</td><td>forty</td><td>40</td><td><code>below</code></td><td>S02 key main.fleeting.below_first</td></tr>
+<tr><td class="fig">53</td><td>B09</td><td>sixty-five</td><td>65</td><td><code>decided</code></td><td>S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">54</td><td>B09</td><td>fifty-two</td><td>52</td><td><code>expected</code></td><td>S02 key main.fleeting.luck.expected (rounded)</td></tr>
+<tr><td class="fig">55</td><td>B09</td><td>four percent</td><td>4</td><td><code>jump</code></td><td>S08 key JUMP (x100)</td></tr>
+<tr><td class="fig">56</td><td>B09</td><td>forty</td><td>40</td><td><code>below</code></td><td>S02 key main.fleeting.below_first</td></tr>
+<tr><td class="fig">57</td><td>B10</td><td>March twenty thirteen</td><td>2013-03-28</td><td><code>m09_rec</code></td><td>S02 key rows[2009-03-10].decided_date (a new record first)</td></tr>
+<tr><td class="fig">58</td><td>B10</td><td>March tenth, two thousand nine</td><td>2009-03-10</td><td><code>m09_date</code></td><td>S02 key rows[jump_date=2009-03-10].jump_date</td></tr>
+<tr><td class="fig">59</td><td>B10</td><td>December fourth</td><td>1987-12-04</td><td><code>big_back</code></td><td>S02 key rows, largest jump, decided_date</td></tr>
+<tr><td class="fig">60</td><td>B10</td><td>October twenty-first, nineteen eighty-seven</td><td>1987-10-21</td><td><code>big_date</code></td><td>S02 key rows, largest jump, jump_date</td></tr>
+<tr><td class="fig">61</td><td>B10</td><td>fourteen point nine percent</td><td>14.9</td><td><code>big_jump</code></td><td>S02 key rows, largest jump (x100, 1 dp)</td></tr>
+<tr><td class="fig">62</td><td>B10</td><td>two hundred ninety-one</td><td>291</td><td><code>sess_record</code></td><td>S02 key summary.median_sessions_record (rounded)</td></tr>
+<tr><td class="fig">63</td><td>B10</td><td>fourteen</td><td>14</td><td><code>sess_below</code></td><td>S02 key summary.median_sessions_below (rounded; 13.5)</td></tr>
+<tr><td class="fig">64</td><td>B11</td><td>thirty-one percent</td><td>31.0</td><td><code>best</code></td><td>S02 key main.after60.best60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">65</td><td>B11</td><td>thirty point eight percent</td><td>30.8</td><td><code>worst</code></td><td>S02 key main.after60.worst60 (x100, 1 dp; a fall)</td></tr>
+<tr><td class="fig">66</td><td>B11</td><td>sixty-seven percent</td><td>67</td><td><code>up_b</code></td><td>S02 key main.after60.base_share60 (x100, rounded)</td></tr>
+<tr><td class="fig">67</td><td>B11</td><td>fifty-nine percent</td><td>59</td><td><code>up_s</code></td><td>S02 key main.after60.higher60 over n60 (x100, rounded)</td></tr>
+<tr><td class="fig">68</td><td>B11</td><td>sixty-four</td><td>64</td><td><code>n60</code></td><td>S02 key main.after60.n60</td></tr>
+<tr><td class="fig">69</td><td>B11</td><td>thirty-eight</td><td>38</td><td><code>up</code></td><td>S02 key main.after60.higher60</td></tr>
+<tr><td class="fig">70</td><td>B11</td><td>two point six percent</td><td>2.6</td><td><code>base</code></td><td>S02 key main.after60.base_median60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">71</td><td>B11</td><td>two point four percent</td><td>2.4</td><td><code>med</code></td><td>S02 key main.after60.median60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">72</td><td>B11</td><td>three months</td><td>3</td><td><code>months</code></td><td>S08 key SPAN (21 sessions to a month, rounded)</td></tr>
+<tr><td class="fig">73</td><td>B11</td><td>sixty</td><td>60</td><td><code>span</code></td><td>S08 key SPAN</td></tr>
+<tr><td class="fig">74</td><td>B12</td><td>sixty-five</td><td>65</td><td><code>decided</code></td><td>S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">75</td><td>B12</td><td>November twentieth</td><td>2026-11-20</td><td><code>nov_start</code></td><td>S02 key rows[jump_date=2026-11-24].start_date</td></tr>
+<tr><td class="fig">76</td><td>B13</td><td>third-quarter</td><td>3</td><td><code>quarter</code></td><td>S13 key bea_gdp.words (3rd Quarter 2026)</td></tr>
+<tr><td class="fig">77</td><td>B13</td><td>third</td><td>3</td><td><code>third</code></td><td>S13 key bea_gdp.words (third estimate)</td></tr>
+<tr><td class="fig">78</td><td>B13</td><td>eight-thirty in the morning</td><td>8:30 a.m.</td><td><code>bea_time</code></td><td>S01 key section 7 (the release schedule; BEA, no zone printed)</td></tr>
+<tr><td class="fig">79</td><td>B13</td><td>December twenty-third</td><td>2026-12-23</td><td><code>bea_date</code></td><td>S13 key bea_gdp.date and bea_pio.date</td></tr>
+<tr><td class="fig">80</td><td>B13</td><td>December seventeenth</td><td>2026-12-17</td><td><code>last_date</code></td><td>S02 key last</td></tr>
+<tr><td class="fig">81</td><td>Planned for the screen; placed from the final cut at the build</td><td>S&amp;P 500: +4.4% in two sessions, to Dec 17</td><td>4.4, 2026-12-17</td><td><code>this_jump + this_date</code></td><td>S02 key this_week.jump (x100, 1 dp; a rise); S02 key this_week.jump_date</td></tr>
+<tr><td class="fig">82</td><td>Planned for the screen; placed from the final cut at the build</td><td>Peter Boockvar on CNBC · Dec 18, 2026 · machine captions, cuts marked</td><td>2026-12-18</td><td><code>claim_date</code></td><td>S13 key typical.date</td></tr>
+<tr><td class="fig">83</td><td>Planned for the screen; placed from the final cut at the build</td><td>Typical: holds, beyond luck · 65 of 75 came off a 10% fall</td><td>65, 75, 10</td><td><code>cases + jumps + deep</code></td><td>S02 key main.typical.cases; S02 key main.typical.jumps; S08 key DEEP (x100)</td></tr>
+<tr><td class="fig">84</td><td>Planned for the screen; placed from the final cut at the build</td><td>Fleeting: holds, luck can explain it · 40 of 65 given back</td><td>40, 65</td><td><code>below + decided</code></td><td>S02 key main.fleeting.below_first; S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">85</td><td>Planned for the screen; placed from the final cut at the build</td><td>Oct 6: record close</td><td>2026-10-06</td><td><code>rec_date</code></td><td>S02 key this_week.record_date</td></tr>
+<tr><td class="fig">86</td><td>Planned for the screen; placed from the final cut at the build</td><td>From Nov 20: +4.2% in two sessions</td><td>2026-11-20, 4.2</td><td><code>nov_start + nov_jump</code></td><td>S02 key rows[jump_date=2026-11-24].start_date; S02 key rows[2026-11-24].jump (x100, 1 dp)</td></tr>
+<tr><td class="fig">87</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 4 · November jobs: -6,000, essentially unchanged</td><td>-6000, 2026-12-04</td><td><code>jobs_change + jobs_date</code></td><td>S13 key jobs.change (a fall); S13 key jobs.date</td></tr>
+<tr><td class="fig">88</td><td>Planned for the screen; placed from the final cut at the build</td><td>-6,000</td><td>-6,000</td><td><code>jobs_page</code></td><td>S13 key jobs.words (as printed on the page picture)</td></tr>
+<tr><td class="fig">89</td><td>Planned for the screen; placed from the final cut at the build</td><td>4.0 percent</td><td>4.0 percent</td><td><code>jobs_rate</code></td><td>S13 key jobs.words (on the page picture)</td></tr>
+<tr><td class="fig">90</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 9 · Fed raised its range to 4 to 4-1/4 percent</td><td>4 to 4-1/4 percent, 2026-12-09</td><td><code>fed_range + fed_date</code></td><td>S13 key fed_dec9.words; S13 key fed_dec9.date</td></tr>
+<tr><td class="fig">91</td><td>Planned for the screen; placed from the final cut at the build</td><td>1/4 percentage point</td><td>1/4 percentage point</td><td><code>fed_step</code></td><td>S13 key fed_dec9.words (on the page picture)</td></tr>
+<tr><td class="fig">92</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 10 · consumer prices up 3.7% in a year</td><td>3.7, 2026-12-10</td><td><code>cpi_yoy + cpi_date</code></td><td>S13 key cpi.yoy; S13 key cpi.date</td></tr>
+<tr><td class="fig">93</td><td>Planned for the screen; placed from the final cut at the build</td><td>12 months</td><td>12 months</td><td><code>cpi_span</code></td><td>S13 key cpi.words (on the page picture)</td></tr>
+<tr><td class="fig">94</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 15: below where November’s jump began</td><td>2026-12-15</td><td><code>nov_back</code></td><td>S02 key rows[2026-11-24].decided_date (below the start first)</td></tr>
+<tr><td class="fig">95</td><td>Planned for the screen; placed from the final cut at the build</td><td>11.8% under the record</td><td>11.8</td><td><code>this_depth</code></td><td>S02 key this_week.start_vs_record (x100, 1 dp; under the record)</td></tr>
+<tr><td class="fig">96</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jump: a close 4%+ above two sessions before</td><td>4</td><td><code>jump</code></td><td>S08 key JUMP (x100)</td></tr>
+<tr><td class="fig">97</td><td>Planned for the screen; placed from the final cut at the build</td><td>One per cluster: none new within 20 sessions</td><td>20</td><td><code>gap</code></td><td>S08 key GAP</td></tr>
+<tr><td class="fig">98</td><td>Planned for the screen; placed from the final cut at the build</td><td>Case: the jump started 10%+ below the record</td><td>10</td><td><code>deep</code></td><td>S08 key DEEP (x100)</td></tr>
+<tr><td class="fig">99</td><td>Planned for the screen; placed from the final cut at the build</td><td>S&amp;P 500 since Jan 1950</td><td>1950-01-03</td><td><code>first_month</code></td><td>S02 key first</td></tr>
+<tr><td class="fig">100</td><td>Planned for the screen; placed from the final cut at the build</td><td>154 jumps found · 75 after one per cluster</td><td>75, 154</td><td><code>jumps + raw</code></td><td>S02 key main.typical.jumps; S02 key summary.raw_jumps</td></tr>
+<tr><td class="fig">101</td><td>Planned for the screen; placed from the final cut at the build</td><td>65 of 75</td><td>65, 75</td><td><code>cases + jumps</code></td><td>S02 key main.typical.cases; S02 key main.typical.jumps</td></tr>
+<tr><td class="fig">102</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jumps off a 10% fall</td><td>10</td><td><code>deep</code></td><td>S08 key DEEP (x100)</td></tr>
+<tr><td class="fig">103</td><td>Planned for the screen; placed from the final cut at the build</td><td>87% of jumps · 35% of sessions</td><td>87, 35</td><td><code>share_j + share_s</code></td><td>S02 key main.typical.share_jumps (x100, rounded); S02 key main.typical.share_sessions (x100, rounded)</td></tr>
+<tr><td class="fig">104</td><td>Planned for the screen; placed from the final cut at the build</td><td>Twice 35%: 70% · this part holds</td><td>35, 70</td><td><code>share_s + bar</code></td><td>S02 key main.typical.share_sessions (x100, rounded); S02 key main.typical.bar (twice the session share, x100, rounded)</td></tr>
+<tr><td class="fig">105</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dates slid: under 1% of places as high · line: 5%</td><td>under 1%, 5</td><td><code>slide_t + alpha</code></td><td>S02 key main.typical.luck.p (under 0.005); S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">106</td><td>Planned for the screen; placed from the final cut at the build</td><td>40 of 65</td><td>40, 65</td><td><code>below + decided</code></td><td>S02 key main.fleeting.below_first; S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">107</td><td>Planned for the screen; placed from the final cut at the build</td><td>Given back 40 · new record first 25</td><td>40, 25</td><td><code>below + record</code></td><td>S02 key main.fleeting.below_first; S02 key main.fleeting.record_first</td></tr>
+<tr><td class="fig">108</td><td>Planned for the screen; placed from the final cut at the build</td><td>By distance alone: about 52 of 65 given back</td><td>52, 65</td><td><code>expected + decided</code></td><td>S02 key main.fleeting.luck.expected (rounded); S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">109</td><td>Planned for the screen; placed from the final cut at the build</td><td>40 or more: about 100% of the time · line: 5%</td><td>40, about 100%, 5</td><td><code>below + luck_fp + alpha</code></td><td>S02 key main.fleeting.below_first; S02 key main.fleeting.luck.p (over 0.99); S08 key ALPHA (x100)</td></tr>
+<tr><td class="fig">110</td><td>Planned for the screen; placed from the final cut at the build</td><td>Given back: about 14 sessions, middle case</td><td>14</td><td><code>sess_below</code></td><td>S02 key summary.median_sessions_below (rounded; 13.5)</td></tr>
+<tr><td class="fig">111</td><td>Planned for the screen; placed from the final cut at the build</td><td>New record first: about 291 sessions</td><td>291</td><td><code>sess_record</code></td><td>S02 key summary.median_sessions_record (rounded)</td></tr>
+<tr><td class="fig">112</td><td>Planned for the screen; placed from the final cut at the build</td><td>Oct 21, 1987: +14.9% · given back Dec 4</td><td>1987-10-21, 14.9, 1987-12-04</td><td><code>big_date + big_jump + big_back</code></td><td>S02 key rows, largest jump, jump_date; S02 key rows, largest jump (x100, 1 dp); S02 key rows, largest jump, decided_date</td></tr>
+<tr><td class="fig">113</td><td>Planned for the screen; placed from the final cut at the build</td><td>Mar 10, 2009: a new record first, Mar 2013</td><td>2009-03-10, 2013-03-28</td><td><code>m09_date + m09_rec</code></td><td>S02 key rows[jump_date=2009-03-10].jump_date; S02 key rows[2009-03-10].decided_date (a new record first)</td></tr>
+<tr><td class="fig">114</td><td>Planned for the screen; placed from the final cut at the build</td><td>Middle change: +2.4% · any day +2.6%</td><td>2.4, 2.6</td><td><code>med + base</code></td><td>S02 key main.after60.median60 (x100, 1 dp; a rise); S02 key main.after60.base_median60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">115</td><td>Planned for the screen; placed from the final cut at the build</td><td>38 of 64</td><td>38, 64</td><td><code>up + n60</code></td><td>S02 key main.after60.higher60; S02 key main.after60.n60</td></tr>
+<tr><td class="fig">116</td><td>Planned for the screen; placed from the final cut at the build</td><td>Higher 60 sessions later</td><td>60</td><td><code>span</code></td><td>S08 key SPAN</td></tr>
+<tr><td class="fig">117</td><td>Planned for the screen; placed from the final cut at the build</td><td>59%, against 67% from any day</td><td>59, 67</td><td><code>up_s + up_b</code></td><td>S02 key main.after60.higher60 over n60 (x100, rounded); S02 key main.after60.base_share60 (x100, rounded)</td></tr>
+<tr><td class="fig">118</td><td>Planned for the screen; placed from the final cut at the build</td><td>Worst -30.8% · best +31.0%</td><td>30.8, 31.0</td><td><code>worst + best</code></td><td>S02 key main.after60.worst60 (x100, 1 dp; a fall); S02 key main.after60.best60 (x100, 1 dp; a rise)</td></tr>
+<tr><td class="fig">119</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dates slid: 56% of places do as well</td><td>56</td><td><code>ret_p</code></td><td>S02 key main.after60.luck.p (x100, rounded)</td></tr>
+<tr><td class="fig">120</td><td>Planned for the screen; placed from the final cut at the build</td><td>1 case too recent for 60 sessions</td><td>1, 60</td><td><code>censored + span</code></td><td>S02 key main.after60.censored; S08 key SPAN</td></tr>
+<tr><td class="fig">121</td><td>Planned for the screen; placed from the final cut at the build</td><td>Nov 20 jump: one of the 65, given back</td><td>2026-11-20, 65</td><td><code>nov_start + decided</code></td><td>S02 key rows[jump_date=2026-11-24].start_date; S02 key main.fleeting.decided</td></tr>
+<tr><td class="fig">122</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 17 close: 7,196.60, neither yet</td><td>7196.6, 2026-12-17</td><td><code>last_close + last_date</code></td><td>S02 key last_close; S02 key last</td></tr>
+<tr><td class="fig">123</td><td>Planned for the screen; placed from the final cut at the build</td><td>Start: 6,893.46 · record: 7,818.93</td><td>6893.46, 7818.93</td><td><code>start_line + record_line</code></td><td>S02 key this_week.start_close (the close a give-back would go under); S02 key this_week.record_close</td></tr>
+<tr><td class="fig">124</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 23 · BEA: personal income and outlays, November</td><td>2026-12-23</td><td><code>bea_date</code></td><td>S13 key bea_gdp.date and bea_pio.date</td></tr>
+<tr><td class="fig">125</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 23 · BEA: Q3 GDP, third estimate</td><td>2026-12-23, 3</td><td><code>bea_date + quarter</code></td><td>S13 key bea_gdp.date and bea_pio.date; S13 key bea_gdp.words (3rd Quarter 2026)</td></tr>
+<tr><td class="fig">126</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>2026-12-15</td><td><code>this_start</code></td><td>S02 key this_week.start_date</td></tr>
+<tr><td class="fig">127</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>7196.6</td><td><code>last_close</code></td><td>S02 key last_close</td></tr>
+<tr><td class="fig">128</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>6893.46</td><td><code>start_line</code></td><td>S02 key this_week.start_close (the close a give-back would go under)</td></tr>
+<tr><td class="fig">129</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>7818.93</td><td><code>record_line</code></td><td>S02 key this_week.record_close</td></tr>
+<tr><td class="fig">130</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>HOLDS BY OUR RULE, AND BEYOND LUCK</td><td><code>v_typical</code></td><td>S02 key main.typical.verdict</td></tr>
+<tr><td class="fig">131</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>HOLDS BY OUR RULE, BUT LUCK CAN EXPLAIN IT</td><td><code>v_fleeting</code></td><td>S02 key main.fleeting.verdict</td></tr>
+<tr><td class="fig">132</td><td>Film fact, not spoken</td><td>(shown or used only)</td><td>about 100%</td><td><code>luck_fp</code></td><td>S02 key main.fleeting.luck.p (over 0.99)</td></tr>
+<tr><td class="fig">133</td><td>Spoken in words, not as a number phrase: “one”</td><td>one</td><td>1</td><td><code>censored</code></td><td>S02 key main.after60.censored</td></tr>
+<tr><td class="fig">134</td><td>Film fact, not spoken</td><td>fifty-six percent</td><td>56</td><td><code>ret_p</code></td><td>S02 key main.after60.luck.p (x100, rounded)</td></tr>
+<tr><td class="fig">135</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>12</td><td><code>checked</code></td><td>S04 key to_check (count)</td></tr>
+<tr><td class="fig">136</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>18</td><td><code>flagged</code></td><td>S04 key flagged</td></tr>
+<tr><td class="fig">137</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>7</td><td><code>agree</code></td><td>S05 key checks (AGREES)</td></tr>
+<tr><td class="fig">138</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>5</td><td><code>not_listed</code></td><td>S05 key checks (NO-REPORT-FOUND)</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the saved bytes, line endings as stored) lets you tell whether two copies are the same. Files S01 to S14 are the test and its news notes; S15 to S18 are working files for the film; S19 lists every counted jump.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>c26bb26ffcf424894eeaf72e9db4c8166cfd9f1599bb25307d1a27a505bceb09</code></td></tr>
+<tr><td>S02</td><td>Results</td><td><code>8ffd773498b6304faef12b360f24aba310bd7ffe9577f84ef4aaa01f32af0184</code></td></tr>
+<tr><td>S03</td><td>Ledger as counted (one row per case)</td><td><code>5149cd0cf64d96a1046798836822ad5eadc8cb2aa407636f9c69b2fce817a298</code></td></tr>
+<tr><td>S04</td><td>Screen record</td><td><code>bd06d555d7f2f4692328e7e0638605810c7ca6f899756a0bc2b91bd061d3c42b</code></td></tr>
+<tr><td>S05</td><td>Check of the twelve large-move sessions against a dated table</td><td><code>28b86cc9666033140235c555bbc93d2a4cc89b35aec42887dfe13cec1c737819</code></td></tr>
+<tr><td>S06</td><td>Method controls</td><td><code>78e95810417586ded0082e5af94441b45cc1d545aecb3d12acfbe60b909e00f7</code></td></tr>
+<tr><td>S07</td><td>Yahoo Finance answer for the S&amp;P 500, as saved</td><td><code>5a6bcd2e9c94ad3475a65b115494decc65e3bdf914b0428ba0b077d132e1aaa6</code></td></tr>
+<tr><td>S08</td><td>Shared rule code: the jumps, the cases, the outcomes, the luck checks</td><td><code>892598b906197d7f416742a1e0dc16ff97bcebf939c7713591389ac65c7444a9</code></td></tr>
+<tr><td>S09</td><td>Run code (calendar, screen, results, ledger)</td><td><code>28ad80551c7be88c4ed5eb44b4280f751cb394a7f75bbf2be46a3ef9c8f98756</code></td></tr>
+<tr><td>S10</td><td>Control code</td><td><code>40ae5ab9dcb6a9d28a59939226fad86f52ad99699c19a8f7818e3deb4181ecda</code></td></tr>
+<tr><td>S11</td><td>Sealed sentence code</td><td><code>c8f4887aea57254fcce202722cbeaa1620458528399280cce91f8bcad1cc7380</code></td></tr>
+<tr><td>S12</td><td>Second program: the recount</td><td><code>74148abb12d482fcecc50aa01adb1cb7c41e4135f8cfc4e68c6aaf60ce78daae</code></td></tr>
+<tr><td>S13</td><td>News notes and the dates ahead</td><td><code>9f03acd585b3327a81eb16f96274803f5c0c31d21e2bad19da8672df5360fa0c</code></td></tr>
+<tr><td>S14</td><td>News readback (every quotation, one line each)</td><td><code>54e1209e436f9b988423535b34cdeb564a3ac11cf1bc1382415303b970a75ae3</code></td></tr>
+<tr><td>S15</td><td>Film facts</td><td>working file</td></tr>
+<tr><td>S16</td><td>Narration</td><td>working file</td></tr>
+<tr><td>S17</td><td>Screen text</td><td>working file</td></tr>
+<tr><td>S18</td><td>How the claim was read</td><td>working file</td></tr>
+<tr><td>S19</td><td>Every counted jump (one row each)</td><td><code>e75b0317567c1db1e9785c1b5984510d69fa1d1c30533fd59ee8f35d6c7ab2bc</code></td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · The sealed rules, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S02 to S06 · The count: results, the ledger (downloadable above), the screen record, the check of the twelve large-move sessions and the method controls.</li>
+  <li>S07 · The Yahoo Finance answer the count was built from. S08 to S11 · The code the rules describe. S12 · The second program.</li>
+  <li>S13 and S14 · The news notes and the quotation readback, linked under “The claim”, “What the news said” and “The dates ahead”.</li>
+  <li>S15 to S18 · The film’s own facts, narration and screen text, each composed from the files above, and how the claim was read. S19 · Every counted jump.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>Daily closes: Yahoo Finance (finance.yahoo.com), daily closes, read December 18, 2026; one source, not cross-checked against a second source. Data releases: bls.gov and bea.gov. Rate decision: Federal Open Market Committee (federalreserve.gov).</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
