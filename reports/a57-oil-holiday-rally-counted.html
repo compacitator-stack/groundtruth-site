@@ -157,9 +157,9 @@
 <tr><td>C4 a close exactly at START is gone, one cent above is not</td><td>passed</td><td>100.00 gone on day 5; 100.01 not</td></tr>
 <tr><td>C5 day 20 counts, day 21 does not</td><td>passed</td><td>99.00 on day 20 gone, on day 21 not</td></tr>
 <tr><td>C6 a dip between START and YEAR-END is not a fizzle</td><td>passed</td><td>99.00 two days after START, not counted</td></tr>
-<tr><td>C7 a price at or below zero drops the window</td><td>passed</td><td>(None, &#x27;zero&#x27;)</td></tr>
-<tr><td>C8 a hole of more than 7 calendar days drops the window</td><td>passed</td><td>(None, &#x27;hole&#x27;)</td></tr>
-<tr><td>C9 a year whose 20 days are not in is never counted</td><td>passed</td><td>(None, &#x27;20 days not in&#x27;)</td></tr>
+<tr><td>C7 a price at or below zero drops the window</td><td>passed</td><td>window dropped: zero</td></tr>
+<tr><td>C8 a hole of more than 7 calendar days drops the window</td><td>passed</td><td>window dropped: hole</td></tr>
+<tr><td>C9 a year whose 20 days are not in is never counted</td><td>passed</td><td>window dropped: 20 days not in</td></tr>
 <tr><td>C10 2026&#x27;s dates by the calendar</td><td>passed</td><td>2026-12-18 to 2026-12-31, 8 days, last check 2027-02-01</td></tr>
 <tr><td>C11 two thirds, and under 10</td><td>passed</td><td>8/12, 10/15 hold; 7/11 does not; 9 too few</td></tr>
 <tr><td>C12 the luck draw = every allowed combination, counted</td><td>passed</td><td>exact 0.2857, drawn 0.2865, 56 combinations</td></tr>
@@ -245,7 +245,7 @@
 <tr><td class="dim">59</td><td>USO (Yahoo Finance)</td><td>2024</td><td>2024-12-20</td><td>2024-12-20</td><td>73.10</td><td>2024-12-31</td><td>75.55</td><td>6</td><td>3.352</td><td>Yes</td><td>2025-01-31</td><td></td><td></td><td>76.93</td><td>75.38</td><td>Yes</td><td></td></tr>
 <tr><td class="dim">60</td><td>USO (Yahoo Finance)</td><td>2025</td><td>2025-12-19</td><td>2025-12-19</td><td>68.03</td><td>2025-12-31</td><td>69.16</td><td>7</td><td>1.661</td><td>No</td><td>2026-01-30</td><td>2026-01-07</td><td>4</td><td>67.79</td><td>72.04</td><td>Yes</td><td></td></tr></table></div><div class="tblwrap cols slim"><table>
 <tr><th>Ledger column</th><th>How to read it</th></tr>
-<tr><td>Row</td><td>The row&#x27;s number: the EIA series first, then USO, each in date order; the last two rows are 2026</td></tr>
+<tr><td>Row</td><td>The row&#x27;s number: the EIA series first, then USO, each in date order</td></tr>
 <tr><td>Series</td><td>EIA WTI spot price (US Energy Information Administration, Cushing, Oklahoma; it decides) or USO (Yahoo Finance closes; printed beside it)</td></tr>
 <tr><td>Year</td><td>The December the window starts in</td></tr>
 <tr><td>Third Friday</td><td>The third Friday of December by the calendar</td></tr>
