@@ -59,5 +59,3 @@ Row,Series,Year,Third Friday,Start day,Start price,Year-end day,Year-end price,P
 58,USO (Yahoo Finance),2023,2023-12-15,2023-12-15,67.15,2023-12-29,66.65,9,-0.745,No,2024-01-30,2024-01-02,1,65.77,69.91,Yes,
 59,USO (Yahoo Finance),2024,2024-12-20,2024-12-20,73.10,2024-12-31,75.55,6,3.352,Yes,2025-01-31,,,76.93,75.38,Yes,
 60,USO (Yahoo Finance),2025,2025-12-19,2025-12-19,68.03,2025-12-31,69.16,7,1.661,No,2026-01-30,2026-01-07,4,67.79,72.04,Yes,
-61,EIA WTI spot price,2026,2026-12-18,2026-12-18,,,,,,,,,,,,,Outside the count: undecided until its own 20 price days are in; the December 18 price was not yet in the file we read
-62,USO (Yahoo Finance),2026,2026-12-18,2026-12-18,136.62,,,,,,,,,,,No,Outside the count: undecided until its own 20 price days are in
