@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Since 2006, when the 10-year Treasury yield fell a quarter point or more in a quarter, did homebuilder stocks beat the market, and did the rally fade when unemployment was rising? — Full Test Report | Ground Truth</title>
+<meta name="description" content="Since 2006, homebuilder stocks beat the market in 10 of 25 quarters when the 10-year yield fell a quarter point or more, and in 8 of 21 when it rose that much: the first half of the claim does not hold, and the gap is no clear edge. Over all 81 quarters: 37. The limit on rallies rests on 13 rallies since 2006: too few to call a rule. Not a forecast.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:780px;margin:0 auto;padding:0 20px 60px}
+  .crumb{padding:26px 0 0;font-size:13px}
+  .crumb a{color:var(--acc);text-decoration:none}
+  h1{font-size:clamp(23px,4.5vw,32px);line-height:1.25;margin:18px 0 6px}
+  .meta{color:var(--dim);font-size:14px;margin-bottom:26px}
+  h2{font-size:20px;margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+  h3{font-size:16px;margin:22px 0 8px;color:var(--ink)}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 12px 22px}
+  li{margin-bottom:7px}
+  .verdict-box{background:var(--panel);border:1px solid var(--warn);border-radius:10px;padding:18px 20px;margin:10px 0}
+  .verdict-box .v{color:var(--warn);font-weight:700;letter-spacing:.05em;font-size:14px}
+  .tblwrap{overflow-x:auto;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel);font-size:13px}
+  .ok{color:var(--acc);font-weight:700}
+  .bad{color:var(--red);font-weight:700}
+  .warnc{color:var(--warn);font-weight:700}
+  .dim{color:var(--dim)}
+  .note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .lock{background:var(--panel);border-left:3px solid var(--warn);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15px}
+  .ledger{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px;margin:14px 0}
+  .ledger table{min-width:640px;font-size:13.5px;border:0}
+  .ledger th{position:sticky;top:0;z-index:1;border-top:0}
+  .dl{display:inline-block;background:var(--panel);border:1px solid var(--acc);color:var(--acc);
+      padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14.5px;margin:6px 0}
+  .dl:hover{background:var(--acc);color:#0d1117}
+  footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  footer p{margin-bottom:12px}
+  code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+
+  .rules{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0 18px;font-size:14.5px}
+  .rules h4{font-size:15px;margin:14px 0 6px}
+  .rules p{margin-bottom:8px}
+  .fig{color:var(--dim);white-space:nowrap}
+  td code,th code{white-space:normal;overflow-wrap:anywhere}
+  .ledger td{vertical-align:top}
+  .ledger td:nth-child(2){white-space:nowrap}
+  .figs table{min-width:1080px}
+  .figs td:nth-child(2){white-space:normal;min-width:96px}
+  .figs td:nth-child(5){min-width:200px}
+  .cols td:first-child code{white-space:nowrap}
+  p a,li a,td a{color:var(--acc);overflow-wrap:anywhere}
+  .tblwrap td:not(:first-child){min-width:92px}
+  .slim table{min-width:0}
+  @media (max-width:640px){.wrap{padding:0 16px 60px}}
+  p code{overflow-wrap:anywhere;white-space:normal}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="crumb"><a href="../index.html">Ground Truth report library</a></div>
+<h1>Since 2006, when the 10-year Treasury yield fell a quarter point or more in a quarter, did homebuilder stocks beat the market, and did the rally fade when unemployment was rising?</h1>
+<p class="meta">81 calendar quarters, the third of 2006 to the third of 2026 · ITB and SPY: Yahoo Finance (finance.yahoo.com), daily adjusted closes, read December 26, 2026; one source, not cross-checked against a second source · 10-year yield: Federal Reserve Board, H.15 · Unemployment: Bureau of Labor Statistics</p>
+<div class="verdict-box"><p class="v">The first half of the claim does not hold, and the gap is no clear edge: since 2006, homebuilder stocks beat the market in 10 of 25 quarters when the 10-year yield fell a quarter point or more, and in 8 of 21 when it rose that much; they did not beat it in more than half of the quarters when the yield fell, nor at least 15 points more often than when it rose. Over all 81 quarters they beat it in 37: when the yield fell, they won about as often as in all quarters together. The second half, on 13 rallies since 2006, is too few to call a rule: 0 of 0 such rallies were short-lived when unemployment had risen, and 7 of 13 when it had not.</p>
+<p>Unemployment had risen by 0.2 point or more in 4 of the 25 quarters when the yield fell, and in all 4 the homebuilder fund itself fell, so there was no rally to test.</p>
+<p><b>How firm is it?</b> Not firm. 40% of 25 quarters stands against 38% of 21, and against 46% of all 81. No clear edge does not mean there is no link; it means this count does not show one. Yield and stocks are measured over the same quarter. The count shows what moved together, not what came next, and nobody knew the quarter’s yield before the quarter was over.</p>
+<p>Before our rules were written, no one had read a close of ITB, XHB or SPY, a yield series or an unemployment series for this film. Our story search had pulled the dates and row counts of ITB and SPY, and used no price. We knew the analyst’s own figures (homebuilder stocks down 4 to 60%, a peer group down 45% since midsummer, and mortgage rates firmly above 7%); levels of the 10-year yield from titles, descriptions and captions (5.03% at the December 24 close, near and above 5%, the highest in a quarter century, 4.85%, and one forecast of 3%), and mortgage rates of 7.15% to 7.3%; and, for stocks, the S&amp;P 500’s closes since June 2025, SPY up 1% in December, one homebuilder’s revenue outlook and, after the question was sealed, video titles (a homebuilder’s stock down 44%, ITB at $91, orders down 61%, a homebuilder’s profit down 97%, and “Worse Than 2008”). From general reading we knew that homebuilder stocks fell far in 2007 and 2008 while yields fell; that in early 2020 yields and homebuilders fell together and homebuilders then rose fast; that yields rose far in 2022 and 2023, and homebuilders fell in 2022 and rose in 2023; that yields also fell far in late 2008, 2011 and 2019 and rose in 2013 and late 2016; and that unemployment rose fast in 2008, 2009 and the spring of 2020. Our own films had read SPY or the S&amp;P 500 over these years, so we knew when the market fell; none tested homebuilder stocks. And we expected 20 to 35 pullback quarters and about as many rises, homebuilders ahead somewhat more often when the yield fell, with 2007 and 2008 against it, and too few rallies with rising unemployment. The count looks back. It does not say where yields, houses or homebuilder stocks go after December 24, 2026.</p></div>
+<h2>The claim</h2>
+<p>On Bloomberg’s Daybreak Weekend, in the upload of December 26, 2026 (“Daybreak Weekend: Fed in 2027, European Markets, 23/5 Trading | Bloomberg Daybreak: US Edition”, Bloomberg Podcasts), the host asked where homebuilder stocks could go from here. Drew Reading, Bloomberg Intelligence US homebuilding analyst, said: “So I think that rates will continue to drive the stocks in either direction.” (<a href="https://youtu.be/_rvWywAkda8?t=722">Bloomberg Podcasts on YouTube, December 26, 2026, at 12:02</a>). Then the condition: “So what you need to see is a sustained pullback in the 10 year …” (<a href="https://youtu.be/_rvWywAkda8?t=727">Bloomberg Podcasts on YouTube, December 26, 2026, at 12:07</a>; the sentence goes on: “I think would be a clear catalyst for the”; there the captions lose a word, so our quote stops earlier). And the limit: “the reason for lower yields is … equally as important. If they were to coincide with a further deterioration in the labor market or economy, I think that a rate driven rally would … be short-lived.” (<a href="https://youtu.be/_rvWywAkda8?t=733">Bloomberg Podcasts on YouTube, December 26, 2026, at 12:13</a>; in this quote each … marks a doubled word left out).</p>
+<p>The reason the analyst gave, just before: “there really isn't a fundamental catalyst at the moment” (<a href="https://youtu.be/_rvWywAkda8?t=718">Bloomberg Podcasts on YouTube, December 26, 2026, at 11:58</a>). So the case is that, with little else to move homebuilder stocks right now, interest rates do. It is a condition with a limit, not a forecast with a date.</p>
+<p>We read these lines in the videos’ automatic captions; the Asia edition of the same show carries the same words, but writes “tenure” for “10 year”. The captions mark a change of speaker but no names. The lines stand in one answer to the host’s question about homebuilder stocks, and the host names the guest before and after it. The name and the title here come from the host’s words, not from the video’s page.</p>
+<p>Drew Reading gave no size, no length and no yardstick. That “sustained” means a whole calendar quarter, “pullback” 0.25 point, “deterioration in the labor market” 0.2 point more unemployment, and “short-lived” 126 sessions, about six months, with SPY as the yardstick and 15 points as the lead asked for, are our readings. The analyst’s other remarks in the same interview are not part of this test.</p>
+<p><b>Plain words.</b> The 10-year yield is what the US government pays to borrow for ten years; mortgage rates tend to follow it. ITB (iShares U.S. Home Construction ETF) is a fund that holds homebuilders and their suppliers, and it stands in for homebuilder stocks; SPY (SPDR S&amp;P 500 ETF Trust) is a fund that follows the S&amp;P 500, and it stands in for the market. A <b>pullback</b> quarter is one that ends with the yield 0.25 point or more lower than the quarter before; a <b>rise</b>, 0.25 point or more higher; the rest are flat. A <b>rally</b> is a pullback quarter in which ITB itself rose. It was <b>short-lived</b> if ITB closed below its level at the start of that quarter at least once in the next 126 sessions.</p>
+<h2>What the news said</h2>
+<p>The Bureau of Labor Statistics puts November’s unemployment rate at 4.0% (<a href="https://data.bls.gov/timeseries/LNS14000000">Bureau of Labor Statistics, series LNS14000000</a>). On December 9, 2026, the Federal Open Market Committee said: “The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent…” (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Open Market Committee, statement, December 9, 2026</a>). On December 22, 2026, the last day in our file, the 10-year yield stood at 5.02% (<a href="https://www.federalreserve.gov/releases/h15/">Federal Reserve Board, H.15</a>). None of these is in the count: the fourth quarter of 2026 is not over.</p>
+<p>Not a repeat of an earlier film. Two older reports of ours name the 10-year Treasury. A05 held a fund of ten-year Treasury bonds as one of five funds. A09 tested a crowd rule on ten-year note futures. Neither read homebuilder stocks. Every count here was made for this film.</p>
+
+<h2>The rules</h2>
+<p>These rules, and the code that applies them, were sealed 2026-12-26 at 15:39 UTC, before this film read a fund price, a yield series or an unemployment series (seal <code>a60-prereg-lock-1</code>, fingerprint <code>0122a9b89517f5b6f9279bd3fa9195272c52df454db7f0c31b71044c322fca71</code>). The question was copied word for word, by a script, from the file our story search sealed before it scored any story (fingerprint <code>4eef4b5e8871b91cf454735ef24263e6df2950ec7bfa5a49fd69069f2155f2f3</code>). Before our rules were written, no one had read a close of ITB, XHB or SPY, a yield series or an unemployment series for this film. Our story search had pulled the dates and row counts of ITB and SPY, and used no price. We knew the analyst’s own figures (homebuilder stocks down 4 to 60%, a peer group down 45% since midsummer, and mortgage rates firmly above 7%); levels of the 10-year yield from titles, descriptions and captions (5.03% at the December 24 close, near and above 5%, the highest in a quarter century, 4.85%, and one forecast of 3%), and mortgage rates of 7.15% to 7.3%; and, for stocks, the S&amp;P 500’s closes since June 2025, SPY up 1% in December, one homebuilder’s revenue outlook and, after the question was sealed, video titles (a homebuilder’s stock down 44%, ITB at $91, orders down 61%, a homebuilder’s profit down 97%, and “Worse Than 2008”). From general reading we knew that homebuilder stocks fell far in 2007 and 2008 while yields fell; that in early 2020 yields and homebuilders fell together and homebuilders then rose fast; that yields rose far in 2022 and 2023, and homebuilders fell in 2022 and rose in 2023; that yields also fell far in late 2008, 2011 and 2019 and rose in 2013 and late 2016; and that unemployment rose fast in 2008, 2009 and the spring of 2020. Our own films had read SPY or the S&amp;P 500 over these years, so we knew when the market fell; none tested homebuilder stocks. And we expected 20 to 35 pullback quarters and about as many rises, homebuilders ahead somewhat more often when the yield fell, with 2007 and 2008 against it, and too few rallies with rising unemployment.</p>
+<p><b>Two steps, the signal first.</b> The yield and the unemployment rate were read, and every quarter got its label. That list was saved. Only then did we read ITB and SPY. Fewer than 5 pullback or 5 rise quarters, and there would have been no film.</p>
+<p><b>The labels.</b> A quarter’s yield is the last published figure in it, less the last published figure of the quarter before. A change of exactly 0.25 point is in. The labor market got worse if the unemployment rate of the quarter’s last month was 0.2 point or more above the rate three months earlier; exactly 0.2 is in.</p>
+<p><b>The first half: either direction.</b> It holds if ITB returned more than SPY in more than half of the pullback quarters, and in a share at least 15 percentage points higher than in the rise quarters. A tie is not a beat.</p>
+<p><b>The second half: the limit.</b> The rallies are split by whether the labor market got worse. It holds if a larger share of rallies was short-lived when it did. With fewer than 5 rallies on either side since 2006, the answer is “too few to call a rule”, whatever the shares say. A rally counts only when all of its next 126 sessions are over.</p>
+<p><b>Beside it: the base rate.</b> How often ITB beat SPY in all quarters. A share within 10 points of it is “about as often”.</p>
+<p><b>Clear or not.</b> The gap between the two shares is clear only if it is 15 points or more, and if sliding the whole yield history along the stocks’ history, quarter by quarter and round the end, gives a gap as large in at most 1 slide of 20. The slide keeps the long runs whole. No clear edge does not mean there is no link; it means this count does not show one.</p>
+<p><b>The same quarter, not the next one.</b> Yield and stocks are measured over the same quarter. The count shows what moved together, not what came next, and nobody knew the quarter’s yield before the quarter was over. No later or earlier version was run.</p>
+<p>The calendar quarter, the 0.25 point, SPY, the 15 points, the 0.2 point, the 126 sessions, the 0.50 point line and XHB were our story search’s choices. The stop below 5 quarters, the two steps, the base rate, the size of the gap and the test for a clear edge were added at the start of this film. The 10 points for “about as often”, the slide with its 1 in 20, and the lines of the screen were set when the rules were written. All of it was fixed before the result and not changed after it. No other window, line, fund or length of time was tried.</p>
+
+<h2>Pullbacks and rises</h2>
+<p>Verdict: since 2006, the first half of the claim does not hold, and the gap is no clear edge. Homebuilder stocks beat the market in 10 of 25 pullback quarters: not more than half, and not 15 points more often than in the rise quarters. Over all 81 quarters they beat it in 37: about as often.</p>
+<div class="tblwrap"><table>
+<tr><th>Quarters</th><th>How many</th><th>Homebuilder stocks beat the market</th><th>Middle gap, ITB less SPY, in points</th></tr>
+<tr><td>Pullback</td><td>25</td><td>10 of 25 (40%)</td><td>-1.3</td></tr>
+<tr><td>Rise</td><td>21</td><td>8 of 21 (38%)</td><td>-3.5</td></tr>
+<tr><td>Flat</td><td>35</td><td>19 of 35 (54%)</td><td>+2.4</td></tr>
+<tr><td>All quarters</td><td>81</td><td>37 of 81 (46%)</td><td>-1.3</td></tr>
+</table></div>
+<p>The gap between the pullback and the rise quarters is +1.9 percentage points. Of the 81 slides, the real one included, 34 gave a gap at least as high and 51 one at least as low: no clear edge. The middle gap is the median of ITB’s return less SPY’s; it decides nothing.</p>
+<h2>The rallies, one by one</h2>
+<p>Verdict: too few to call a rule, on 13 rallies since 2006. Unemployment had risen by 0.2 point or more in 4 of the 25 quarters when the yield fell, and in all 4 the homebuilder fund itself fell, so there was no rally to test. Of the 13 rallies, 7 were short-lived.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Rallies</th><th>How many</th><th>Short-lived</th></tr>
+<tr><td>Unemployment up 0.2 point or more</td><td>0</td><td>0 of 0</td></tr>
+<tr><td>The others</td><td>13</td><td>7 of 13</td></tr>
+</table></div>
+<div class="tblwrap"><table>
+<tr><th>Quarter</th><th>Yield, change in points</th><th>Unemployment, change in points</th><th>ITB</th><th>SPY</th><th>Short-lived</th><th>First close below its start</th><th>Lowest close in the next 126 sessions, against its start</th></tr>
+<tr><td>2008Q1</td><td>-0.59</td><td>+0.1</td><td>+14.4%</td><td>-9.3%</td><td>Yes</td><td>May 21, 2008</td><td>-27.5%</td></tr>
+<tr><td>2010Q3</td><td>-0.44</td><td>+0.1</td><td>+7.5%</td><td>+11.2%</td><td>Yes</td><td>November 23, 2010</td><td>-0.1%</td></tr>
+<tr><td>2012Q2</td><td>-0.56</td><td>+0.0</td><td>+14.4%</td><td>-2.8%</td><td>No</td><td></td><td>+8.4%</td></tr>
+<tr><td>2014Q4</td><td>-0.35</td><td>-0.3</td><td>+15.2%</td><td>+4.9%</td><td>No</td><td></td><td>+9.0%</td></tr>
+<tr><td>2016Q1</td><td>-0.49</td><td>+0.0</td><td>+0.1%</td><td>+1.3%</td><td>Yes</td><td>April 4, 2016</td><td>-3.7%</td></tr>
+<tr><td>2016Q2</td><td>-0.29</td><td>-0.1</td><td>+2.2%</td><td>+2.5%</td><td>Yes</td><td>October 11, 2016</td><td>-6.8%</td></tr>
+<tr><td>2019Q1</td><td>-0.28</td><td>-0.1</td><td>+17.5%</td><td>+13.5%</td><td>No</td><td></td><td>+18.0%</td></tr>
+<tr><td>2019Q2</td><td>-0.41</td><td>-0.2</td><td>+8.6%</td><td>+4.2%</td><td>No</td><td></td><td>+7.6%</td></tr>
+<tr><td>2019Q3</td><td>-0.32</td><td>-0.1</td><td>+13.5%</td><td>+1.8%</td><td>Yes</td><td>March 12, 2020</td><td>-36.7%</td></tr>
+<tr><td>2021Q2</td><td>-0.29</td><td>-0.2</td><td>+2.1%</td><td>+8.4%</td><td>Yes</td><td>July 13, 2021</td><td>-2.5%</td></tr>
+<tr><td>2023Q1</td><td>-0.40</td><td>+0.0</td><td>+16.2%</td><td>+7.5%</td><td>No</td><td></td><td>+12.3%</td></tr>
+<tr><td>2023Q4</td><td>-0.71</td><td>+0.1</td><td>+29.7%</td><td>+11.6%</td><td>No</td><td></td><td>+24.4%</td></tr>
+<tr><td>2024Q3</td><td>-0.55</td><td>+0.0</td><td>+25.9%</td><td>+5.8%</td><td>Yes</td><td>January 10, 2025</td><td>-6.9%</td></tr>
+</table></div>
+<p><b>The 4 pullback quarters with a worse labor market.</b> ITB fell in every one, so none is a rally:</p>
+<div class="tblwrap"><table>
+<tr><th>Quarter</th><th>Yield, change in points</th><th>Unemployment, change in points</th><th>ITB</th><th>SPY</th></tr>
+<tr><td>2007Q4</td><td>-0.55</td><td>+0.3</td><td>-10.8%</td><td>-3.7%</td></tr>
+<tr><td>2008Q4</td><td>-1.60</td><td>+1.2</td><td>-44.7%</td><td>-21.6%</td></tr>
+<tr><td>2018Q4</td><td>-0.36</td><td>+0.2</td><td>-14.8%</td><td>-13.5%</td></tr>
+<tr><td>2020Q1</td><td>-1.22</td><td>+0.8</td><td>-34.7%</td><td>-19.4%</td></tr>
+</table></div>
+<p><b>Quarters whose 126 sessions are not over.</b> No rally is waiting. The second quarter of 2026 was flat and the third quarter of 2026 was a rise, so neither can be a rally. The fourth quarter of 2026 is unfinished on December 24, 2026: named here, never counted.</p>
+<h2>Printed beside it, not deciding</h2>
+<p><b>With 0.50 point in place of 0.25.</b> Since 2006, homebuilder stocks beat the market in 4 of 10 quarters when the yield fell that much and in 3 of 13 when it rose that much. The lead is more than 15 points, but 4 of 10 is not more than half, so this reading does not hold either, and the gap is no clear edge. The limit: 4 rallies since 2006, too few to call a rule.</p>
+<div class="tblwrap"><table>
+<tr><th>Quarters</th><th>How many</th><th>Homebuilder stocks beat the market</th><th>Middle gap, ITB less SPY, in points</th></tr>
+<tr><td>Pullback</td><td>10</td><td>4 of 10 (40%)</td><td>-6.4</td></tr>
+<tr><td>Rise</td><td>13</td><td>3 of 13 (23%)</td><td>-4.7</td></tr>
+<tr><td>Flat</td><td>58</td><td>30 of 58 (52%)</td><td>+0.4</td></tr>
+<tr><td>All quarters</td><td>81</td><td>37 of 81 (46%)</td><td>-1.3</td></tr>
+</table></div>
+<p>The gap between the pullback and the rise quarters is +16.9 percentage points. Of the 81 slides, the real one included, 19 gave a gap at least as high and 63 one at least as low: no clear edge.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Rallies</th><th>How many</th><th>Short-lived</th></tr>
+<tr><td>Unemployment up 0.2 point or more</td><td>0</td><td>0 of 0</td></tr>
+<tr><td>The others</td><td>4</td><td>2 of 4</td></tr>
+</table></div>
+<p><b>With XHB in place of ITB.</b> XHB (SPDR S&amp;P Homebuilders ETF) is a second homebuilder fund. Since 2006, it beat the market in 9 of 25 pullback quarters and 8 of 21 rise quarters: this reading does not hold, and the gap is no clear edge. The limit: 11 rallies since 2006, too few to call a rule.</p>
+<div class="tblwrap"><table>
+<tr><th>Quarters</th><th>How many</th><th>Homebuilder stocks beat the market</th><th>Middle gap, ITB less SPY, in points</th></tr>
+<tr><td>Pullback</td><td>25</td><td>9 of 25 (36%)</td><td>-1.5</td></tr>
+<tr><td>Rise</td><td>21</td><td>8 of 21 (38%)</td><td>-1.6</td></tr>
+<tr><td>Flat</td><td>35</td><td>19 of 35 (54%)</td><td>+0.6</td></tr>
+<tr><td>All quarters</td><td>81</td><td>36 of 81 (44%)</td><td>-0.9</td></tr>
+</table></div>
+<p>The gap between the pullback and the rise quarters is -2.1 percentage points. Of the 81 slides, the real one included, 43 gave a gap at least as high and 42 one at least as low: no clear edge.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Rallies</th><th>How many</th><th>Short-lived</th></tr>
+<tr><td>Unemployment up 0.2 point or more</td><td>0</td><td>0 of 0</td></tr>
+<tr><td>The others</td><td>11</td><td>5 of 11</td></tr>
+</table></div>
+
+<h2>The screen, and the one look-up</h2>
+<p>A sealed screen read every day of the three funds for a day without volume, a third equal close in a row, a price adjustment with no dividend behind it, or a move of 15% or more (ITB, XHB) or 5% or more (SPY). It flagged 4 days of ITB, 3 of XHB and 35 of SPY. By the sealed rule, a flagged day of ITB or SPY is looked up if it ends a quarter or decides a short-lived reading. That was one day: March 12, 2020, when SPY moved -9.57% in our file. It is the first close below its start for the rally of the third quarter of 2019. Wikipedia’s <a href="https://en.wikipedia.org/wiki/List_of_largest_daily_changes_in_the_S%26P_500_Index">largest daily changes in the S&amp;P 500</a>, read December 26, 2026 (text under CC BY-SA 4.0), gives -9.51% for the index: within 1 point, so the day stayed. No day left the count.</p>
+<p>All flagged days, ITB: 2008-11-24 (+15.3%); 2014-08-22 (a third equal close); 2020-03-16 (-20.2%); 2020-03-24 (+16.7%). XHB: 2019-03-08 (a third equal close); 2020-03-16 (-18.4%); 2020-03-24 (+15.5%). SPY: 2008-09-29 (-7.8%); 2008-10-06 (-5.1%); 2008-10-09 (-7.0%); 2008-10-13 (+14.5%); 2008-10-15 (-9.8%); 2008-10-20 (+6.0%); 2008-10-22 (-5.4%); 2008-10-24 (-5.1%); 2008-10-28 (+11.7%); 2008-11-06 (-5.5%); 2008-11-13 (+6.2%); 2008-11-19 (-6.4%); 2008-11-20 (-7.4%); 2008-11-21 (+5.4%); 2008-11-24 (+6.9%); 2008-12-01 (-8.9%); 2009-01-20 (-5.3%); 2009-03-10 (+6.0%); 2009-03-23 (+7.2%); 2011-08-08 (-6.5%); 2018-12-26 (+5.1%); 2020-03-09 (-7.8%); 2020-03-10 (+5.2%); 2020-03-12 (-9.6%); 2020-03-13 (+8.5%); 2020-03-16 (-10.9%); 2020-03-17 (+5.4%); 2020-03-18 (-5.1%); 2020-03-24 (+9.1%); 2020-03-26 (+5.8%); 2020-04-06 (+6.7%); 2020-06-11 (-5.8%); 2022-11-10 (+5.5%); 2025-04-04 (-5.9%); 2025-04-09 (+10.5%).</p>
+
+<h2>Checks on the method</h2>
+<p>Before any result was read, each step fired 13 controls on made-up figures, each with a sealed answer to give. 13 of 13 gave it. Before the rules were sealed, the controls and one whole run of both steps were tried on made-up figures only. The strength of the planted link in C11 was set, before the seal, to what the rule can find.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Control</th><th>Result</th><th>What it asked, and what it showed</th></tr>
+<tr><td>C1</td><td>passed</td><td>Is a change of exactly 0.25, or exactly 0.50, in, and just under out? 8 of 8.</td></tr>
+<tr><td>C2</td><td>passed</td><td>Does a quarter run from the last published yield of the quarter before to its own last one, and is exactly 0.2 point of unemployment in? 5 of 5.</td></tr>
+<tr><td>C3</td><td>passed</td><td>Does session 126 count, and session 127 and the exact starting level not? 4 of 4.</td></tr>
+<tr><td>C4</td><td>passed</td><td>Is a tie with the market fund not a beat, and an unchanged fund not a rally? 2 of 2.</td></tr>
+<tr><td>C5</td><td>passed</td><td>Is a quarter judged only when all 126 later sessions are over? 3 of 3.</td></tr>
+<tr><td>C6</td><td>passed</td><td>Does the first half read right in every case: exactly 15 points in, exactly half not more than half? 5 of 5.</td></tr>
+<tr><td>C7</td><td>passed</td><td>Does the base rate read right, with exactly 10 points as “about”? 4 of 4.</td></tr>
+<tr><td>C8</td><td>passed</td><td>Does the second half read right: 5 is enough, 4 too few, a tie does not hold? 4 of 4.</td></tr>
+<tr><td>C9</td><td>passed</td><td>Does a second, separate count agree? 20 of 20 made-up sets.</td></tr>
+<tr><td>C10</td><td>passed</td><td>With nothing planted, does it say clear, either way, at most 1 time in 10? 10 of 150. (The first half held by luck alone in 18 of 150.)</td></tr>
+<tr><td>C11</td><td>passed</td><td>With a planted link in which the homebuilder fund gains 0.1% for each 0.01 point the yield falls, is it found, and clear, at least 2 times in 3? It held in 138 of 150 and was clear too in 116.</td></tr>
+<tr><td>C12</td><td>passed</td><td>Does our exchange calendar match five known years, with December 25, 2026 shut? Yes.</td></tr>
+<tr><td>C13</td><td>passed</td><td>Is there one sealed sentence for every combination of answers? 108 of 108.</td></tr>
+</table></div>
+<p>So a real effect can be missed. With a link half as strong, the first half held in 85 of 150 made-up sets and was clear too in 57; with a fifth of it, in 42 and 14.</p>
+<p><b>The files.</b> ITB: 5,175 closes from June 1, 2006 to December 24, 2026. SPY: 5,175 closes from June 1, 2006 to December 24, 2026. XHB: 5,175 closes from June 1, 2006 to December 24, 2026. That is one for each of the 5,175 sessions of the exchange calendar: none missing, none twice, none on a day the exchange was shut, no split, and no later row. The adjusted closes count dividends as paid back in: each fund lists 83.</p>
+<p>10-year yield: 5,144 days with a figure, from June 1, 2006 to December 22, 2026. 41 sessions have no yield, and 10 yields fall on days the exchange was shut. In all 81 quarters the last yield is of the exchange’s last session. Unemployment: 250 months, from January 2006 to November 2026. October 2025 has no figure; it ends no quarter. The unemployment figures are as the Bureau of Labor Statistics shows them today; seasonal factors have been revised since, so a quarter’s change may differ from the one first printed.</p>
+<p>A second count, written separately, found the same labels, the same shares, the same rallies and the same slides, for ITB, for the 0.50 point line and for XHB. It checks our arithmetic, not the closes.</p>
+<p><b>After the seal,</b> one download address was corrected: the first request for the yield table came back empty, so the address was changed. No figure had been read, and no rule, line, window or word changed.</p>
+
+<h2>What this cannot settle</h2>
+<ul>
+  <li>What comes next. The count looks back. It does not say where yields, houses or homebuilder stocks go after December 24, 2026.</li>
+  <li>What came first. Yield and stocks are measured over the same quarter. The count shows what moved together, not what came next, and nobody knew the quarter’s yield before the quarter was over. No cause is tested, and nothing here could have been traded.</li>
+  <li>Whether this moment is different. The analyst’s reason was about now, with little else to move homebuilder stocks. The count covers about 20 years, and in many of those quarters other things moved them.</li>
+  <li>What the analyst meant. Drew Reading gave no size, no length and no yardstick. That “sustained” means a whole calendar quarter, “pullback” 0.25 point, “deterioration in the labor market” 0.2 point more unemployment, and “short-lived” 126 sessions, about six months, with SPY as the yardstick and 15 points as the lead asked for, are our readings.</li>
+  <li>The limit. 13 rallies since 2006, none of them with unemployment up 0.2 point or more, are too few to call a rule, and too few to rule one out.</li>
+  <li>The economy. The analyst said “the labor market or economy”; only the unemployment rate stands for it here.</li>
+  <li>Homebuilders alone. ITB also holds suppliers and home-goods shops. It is not Bloomberg Intelligence’s own peer group, and nothing before June 2006 can be counted with it.</li>
+  <li>Few cases. About 20 years hold two big housing stories: 2007 to 2009, and 2020 to 2023. Quarters side by side are not independent.</li>
+  <li>The closes. Yahoo Finance (finance.yahoo.com), daily adjusted closes, one source, not cross-checked against a second source. Closes only: a dip that is gone by the close is not seen.</li>
+  <li>What to do. Nothing here is a reason to buy or sell anything.</li>
+</ul>
+<p><b>What would reopen it.</b> Five or more rallies in quarters when unemployment rises 0.2 point or more, or a different window, line, fund or length of time, which would need a new sealed test.</p>
+
+<h2>The complete ledger</h2>
+<p>One row per calendar quarter: all 81, in date order, whatever they show.</p>
+<p><a href="a60-homebuilders-ten-year-counted.csv">Download the ledger (CSV)</a></p><div class="ledger"><table><tr><th>Row</th><th>Quarter</th><th>Yield a quarter earlier</th><th>Yield</th><th>Change</th><th>Label</th><th>Label at 0.50</th><th>Unemployment 3 months earlier</th><th>Unemployment</th><th>Up 0.2 or more</th><th>ITB</th><th>SPY</th><th>ITB less SPY</th><th>ITB beat SPY</th><th>Rally</th><th>126 sessions over</th><th>Closed below its start</th><th>First such close</th><th>Lowest close after</th><th>XHB</th><th>XHB beat SPY</th></tr><tr><td class="dim">1</td><td>2006Q3</td><td>5.15</td><td>4.64</td><td>-0.51</td><td>Pullback</td><td>Pullback</td><td>4.6</td><td>4.5</td><td>No</td><td>-5.85</td><td>5.41</td><td>-11.26</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2006-10-02</td><td>-13.83</td><td>-3.48</td><td>No</td></tr>
+<tr><td class="dim">2</td><td>2006Q4</td><td>4.64</td><td>4.71</td><td>0.07</td><td>Flat</td><td>Flat</td><td>4.5</td><td>4.4</td><td>No</td><td>14.70</td><td>6.61</td><td>8.09</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2007-03-05</td><td>-15.97</td><td>14.46</td><td>Yes</td></tr>
+<tr><td class="dim">3</td><td>2007Q1</td><td>4.71</td><td>4.65</td><td>-0.06</td><td>Flat</td><td>Flat</td><td>4.4</td><td>4.4</td><td>No</td><td>-19.25</td><td>0.67</td><td>-19.92</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2007-04-02</td><td>-52.79</td><td>-12.71</td><td>No</td></tr>
+<tr><td class="dim">4</td><td>2007Q2</td><td>4.65</td><td>5.03</td><td>0.38</td><td>Rise</td><td>Flat</td><td>4.4</td><td>4.6</td><td>Yes</td><td>-8.13</td><td>6.39</td><td>-14.53</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2007-07-02</td><td>-54.07</td><td>-6.96</td><td>No</td></tr>
+<tr><td class="dim">5</td><td>2007Q3</td><td>5.03</td><td>4.59</td><td>-0.44</td><td>Pullback</td><td>Flat</td><td>4.6</td><td>4.7</td><td>No</td><td>-36.36</td><td>1.91</td><td>-38.27</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2007-10-01</td><td>-54.82</td><td>-29.02</td><td>No</td></tr>
+<tr><td class="dim">6</td><td>2007Q4</td><td>4.59</td><td>4.04</td><td>-0.55</td><td>Pullback</td><td>Pullback</td><td>4.7</td><td>5.0</td><td>Yes</td><td>-10.80</td><td>-3.67</td><td>-7.13</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2008-01-02</td><td>-29.01</td><td>-9.20</td><td>No</td></tr>
+<tr><td class="dim">7</td><td>2008Q1</td><td>4.04</td><td>3.45</td><td>-0.59</td><td>Pullback</td><td>Pullback</td><td>5.0</td><td>5.1</td><td>No</td><td>14.37</td><td>-9.29</td><td>23.66</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2008-05-21</td><td>-27.47</td><td>12.40</td><td>Yes</td></tr>
+<tr><td class="dim">8</td><td>2008Q2</td><td>3.45</td><td>3.99</td><td>0.54</td><td>Rise</td><td>Rise</td><td>5.1</td><td>5.6</td><td>Yes</td><td>-28.48</td><td>-2.54</td><td>-25.94</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2008-07-01</td><td>-64.33</td><td>-23.77</td><td>No</td></tr>
+<tr><td class="dim">9</td><td>2008Q3</td><td>3.99</td><td>3.85</td><td>-0.14</td><td>Flat</td><td>Flat</td><td>5.6</td><td>6.1</td><td>Yes</td><td>26.00</td><td>-8.84</td><td>34.84</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2008-10-07</td><td>-53.96</td><td>20.31</td><td>Yes</td></tr>
+<tr><td class="dim">10</td><td>2008Q4</td><td>3.85</td><td>2.25</td><td>-1.60</td><td>Pullback</td><td>Pullback</td><td>6.1</td><td>7.3</td><td>Yes</td><td>-44.68</td><td>-21.57</td><td>-23.11</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2009-01-02</td><td>-63.46</td><td>-38.64</td><td>No</td></tr>
+<tr><td class="dim">11</td><td>2009Q1</td><td>2.25</td><td>2.71</td><td>0.46</td><td>Rise</td><td>Flat</td><td>7.3</td><td>8.7</td><td>Yes</td><td>-10.91</td><td>-11.25</td><td>0.34</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2009-04-01</td><td>-8.87</td><td>-10.94</td><td>Yes</td></tr>
+<tr><td class="dim">12</td><td>2009Q2</td><td>2.71</td><td>3.53</td><td>0.82</td><td>Rise</td><td>Rise</td><td>8.7</td><td>9.5</td><td>Yes</td><td>12.74</td><td>16.28</td><td>-3.54</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td></td><td>3.33</td><td>11.03</td><td>No</td></tr>
+<tr><td class="dim">13</td><td>2009Q3</td><td>3.53</td><td>3.31</td><td>-0.22</td><td>Flat</td><td>Flat</td><td>9.5</td><td>9.8</td><td>Yes</td><td>25.53</td><td>15.38</td><td>10.15</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>12.79</td><td>28.17</td><td>Yes</td></tr>
+<tr><td class="dim">14</td><td>2009Q4</td><td>3.31</td><td>3.85</td><td>0.54</td><td>Rise</td><td>Rise</td><td>9.8</td><td>9.9</td><td>No</td><td>-2.24</td><td>6.11</td><td>-8.35</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2010-01-04</td><td>-10.25</td><td>0.72</td><td>No</td></tr>
+<tr><td class="dim">15</td><td>2010Q1</td><td>3.85</td><td>3.84</td><td>-0.01</td><td>Flat</td><td>Flat</td><td>9.9</td><td>9.9</td><td>No</td><td>12.99</td><td>5.42</td><td>7.57</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2010-06-08</td><td>-9.78</td><td>11.52</td><td>Yes</td></tr>
+<tr><td class="dim">16</td><td>2010Q2</td><td>3.84</td><td>2.97</td><td>-0.87</td><td>Pullback</td><td>Pullback</td><td>9.9</td><td>9.4</td><td>No</td><td>-16.97</td><td>-11.36</td><td>-5.61</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2010-07-01</td><td>-20.15</td><td>-14.69</td><td>No</td></tr>
+<tr><td class="dim">17</td><td>2010Q3</td><td>2.97</td><td>2.53</td><td>-0.44</td><td>Pullback</td><td>Flat</td><td>9.4</td><td>9.5</td><td>No</td><td>7.46</td><td>11.16</td><td>-3.70</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2010-11-23</td><td>-0.12</td><td>10.58</td><td>No</td></tr>
+<tr><td class="dim">18</td><td>2010Q4</td><td>2.53</td><td>3.30</td><td>0.77</td><td>Rise</td><td>Rise</td><td>9.5</td><td>9.3</td><td>No</td><td>9.53</td><td>10.76</td><td>-1.23</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td></td><td>0.14</td><td>11.62</td><td>Yes</td></tr>
+<tr><td class="dim">19</td><td>2011Q1</td><td>3.30</td><td>3.47</td><td>0.17</td><td>Flat</td><td>Flat</td><td>9.3</td><td>9.0</td><td>No</td><td>0.70</td><td>5.90</td><td>-5.20</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2011-04-13</td><td>-32.56</td><td>4.91</td><td>No</td></tr>
+<tr><td class="dim">20</td><td>2011Q2</td><td>3.47</td><td>3.18</td><td>-0.29</td><td>Pullback</td><td>Flat</td><td>9.0</td><td>9.1</td><td>No</td><td>-4.00</td><td>0.03</td><td>-4.03</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2011-07-01</td><td>-35.90</td><td>-0.61</td><td>No</td></tr>
+<tr><td class="dim">21</td><td>2011Q3</td><td>3.18</td><td>1.92</td><td>-1.26</td><td>Pullback</td><td>Pullback</td><td>9.1</td><td>9.0</td><td>No</td><td>-29.28</td><td>-13.82</td><td>-15.46</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2011-10-03</td><td>-33.23</td><td>-26.22</td><td>No</td></tr>
+<tr><td class="dim">22</td><td>2011Q4</td><td>1.92</td><td>1.89</td><td>-0.03</td><td>Flat</td><td>Flat</td><td>9.0</td><td>8.5</td><td>No</td><td>32.97</td><td>11.62</td><td>21.35</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>35.66</td><td>29.04</td><td>Yes</td></tr>
+<tr><td class="dim">23</td><td>2012Q1</td><td>1.89</td><td>2.23</td><td>0.34</td><td>Rise</td><td>Flat</td><td>8.5</td><td>8.2</td><td>No</td><td>24.05</td><td>12.69</td><td>11.36</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>15.03</td><td>25.07</td><td>Yes</td></tr>
+<tr><td class="dim">24</td><td>2012Q2</td><td>2.23</td><td>1.67</td><td>-0.56</td><td>Pullback</td><td>Pullback</td><td>8.2</td><td>8.2</td><td>No</td><td>14.35</td><td>-2.84</td><td>17.20</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td></td><td>8.37</td><td>0.55</td><td>Yes</td></tr>
+<tr><td class="dim">25</td><td>2012Q3</td><td>1.67</td><td>1.65</td><td>-0.02</td><td>Flat</td><td>Flat</td><td>8.2</td><td>7.8</td><td>No</td><td>15.18</td><td>6.35</td><td>8.83</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>12.80</td><td>16.44</td><td>Yes</td></tr>
+<tr><td class="dim">26</td><td>2012Q4</td><td>1.65</td><td>1.78</td><td>0.13</td><td>Flat</td><td>Flat</td><td>7.8</td><td>7.9</td><td>No</td><td>9.77</td><td>-0.38</td><td>10.15</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>10.70</td><td>7.44</td><td>Yes</td></tr>
+<tr><td class="dim">27</td><td>2013Q1</td><td>1.78</td><td>1.87</td><td>0.09</td><td>Flat</td><td>Flat</td><td>7.9</td><td>7.5</td><td>No</td><td>12.92</td><td>10.50</td><td>2.42</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2013-08-14</td><td>-2.99</td><td>13.10</td><td>Yes</td></tr>
+<tr><td class="dim">28</td><td>2013Q2</td><td>1.87</td><td>2.52</td><td>0.65</td><td>Rise</td><td>Rise</td><td>7.5</td><td>7.5</td><td>No</td><td>-6.30</td><td>2.94</td><td>-9.24</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2013-07-01</td><td>-14.09</td><td>-2.05</td><td>No</td></tr>
+<tr><td class="dim">29</td><td>2013Q3</td><td>2.52</td><td>2.64</td><td>0.12</td><td>Flat</td><td>Flat</td><td>7.5</td><td>7.2</td><td>No</td><td>-0.11</td><td>5.24</td><td>-5.35</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2013-10-03</td><td>-5.66</td><td>4.10</td><td>No</td></tr>
+<tr><td class="dim">30</td><td>2013Q4</td><td>2.64</td><td>3.04</td><td>0.40</td><td>Rise</td><td>Flat</td><td>7.2</td><td>6.7</td><td>No</td><td>11.13</td><td>10.52</td><td>0.61</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>3.20</td><td>8.89</td><td>No</td></tr>
+<tr><td class="dim">31</td><td>2014Q1</td><td>3.04</td><td>2.73</td><td>-0.31</td><td>Pullback</td><td>Flat</td><td>6.7</td><td>6.7</td><td>No</td><td>-2.34</td><td>1.70</td><td>-4.05</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2014-04-01</td><td>-10.66</td><td>-2.15</td><td>No</td></tr>
+<tr><td class="dim">32</td><td>2014Q2</td><td>2.73</td><td>2.53</td><td>-0.20</td><td>Flat</td><td>Flat</td><td>6.7</td><td>6.1</td><td>No</td><td>2.48</td><td>5.16</td><td>-2.68</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2014-07-10</td><td>-12.07</td><td>0.76</td><td>No</td></tr>
+<tr><td class="dim">33</td><td>2014Q3</td><td>2.53</td><td>2.52</td><td>-0.01</td><td>Flat</td><td>Flat</td><td>6.1</td><td>5.9</td><td>No</td><td>-9.23</td><td>1.13</td><td>-10.37</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2014-10-01</td><td>-14.20</td><td>-9.49</td><td>No</td></tr>
+<tr><td class="dim">34</td><td>2014Q4</td><td>2.52</td><td>2.17</td><td>-0.35</td><td>Pullback</td><td>Flat</td><td>5.9</td><td>5.6</td><td>No</td><td>15.21</td><td>4.90</td><td>10.30</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td></td><td>8.97</td><td>15.47</td><td>Yes</td></tr>
+<tr><td class="dim">35</td><td>2015Q1</td><td>2.17</td><td>1.94</td><td>-0.23</td><td>Flat</td><td>Flat</td><td>5.6</td><td>5.4</td><td>No</td><td>9.17</td><td>0.88</td><td>8.29</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2015-09-29</td><td>-0.42</td><td>8.15</td><td>Yes</td></tr>
+<tr><td class="dim">36</td><td>2015Q2</td><td>1.94</td><td>2.35</td><td>0.41</td><td>Rise</td><td>Flat</td><td>5.4</td><td>5.3</td><td>No</td><td>-2.68</td><td>0.20</td><td>-2.89</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2015-07-01</td><td>-8.78</td><td>-0.56</td><td>No</td></tr>
+<tr><td class="dim">37</td><td>2015Q3</td><td>2.35</td><td>2.06</td><td>-0.29</td><td>Pullback</td><td>Flat</td><td>5.3</td><td>5.0</td><td>No</td><td>-4.85</td><td>-6.42</td><td>1.58</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2015-10-01</td><td>-20.22</td><td>-6.44</td><td>No</td></tr>
+<tr><td class="dim">38</td><td>2015Q4</td><td>2.06</td><td>2.27</td><td>0.21</td><td>Flat</td><td>Flat</td><td>5.0</td><td>5.0</td><td>No</td><td>3.94</td><td>7.02</td><td>-3.08</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2016-01-06</td><td>-16.16</td><td>0.03</td><td>No</td></tr>
+<tr><td class="dim">39</td><td>2016Q1</td><td>2.27</td><td>1.78</td><td>-0.49</td><td>Pullback</td><td>Flat</td><td>5.0</td><td>5.0</td><td>No</td><td>0.05</td><td>1.33</td><td>-1.27</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2016-04-04</td><td>-3.69</td><td>-0.84</td><td>No</td></tr>
+<tr><td class="dim">40</td><td>2016Q2</td><td>1.78</td><td>1.49</td><td>-0.29</td><td>Pullback</td><td>Flat</td><td>5.0</td><td>4.9</td><td>No</td><td>2.21</td><td>2.46</td><td>-0.25</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2016-10-11</td><td>-6.76</td><td>-0.73</td><td>No</td></tr>
+<tr><td class="dim">41</td><td>2016Q3</td><td>1.49</td><td>1.60</td><td>0.11</td><td>Flat</td><td>Flat</td><td>4.9</td><td>5.0</td><td>No</td><td>-0.27</td><td>3.78</td><td>-4.05</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2016-10-03</td><td>-8.78</td><td>1.34</td><td>No</td></tr>
+<tr><td class="dim">42</td><td>2016Q4</td><td>1.60</td><td>2.45</td><td>0.85</td><td>Rise</td><td>Rise</td><td>5.0</td><td>4.7</td><td>No</td><td>-0.14</td><td>3.95</td><td>-4.10</td><td>No</td><td>No</td><td>Yes</td><td>No</td><td></td><td>0.36</td><td>-0.05</td><td>No</td></tr>
+<tr><td class="dim">43</td><td>2017Q1</td><td>2.45</td><td>2.40</td><td>-0.05</td><td>Flat</td><td>Flat</td><td>4.7</td><td>4.4</td><td>No</td><td>16.50</td><td>5.92</td><td>10.58</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>15.08</td><td>10.18</td><td>Yes</td></tr>
+<tr><td class="dim">44</td><td>2017Q2</td><td>2.40</td><td>2.31</td><td>-0.09</td><td>Flat</td><td>Flat</td><td>4.4</td><td>4.3</td><td>No</td><td>6.23</td><td>3.07</td><td>3.16</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>3.82</td><td>3.69</td><td>Yes</td></tr>
+<tr><td class="dim">45</td><td>2017Q3</td><td>2.31</td><td>2.33</td><td>0.02</td><td>Flat</td><td>Flat</td><td>4.3</td><td>4.3</td><td>No</td><td>7.76</td><td>4.42</td><td>3.34</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>8.23</td><td>3.53</td><td>No</td></tr>
+<tr><td class="dim">46</td><td>2017Q4</td><td>2.33</td><td>2.40</td><td>0.07</td><td>Flat</td><td>Flat</td><td>4.3</td><td>4.1</td><td>No</td><td>19.72</td><td>6.76</td><td>12.95</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>2.18</td><td>11.42</td><td>Yes</td></tr>
+<tr><td class="dim">47</td><td>2018Q1</td><td>2.40</td><td>2.74</td><td>0.34</td><td>Rise</td><td>Flat</td><td>4.1</td><td>4.0</td><td>No</td><td>-9.57</td><td>-1.00</td><td>-8.57</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2018-04-02</td><td>-18.31</td><td>-7.66</td><td>No</td></tr>
+<tr><td class="dim">48</td><td>2018Q2</td><td>2.74</td><td>2.85</td><td>0.11</td><td>Flat</td><td>Flat</td><td>4.0</td><td>4.0</td><td>No</td><td>-3.27</td><td>3.55</td><td>-6.83</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2018-07-02</td><td>-27.40</td><td>-2.81</td><td>No</td></tr>
+<tr><td class="dim">49</td><td>2018Q3</td><td>2.85</td><td>3.05</td><td>0.20</td><td>Flat</td><td>Flat</td><td>4.0</td><td>3.7</td><td>No</td><td>-7.26</td><td>7.65</td><td>-14.91</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2018-10-01</td><td>-24.94</td><td>-2.59</td><td>No</td></tr>
+<tr><td class="dim">50</td><td>2018Q4</td><td>3.05</td><td>2.69</td><td>-0.36</td><td>Pullback</td><td>Flat</td><td>3.7</td><td>3.9</td><td>Yes</td><td>-14.84</td><td>-13.53</td><td>-1.31</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2019-01-02</td><td>-14.73</td><td>-15.04</td><td>No</td></tr>
+<tr><td class="dim">51</td><td>2019Q1</td><td>2.69</td><td>2.41</td><td>-0.28</td><td>Pullback</td><td>Flat</td><td>3.9</td><td>3.8</td><td>No</td><td>17.52</td><td>13.53</td><td>4.00</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td></td><td>18.02</td><td>18.84</td><td>Yes</td></tr>
+<tr><td class="dim">52</td><td>2019Q2</td><td>2.41</td><td>2.00</td><td>-0.41</td><td>Pullback</td><td>Flat</td><td>3.8</td><td>3.6</td><td>No</td><td>8.61</td><td>4.23</td><td>4.38</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td></td><td>7.61</td><td>8.36</td><td>Yes</td></tr>
+<tr><td class="dim">53</td><td>2019Q3</td><td>2.00</td><td>1.68</td><td>-0.32</td><td>Pullback</td><td>Flat</td><td>3.6</td><td>3.5</td><td>No</td><td>13.45</td><td>1.75</td><td>11.70</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2020-03-12</td><td>-36.69</td><td>6.04</td><td>Yes</td></tr>
+<tr><td class="dim">54</td><td>2019Q4</td><td>1.68</td><td>1.92</td><td>0.24</td><td>Flat</td><td>Flat</td><td>3.5</td><td>3.6</td><td>No</td><td>2.69</td><td>8.99</td><td>-6.30</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2020-03-09</td><td>-44.19</td><td>3.47</td><td>No</td></tr>
+<tr><td class="dim">55</td><td>2020Q1</td><td>1.92</td><td>0.70</td><td>-1.22</td><td>Pullback</td><td>Pullback</td><td>3.6</td><td>4.4</td><td>Yes</td><td>-34.69</td><td>-19.45</td><td>-15.25</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2020-04-01</td><td>-41.87</td><td>-34.26</td><td>No</td></tr>
+<tr><td class="dim">56</td><td>2020Q2</td><td>0.70</td><td>0.66</td><td>-0.04</td><td>Flat</td><td>Flat</td><td>4.4</td><td>11.0</td><td>Yes</td><td>52.80</td><td>20.16</td><td>32.64</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>49.20</td><td>47.72</td><td>Yes</td></tr>
+<tr><td class="dim">57</td><td>2020Q3</td><td>0.66</td><td>0.69</td><td>0.03</td><td>Flat</td><td>Flat</td><td>11.0</td><td>7.8</td><td>No</td><td>28.43</td><td>9.04</td><td>19.39</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>17.84</td><td>22.94</td><td>Yes</td></tr>
+<tr><td class="dim">58</td><td>2020Q4</td><td>0.69</td><td>0.93</td><td>0.24</td><td>Flat</td><td>Flat</td><td>7.8</td><td>6.7</td><td>No</td><td>-1.36</td><td>12.12</td><td>-13.48</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2021-01-04</td><td>-3.48</td><td>7.19</td><td>No</td></tr>
+<tr><td class="dim">59</td><td>2021Q1</td><td>0.93</td><td>1.74</td><td>0.81</td><td>Rise</td><td>Rise</td><td>6.7</td><td>6.1</td><td>No</td><td>21.76</td><td>6.35</td><td>15.41</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>18.69</td><td>22.30</td><td>Yes</td></tr>
+<tr><td class="dim">60</td><td>2021Q2</td><td>1.74</td><td>1.45</td><td>-0.29</td><td>Pullback</td><td>Flat</td><td>6.1</td><td>5.9</td><td>No</td><td>2.11</td><td>8.36</td><td>-6.25</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2021-07-13</td><td>-2.52</td><td>4.22</td><td>No</td></tr>
+<tr><td class="dim">61</td><td>2021Q3</td><td>1.45</td><td>1.52</td><td>0.07</td><td>Flat</td><td>Flat</td><td>5.9</td><td>4.7</td><td>No</td><td>-4.27</td><td>0.57</td><td>-4.84</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2021-10-01</td><td>-14.00</td><td>-1.90</td><td>No</td></tr>
+<tr><td class="dim">62</td><td>2021Q4</td><td>1.52</td><td>1.52</td><td>0.00</td><td>Flat</td><td>Flat</td><td>4.7</td><td>3.9</td><td>No</td><td>25.40</td><td>11.07</td><td>14.33</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2022-02-22</td><td>-25.40</td><td>19.73</td><td>Yes</td></tr>
+<tr><td class="dim">63</td><td>2022Q1</td><td>1.52</td><td>2.32</td><td>0.80</td><td>Rise</td><td>Rise</td><td>3.9</td><td>3.7</td><td>No</td><td>-28.37</td><td>-4.61</td><td>-23.75</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2022-04-01</td><td>-40.51</td><td>-26.16</td><td>No</td></tr>
+<tr><td class="dim">64</td><td>2022Q2</td><td>2.32</td><td>2.98</td><td>0.66</td><td>Rise</td><td>Rise</td><td>3.7</td><td>3.6</td><td>No</td><td>-11.26</td><td>-16.11</td><td>4.85</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2022-07-01</td><td>-13.97</td><td>-13.20</td><td>Yes</td></tr>
+<tr><td class="dim">65</td><td>2022Q3</td><td>2.98</td><td>3.83</td><td>0.85</td><td>Rise</td><td>Rise</td><td>3.6</td><td>3.5</td><td>No</td><td>-0.60</td><td>-4.93</td><td>4.33</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2022-10-14</td><td>-3.06</td><td>0.22</td><td>Yes</td></tr>
+<tr><td class="dim">66</td><td>2022Q4</td><td>3.83</td><td>3.88</td><td>0.05</td><td>Flat</td><td>Flat</td><td>3.5</td><td>3.5</td><td>No</td><td>16.70</td><td>7.56</td><td>9.14</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>18.30</td><td>10.64</td><td>Yes</td></tr>
+<tr><td class="dim">67</td><td>2023Q1</td><td>3.88</td><td>3.48</td><td>-0.40</td><td>Pullback</td><td>Flat</td><td>3.5</td><td>3.5</td><td>No</td><td>16.21</td><td>7.46</td><td>8.75</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td></td><td>12.28</td><td>12.65</td><td>Yes</td></tr>
+<tr><td class="dim">68</td><td>2023Q2</td><td>3.48</td><td>3.81</td><td>0.33</td><td>Rise</td><td>Flat</td><td>3.5</td><td>3.6</td><td>No</td><td>21.71</td><td>8.68</td><td>13.03</td><td>Yes</td><td>No</td><td>Yes</td><td>No</td><td></td><td>1.90</td><td>18.78</td><td>Yes</td></tr>
+<tr><td class="dim">69</td><td>2023Q3</td><td>3.81</td><td>4.59</td><td>0.78</td><td>Rise</td><td>Rise</td><td>3.6</td><td>3.7</td><td>No</td><td>-7.96</td><td>-3.22</td><td>-4.73</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2023-10-02</td><td>-16.27</td><td>-4.41</td><td>No</td></tr>
+<tr><td class="dim">70</td><td>2023Q4</td><td>4.59</td><td>3.88</td><td>-0.71</td><td>Pullback</td><td>Pullback</td><td>3.7</td><td>3.8</td><td>No</td><td>29.74</td><td>11.64</td><td>18.10</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td></td><td>24.38</td><td>25.18</td><td>Yes</td></tr>
+<tr><td class="dim">71</td><td>2024Q1</td><td>3.88</td><td>4.20</td><td>0.32</td><td>Rise</td><td>Flat</td><td>3.8</td><td>3.9</td><td>No</td><td>13.95</td><td>10.39</td><td>3.56</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2024-06-25</td><td>-3.93</td><td>16.84</td><td>Yes</td></tr>
+<tr><td class="dim">72</td><td>2024Q2</td><td>4.20</td><td>4.36</td><td>0.16</td><td>Flat</td><td>Flat</td><td>3.9</td><td>4.1</td><td>Yes</td><td>-12.63</td><td>4.38</td><td>-17.01</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2024-07-01</td><td>-15.69</td><td>-9.29</td><td>No</td></tr>
+<tr><td class="dim">73</td><td>2024Q3</td><td>4.36</td><td>3.81</td><td>-0.55</td><td>Pullback</td><td>Pullback</td><td>4.1</td><td>4.1</td><td>No</td><td>25.89</td><td>5.75</td><td>20.13</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>2025-01-10</td><td>-6.94</td><td>23.36</td><td>Yes</td></tr>
+<tr><td class="dim">74</td><td>2024Q4</td><td>3.81</td><td>4.58</td><td>0.77</td><td>Rise</td><td>Rise</td><td>4.1</td><td>4.1</td><td>No</td><td>-18.57</td><td>2.49</td><td>-21.06</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2025-01-02</td><td>-32.18</td><td>-15.96</td><td>No</td></tr>
+<tr><td class="dim">75</td><td>2025Q1</td><td>4.58</td><td>4.23</td><td>-0.35</td><td>Pullback</td><td>Flat</td><td>4.1</td><td>4.2</td><td>No</td><td>-7.28</td><td>-4.27</td><td>-3.01</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2025-04-01</td><td>-16.71</td><td>-6.97</td><td>No</td></tr>
+<tr><td class="dim">76</td><td>2025Q2</td><td>4.23</td><td>4.24</td><td>0.01</td><td>Flat</td><td>Flat</td><td>4.2</td><td>4.1</td><td>No</td><td>-1.43</td><td>10.78</td><td>-12.21</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2025-07-15</td><td>-0.67</td><td>1.89</td><td>No</td></tr>
+<tr><td class="dim">77</td><td>2025Q3</td><td>4.24</td><td>4.16</td><td>-0.08</td><td>Flat</td><td>Flat</td><td>4.1</td><td>4.4</td><td>Yes</td><td>15.25</td><td>8.12</td><td>7.13</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>2026-03-12</td><td>-5.01</td><td>12.56</td><td>Yes</td></tr>
+<tr><td class="dim">78</td><td>2025Q4</td><td>4.16</td><td>4.18</td><td>0.02</td><td>Flat</td><td>Flat</td><td>4.4</td><td>4.4</td><td>No</td><td>-10.06</td><td>2.67</td><td>-12.73</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2026-01-02</td><td>-19.31</td><td>-6.92</td><td>No</td></tr>
+<tr><td class="dim">79</td><td>2026Q1</td><td>4.18</td><td>4.30</td><td>0.12</td><td>Flat</td><td>Flat</td><td>4.4</td><td>4.3</td><td>No</td><td>-5.79</td><td>-4.37</td><td>-1.42</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>2026-04-01</td><td>-10.29</td><td>-3.90</td><td>Yes</td></tr>
+<tr><td class="dim">80</td><td>2026Q2</td><td>4.30</td><td>4.44</td><td>0.14</td><td>Flat</td><td>Flat</td><td>4.3</td><td>4.2</td><td>No</td><td>15.57</td><td>15.12</td><td>0.45</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>2026-09-09</td><td>-6.98</td><td>17.23</td><td>Yes</td></tr>
+<tr><td class="dim">81</td><td>2026Q3</td><td>4.44</td><td>5.29</td><td>0.85</td><td>Rise</td><td>Rise</td><td>4.2</td><td>4.2</td><td>No</td><td>-16.01</td><td>2.38</td><td>-18.39</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>2026-10-01</td><td>-19.51</td><td>-16.44</td><td>No</td></tr></table></div><div class="tblwrap cols slim"><table>
+<tr><th>Ledger column</th><th>How to read it</th></tr>
+<tr><td>Row</td><td>The row's number, in date order</td></tr>
+<tr><td>Quarter</td><td>The calendar quarter</td></tr>
+<tr><td>Yield a quarter earlier</td><td>The 10-year Treasury yield on the last day with a published figure in the quarter before, in percent</td></tr>
+<tr><td>Yield</td><td>The same on this quarter's last such day</td></tr>
+<tr><td>Change</td><td>In percentage points</td></tr>
+<tr><td>Label</td><td>Pullback: 0.25 point or more lower. Rise: 0.25 point or more higher. Flat: anything between</td></tr>
+<tr><td>Label at 0.50</td><td>The same with 0.50 point; printed, not deciding</td></tr>
+<tr><td>Unemployment 3 months earlier</td><td>The rate in the last month of the quarter before, in percent, as shown today</td></tr>
+<tr><td>Unemployment</td><td>The rate in this quarter's last month</td></tr>
+<tr><td>Up 0.2 or more</td><td>Yes: the labor market got worse, by our reading</td></tr>
+<tr><td>ITB</td><td>The homebuilder fund's return over the quarter, in percent, dividends counted as paid back in</td></tr>
+<tr><td>SPY</td><td>The market fund's return over the same quarter</td></tr>
+<tr><td>ITB less SPY</td><td>In percentage points</td></tr>
+<tr><td>ITB beat SPY</td><td>Yes: the homebuilder fund returned more</td></tr>
+<tr><td>Rally</td><td>Yes: a pullback quarter in which ITB itself rose</td></tr>
+<tr><td>126 sessions over</td><td>Yes: all of the next 126 sessions are over</td></tr>
+<tr><td>Closed below its start</td><td>Yes: in those sessions ITB closed at least once below its close at the start of the quarter</td></tr>
+<tr><td>First such close</td><td>The first day it did</td></tr>
+<tr><td>Lowest close after</td><td>ITB's lowest close in the next 126 sessions (or so far), against the start of the quarter, in percent</td></tr>
+<tr><td>XHB</td><td>The second homebuilder fund's return over the quarter; printed, not deciding</td></tr>
+<tr><td>XHB beat SPY</td><td>Yes: it returned more than SPY</td></tr>
+</table></div>
+
+<h2>The dates ahead</h2>
+<p>The fourth quarter of 2026 ends with the close of December 31, 2026, and is not in this count. The Bureau of Labor Statistics lists December’s jobs report for January 8, 2027, 8:30 a.m. Eastern time (<a href="https://www.bls.gov/schedule/news_release/empsit.htm">Bureau of Labor Statistics, jobs report schedule</a>, read December 26, 2026); the Federal Reserve lists its first meeting of 2027 for January 26 and 27 (<a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve, meeting calendar</a>). A schedule can move. Nothing here forecasts yields, houses or homebuilder stocks.</p>
+
+<h2>Sources and checks</h2>
+<p>ITB, SPY and XHB: Yahoo Finance (finance.yahoo.com), daily adjusted closes, read December 26, 2026 from Yahoo’s chart data endpoint (query1.finance.yahoo.com), one answer each, fingerprinted (S11 to S13); readers can see the daily closes on Yahoo Finance’s history pages for <a href="https://finance.yahoo.com/quote/ITB/history/">ITB</a>, <a href="https://finance.yahoo.com/quote/SPY/history/">SPY</a> and <a href="https://finance.yahoo.com/quote/XHB/history/">XHB</a>. They are one source, not cross-checked against a second source.</p>
+<p>10-year Treasury yield, constant maturity: Board of Governors of the Federal Reserve System, <a href="https://www.federalreserve.gov/releases/h15/">H.15</a>, read December 26, 2026. Unemployment rate, seasonally adjusted: Bureau of Labor Statistics, <a href="https://data.bls.gov/timeseries/LNS14000000">series LNS14000000</a>, read December 26, 2026. The rate decision: the Federal Open Market Committee, in the release on federalreserve.gov. The largest daily moves of the index: Wikipedia (S22).</p>
+<p>The claim: Bloomberg Podcasts’ upload “Daybreak Weekend: Fed in 2027, European Markets, 23/5 Trading | Bloomberg Daybreak: US Edition”, published December 26, 2026, read December 26, 2026, quoted and linked to each moment.</p>
+<h3>Every number the film says or shows</h3>
+<p>One row for each phrase with a number that is spoken, each on-screen number, and each number the script listed for a beat. "Value" is what our result files hold. "Where it comes from" names the source number (see the source list below) and the key in it. This table is written by a program. No value in it was typed by hand.</p>
+<div class="ledger figs"><table>
+<tr><th>#</th><th>Where in the film</th><th>What is said or shown</th><th>Value in our results</th><th>Key</th><th>Where it comes from</th></tr>
+<tr><td class="fig">1</td><td>B01</td><td>two thousand six</td><td>2006</td><td><code>since</code></td><td>S02 key first (its year)</td></tr>
+<tr><td class="fig">2</td><td>B01</td><td>thirteen</td><td>13</td><td><code>ra_n</code></td><td>S02 key main.part2.rallies</td></tr>
+<tr><td class="fig">3</td><td>B01</td><td>thirty-seven</td><td>37</td><td><code>al_k</code></td><td>S02 key main.part1.table.ALL.beat</td></tr>
+<tr><td class="fig">4</td><td>B01</td><td>eighty-one</td><td>81</td><td><code>al_n</code></td><td>S02 key main.part1.table.ALL.n</td></tr>
+<tr><td class="fig">5</td><td>B01</td><td>twenty-one</td><td>21</td><td><code>ri_n</code></td><td>S02 key main.part1.table.RISE.n</td></tr>
+<tr><td class="fig">6</td><td>B01</td><td>eight</td><td>8</td><td><code>ri_k</code></td><td>S02 key main.part1.table.RISE.beat</td></tr>
+<tr><td class="fig">7</td><td>B01</td><td>twenty-five</td><td>25</td><td><code>pb_n</code></td><td>S02 key main.part1.table.PULLBACK.n</td></tr>
+<tr><td class="fig">8</td><td>B01</td><td>ten</td><td>10</td><td><code>pb_k</code></td><td>S02 key main.part1.table.PULLBACK.beat</td></tr>
+<tr><td class="fig">9</td><td>B01</td><td>a quarter of a point</td><td>0.25</td><td><code>pull</code></td><td>S01 key section 4 (0.25 point or more)</td></tr>
+<tr><td class="fig">10</td><td>B01</td><td>two thousand six</td><td>2006</td><td><code>since</code></td><td>S02 key first (its year)</td></tr>
+<tr><td class="fig">11</td><td>B01</td><td>So I think that rates will continue to drive the stocks in either direction</td><td>So I think that rates will continue to drive the stocks in either direction.</td><td><code>p_rates</code></td><td>S25 key rates.words (the analyst, automatic captions)</td></tr>
+<tr><td class="fig">12</td><td>B01</td><td>Drew Reading</td><td>Drew Reading</td><td><code>p_who</code></td><td>S25 key rates.who (the host&#x27;s introduction and sign-off)</td></tr>
+<tr><td class="fig">13</td><td>B01</td><td>December twenty-sixth</td><td>2026-12-26</td><td><code>claim_date</code></td><td>S25 key rates.date (Bloomberg Podcasts&#x27; upload)</td></tr>
+<tr><td class="fig">14</td><td>B02</td><td>the reason for lower yields is … equally as important. If they were to coincide with a further deterioration in the labor market or economy, I think that a rate driven rally would … be short-lived</td><td>the reason for lower yields is … equally as important. If they were to coincide with a further deterioration in the labor market or economy, I think that a rate driven rally would … be short-lived.</td><td><code>p_limit</code></td><td>S25 key limit.words (the analyst, automatic captions)</td></tr>
+<tr><td class="fig">15</td><td>B02</td><td>So what you need to see is a sustained pullback in the ten-year …</td><td>So what you need to see is a sustained pullback in the 10 year …</td><td><code>p_need</code></td><td>S25 key need.words (the analyst, automatic captions)</td></tr>
+<tr><td class="fig">16</td><td>B02</td><td>there really isn&#x27;t a fundamental catalyst at the moment</td><td>there really isn&#x27;t a fundamental catalyst at the moment</td><td><code>p_why</code></td><td>S25 key why.words (the analyst, automatic captions)</td></tr>
+<tr><td class="fig">17</td><td>B02</td><td>ten years</td><td>10</td><td><code>tenor</code></td><td>S25 key yield.by (10-year Treasury)</td></tr>
+<tr><td class="fig">18</td><td>B03</td><td>five point zero two percent</td><td>5.02</td><td><code>y_rate</code></td><td>S25 key yield.rate</td></tr>
+<tr><td class="fig">19</td><td>B03</td><td>December twenty-second</td><td>2026-12-22</td><td><code>y_date</code></td><td>S25 key yield.date</td></tr>
+<tr><td class="fig">20</td><td>B03</td><td>four to four and a quarter percent</td><td>4 to 4-1/4 percent</td><td><code>fed_range</code></td><td>S25 key fed_dec9.words</td></tr>
+<tr><td class="fig">21</td><td>B03</td><td>December ninth</td><td>2026-12-09</td><td><code>fed_date</code></td><td>S25 key fed_dec9.date</td></tr>
+<tr><td class="fig">22</td><td>B03</td><td>four point zero percent</td><td>4.0</td><td><code>jobs_rate</code></td><td>S25 key jobs.rate (November 2026)</td></tr>
+<tr><td class="fig">23</td><td>B04</td><td>fifteen points</td><td>15</td><td><code>pts</code></td><td>S01 key section 6 (15 percentage points)</td></tr>
+<tr><td class="fig">24</td><td>B04</td><td>a quarter of a point</td><td>0.25</td><td><code>pull</code></td><td>S01 key section 4 (0.25 point or more)</td></tr>
+<tr><td class="fig">25</td><td>B05</td><td>two thousand six</td><td>2006</td><td><code>since</code></td><td>S02 key first (its year)</td></tr>
+<tr><td class="fig">26</td><td>B05</td><td>five</td><td>5</td><td><code>min_n</code></td><td>S01 key section 6 (fewer than 5 rallies in either group)</td></tr>
+<tr><td class="fig">27</td><td>B05</td><td>two tenths of a point</td><td>0.2</td><td><code>jobs_up</code></td><td>S01 key section 4 (0.2 point or more)</td></tr>
+<tr><td class="fig">28</td><td>B05</td><td>six</td><td>6</td><td><code>months</code></td><td>S01 key section 5 (126 sessions, half of a year&#x27;s 252)</td></tr>
+<tr><td class="fig">29</td><td>B05</td><td>one hundred twenty-six</td><td>126</td><td><code>sess</code></td><td>S01 key section 5 (the next 126 sessions)</td></tr>
+<tr><td class="fig">30</td><td>B06</td><td>December twenty-fourth</td><td>2026-12-24</td><td><code>end</code></td><td>S02 key funds.ITB.last</td></tr>
+<tr><td class="fig">31</td><td>B06</td><td>June two thousand six</td><td>2006-06-01</td><td><code>first_day</code></td><td>S02 key funds.ITB.first</td></tr>
+<tr><td class="fig">32</td><td>B07</td><td>two thousand eight</td><td>2008</td><td><code>kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">33</td><td>B07</td><td>two thousand seven</td><td>2007</td><td><code>kn07</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">34</td><td>B07</td><td>thirty-five</td><td>35</td><td><code>x_hi</code></td><td>S01 key section 2, item expectation</td></tr>
+<tr><td class="fig">35</td><td>B07</td><td>twenty</td><td>20</td><td><code>x_lo</code></td><td>S01 key section 2, item expectation</td></tr>
+<tr><td class="fig">36</td><td>B07</td><td>twenty twenty</td><td>2020</td><td><code>kn20</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">37</td><td>B07</td><td>two thousand nine</td><td>2009</td><td><code>kn09</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">38</td><td>B07</td><td>two thousand eight</td><td>2008</td><td><code>kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">39</td><td>B07</td><td>twenty sixteen</td><td>2016</td><td><code>kn16</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">40</td><td>B07</td><td>twenty thirteen</td><td>2013</td><td><code>kn13</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">41</td><td>B07</td><td>twenty nineteen</td><td>2019</td><td><code>kn19</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">42</td><td>B07</td><td>twenty eleven</td><td>2011</td><td><code>kn11</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">43</td><td>B07</td><td>two thousand eight</td><td>2008</td><td><code>kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">44</td><td>B07</td><td>twenty twenty-three</td><td>2023</td><td><code>kn23</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">45</td><td>B07</td><td>twenty twenty-two</td><td>2022</td><td><code>kn22</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">46</td><td>B07</td><td>twenty twenty</td><td>2020</td><td><code>kn20</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">47</td><td>B07</td><td>two thousand eight</td><td>2008</td><td><code>kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">48</td><td>B07</td><td>two thousand seven</td><td>2007</td><td><code>kn07</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">49</td><td>B07</td><td>two thousand eight</td><td>2008</td><td><code>kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">50</td><td>B07</td><td>ninety-seven percent</td><td>97</td><td><code>k_t97</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">51</td><td>B07</td><td>sixty-one percent</td><td>61</td><td><code>k_t61</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">52</td><td>B07</td><td>ninety-one dollars</td><td>91</td><td><code>k_t91</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">53</td><td>B07</td><td>forty-four percent</td><td>44</td><td><code>k_t44</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">54</td><td>B07</td><td>one percent</td><td>1</td><td><code>k_spy</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">55</td><td>B07</td><td>June twenty twenty-five</td><td>June 2025</td><td><code>kn_sp</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">56</td><td>B07</td><td>seven point three percent</td><td>7.3</td><td><code>k_m2</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">57</td><td>B07</td><td>seven point one five</td><td>7.15</td><td><code>k_m1</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">58</td><td>B07</td><td>three percent</td><td>3</td><td><code>k_y3</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">59</td><td>B07</td><td>four point eight five</td><td>4.85</td><td><code>k_y485</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">60</td><td>B07</td><td>a quarter century</td><td>a quarter century</td><td><code>k_qc</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">61</td><td>B07</td><td>five</td><td>5</td><td><code>k_y5</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">62</td><td>B07</td><td>December twenty-fourth</td><td>2026-12-24</td><td><code>end</code></td><td>S02 key funds.ITB.last</td></tr>
+<tr><td class="fig">63</td><td>B07</td><td>five point zero three percent</td><td>5.03</td><td><code>k_y503</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">64</td><td>B07</td><td>seven percent</td><td>7</td><td><code>k_mort</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">65</td><td>B07</td><td>forty-five percent</td><td>45</td><td><code>k_peer</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">66</td><td>B07</td><td>sixty percent</td><td>60</td><td><code>k_hi</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">67</td><td>B07</td><td>four</td><td>4</td><td><code>k_lo</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">68</td><td>B08</td><td>two thousand six</td><td>2006</td><td><code>since</code></td><td>S02 key first (its year)</td></tr>
+<tr><td class="fig">69</td><td>B08</td><td>fifteen points</td><td>15</td><td><code>pts</code></td><td>S01 key section 6 (15 percentage points)</td></tr>
+<tr><td class="fig">70</td><td>B08</td><td>thirty-eight percent</td><td>38</td><td><code>ri_s</code></td><td>S02 key main.part1.table.RISE (beat / n) (x100, rounded)</td></tr>
+<tr><td class="fig">71</td><td>B08</td><td>eight</td><td>8</td><td><code>ri_k</code></td><td>S02 key main.part1.table.RISE.beat</td></tr>
+<tr><td class="fig">72</td><td>B08</td><td>twenty-one</td><td>21</td><td><code>ri_n</code></td><td>S02 key main.part1.table.RISE.n</td></tr>
+<tr><td class="fig">73</td><td>B08</td><td>forty percent</td><td>40</td><td><code>pb_s</code></td><td>S02 key main.part1.table.PULLBACK (beat / n) (x100, rounded)</td></tr>
+<tr><td class="fig">74</td><td>B08</td><td>ten</td><td>10</td><td><code>pb_k</code></td><td>S02 key main.part1.table.PULLBACK.beat</td></tr>
+<tr><td class="fig">75</td><td>B08</td><td>a quarter of a point</td><td>0.25</td><td><code>pull</code></td><td>S01 key section 4 (0.25 point or more)</td></tr>
+<tr><td class="fig">76</td><td>B08</td><td>twenty-five</td><td>25</td><td><code>pb_n</code></td><td>S02 key main.part1.table.PULLBACK.n</td></tr>
+<tr><td class="fig">77</td><td>B09</td><td>thirty-four</td><td>34</td><td><code>s_high</code></td><td>S02 key main.luck.as_high</td></tr>
+<tr><td class="fig">78</td><td>B09</td><td>eighty-one</td><td>81</td><td><code>slides</code></td><td>S02 key main.luck.slides</td></tr>
+<tr><td class="fig">79</td><td>B09</td><td>forty-six percent</td><td>46</td><td><code>al_s</code></td><td>S02 key main.part1.table.ALL (beat / n) (x100, rounded)</td></tr>
+<tr><td class="fig">80</td><td>B09</td><td>thirty-seven</td><td>37</td><td><code>al_k</code></td><td>S02 key main.part1.table.ALL.beat</td></tr>
+<tr><td class="fig">81</td><td>B09</td><td>eighty-one</td><td>81</td><td><code>al_n</code></td><td>S02 key main.part1.table.ALL.n</td></tr>
+<tr><td class="fig">82</td><td>B09</td><td>two thousand six</td><td>2006</td><td><code>since</code></td><td>S02 key first (its year)</td></tr>
+<tr><td class="fig">83</td><td>B09</td><td>twenty-five</td><td>25</td><td><code>pb_n</code></td><td>S02 key main.part1.table.PULLBACK.n</td></tr>
+<tr><td class="fig">84</td><td>B09</td><td>ten</td><td>10</td><td><code>pb_k</code></td><td>S02 key main.part1.table.PULLBACK.beat</td></tr>
+<tr><td class="fig">85</td><td>B10</td><td>two thousand six</td><td>2006</td><td><code>since</code></td><td>S02 key first (its year)</td></tr>
+<tr><td class="fig">86</td><td>B10</td><td>thirteen</td><td>13</td><td><code>ra_n</code></td><td>S02 key main.part2.rallies</td></tr>
+<tr><td class="fig">87</td><td>B10</td><td>twenty twenty</td><td>2020</td><td><code>w4y</code></td><td>S02 key rows[2020Q1].quarter (its year)</td></tr>
+<tr><td class="fig">88</td><td>B10</td><td>thirty-four point seven</td><td>34.7</td><td><code>w4</code></td><td>S02 key rows[2020Q1].fund (x100, size, 1 decimal)</td></tr>
+<tr><td class="fig">89</td><td>B10</td><td>twenty eighteen</td><td>2018</td><td><code>w3y</code></td><td>S02 key rows[2018Q4].quarter (its year)</td></tr>
+<tr><td class="fig">90</td><td>B10</td><td>fourteen point eight</td><td>14.8</td><td><code>w3</code></td><td>S02 key rows[2018Q4].fund (x100, size, 1 decimal)</td></tr>
+<tr><td class="fig">91</td><td>B10</td><td>two thousand eight</td><td>2008</td><td><code>w2y</code></td><td>S02 key rows[2008Q4].quarter (its year)</td></tr>
+<tr><td class="fig">92</td><td>B10</td><td>forty-four point seven</td><td>44.7</td><td><code>w2</code></td><td>S02 key rows[2008Q4].fund (x100, size, 1 decimal)</td></tr>
+<tr><td class="fig">93</td><td>B10</td><td>two thousand seven</td><td>2007</td><td><code>w1y</code></td><td>S02 key rows[2007Q4].quarter (its year)</td></tr>
+<tr><td class="fig">94</td><td>B10</td><td>ten point eight percent</td><td>10.8</td><td><code>w1</code></td><td>S02 key rows[2007Q4].fund (x100, size, 1 decimal)</td></tr>
+<tr><td class="fig">95</td><td>B10</td><td>four</td><td>4</td><td><code>wq_n</code></td><td>S02 key rows (pullback and worse)</td></tr>
+<tr><td class="fig">96</td><td>B10</td><td>four</td><td>4</td><td><code>wq_n</code></td><td>S02 key rows (pullback and worse)</td></tr>
+<tr><td class="fig">97</td><td>B10</td><td>two tenths of a point</td><td>0.2</td><td><code>jobs_up</code></td><td>S01 key section 4 (0.2 point or more)</td></tr>
+<tr><td class="fig">98</td><td>B10</td><td>none</td><td>0</td><td><code>wr_n</code></td><td>S02 key main.part2.table.worse.n</td></tr>
+<tr><td class="fig">99</td><td>B10</td><td>thirteen</td><td>13</td><td><code>ra_n</code></td><td>S02 key main.part2.rallies</td></tr>
+<tr><td class="fig">100</td><td>B10</td><td>seven</td><td>7</td><td><code>ra_k</code></td><td>S02 key main.part2.table (short, both groups)</td></tr>
+<tr><td class="fig">101</td><td>B10</td><td>twenty-five</td><td>25</td><td><code>pb_n</code></td><td>S02 key main.part1.table.PULLBACK.n</td></tr>
+<tr><td class="fig">102</td><td>B10</td><td>thirteen</td><td>13</td><td><code>ra_n</code></td><td>S02 key main.part2.rallies</td></tr>
+<tr><td class="fig">103</td><td>B11</td><td>twenty twenty-three</td><td>2023</td><td><code>kn23</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">104</td><td>B11</td><td>twenty twenty</td><td>2020</td><td><code>kn20</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">105</td><td>B11</td><td>two thousand nine</td><td>2009</td><td><code>kn09</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">106</td><td>B11</td><td>two thousand seven</td><td>2007</td><td><code>kn07</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">107</td><td>B11</td><td>two</td><td>2</td><td><code>big_n</code></td><td>S01 key section 9 (two big housing stories)</td></tr>
+<tr><td class="fig">108</td><td>B11</td><td>twenty</td><td>20</td><td><code>span_y</code></td><td>S02 key quarters (divided by 4, rounded)</td></tr>
+<tr><td class="fig">109</td><td>B12</td><td>January twenty-seventh</td><td>2027-01-27</td><td><code>fomc_jan</code></td><td>S25 key fomc_jan.date</td></tr>
+<tr><td class="fig">110</td><td>B12</td><td>January eighth</td><td>2027-01-08</td><td><code>jobs_jan</code></td><td>S25 key jobs_jan.date</td></tr>
+<tr><td class="fig">111</td><td>B12</td><td>December thirty-first</td><td>2026-12-31</td><td><code>year_end</code></td><td>S16 (the exchange calendar: the last session of 2026)</td></tr>
+<tr><td class="fig">112</td><td>Planned for the screen; placed from the final cut at the build</td><td>Drew Reading on Bloomberg · Dec 26, 2026 · automatic captions</td><td>2026-12-26</td><td><code>claim_date</code></td><td>S25 key rates.date (Bloomberg Podcasts&#x27; upload)</td></tr>
+<tr><td class="fig">113</td><td>Planned for the screen; placed from the final cut at the build</td><td>Yield down 0.25 point or more in a quarter</td><td>0.25</td><td><code>pull</code></td><td>S01 key section 4 (0.25 point or more)</td></tr>
+<tr><td class="fig">114</td><td>Planned for the screen; placed from the final cut at the build</td><td>Since 2006: 10 of 25 against 8 of 21, does not hold</td><td>2006, 10, 25, 8, 21</td><td><code>since + pb_k + pb_n + ri_k + ri_n</code></td><td>S02 key first (its year); S02 key main.part1.table.PULLBACK.beat; S02 key main.part1.table.PULLBACK.n; S02 key main.part1.table.RISE.beat; S02 key main.part1.table.RISE.n</td></tr>
+<tr><td class="fig">115</td><td>Planned for the screen; placed from the final cut at the build</td><td>No clear edge · all 81 quarters: 37, about as often</td><td>81, 37</td><td><code>al_n + al_k</code></td><td>S02 key main.part1.table.ALL.n; S02 key main.part1.table.ALL.beat</td></tr>
+<tr><td class="fig">116</td><td>Planned for the screen; placed from the final cut at the build</td><td>Its limit: 13 rallies since 2006, too few to call a rule</td><td>13, 2006</td><td><code>ra_n + since</code></td><td>S02 key main.part2.rallies; S02 key first (its year)</td></tr>
+<tr><td class="fig">117</td><td>Planned for the screen; placed from the final cut at the build</td><td>10-year yield: what the government pays to borrow for 10 years</td><td>10</td><td><code>tenor</code></td><td>S25 key yield.by (10-year Treasury)</td></tr>
+<tr><td class="fig">118</td><td>Planned for the screen; placed from the final cut at the build</td><td>“So what you need to see is a sustained pullback in the 10 year …”</td><td>So what you need to see is a sustained pullback in the 10 year …</td><td><code>p_need</code></td><td>S25 key need.words (the analyst, automatic captions)</td></tr>
+<tr><td class="fig">119</td><td>Planned for the screen; placed from the final cut at the build</td><td>a sustained pullback in the 10 year …”</td><td>10</td><td><code>tenor</code></td><td>S25 key yield.by (10-year Treasury)</td></tr>
+<tr><td class="fig">120</td><td>Planned for the screen; placed from the final cut at the build</td><td>November · unemployment 4.0%</td><td>4.0</td><td><code>jobs_rate</code></td><td>S25 key jobs.rate (November 2026)</td></tr>
+<tr><td class="fig">121</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 9 · Fed raised its range to 4 to 4-1/4 percent</td><td>4 to 4-1/4 percent, 2026-12-09</td><td><code>fed_range + fed_date</code></td><td>S25 key fed_dec9.words; S25 key fed_dec9.date</td></tr>
+<tr><td class="fig">122</td><td>Planned for the screen; placed from the final cut at the build</td><td>1/4 percentage point</td><td>1/4 percentage point</td><td><code>fed_step</code></td><td>S25 key fed_dec9.words (on the page picture)</td></tr>
+<tr><td class="fig">123</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 22 · 10-year yield 5.02%</td><td>5.02, 2026-12-22, 10</td><td><code>y_rate + y_date + tenor</code></td><td>S25 key yield.rate; S25 key yield.date; S25 key yield.by (10-year Treasury)</td></tr>
+<tr><td class="fig">124</td><td>Planned for the screen; placed from the final cut at the build</td><td>Pullback: 10-year yield down 0.25 point or more</td><td>0.25, 10</td><td><code>pull + tenor</code></td><td>S01 key section 4 (0.25 point or more); S25 key yield.by (10-year Treasury)</td></tr>
+<tr><td class="fig">125</td><td>Planned for the screen; placed from the final cut at the build</td><td>Rise: up 0.25 point or more · the rest: flat</td><td>0.25</td><td><code>pull</code></td><td>S01 key section 4 (0.25 point or more)</td></tr>
+<tr><td class="fig">126</td><td>Planned for the screen; placed from the final cut at the build</td><td>and at least 15 points more often than in rises</td><td>15</td><td><code>pts</code></td><td>S01 key section 6 (15 percentage points)</td></tr>
+<tr><td class="fig">127</td><td>Planned for the screen; placed from the final cut at the build</td><td>Short-lived: closed below its start within 126 sessions</td><td>126</td><td><code>sess</code></td><td>S01 key section 5 (the next 126 sessions)</td></tr>
+<tr><td class="fig">128</td><td>Planned for the screen; placed from the final cut at the build</td><td>Split: unemployment up 0.2 point or more, or not</td><td>0.2</td><td><code>jobs_up</code></td><td>S01 key section 4 (0.2 point or more)</td></tr>
+<tr><td class="fig">129</td><td>Planned for the screen; placed from the final cut at the build</td><td>Under 5 a side since 2006: too few to call a rule</td><td>5, 2006</td><td><code>min_n + since</code></td><td>S01 key section 6 (fewer than 5 rallies in either group); S02 key first (its year)</td></tr>
+<tr><td class="fig">130</td><td>Planned for the screen; placed from the final cut at the build</td><td>ITB and SPY daily closes, Jun 2006 to Dec 24, 2026</td><td>2006-06-01, 2026-12-24</td><td><code>first_day + end</code></td><td>S02 key funds.ITB.first; S02 key funds.ITB.last</td></tr>
+<tr><td class="fig">131</td><td>Planned for the screen; placed from the final cut at the build</td><td>The analyst’s figures: homebuilder stocks down 4 to 60%,</td><td>4, 60</td><td><code>k_lo + k_hi</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">132</td><td>Planned for the screen; placed from the final cut at the build</td><td>a peer group down 45% since midsummer,</td><td>45</td><td><code>k_peer</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">133</td><td>Planned for the screen; placed from the final cut at the build</td><td>mortgage rates firmly above 7%</td><td>7</td><td><code>k_mort</code></td><td>S01 key section 2, item 2</td></tr>
+<tr><td class="fig">134</td><td>Planned for the screen; placed from the final cut at the build</td><td>10-year yield: 5.03% on Dec 24, near and above 5%,</td><td>10, 5.03, 2026-12-24, 5</td><td><code>tenor + k_y503 + end + k_y5</code></td><td>S25 key yield.by (10-year Treasury); S01 key section 2, item 3; S02 key funds.ITB.last</td></tr>
+<tr><td class="fig">135</td><td>Planned for the screen; placed from the final cut at the build</td><td>the highest in a quarter century, 4.85%, a forecast of 3%</td><td>4.85, 3, a quarter century</td><td><code>k_y485 + k_y3 + k_qc</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">136</td><td>Planned for the screen; placed from the final cut at the build</td><td>Mortgage rates of 7.15% to 7.3%</td><td>7.15, 7.3</td><td><code>k_m1 + k_m2</code></td><td>S01 key section 2, item 3</td></tr>
+<tr><td class="fig">137</td><td>Planned for the screen; placed from the final cut at the build</td><td>Stocks: S&amp;P 500 closes since June 2025, SPY up 1% in December</td><td>June 2025, 1</td><td><code>kn_sp + k_spy</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">138</td><td>Planned for the screen; placed from the final cut at the build</td><td>Video titles after the seal: a homebuilder’s stock down 44%,</td><td>44</td><td><code>k_t44</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">139</td><td>Planned for the screen; placed from the final cut at the build</td><td>ITB $91, orders down 61%, a profit down 97%,</td><td>91, 61, 97</td><td><code>k_t91 + k_t61 + k_t97</code></td><td>S01 key section 2, item 4</td></tr>
+<tr><td class="fig">140</td><td>Planned for the screen; placed from the final cut at the build</td><td>“Worse Than 2008”</td><td>2008</td><td><code>kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">141</td><td>Planned for the screen; placed from the final cut at the build</td><td>Homebuilder stocks fell far in 2007 and 2008 while yields fell</td><td>2007, 2008</td><td><code>kn07 + kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">142</td><td>Planned for the screen; placed from the final cut at the build</td><td>Early 2020: both fell together, then homebuilders rose fast</td><td>2020</td><td><code>kn20</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">143</td><td>Planned for the screen; placed from the final cut at the build</td><td>Yields rose far in 2022 and 2023</td><td>2022, 2023</td><td><code>kn22 + kn23</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">144</td><td>Planned for the screen; placed from the final cut at the build</td><td>Homebuilders fell in 2022, rose in 2023</td><td>2022, 2023</td><td><code>kn22 + kn23</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">145</td><td>Planned for the screen; placed from the final cut at the build</td><td>Yields also fell far: late 2008, 2011, 2019</td><td>2008, 2011, 2019</td><td><code>kn08 + kn11 + kn19</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">146</td><td>Planned for the screen; placed from the final cut at the build</td><td>and rose in 2013 and late 2016</td><td>2013, 2016</td><td><code>kn13 + kn16</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">147</td><td>Planned for the screen; placed from the final cut at the build</td><td>Unemployment rose fast: 2008, 2009, spring 2020</td><td>2008, 2009, 2020</td><td><code>kn08 + kn09 + kn20</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">148</td><td>Planned for the screen; placed from the final cut at the build</td><td>We expected 20 to 35 pullbacks, about as many rises,</td><td>20, 35</td><td><code>x_lo + x_hi</code></td><td>S01 key section 2, item expectation</td></tr>
+<tr><td class="fig">149</td><td>Planned for the screen; placed from the final cut at the build</td><td>2007 and 2008 against it,</td><td>2007, 2008</td><td><code>kn07 + kn08</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">150</td><td>Planned for the screen; placed from the final cut at the build</td><td>10 of 25</td><td>10, 25</td><td><code>pb_k + pb_n</code></td><td>S02 key main.part1.table.PULLBACK.beat; S02 key main.part1.table.PULLBACK.n</td></tr>
+<tr><td class="fig">151</td><td>Planned for the screen; placed from the final cut at the build</td><td>8 of 21</td><td>8, 21</td><td><code>ri_k + ri_n</code></td><td>S02 key main.part1.table.RISE.beat; S02 key main.part1.table.RISE.n</td></tr>
+<tr><td class="fig">152</td><td>Planned for the screen; placed from the final cut at the build</td><td>40% of 25 pullbacks, 38% of 21 rises</td><td>40, 25, 38, 21</td><td><code>pb_s + pb_n + ri_s + ri_n</code></td><td>S02 key main.part1.table.PULLBACK (beat / n) (x100, rounded); S02 key main.part1.table.PULLBACK.n; S02 key main.part1.table.RISE (beat / n) (x100, rounded); S02 key main.part1.table.RISE.n</td></tr>
+<tr><td class="fig">153</td><td>Planned for the screen; placed from the final cut at the build</td><td>Our rule asked: more than half, and 15 points more</td><td>15</td><td><code>pts</code></td><td>S01 key section 6 (15 percentage points)</td></tr>
+<tr><td class="fig">154</td><td>Planned for the screen; placed from the final cut at the build</td><td>Since 2006: 10 of 25 against 8 of 21, does not hold</td><td>2006, 10, 25, 8, 21</td><td><code>since + pb_k + pb_n + ri_k + ri_n</code></td><td>S02 key first (its year); S02 key main.part1.table.PULLBACK.beat; S02 key main.part1.table.PULLBACK.n; S02 key main.part1.table.RISE.beat; S02 key main.part1.table.RISE.n</td></tr>
+<tr><td class="fig">155</td><td>Planned for the screen; placed from the final cut at the build</td><td>37 of 81</td><td>37, 81</td><td><code>al_k + al_n</code></td><td>S02 key main.part1.table.ALL.beat; S02 key main.part1.table.ALL.n</td></tr>
+<tr><td class="fig">156</td><td>Planned for the screen; placed from the final cut at the build</td><td>46% of all 81 quarters since 2006 · pullbacks: 40%</td><td>46, 81, 2006, 40</td><td><code>al_s + al_n + since + pb_s</code></td><td>S02 key main.part1.table.ALL (beat / n) (x100, rounded); S02 key main.part1.table.ALL.n; S02 key first (its year); S02 key main.part1.table.PULLBACK (beat / n) (x100, rounded)</td></tr>
+<tr><td class="fig">157</td><td>Planned for the screen; placed from the final cut at the build</td><td>34 of 81</td><td>34, 81</td><td><code>s_high + slides</code></td><td>S02 key main.luck.as_high; S02 key main.luck.slides</td></tr>
+<tr><td class="fig">158</td><td>Planned for the screen; placed from the final cut at the build</td><td>No clear edge: 10 of 25, 8 of 21 since 2006</td><td>10, 25, 8, 21, 2006</td><td><code>pb_k + pb_n + ri_k + ri_n + since</code></td><td>S02 key main.part1.table.PULLBACK.beat; S02 key main.part1.table.PULLBACK.n; S02 key main.part1.table.RISE.beat; S02 key main.part1.table.RISE.n; S02 key first (its year)</td></tr>
+<tr><td class="fig">159</td><td>Planned for the screen; placed from the final cut at the build</td><td>7 of 13</td><td>7, 13</td><td><code>ra_k + ra_n</code></td><td>S02 key main.part2.table (short, both groups); S02 key main.part2.rallies</td></tr>
+<tr><td class="fig">160</td><td>Planned for the screen; placed from the final cut at the build</td><td>Rallies with unemployment up 0.2 point or more: none</td><td>0.2</td><td><code>jobs_up</code></td><td>S01 key section 4 (0.2 point or more)</td></tr>
+<tr><td class="fig">161</td><td>Planned for the screen; placed from the final cut at the build</td><td>Pullbacks with unemployment up that much: 4 · the fund fell</td><td>4</td><td><code>wq_n</code></td><td>S02 key rows (pullback and worse)</td></tr>
+<tr><td class="fig">162</td><td>Planned for the screen; placed from the final cut at the build</td><td>Late 2007: down 10.8% · late 2008: down 44.7%</td><td>2007, 10.8, 2008, 44.7</td><td><code>w1y + w1 + w2y + w2</code></td><td>S02 key rows[2007Q4].quarter (its year); S02 key rows[2007Q4].fund (x100, size, 1 decimal); S02 key rows[2008Q4].quarter (its year); S02 key rows[2008Q4].fund (x100, size, 1 decimal)</td></tr>
+<tr><td class="fig">163</td><td>Planned for the screen; placed from the final cut at the build</td><td>Late 2018: down 14.8% · early 2020: down 34.7%</td><td>2018, 14.8, 2020, 34.7</td><td><code>w3y + w3 + w4y + w4</code></td><td>S02 key rows[2018Q4].quarter (its year); S02 key rows[2018Q4].fund (x100, size, 1 decimal); S02 key rows[2020Q1].quarter (its year); S02 key rows[2020Q1].fund (x100, size, 1 decimal)</td></tr>
+<tr><td class="fig">164</td><td>Planned for the screen; placed from the final cut at the build</td><td>Its limit: 13 rallies since 2006, too few to call a rule</td><td>13, 2006</td><td><code>ra_n + since</code></td><td>S02 key main.part2.rallies; S02 key first (its year)</td></tr>
+<tr><td class="fig">165</td><td>Planned for the screen; placed from the final cut at the build</td><td>The count covers about 20 years</td><td>20</td><td><code>span_y</code></td><td>S02 key quarters (divided by 4, rounded)</td></tr>
+<tr><td class="fig">166</td><td>Planned for the screen; placed from the final cut at the build</td><td>Two big housing stories: 2007 to 2009, 2020 to 2023</td><td>2007, 2009, 2020, 2023</td><td><code>kn07 + kn09 + kn20 + kn23</code></td><td>S01 key section 2, item 5</td></tr>
+<tr><td class="fig">167</td><td>Planned for the screen; placed from the final cut at the build</td><td>Dec 31 · the fourth quarter ends, not in this count</td><td>2026-12-31</td><td><code>year_end</code></td><td>S16 (the exchange calendar: the last session of 2026)</td></tr>
+<tr><td class="fig">168</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jan 8 · December jobs report</td><td>2027-01-08</td><td><code>jobs_jan</code></td><td>S25 key jobs_jan.date</td></tr>
+<tr><td class="fig">169</td><td>Planned for the screen; placed from the final cut at the build</td><td>Jan 27 · Fed: first meeting of the year ends</td><td>2027-01-27</td><td><code>fomc_jan</code></td><td>S25 key fomc_jan.date</td></tr>
+<tr><td class="fig">170</td><td>Spoken in words, not as a number phrase: “the first half of the claim does not hold, and the gap is no clear edge. Over all eighty-one quarters they won thirty-seven: about as often. The second half, a limit on rallies, rests on thirteen rallies since two thousand six: too few to call a rule”</td><td>(shown or used only)</td><td>DOES NOT HOLD / TOO FEW TO CALL A RULE</td><td><code>v_head</code></td><td>S02 key headline</td></tr>
+<tr><td class="fig">171</td><td>Spoken in words, not as a number phrase: “Neither came”</td><td>(shown or used only)</td><td>NEITHER</td><td><code>v_test</code></td><td>S02 key main.part1.test</td></tr>
+<tr><td class="fig">172</td><td>Spoken in words, not as a number phrase: “about as often as in all quarters together”</td><td>(shown or used only)</td><td>ABOUT AS OFTEN</td><td><code>v_base</code></td><td>S02 key main.part1.base</td></tr>
+<tr><td class="fig">173</td><td>Spoken in words, not as a number phrase: “the gap is no clear edge”</td><td>(shown or used only)</td><td>NO CLEAR EDGE</td><td><code>v_gap</code></td><td>S02 key main.luck.word</td></tr>
+<tr><td class="fig">174</td><td>Spoken in words, not as a number phrase: “a limit on rallies, rests on thirteen rallies since two thousand six: too few to call a rule”</td><td>(shown or used only)</td><td>TOO FEW</td><td><code>v_two</code></td><td>S02 key main.part2.word</td></tr>
+<tr><td class="fig">175</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>Bloomberg Intelligence US homebuilding analyst</td><td><code>p_role</code></td><td>S25 key rates.role (the host&#x27;s introduction and sign-off)</td></tr>
+<tr><td class="fig">176</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>5175</td><td><code>closes</code></td><td>S02 key funds.ITB.closes</td></tr>
+<tr><td class="fig">177</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>35</td><td><code>fl_n</code></td><td>S02 key main.part1.table.FLAT.n</td></tr>
+<tr><td class="fig">178</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>19</td><td><code>fl_k</code></td><td>S02 key main.part1.table.FLAT.beat</td></tr>
+<tr><td class="fig">179</td><td>Report only: not drawn, not spoken</td><td>(not in the film)</td><td>54</td><td><code>fl_s</code></td><td>S02 key main.part1.table.FLAT (beat / n) (x100, rounded)</td></tr>
+</table></div>
+<h3>Our source files, by number</h3>
+<p>Each number on this page points at one of these files. A fingerprint (SHA-256 of the saved bytes, line endings as stored) lets you tell whether two copies are the same. Files S01 to S26 are the test and its news notes; S27 to S30 are the film's own files, fingerprinted as they stand in the final film.</p>
+<div class="tblwrap slim"><table>
+<tr><th>Number</th><th>What it is</th><th>Fingerprint (SHA-256)</th></tr>
+<tr><td>S01</td><td>Sealed test rules</td><td><code>0122a9b89517f5b6f9279bd3fa9195272c52df454db7f0c31b71044c322fca71</code></td></tr>
+<tr><td>S02</td><td>Results</td><td><code>9f3022221988ef0d920d0fcbeecf3488385a998758fad63c5902cd4353391d9b</code></td></tr>
+<tr><td>S03</td><td>Ledger as counted (one row per quarter)</td><td><code>e04bc2596e021f6c6c45b78c5731feb5c104fea8b396bbc4b81bcee95716983b</code></td></tr>
+<tr><td>S04</td><td>Step one: every quarter&#x27;s label, saved before any fund price was read</td><td><code>a873aa15503c262d5db503fcfe0eace4481d17f8311760520e2db4831ac9c164</code></td></tr>
+<tr><td>S05</td><td>Calendar record</td><td><code>731f0e637dca552118aaa2427d9a5fdfd89b92974f581fe19c76b1197f399e04</code></td></tr>
+<tr><td>S06</td><td>Method controls</td><td><code>89ae6c425871c391bd47091bb28fecba5f9fabc65340c15c3ef5ef763deabf41</code></td></tr>
+<tr><td>S07</td><td>Federal Reserve Board, H.15 table, as saved</td><td><code>d6578a953c134342054f8c579493b1ce89d2472d77823ad2186a9524f2f6435b</code></td></tr>
+<tr><td>S08</td><td>Bureau of Labor Statistics answer, 2006 to 2015, as saved</td><td><code>e34b1a6f29eea74a2506aad7ca111a30684e451d0bbdd15f7b3c031488a32bb3</code></td></tr>
+<tr><td>S09</td><td>Bureau of Labor Statistics answer, 2016 to 2025, as saved</td><td><code>04f8191d5d8dbbd879ec8a5eee242bfd3cd5cb91706b371414aa9bd60735df81</code></td></tr>
+<tr><td>S10</td><td>Bureau of Labor Statistics answer, 2026, as saved</td><td><code>3cda9377e2d7c78b4ef525b75bc868e9c4724cc4c94a89ae57694b8bb2098b08</code></td></tr>
+<tr><td>S11</td><td>Yahoo Finance answer for ITB, as saved</td><td><code>c3dff3cb1e31c37e76d1ebd81c19dc7b9674da1a8fce2ceb4bf85d694b5a97db</code></td></tr>
+<tr><td>S12</td><td>Yahoo Finance answer for SPY, as saved</td><td><code>bf759f7a076c82da434bc382cc5d2e532ff6499da2416e9577b3bb74fd8f40b1</code></td></tr>
+<tr><td>S13</td><td>Yahoo Finance answer for XHB, as saved</td><td><code>d4979218b877634686b9018df209b1d24a6e07f73a0d2d35679c610c4e9d41f1</code></td></tr>
+<tr><td>S14</td><td>Shared rule code: labels, outcomes, both halves, the slide</td><td><code>404adae4afa3454481079a37ba1a70215c17629a6d1c084c83b1c8bb7a49826e</code></td></tr>
+<tr><td>S15</td><td>Second, separate count</td><td><code>917f7ff19df2c8e4e611aeb3d255d185d6e429d887c23411ac803c8d4018e857</code></td></tr>
+<tr><td>S16</td><td>File readers and exchange calendar</td><td><code>3c8419ab4930d1af087faafe848e8e9341b54c74ee89b465b60aaa09b9008848</code></td></tr>
+<tr><td>S17</td><td>Run code, two steps</td><td><code>e2e72a8ea7f150aa0e39834ffe38466dc705c59c7007751243296d9fa072e758</code></td></tr>
+<tr><td>S18</td><td>Control code</td><td><code>947228e1b1555e7a5f168ee53c10bc20ca2ec64861b90b601dc06645d01761a2</code></td></tr>
+<tr><td>S19</td><td>Results code</td><td><code>89726b6ba78c177525c0ffda96019811474b4c4cc29ce10b66616674352de98a</code></td></tr>
+<tr><td>S20</td><td>The sealed verdict sentences</td><td><code>a36c8eb8ea42b2dc7b25f2f9905b8fb182af766cc372682545756a5e68b653ec</code></td></tr>
+<tr><td>S21</td><td>The sealed question, copied by script</td><td><code>1741fbda0f034a5f6ef0a4fa63e25a9ce8dd1fd22519f9c42dc5751d1b378478</code></td></tr>
+<tr><td>S22</td><td>Look-up of the large move that decides a reading</td><td><code>91c068c6007532a46eac22c332f22f9cbe1e107b5a16e4a1afefa17662b78419</code></td></tr>
+<tr><td>S23</td><td>Screen record of the three funds</td><td><code>e6b4b920baa8357a2d01ab150bb9ae72796a18836387aec519d65ed3f1d2f978</code></td></tr>
+<tr><td>S24</td><td>What changed after the seal</td><td><code>09a2b2a1ab70c2388c93a625dc2ad9dc0d89cdfa2e1a13ab0868bd482d389b25</code></td></tr>
+<tr><td>S25</td><td>News notes and the dates ahead</td><td><code>a5fee13cc0c8b385d22837d0d826368024fee20b208d72ad511ad86aec37740f</code></td></tr>
+<tr><td>S26</td><td>News readback (every quotation, one line each)</td><td><code>719861e7e2155b4f534e5111425cc749c70208db35dd509cf66aaed28f2e02f9</code></td></tr>
+<tr><td>S27</td><td>Film facts</td><td><code>27f8cc5b2f9ba3ece76a82485b9c3f29ca9b770a9c2b274614638d55660064ae</code></td></tr>
+<tr><td>S28</td><td>Narration</td><td><code>2ba23e549daa70bda3da999de8e3e55e6c6725e13bbe4a9815e430f5ee2e629a</code></td></tr>
+<tr><td>S29</td><td>Screen text</td><td><code>a9e63457e0f403e90ddc1826333d05b126815976a1f13702ba2bbf42966ca01a</code></td></tr>
+<tr><td>S30</td><td>How the claim was read</td><td><code>2974e26658f908727fa4e2a1e79b9ea49d34f4c644b807afacd6352f0f687081</code></td></tr>
+</table></div>
+<h3>Source list</h3><ul>
+  <li>S01 · The sealed rules, summarised in “The rules”, with the seal’s fingerprint.</li>
+  <li>S02 to S06 · The count: results, the ledger (downloadable above), the saved first step, the calendar record and the method controls.</li>
+  <li>S07 to S13 · The saved answers the count was built from: one from the Federal Reserve Board, three from the Bureau of Labor Statistics, three from Yahoo Finance. S14 to S20 · The code the rules describe, with the sealed verdict sentences. S21 · The sealed question.</li>
+  <li>S22 to S24 · The look-up, the screen record and the note on what changed after the seal.</li>
+  <li>S25 and S26 · The news notes and the quotation readback, linked under “The claim”, “What the news said” and “The dates ahead”.</li>
+  <li>S27 to S30 · The film’s own facts, narration and screen text, each composed from the files above, and how the claim was read.</li>
+</ul>
+<h2>&sect;10 &middot; Want to run a test like this yourself?</h2>
+<p>Everything we make is free &mdash; the reports, the ledgers, all of it. The only thing that costs us
+real money is the market data.</p>
+
+<p>ITB, SPY and XHB: Yahoo Finance (finance.yahoo.com), daily adjusted closes, read December 26, 2026; one source, not cross-checked against a second source. 10-year Treasury yield: Board of Governors of the Federal Reserve System, H.15. Unemployment: Bureau of Labor Statistics. Rate decision: Federal Open Market Committee (federalreserve.gov).</p>
+<a class="dl" href="https://eodhd.com/?via=groundtruthyoutube">Buying market data? Going through here supports Ground Truth (affiliate)</a>
+<div class="note"><b>The firewall:</b> going through that link pays us a small commission at no extra
+cost to you. <b>It is a way to support the channel, not a description of our pipeline</b> &mdash; the
+vendors that produced our numbers are named directly above, and we would rather say so plainly than let
+a commission blur the two. That is the only money this channel takes. <b>Never from anyone whose claims
+we test</b> &mdash; and never for anything inside a category we review.</div>
+<p><a class="dl" href="https://groundtruth-tested.beehiiv.com/subscribe">Get every report + the 7 Questions one-pager (free)</a></p>
+
+<footer>
+<p><a href="../index.html">&larr; All reports</a></p>
+<p><em>Ground Truth is educational and entertainment content — not financial, investment, or tax advice. We are not licensed or registered advisers; we share original research and opinions. Nothing here is a recommendation to buy, sell, or hold any security, fund, or strategy. Backtests and simulations are hypothetical, model real-world costs imperfectly, and past performance does not guarantee future results. Do your own research and consult a qualified professional before making any financial decision.</em></p>
+</footer>
+
+</div>
+</body>
+</html>
