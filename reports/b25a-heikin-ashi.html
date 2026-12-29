@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heikin-Ashi or plain candles? The full test of Jooviers Gems' claim — Full Test Report | Ground Truth</title>
-<meta name="description" content="One trading rule run on Heikin-Ashi and on plain candles across 2,606 US stocks, 2004 to 2026, daily candles: every run we kept, both registered lines, all three crowds of random traders, and what would change our mind.">
+<meta name="description" content="Correction added 30 December 2026, see the top of the page. One trading rule run on Heikin-Ashi and on plain candles across 2,606 US stocks, 2004 to 2026, daily candles: every run we kept, both registered lines, all three crowds of random traders, and what would change our mind.">
 <style>
   :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,7 +40,10 @@
   footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
   footer p{margin-bottom:12px}
   code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
-a{color:#64dc80}code{overflow-wrap:anywhere}.lock,.note{overflow-wrap:anywhere}nav{margin:16px 0;font-size:14px}h2{scroll-margin-top:20px}summary{cursor:pointer;color:#64dc80;padding:12px 0}.ledger table{min-width:1500px}.ledger td{white-space:nowrap}.column-dictionary table{min-width:0;table-layout:fixed}.column-dictionary th:first-child{width:34%}.column-dictionary td{overflow-wrap:anywhere}</style>
+a{color:#64dc80}code{overflow-wrap:anywhere}.lock,.note{overflow-wrap:anywhere}nav{margin:16px 0;font-size:14px}h2{scroll-margin-top:20px}summary{cursor:pointer;color:#64dc80;padding:12px 0}.ledger table{min-width:1500px}.ledger td{white-space:nowrap}.column-dictionary table{min-width:0;table-layout:fixed}.column-dictionary th:first-child{width:34%}.column-dictionary td{overflow-wrap:anywhere}  .correction{background:var(--panel);border:2px solid var(--red);border-radius:10px;padding:18px 20px;margin:14px 0 22px}
+  .correction .v{color:var(--red);font-weight:800;letter-spacing:.05em;font-size:14px}
+  .correction p{margin:0 0 12px} .correction ul{margin:0 0 12px;padding-left:20px} .correction li{margin:0 0 8px}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -48,8 +51,24 @@ a{color:#64dc80}code{overflow-wrap:anywhere}.lock,.note{overflow-wrap:anywhere}n
 <div class="crumb"><a href="../index.html">← Ground Truth report library</a></div>
 
 <h1>Heikin-Ashi or plain candles? The full test of Jooviers Gems' claim</h1><nav><a href="#registration">Locked design</a> &middot; <a href="#arithmetic">The arithmetic</a> &middot; <a href="#controls">The random traders</a> &middot; <a href="#ledger">All cells</a> &middot; <a href="#reopen">What would change our mind</a> &middot; <a href="#data">Sources &amp; downloads</a></nav>
-<div class="meta">Episode B25a &middot; report format v2 &middot; lab run 2026-07-14, random-trader crowd rebuilt 2026-09-24 &middot; pre-registration written before the run (file timestamps, not a commit)</div>
+<div class="meta">Episode B25a &middot; report format v2 &middot; lab run 2026-07-14, random-trader crowd rebuilt 2026-09-24 &middot; pre-registration written before the run (file timestamps, not a commit) &middot; <span class="bad">correction added 2026-12-30</span></div>
 
+<div class="correction" id="correction-2026-12-30">
+  <div class="v">CORRECTION &mdash; 30 December 2026</div>
+  <p style="margin:8px 0 12px"><b>The answer stands: our test cannot call it. After costs, the film's own count of the Heikin-Ashi rule now ends a little up, where we wrote that it lost money. The fairer count holds a stock only from the day we first picked it, and there the rule still loses. The mistake was ours.</b></p>
+  <p><b>The cause:</b> Our rule only holds a stock that costs at least $5, but we checked it against prices that had already been divided by later stock splits. That happened in two places: in the yearly list of stocks and in the daily rule. So Apple, which cost about $39 on 30 September 2004, looked like 69 cents and was left out.</p>
+  <p><b>What still holds:</b> The kill line and the rescue line both come true again, so the result is inconclusive. Before costs the two charts score almost the same. After costs the smooth chart is ahead of plain candles because it trades less. In both counts it is about 9 to 10 points a year behind holding the same stocks, and in the film's count the random traders who trade about as often still beat it every time.</p>
+  <p style="margin-bottom:6px"><b>What does not hold any more:</b></p>
+  <ul>
+  <li>We wrote &ldquo;it still lost money, one dollar to 87 cents&rdquo;. In the film's own count one dollar became about $1 to $1.50 over the 22 years, about 1 percent a year after costs. But that count can hold a stock on days before we first picked it. Without those days the rule still loses money; see the next point.</li>
+  <li>We wrote &ldquo;the rule loses 3.03% a year against 6.88% for holding&rdquo;. This is the stricter version in section 3, where a stock is held only from its first yearly selection. We added it after the run and never registered it, and it corrects only the start: a stock that later leaves our list stays in. It is still the fairer of the two counts, because no stock is held before the day that put it on our list. The rule still loses there, only less: one dollar became about 70 to 80 cents, a loss of about 1 to 1.5 percent a year, against a gain of about 8 for holding.</li>
+  <li>We wrote &ldquo;above 195 of 200, below its best draw&rdquo;. It is above all 200 of the registered random traders. That does not change the call: the same prediction fails as before.</li>
+  <li>We wrote &ldquo;2,606 US common stocks&rdquo;. Right is 2,573. Holding all of them made about 11 percent a year, not 9.69, so our benchmark no longer lands as near to SPY as we wrote.</li>
+  </ul>
+  <p><b>How we checked it:</b> With the old price rule our code gives the seven published results again, so the changes come from that rule alone. A first count corrected only the yearly list and still ended at 96 cents. With both places corrected, the film's own count and the fairer one were each made twice, with separate code and the same lists of stocks, and agree; the random traders were counted once that way.</p>
+  <p><b>A second fault, not repaired yet:</b> Our price data also misses some stock splits and applies others wrongly. A rough repair, counted once, did not change the answer. Until the data is repaired we give short notes and ranges only. <b>The full corrected report follows then.</b></p>
+  <p style="margin-bottom:0"><b>How to read this page:</b> Everything below this box, the tables and the downloads are as first published, with the old numbers. We have not counted all of them again.</p>
+</div>
 <div class="verdict-box">
   <div class="v">VERDICT &mdash; Our pre-registration cannot call the question it was written for</div>
   <p style="margin:8px 0 0">We wrote two lines before the run. The kill line needed two things: with no costs, the two charts within 0.15 Sharpe of each other; and after 10 basis points a round trip, Heikin-Ashi earning less a year than holding every stock on the list. Both came true: a Sharpe gap of -0.012, and -0.62% a year against 9.69%. The rescue line needed Heikin-Ashi to beat plain candles by 0.15 Sharpe or more after costs, and to land above the 95th percentile of the random traders. Both came true as well: an after-cost gap of +0.162, and 0.0740 against the registered crowd&rsquo;s 0.0712. Our written rule says a mixed result like that is reported as inconclusive, and on 2026-09-24 the channel ruled that the rule&rsquo;s literal text governs. The lab&rsquo;s first write-up, dated 2026-07-14, called this a kill; that call is withdrawn (&sect;1). What we measured does not change with the call. Before costs the picture added nothing. The money on the smooth chart comes from a price no order fills at. After costs the smooth rule lost less only because it traded less, and it still lost money, one dollar to 87 cents, while holding the same stocks earned 9.69% a year.</p>

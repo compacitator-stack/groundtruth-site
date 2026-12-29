@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Filter We Skipped &mdash; Qullamaggie&rsquo;s Strong-Market, Hot-Sector, Market-Wide-Leader Filter, Applied by a Machine — Full Test Report | Ground Truth</title>
-<meta name="description" content="A viewer said we skipped Qullamaggie's filter. We built it as he states it on his scans, pre-registered the pass mark, and ran it on every US stock that met his floor since 2019, delisted names included: 783 breakouts in, 78 out, and every measured number worse at every rung, in sample and on a once-only holdout. Every trade is in the ledger.">
+<meta name="description" content="Correction added 30 December 2026, see the top of the page. A viewer said we skipped Qullamaggie's filter. We built it as he states it on his scans, pre-registered the pass mark, and ran it on every US stock that met his floor since 2019, delisted names included: 783 breakouts in, 78 out, and every measured number worse at every rung, in sample and on a once-only holdout. Every trade is in the ledger.">
 <style>
   :root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--dim:#9da7b3;--acc:#3fb950;--warn:#d29922;--red:#f85149;--line:#30363d}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,6 +40,9 @@
   footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
   footer p{margin-bottom:12px}
   code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
+  .correction{background:var(--panel);border:2px solid var(--red);border-radius:10px;padding:18px 20px;margin:14px 0 22px}
+  .correction .v{color:var(--red);font-weight:800;letter-spacing:.05em;font-size:14px}
+  .correction p{margin:0 0 12px} .correction ul{margin:0 0 12px;padding-left:20px} .correction li{margin:0 0 8px}
 </style>
 </head>
 <body>
@@ -48,8 +51,24 @@
 <div class="crumb"><a href="../index.html">← Ground Truth report library</a></div>
 
 <h1>The Filter We Skipped &mdash; Qullamaggie&rsquo;s Strong-Market, Hot-Sector, Market-Wide-Leader Filter, Applied by a Machine</h1>
-<div class="meta">Episode A03b &middot; report format v2 &middot; lab run 2026-09-14, pre-registration locked 2026-09-14 before the run</div>
+<div class="meta">Episode A03b &middot; report format v2 &middot; lab run 2026-09-14, pre-registration locked 2026-09-14 before the run &middot; <span class="bad">correction added 2026-12-30</span></div>
 
+<div class="correction" id="correction-2026-12-30">
+  <div class="v">CORRECTION &mdash; 30 December 2026</div>
+  <p style="margin:8px 0 12px"><b>The answer stands: the full filter did worse than the plain breakout. But the numbers below are old, and some statements do not hold any more. The mistake was ours.</b></p>
+  <p><b>The cause:</b> Our rule only takes a stock that costs at least $5 on that day, but we checked it against prices that had already been divided by later stock splits. So Nvidia, which cost about $134 at the start of June 2019, looked like about $3 and was left out.</p>
+  <p><b>What still holds:</b> With all three rules on, the win rate, the average trade and the profit factor are lower than for the plain breakout, on 2019 to 2026 and on 2010 to 2015. The filter misses five of five gates, and both halves lose.</p>
+  <p style="margin-bottom:6px"><b>What does not hold any more:</b></p>
+  <ul>
+  <li>We wrote &ldquo;no dial setting reached break-even&rdquo;. 2 of the 6 settings of the full filter now about break even on 2019 to 2026, on about 40 trades each. None of the 6 does on 2010 to 2015.</li>
+  <li>We wrote &ldquo;the one arm where the two rulers split in sample&rdquo;. The sector rung's higher average trade hung on one trade out of 444, and that trade drops out. Its profit factor is still lower than the plain breakout's on both windows.</li>
+  <li>We wrote &ldquo;Three green cells in, none out&rdquo;. Now 5 of the 12 settings in the grid reach a profit factor of 1 or more on 2019 to 2026. Still none of them does on 2010 to 2015.</li>
+  <li>We wrote &ldquo;783 in, 78 out&rdquo;. Right is 786 in, 84 out. The full filter's profit factor is about 0.7, not 0.55.</li>
+  </ul>
+  <p><b>How we checked it:</b> With the old price rule our code gives the published figures again, so the changes come from that rule alone. Two separate counts agree.</p>
+  <p><b>A second fault, not repaired yet:</b> Our price data also misses some stock splits and applies others wrongly. A rough repair, counted once, did not change the answer. Until the data is repaired we give short notes and ranges only. <b>The full corrected report follows then.</b></p>
+  <p style="margin-bottom:0"><b>How to read this page:</b> Everything below this box, the tables and the downloads are as first published, with the old numbers. We have not counted all of them again.</p>
+</div>
 <div class="verdict-box">
   <div class="v">VERDICT &mdash; APPLIED MECHANICALLY, THE FILTER MADE EVERY MEASURED NUMBER WORSE &mdash; IN SAMPLE AND OUT. THE MECHANICS UNDER IT ARE REAL.</div>
   <p style="margin:8px 0 0">A viewer on our first Qullamaggie episode said the breakout only works in strong markets and hot sectors, and that we had skipped that filter. He was half right about us: the strong-market gate was in the first test; the market-wide leader rank and the hot-sector rung were not, and our own lab had written both down as gaps. So we froze the first episode&rsquo;s mechanics, pre-registered five gates, and built the filter as he states it on his nightly scans. Each rung made the same pile of trades worse. The plain entry: <b>783 trades, 32.2% win, +0.25 R average, profit factor 0.87</b>. Add the strong-market gate: <b>717, 30.0%, +0.28 R, 0.84</b>. Add the market-wide leader rank: <b>222, 26.6%, -0.19 R, 0.70</b>. Add the hot sector: <b>78, 24.4%, -0.33 R, 0.55</b>. <b>783 in, 78 out, and the profit factor fell at every rung.</b> Both halves of the window lose, the three best names were the only thing holding it up, no dial setting reached break-even, and the 2010&ndash;2015 holdout &mdash; declared before the run, run once &mdash; agrees. <b>The verdict is a pair:</b> the mechanics are real and his signature is in every cell; the filter, as written and applied without judgment, is not an edge.</p>

@@ -35,9 +35,27 @@
   footer p{margin-bottom:12px}
   code{background:var(--panel);padding:1px 6px;border-radius:4px;font-size:13.5px}
 a{color:#64dc80}code{overflow-wrap:anywhere}.lock,.note{overflow-wrap:anywhere}nav{margin:16px 0;font-size:14px}h2{scroll-margin-top:20px}summary{cursor:pointer;color:#64dc80;padding:12px 0}.ledger table{min-width:1700px}.ledger td{white-space:nowrap}.column-dictionary table{min-width:0;table-layout:fixed}.column-dictionary th:first-child{width:34%}.column-dictionary td{overflow-wrap:anywhere}
-pre{white-space:pre-wrap;overflow-wrap:anywhere}</style></head><body>
+pre{white-space:pre-wrap;overflow-wrap:anywhere}  .correction{background:var(--panel);border:2px solid var(--red);border-radius:10px;padding:18px 20px;margin:14px 0 22px}
+  .correction .v{color:var(--red);font-weight:800;letter-spacing:.05em;font-size:14px}
+  .correction p{margin:0 0 12px} .correction ul{margin:0 0 12px;padding-left:20px} .correction li{margin:0 0 8px}
+</style></head><body>
 <div class="wrap"><div class="crumb"><a href="../index.html#reports">Ground Truth · Report Library</a></div><h1>Can you trust an expert advisor’s backtest? The full report</h1>
-<div class="meta">Own procedure · US stocks · Full test report</div>
+<div class="meta">Own procedure · US stocks · Full test report &middot; <span class="bad">correction added 2026-12-30</span></div>
+<div class="correction" id="correction-2026-12-30">
+  <div class="v">CORRECTION &mdash; 30 December 2026</div>
+  <p style="margin:8px 0 12px"><b>The answer stands: the registered test is inconclusive. But the numbers below are old, and some statements do not hold any more. The mistake was ours.</b></p>
+  <p><b>The cause:</b> Our list only takes a stock that cost at least $5 on 2 January 2004, but we checked it against prices that had already been divided or multiplied by later stock splits. So 2 of the 60 stocks were wrong: Amazon, about $52 that day, looked like $2.60, and Netflix was left out too. Sirius and Sun Microsystems cost less than $5 and were let in.</p>
+  <p><b>What still holds:</b> The first prediction still fails, so the plan's own rule makes the test inconclusive. The winning settings still beat a typical setting only about half the time in the later years.</p>
+  <p style="margin-bottom:6px"><b>What does not hold any more:</b></p>
+  <ul>
+  <li>We wrote &ldquo;The measured median was -5.59 percentage points&rdquo;. The typical winner trailed holding the stock by about 10 to 15 points, not 5.59.</li>
+  <li>We wrote &ldquo;picks MACROSS on MMM (3M)&rdquo;. 3M is no longer the case closest to the middle. Its own numbers are still right.</li>
+  <li>We wrote &ldquo;SUNW joined different companies under one symbol&rdquo;. Sun Microsystems leaves the list, and those 2 of 106 cases go with it.</li>
+  </ul>
+  <p><b>How we checked it:</b> With the old price rule our code gives the published figures again, so the changes come from that rule alone. Two separate counts agree.</p>
+  <p><b>A second fault, not repaired yet:</b> Our price data also misses some stock splits and applies others wrongly. A rough repair, counted once, did not change the answer. Until the data is repaired we give short notes and ranges only. <b>The full corrected report follows then.</b></p>
+  <p style="margin-bottom:0"><b>How to read this page:</b> Everything below this box, the tables and the downloads are as first published, with the old numbers. We have not counted all of them again.</p>
+</div>
 <div class="verdict-box"><span class="v">REGISTERED TEST: INCONCLUSIVE</span><p>Our first prediction required positive median fitting-window alpha over holding the same stock. The measured median was -5.59 percentage points; 50 of 106 selected settings beat that benchmark. The plan’s own rule therefore makes the registered test inconclusive. The other measurements remain descriptions, not a registered pass or a verdict on a product.</p>
 </div>
 <p>An expert advisor is a trading robot; a backtest simulates a rule on historical prices. We tested the procedure of choosing a historical winning setting, then freezing it for later prices. No commercial expert advisor, vendor product or set file was tested. A backtest may accurately describe its fitting years while leaving later performance unanswered.</p>
