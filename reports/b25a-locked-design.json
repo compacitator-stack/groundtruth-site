@@ -58,7 +58,7 @@
     },
     {
       "item": "Data filter",
-      "what": "a stock needs at least 30 daily bars with positive prices: 2,607 selected, 2,606 used",
+      "what": "a stock needs at least 30 daily bars with positive prices: 2,574 selected, 2,573 used",
       "status": "run-stage choice"
     },
     {
@@ -102,5 +102,6 @@
       "status": "ADDED AFTER the run; unregistered sensitivity"
     }
   },
-  "ruling": "2026-09-24: the literal text of the lines governs; both came true; mixed, reported as inconclusive"
+  "ruling": "2026-09-24: the literal text of the lines governs; both came true; mixed, reported as inconclusive",
+  "correction": "2027-01-01: the $5 rule is now read on the price as traded that day, in the yearly lists and in the daily rule; 198 events in the price data, on 157 stocks, corrected (missing or wrong splits, and three spin-offs); the stock counts under Data filter are the corrected ones. No registered rule, prediction or line changed."
 }
